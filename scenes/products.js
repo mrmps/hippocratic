@@ -53,7 +53,7 @@ function products(c, i, type) {
       <g text-anchor="middle" font-family="Base, sans-serif" fill="#101c20">
         <text y="${top+38}" fill="#fff" font-size="17" letter-spacing="2">${drops?'SOLUTION':vial?'SINGLE VIAL':'PHARMACY'}</text>
         ${i===25 ? `<text y="${top+79}" font-size="24" font-weight="700">Heparin</text>` : ''}
-        <text y="${labelY}" font-size="${labelSize}" font-weight="${drops||i===8||i===25 ? 400 : 700}" ${second?'':'data-focus'}>${esc(value)}</text>
+        <text data-option y="${labelY}" font-size="${labelSize}" font-weight="${drops||i===8||i===25 ? 400 : 700}" ${second?'':'data-focus'}>${esc(value)}</text>
         <path d="M${-r+19} ${labelY+21} q${r-19} 12 ${2*r-38} 0" fill="none" stroke="#92a1a3"/>
         ${!drops && !vial ? `<text y="${labelY+60}" font-size="17">Rx only</text>
           <text y="${labelY+87}" font-size="15">Keep out of reach of children</text>` : ''}

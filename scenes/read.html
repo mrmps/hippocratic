@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic · Clinical reading room</title>
+<link rel="stylesheet" href="room.css">
+<link rel="stylesheet" href="pack.css">
+<body>
+<nav><div class="brand"><span>H</span> Hippocratic</div><button onclick="location.href='./'+location.hash">Compare fonts</button><button id="browse">Browse cases</button><button id="research">Studies</button><button id="save">Export notes ↓</button></nav>
+<main>
+  <div class="heading"><h1 id="title"></h1><div class="row"><span id="count"></span><button aria-label="Previous case" id="prev">←</button><button aria-label="Next case" id="next">→</button></div></div>
+  <div class="spread">
+    <div>
+      <div id="frame"><div id="stage"></div></div>
+      <div class="tools"><button id="far">Farther</button><button id="zoom">＋ Inspect</button><button id="soft">Soften</button><span>Illustration only · Never use for care</span></div>
+    </div>
+    <aside>
+      <div id="intro"><h2>What do you read?</h2><p id="question"></p>
+      <input id="reading" placeholder="Your first reading (optional)" autocomplete="off"></div>
+      <button id="reveal">Reveal comparison</button>
+      <button id="flip" hidden>Show alternate</button><div id="answer" hidden></div>
+      <label for="note">What would you change?</label>
+      <textarea id="note" placeholder="One detail to test…" rows="2"></textarea>
+      <small id="status">Private to this browser</small>
+    </aside>
+  </div>
+  <div class="heading"><h2>Explore the collection</h2><button id="all">View all ↗</button></div>
+  <div id="strip"></div>
+  <p class="detail">Reconstructed scenes using Liberation Sans and simulated displays. Surroundings, scale and visual defects are illustrative. Some examples isolate a typed comparison from a spoken or handwritten event. The collection includes multiple examples from the same source.</p>
+</main>
+<dialog id="library"><form method="dialog"><button>Close ×</button></form><h2>Case library</h2>
+<div class="search"><input id="find" type="search" placeholder="Search names, digits, or reports"><select id="setting" aria-label="Setting"></select><select id="issue" aria-label="Problem"><option value="">All problems</option></select></div>
+<div id="grid"></div></dialog>
+<dialog id="studies"><form method="dialog"><button>Close ×</button></form><h2>Reading the research</h2>
+<p>Three ways to examine selective capitalization, also called Tall Man lettering. Try cases 114–117 to see how institutions used it.</p>
+<h3><a href="https://pubmed.ncbi.nlm.nih.gov/15474212" target="_blank">Searching a shelf ↗</a></h3><p>In an eye-tracking experiment, a similar package took the place of the target. Readers made fewer false identifications with altered lettering. Try hiding one of the two labels and asking whether the requested item is even present.</p>
+<h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9811086" target="_blank">Selecting a syringe ↗</a></h3><p>In an ICU simulation, nurses made 8 selection errors in 150 trials with ordinary labels and 1 in 150 with selective capitals. They also spent longer looking at the names. Track both accuracy and reading time.</p>
+<h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6061459" target="_blank">Checking the wider evidence ↗</a></h3><p>Of 16 studies in this review, 13 were lab studies. Results differed across tasks. These findings cannot establish the effect of Hippocratic in clinical use.</p>
+<button id="policy">Open case 114 →</button></dialog>
+<script src="pack.js"></script><script src="products.js"></script><script src="records.js"></script><script src="devices.js"></script><script src="room.js"></script>
+</body></html>

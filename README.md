@@ -2,17 +2,19 @@
 
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.
 
-[Clinical reading room](https://hollow-walrus-e2aq.here.now/) · [Compare medical text](https://pastel-pulsar-kq2h.here.now/) · [Pixel tests](https://pastel-pulsar-kq2h.here.now/comparison/index.html) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
+[Clinical writing table](https://hollow-walrus-e2aq.here.now/) · [Compare medical text](https://pastel-pulsar-kq2h.here.now/) · [Pixel tests](https://pastel-pulsar-kq2h.here.now/comparison/index.html) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
-## Inspect the reading environment
+## Compare clinical writing
 
-The [reading room](https://hollow-walrus-e2aq.here.now/) stages all 117 comparison pairs in 14 settings. Try the [two dropper bottles](https://hollow-walrus-e2aq.here.now/#maude-349530), [truncated chart entries](https://hollow-walrus-e2aq.here.now/#maude-17564476) and [faint fax](https://hollow-walrus-e2aq.here.now/#clinical-1). Record a first impression before revealing the source. Export notes from the same browser.
+The [scrolling table](https://hollow-walrus-e2aq.here.now/) expands 117 writing pairs into 583 rows across 18 settings. Each font column uses the same crop and text. The first 117 rows show one setting per pair. Choose **Group by writing** to keep all settings for a pair together. Try the [dropper bottles](https://hollow-walrus-e2aq.here.now/#maude-349530), [truncated names](https://hollow-walrus-e2aq.here.now/#maude-17564476) or [radiology viewer](https://hollow-walrus-e2aq.here.now/#maude-559503~pacs).
 
-These are original reconstructions. The setting, scale, legibility effects and surrounding details are illustrative. Text uses Liberation Sans or simulated display segments. Some prompts are controls drawn from speech, handwriting or policy examples. No scene establishes that a font caused an error. Never use these examples for care.
+[scenes/cases.ts](scenes/cases.ts) defines the text, possible confusion and plausible settings. [scenes/build.ts](scenes/build.ts) joins these by ID with evidence in [maude/results.json](maude/results.json) and produces JSON and CSV. The table renders nearby scenes as you scroll. Meter comparisons use typeset simulations. Fixed LCD segments in the [original reading room](https://hollow-walrus-e2aq.here.now/read.html) cannot change font. That view retains first impressions, notes and source links.
 
-With the project requirements and Playwright Chromium installed, run `python scenes/render.py` from the repository root to build `dist/room` and capture the figures and source index in `dist/clinical-scenes.zip`. Keep the order of IDs in `scenes/settings.json` stable because the illustration variants use those case numbers.
+The setting and layout are illustrative. Some pairs are reconstructions or controls drawn from speech, handwriting or policies. Pair order does not indicate the intended treatment or establish error direction or frequency. No scene establishes that a font caused or prevented an error. Never use these examples for care.
+
+With Bun, the project requirements and Playwright Chromium installed, run `npm ci --prefix compare` and `python scenes/render.py` from the repository root. Serve `dist/room` over HTTP. The build also creates `dist/clinical-scenes.zip` with the original 117 reading-room images. Keep the ID order in `scenes/settings.json` stable because the illustrations use those variant indices.
 
 ## [Try Hippocratic Scan](https://pastel-pulsar-kq2h.here.now/lab/index.html)
 

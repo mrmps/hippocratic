@@ -8,7 +8,7 @@ function pack(c,i,type) {
     <header>${syringe?'Single use':'Device label'} <small>STERILE &nbsp; EO</small></header>
     ${syringe?`<div class="plunger"></div><div class="tube"></div><div class="cap"></div>
       <div class="sticker">${i===19?'Disposable':'Pre-filled syringe'}
-        <strong ${n?'':'data-focus'}>${esc(text)}</strong>
+        <strong data-option ${n?'':'data-focus'}>${esc(text)}</strong>
         <div>Single use only</div>${barcode}</div>`:
     `<div class="info">${i===3?'Lead assembly':i===5?'Femoral component':i===24?'Surgical component':'Device identification'}</div>
      <div class="tag">${field}</div><strong data-focus>${esc(text)}</strong>

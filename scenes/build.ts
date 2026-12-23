@@ -1,0 +1,25 @@
+import {cases, settings, type Setting} from './cases'
+import {readFileSync, writeFileSync} from 'node:fs'
+
+const source = JSON.parse(readFileSync('maude/results.json','utf8')).cases
+const illustrations = Object.keys(JSON.parse(readFileSync('scenes/settings.json','utf8')))
+const ids = new Set<string>()
+const records = cases.map(c => {
+  const evidence = source.find((item: {id:string}) => item.id === c.id)
+  const illustration = illustrations.indexOf(c.id)
+  if (!evidence || illustration < 0 || ids.has(c.id) || !c.text || !c.mistakenFor ||
+      c.text === c.mistakenFor || !c.appearsIn.length ||
+      new Set(c.appearsIn).size !== c.appearsIn.length || c.appearsIn.some(p=>!settings[p])) {
+    throw new Error('Invalid case '+c.id)
+  }
+  ids.add(c.id)
+  const {source:url, summary, mechanism, reconstruction, evidence:kind} = evidence
+  return {...c, illustration, source:url, summary, mechanism, reconstruction,
+    evidence:kind ?? (c.id.startsWith('maude-')?'Device report':'Guidance')}
+})
+const quote = (text:string) => '"'+text.replaceAll('"','""')+'"'
+const rows = records.flatMap(c=>c.appearsIn.map((place:Setting)=>
+  [c.id,c.text,c.mistakenFor,place,settings[place],c.kind,c.evidence,c.source,'#'+c.id+'~'+place].map(quote).join(',')))
+writeFileSync('dist/room/placements.csv','id,text,mistakenFor,setting,environment,kind,evidence,source,anchor\r\n'+rows.join('\r\n'))
+writeFileSync('dist/room/writing.json',JSON.stringify({settings,cases:records},null,2))
+console.log(records.length,'writing cases,',rows.length,'placements')

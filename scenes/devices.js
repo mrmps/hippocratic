@@ -25,7 +25,7 @@ function devices(c, i, type) {
         <div style="left:39px;top:127px;width:464px;height:263px;background:linear-gradient(123deg,#394d57,#172b34);border-radius:24px;box-shadow:inset 1px 3px 4px #0008,0 2px 3px #fff">
           <div style="left:27px;top:22px;width:410px;height:219px;background:linear-gradient(132deg,#c4eef3,#96d2dd);box-shadow:inset 4px 5px 12px #001c2c91;border-radius:5px;color:#143743;text-shadow:1px 2px 2px #234f6655;text-align:center;font:bold 21px Base,Arial">
             <div style="top:15px;width:100%;padding-bottom:9px;border-bottom:2px solid #184454">${label}</div>
-            <div style="top:56px;width:100%;line-height:110px;font-size:${i===23?30:i===15?42:i===7?35:77}px"><span data-focus>${value}</span>${i===7?' &nbsp;│&nbsp; '+esc(c.b):''}</div>
+            <div style="top:56px;width:100%;line-height:110px;font-size:${i===23?30:i===15?42:i===7?35:77}px"><span data-focus>${value}</span>${i===7?' &nbsp;│&nbsp; <span data-option>'+esc(c.b)+'</span>':''}</div>
             <div style="bottom:0;width:100%;padding:10px 22px;box-sizing:border-box;background:#143746;color:#acdae2;font-size:17px;text-align:left"><span style="float:right">MENU &nbsp; ›</span>‹ &nbsp; BACK</div>
             <div style="inset:0;background:repeating-linear-gradient(0deg,#0001 0 1px,transparent 1px 3px),linear-gradient(125deg,#fff3 35%,transparent 36%)"></div>
           </div>
@@ -57,8 +57,8 @@ function devices(c, i, type) {
           <div style="left:16px;top:16px;width:341px;height:304px;border-radius:28px;box-shadow:inset 6px 8px 15px #081a1ecd;background:linear-gradient(124deg,#cbd1b7,#a1ae97 60%,#b4bda9);color:#1a251d;font:23px Base,Arial">
             <div style="top:23px;left:22px;right:22px;border-bottom:2px solid #36453b66;padding-bottom:10px"><span style="float:right">▰▰▱</span>08:46 &nbsp; 11 / 03</div>
             ${i===28?`<div style="left:31px;top:98px;width:275px;font-size:21px">LOGBOOK &nbsp; № 06<br><br><span style="float:right" data-focus>${a}</span>08:46<hr>Previous &nbsp; ◀</div>`:`
-            <div data-focus aria-label="${a}" style="top:100px;width:100%;text-align:center;font-size:0;transform:skew(-4deg);filter:drop-shadow(2px 3px 1px #17241e36)">${segmented(a.split(' ')[0])}
-              <div style="right:35px;top:129px;font:bold 22px Arial">${i===4?'⚠':i===1?'':a.split(' ')[1]||'mmol/L'}</div>
+            <div data-focus aria-label="${a}" style="top:100px;width:100%;text-align:center;font-size:0;transform:skew(-4deg);filter:drop-shadow(2px 3px 1px #17241e36)">${c.typeset?'<span style="font-size:85px">'+a.split(' ')[0]+'</span>':segmented(a.split(' ')[0])}
+              <div data-option style="right:35px;top:129px;font:bold 22px Arial">${i===4?'⚠':i===1?'':a.split(' ')[1]||'mmol/L'}</div>
             </div>`}
             <div style="inset:0;background:linear-gradient(122deg,#fff1,#fff2 35%,transparent 36%);border-radius:28px"></div>
           </div>

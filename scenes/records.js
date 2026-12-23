@@ -1,7 +1,7 @@
 // All surrounding UI, forms and identifiers are fictional training props.
 function records(c, i, type) {
   const a = esc(c.a), b = esc(c.b)
-  const field = ({
+  const field = c.field || ({
     31:'Medication / strength',32:'Dose',33:'Units',34:'Units',35:'Strength',36:'Dose',37:'Dose',
     38:'Strength',39:'Medication / strength',40:'Dose',41:'Dose',42:'Frequency',43:'Frequency',
     44:'Parameter',45:'Parameter',46:'Change',47:'Units'
@@ -63,7 +63,7 @@ function records(c, i, type) {
       ${fax?grain(.53,.48):''}
       </div></div><div class="rx-pen"></div>${grain(.18,.8)}`)
   }
-  const list=type==='ehr',narrow=i===29
+  const list=type==='ehr',narrow=list&&i===29
   const rows = list ? [a,b] : ['08:30',a,'Pending verification','Pharmacy']
   return wrap(`
     .rx-demo{background:linear-gradient(125deg,#bbc6c6,#819798);font:15px Arial;color:#19354c}
@@ -91,7 +91,7 @@ function records(c, i, type) {
     <div style="background:#e1edf6;padding:8px 12px;border:1px solid #bdccda">${list?(narrow?'Imported medications &nbsp; ▾':'Search &nbsp; <span style="display:inline-block;background:white;border:1px solid #6b9ec9;width:250px;padding:3px 8px">All medications &nbsp; ▾</span> &nbsp; &nbsp; ◉ Formulary &nbsp; ○ All'):'Record details &nbsp; &nbsp; | &nbsp; &nbsp; Order history &nbsp; &nbsp; | &nbsp; &nbsp; Audit trail'}</div>
     <div style="border:1px solid #b8c8d5;background:white;height:216px;margin-top:10px">
       <div class="rx-entry">${(list?['','Medication ▴','Type','Source','Status']:['Field','Recorded value']).map(x=>'<span>'+x+'</span>').join('')}</div>
-      ${rows.map((x,j)=>`<div class="rx-entry">${list?'<span>○</span>':'<span>'+['Time',field,'Status','Review by'][j]+'</span>'}<span ${narrow&&j===0?'data-focus':''}><span ${!narrow&&j===(list?0:1)?'data-focus':'class="rx-alt"'}>${x}</span></span>${list?'<span>Medication</span><span>'+(narrow?'Import':'Catalog')+'</span><span>Active</span>':''}</div>`).join('')}
+      ${rows.map((x,j)=>`<div class="rx-entry">${list?'<span>○</span>':'<span>'+['Time',field,'Status','Review by'][j]+'</span>'}<span ${narrow&&j===0?'data-focus':''}><span ${list?'data-option':''} ${!narrow&&j===(list?0:1)?'data-focus':'class="rx-alt"'}>${x}</span></span>${list?'<span>Medication</span><span>'+(narrow?'Import':'Catalog')+'</span><span>Active</span>':''}</div>`).join('')}
     </div>
     <div class="rx-actions"><span style="opacity:.6">${list?'Select':'Verify'}</span><span>Cancel</span></div>
     <div style="border-top:1px solid #b8c8d5;padding:9px 0;color:#426588">▸ &nbsp; Additional information</div></div>
