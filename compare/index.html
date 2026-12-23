@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hippocratic · Case explorer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f8f8f4;
+      color: #152f2d;
+      margin: 0 auto;
+      max-width: 1550px;
+      font:
+        15px/1.45 system-ui,
+        sans-serif;
+      padding: 24px 3vw 60px;
+    }
+    a {
+      color: #12655b;
+      text-underline-offset: 3px;
+    }
+    nav,
+    .flex,
+    .controls,
+    .pair,
+    header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    nav,
+    .flex,
+    header {
+      justify-content: space-between;
+    }
+    nav {
+      margin: 0 0 28px;
+    }
+    nav strong {
+      font: 32px Georgia;
+      letter-spacing: -1.5px;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font: clamp(30px, 3vw, 46px)/1.1 Georgia;
+      letter-spacing: -0.035em;
+    }
+    h2 {
+      font-size: 16px;
+    }
+    small,
+    .muted,
+    label {
+      font-size: 13px;
+      color: #546660;
+    }
+    p {
+      margin: 9px 0;
+      max-width: 76ch;
+    }
+    button,
+    select,
+    input {
+      font: inherit;
+      font-size: 14px;
+      padding: 9px 11px;
+      border: 1px solid #d9e0db;
+      border-radius: 8px;
+      background: white;
+      color: inherit;
+      max-width: 100%;
+      cursor: pointer;
+    }
+    input {
+      cursor: text;
+    }
+    button:hover,
+    select:hover {
+      border-color: #186456;
+    }
+    button:disabled {
+      opacity: 0.43;
+      cursor: default;
+    }
+    button.active {
+      background: #11594f;
+      color: white;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(240px, 24%) minmax(0, 1fr);
+      gap: 3vw;
+    }
+    aside {
+      position: sticky;
+      top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      height: calc(100vh - 116px);
+      min-height: 470px;
+    }
+    #cases {
+      overflow: auto;
+      scrollbar-width: thin;
+    }
+    #cases button {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border-color: transparent;
+      display: block;
+      padding: 10px;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    #cases button[aria-current="true"] {
+      background: #dceee7;
+      color: #143d35;
+    }
+    #cases button:hover {
+      border-color: #bdd0c5;
+    }
+    #cases small {
+      display: block;
+      margin-top: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    article {
+      min-width: 0;
+    }
+    .panel {
+      background: #fff;
+      border-radius: 15px;
+      padding: 18px 20px;
+      margin: 17px 0;
+    }
+    .controls {
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .controls label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    #rows,
+    #primary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .card {
+      border-radius: 14px;
+      background: white;
+      padding: 17px;
+      min-width: 0;
+    }
+    #primary .card:nth-child(2) {
+      box-shadow: inset 0 0 0 2px #298374;
+    }
+    .card .flex {
+      gap: 4px;
+    }
+    .card h2 {
+      font-size: 17px;
+    }
+    .card small {
+      display: block;
+    }
+    .samples {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 14px 0;
+    }
+    .samples div {
+      min-width: 0;
+    }
+    .samples canvas {
+      display: block;
+      max-width: 100%;
+      margin: 3px 0 0;
+    }
+    .samples .pixel {
+      image-rendering: pixelated;
+    }
+    .bad {
+      color: #a33922;
+    }
+    .good {
+      color: #09614a;
+    }
+    .weak {
+      color: #905303;
+    }
+    #grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .block {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      text-align: center;
+    }
+    .block small {
+      grid-column: span 3;
+    }
+    .block button {
+      border: 0;
+      padding: 0;
+      height: 16px;
+      background: #deeae5;
+      border-radius: 3px;
+    }
+    .block button.fail {
+      background: #c86b54;
+    }
+    .block button.rescue {
+      background: #238169;
+    }
+    .block button.worse {
+      background: #72243b;
+    }
+    .block button.chosen {
+      outline: 2px solid #142826;
+      outline-offset: 1px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    table {
+      width: 100%;
+      font-size: 14px;
+      text-align: left;
+      margin-top: 10px;
+    }
+    td,
+    th {
+      padding: 5px 0;
+    }
+    td + td,
+    th + th {
+      text-align: right;
+    }
+    #position {
+      font-variant-numeric: tabular-nums;
+    }
+    #issue {
+      margin-top: 12px;
+    }
+    #issue a {
+      font-weight: 500;
+    }
+    #status {
+      font-size: 13px;
+      margin-top: 8px;
+    }
+    #picker {
+      display: none;
+    }
+    @media (max-width: 940px) {
+      main {
+        display: block;
+      }
+      aside {
+        position: static;
+        height: auto;
+        min-height: 0;
+        margin-bottom: 18px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      #cases {
+        display: none;
+      }
+      #picker,
+      aside input {
+        display: block;
+        grid-column: 1/-1;
+      }
+      aside .flex {
+        grid-column: 1/-1;
+      }
+      nav {
+        margin-bottom: 16px;
+      }
+    }
+    @media (max-width: 660px) {
+      #rows {
+        grid-template-columns: 1fr;
+      }
+      .panel,
+      .card {
+        padding: 14px;
+      }
+      body {
+        padding: 16px 4vw 40px;
+      }
+      button,
+      select {
+        padding: 8px;
+        font-size: 13px;
+      }
+      #grid {
+        gap: 4px;
+      }
+      .controls {
+        gap: 5px;
+      }
+      nav strong {
+        font-size: 28px;
+      }
+      .block small {
+        font-size: 11px;
+      }
+      table {
+        font-size: 12px;
+      }
+      nav a {
+        font-size: 14px;
+      }
+    }
+    #cases {
+      position: relative;
+    }
+    #rows .long .samples {
+      grid-template-columns: 1fr;
+    }
+    #grid .block button:hover {
+      outline: 2px solid #142826;
+    }
+    #summary:empty {
+      display: none;
+    }
+    @media (max-width: 660px) {
+      #controls {
+        display: contents;
+      }
+      article {
+        display: flex;
+        flex-direction: column;
+      }
+      #controls > .flex {
+        margin-top: 16px;
+      }
+      #grid,
+      #grid + p,
+      #controls .controls:nth-last-child(2) {
+        order: 2;
+      }
+      #controls[hidden] {
+        display: none;
+      }
+      #rows {
+        margin-top: 10px;
+      }
+      #hint,
+      article details,
+      article > p {
+        order: 3;
+      }
+      #rows .samples {
+        margin: 7px 0;
+      }
+      #status {
+        margin-bottom: 0;
+      }
+    }
+    .panel {
+      padding: 14px 16px;
+    }
+    #ranking {
+      padding: 0;
+      border: 0;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      color: #12655b;
+      background: none;
+      font-size: inherit;
+    }
+    #baseline {
+      margin-left: auto;
+    }
+    @media (max-width: 660px) {
+      #rows {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+      #rows .card {
+        padding: 10px;
+      }
+      #rows .card h2 {
+        font-size: 15px;
+      }
+      #rows .card small {
+        font-size: 12px;
+      }
+      #rows .long {
+        grid-column: 1/-1;
+      }
+      #rows .long .samples {
+        grid-template-columns: 1fr 1fr;
+      }
+      #rows canvas {
+        height: auto;
+      }
+      #rows {
+        order: 1;
+      }
+      #hint {
+        order: 2;
+      }
+      #controls .controls:nth-last-child(2) {
+        order: 0;
+      }
+      #grid,
+      #grid + p {
+        order: 0;
+      }
+      #controls .controls:nth-last-child(2) {
+        gap: 4px;
+      }
+      #controls .controls:nth-last-child(2) button {
+        padding: 6px;
+      }
+      #controls #status {
+        order: 0;
+      }
+      #controls .controls label {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+      #controls .controls label:first-child {
+        width: 100%;
+      }
+      #controls .controls label:first-child select {
+        width: 100%;
+      }
+    }
+    #primary {
+      margin-top: 14px;
+    }
+    #primary .long .samples {
+      grid-template-columns: 1fr 1fr;
+    }
+    #primary .card .flex {
+      align-items: baseline;
+    }
+    @media (max-width: 660px) {
+      #primary {
+        gap: 8px;
+        margin-bottom: 4px;
+      }
+      #primary .card {
+        padding: 10px;
+      }
+      #primary h2,
+      #primary strong {
+        font-size: 14px;
+      }
+      #primary .flex {
+        display: block;
+      }
+      #primary small {
+        font-size: 12px;
+      }
+      #primary .samples {
+        margin: 8px 0;
+      }
+      #primary .long {
+        grid-column: 1/-1;
+      }
+    }
+  </style>
+  <nav>
+    <strong>Hippocratic</strong>
+    <div class="pair">
+      <button id="ranking">Rank fonts</button
+      ><a href="../examples/index.html">Chart &amp; print examples</a
+      ><a href="../fonts/Hippocratic.zip">Download fonts</a>
+    </div>
+  </nav>
+  <main>
+    <aside>
+      <div class="flex">
+        <h2>Cases</h2>
+        <span id="count"></span>
+      </div>
+      <select id="group" aria-label="Evidence">
+        <option value="source">Source-linked cases</option>
+        <option value="reading">Reported misreads</option>
+        <option value="synthetic">Synthetic probes</option>
+        <option value="all">All cases</option>
+      </select>
+      <select id="filter" aria-label="Result">
+        <option value="all">All results</option>
+        <option value="fail">Any failed condition</option>
+        <option value="clear">Failed without blur</option>
+        <option value="gain">Improved vs original</option>
+        <option value="tie">Tied with original</option>
+        <option value="arial">More failures than Arial</option>
+        <option value="ten">10× fewer failures</option>
+      </select>
+      <input
+        id="query"
+        type="search"
+        placeholder="Search names, numbers, reports"
+        aria-label="Search cases"
+      />
+      <select id="picker" aria-label="Case"></select>
+      <div id="cases"></div>
+    </aside>
+    <article>
+      <header>
+        <span class="muted" id="position">Loading comparisons…</span>
+        <div class="pair">
+          <button id="prev">← Previous</button><button id="next">Next →</button>
+        </div>
+      </header>
+      <div id="issue">
+        <h1 id="title"></h1>
+        <p id="summary"></p>
+        <div id="origin" class="muted"></div>
+      </div>
+      <div id="primary"></div>
+      <div class="panel" id="controls">
+        <div class="flex">
+          <h2 id="verdict"></h2>
+          <button id="allfonts">Show all fonts</button>
+        </div>
+        <p id="goal" class="muted"></p>
+        <div class="controls">
+          <label
+            >Before
+            <select id="base"></select
+          ></label>
+          <label
+            >Weight
+            <select id="weight">
+              <option>Regular</option>
+              <option>Bold</option>
+            </select></label
+          >
+          <label
+            >Size
+            <select id="size"></select
+          ></label>
+          <label
+            >Blur
+            <select id="blur"></select
+          ></label>
+          <label
+            >Cutoff
+            <select id="cut"></select
+          ></label>
+        </div>
+        <div id="grid" aria-label="Rendering conditions"></div>
+        <p class="muted">
+          <b class="bad">Red</b> both fail · <b class="good">Dark green</b> only
+          Hippocratic passes · Pale green both pass · Maroon only the baseline
+          passes
+        </p>
+        <div class="controls">
+          <button id="failure">Next failure</button
+          ><button id="win">Next improvement</button
+          ><button id="normal">No blur</button
+          ><button id="share">Copy link</button>
+        </div>
+        <div id="status" role="status"></div>
+      </div>
+      <div id="rows"></div>
+      <p class="muted" id="hint"></p>
+      <details class="panel" id="leaderboard" open>
+        <summary>Font rankings for filtered cases</summary>
+        <div id="scores"></div>
+      </details>
+      <details class="panel">
+        <summary>What counts as a failure?</summary>
+        <p>
+          Each case has 126 conditions across two weights, seven sizes, three
+          blur levels and three ink cutoffs. A failure means either line
+          vanished or the two black-and-white masks are identical. One or two
+          different pixels count as a weak pass and may be imperceptible.
+        </p>
+        <p>
+          “Reported misreads” is a conservative editorial subset of source
+          summaries describing a visual reading error. Source-linked cases also
+          include policy examples, near misses and selection errors.
+          Reconstructions isolate features and do not reproduce original
+          screens. Synthetic probes have no incident attribution.
+        </p>
+        <p>
+          The 10× target requires at least 90% fewer failed conditions than the
+          selected baseline. It measures image differences. No clinical risk
+          reduction can be inferred from this test. Stress levels are evenly
+          weighted and do not represent hospital usage.
+        </p>
+        <p>
+          Arial is a comparison face. Epic deployments can differ by site and
+          screen. The blank-point control preserves digit positions. On cropped
+          cases only the first 72 pixels are measured. Images use FreeType and
+          the same pixel sizes for each face. Crops scale to fit. Unsupported
+          characters are excluded from that font’s results.
+          <a href="index.json">Download data and font versions</a>
+        </p>
+      </details>
+      <p class="muted">
+        Research preview. These examples include unsafe notation and are never
+        medication instructions.
+      </p>
+    </article>
+  </main>
+  <script src="app.js"></script>
+</html>

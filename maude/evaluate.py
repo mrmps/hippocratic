@@ -39,7 +39,7 @@ def faces(path):
                    ImageFont.truetype(io.BytesIO(out.getvalue()), size)) for size in SIZES]
 
 
-def measure(family, row):
+def measure(family, row, capture=None):
     cmap, styles = family
     a, b = row['a'], row['b']
     if not a.strip() or not b.strip() or a == b or any(ord(c) not in cmap for c in a+b):
@@ -59,6 +59,8 @@ def measure(family, row):
             if row['mechanism'] in ('clipping', 'truncation'):
                 raster = raster[:, size:size + 72]
             left, right = np.split(raster, 2)
+            if capture is not None:
+                capture(size, raster)
             for cut in CUTS:
                 x, y = left >= cut, right >= cut
                 delta = int(np.count_nonzero(x ^ y))

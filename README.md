@@ -6,6 +6,16 @@ A clinical typeface experiment for software that already fits its text tightly. 
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
+## Explore the cases
+
+[Start with a reported misread](https://pastel-pulsar-kq2h.here.now/#case=maude-1544104&test=31&group=reading) or [inspect a remaining failure](https://pastel-pulsar-kq2h.here.now/#case=maude-17564476&test=37). Pick a baseline in **Before**. Select **Next failure** to inspect an image where Hippocratic still fails, or **Next improvement** to see an image the baseline failed and Hippocratic passed.
+
+The 22 reported misreads are an editorial subset of 117 source-linked fixtures. They describe a visual misinterpretation in the report or safety summary. Some strings are reconstructed. Other cases include selection errors, policy examples and nonvisual mechanisms. Another 153 synthetic probes are listed separately. The evidence is heterogeneous and the simulations cannot estimate the probability of a clinical error.
+
+The reference build compares 11 typefaces. **Rank fonts** restricts its denominator to cases supported by every loaded face. Among the 115 shared source-linked cases, Tahoma failed 1,020 conditions, Geist 1,157, Inter 1,237, Arial 1,445, Hippocratic 1,567 and Liberation Sans 1,756. Each face had 14,490 conditions. This test rewards surviving ink and can favor wider or heavier faces. It does not measure real reading speed or provide an Epic default.
+
+Every source-linked case still has at least one failure. A blank string or two identical masks fail. The explorer flags one or two differing pixels as a weak pass. No case meets the exploratory 10× target against Liberation Sans, which requires at least a 90% reduction in failed masks. Even that result could not demonstrate a 90% reduction in clinical errors.
+
 ## Try it in a sandbox
 
 Install both TTF files for desktop use, or serve the [fonts folder](fonts) from your application. No JavaScript, external service, patient data, special OpenType settings or medication dictionary is required to use the font.
@@ -42,9 +52,9 @@ The font preserved the 2,327 mapped code points in each weight. All 76,676 HarfB
 
 ## Why the stress test still shows failures
 
-The [107-specimen experiment](maude/results.json) compares raster masks over 13,482 conditions. Hippocratic fails 1,465, down from 1,635 with Liberation Sans. Eleven specimens improve and 96 tie. No condition passes the baseline and then fails with Hippocratic. These counts overlap the smaller tests above.
+The [117-specimen experiment](maude/results.json) compares raster masks over 14,742 conditions. Hippocratic fails 1,599, down from 1,788 with Liberation Sans. Twelve specimens improve and 105 tie. No condition passes the baseline and then fails with Hippocratic. These counts overlap the smaller tests above.
 
-Of the 1,465 remaining failures, 1,443 involve simulated blur. The 22 without blur all occur in the same 72 px crop of two metoprolol formulations. Pixels outside the field cannot be recovered by a typeface. The unmodified cropping test stays in the report.
+Of the 1,599 remaining failures, 1,577 involve simulated blur. The 22 without blur all occur in the same 72 px crop of two metoprolol formulations. Pixels outside the field cannot be recovered by a typeface. The unmodified cropping test stays in the report.
 
 For a web application with flexible row heights, put a block inside the existing cell.
 
@@ -66,6 +76,17 @@ python -m playwright install chromium firefox webkit
 python verify.py
 ```
 
+To rebuild the explorer, use Node and npm alongside the Python environment. After the steps above, run the following.
+
+```sh
+npm ci --prefix compare --ignore-scripts
+python compare/build.py
+python compare/check.py
+python -m http.server 8147 --bind 127.0.0.1 --directory dist/explorer
+```
+
+The default comparison includes eight open faces. To include locally installed Arial, Tahoma and Verdana on macOS, use `python compare/build.py --desktop /System/Library/Fonts/Supplemental` instead. The comparison publishes rendered images and version hashes. Desktop font binaries stay local. The Latin subsets from Fontsource have limited glyph coverage. Missing characters exclude the affected face from that case. [Comparison data](https://pastel-pulsar-kq2h.here.now/comparison/index.json) stores failed and weak condition indices per weight. The index is 9 × size index + 3 × blur index + cutoff index, all zero based.
+
 Run `python tests/browser.py --arial` separately on a machine with Arial and Arial Bold installed. The local face must load. A mismatch fails the audit. No Microsoft fonts are bundled.
 
 - [Shaping](tests/shaping.py) compares both shipped formats with the source outlines, coverage and advance widths. HarfBuzz compares glyph IDs, clusters, positions and advances for printable ASCII pairs, 10,000 decimal strings and the source fixtures, with kerning on and off.
@@ -74,7 +95,7 @@ Run `python tests/browser.py --arial` separately on a machine with Arial and Ari
 - [Layout](tests/browser.py) exercises Chromium, Firefox and WebKit at four sizes, two widths and two weights. Reject any new overflow or layout change. Deliberately clip a synthetic order dialog and verify detection and recovery at 14, 21 and 28 pt. Inspired by [VA CPRS release notes](https://www.va.gov/vdl/documents/Clinical/Comp_Patient_Recrd_Sys_\(CPRS\)/or_3_0_629_rn.pdf).
 - [Examples](tests/examples.py) checks desktop and mobile layouts, the threshold control, PDF text and face names, and DOCX style references. It regenerates screenshots and example documents. Actual Word rendering and physical printing remain untested.
 
-[Machine-readable reports and checksums](artifacts) include browser and renderer versions. Rendering can differ across machines. Report regressions even when an aggregate score improves. To add a case, follow [the evidence rules](tests/SOURCES.md). The 82 fixtures are layout and shaping controls. Only the four decimal strings have incident-specific pixel results. The fixture set was curated from an existing research archive and has not had an independent clinical audit.
+[Machine-readable reports and checksums](artifacts) include browser and renderer versions. Rendering can differ across machines. Report regressions even when an aggregate score improves. To add a case, follow [the evidence rules](tests/SOURCES.md). The 82 fixtures are layout and shaping controls. The decimal-specific Chromium test uses four of these strings. The FreeType explorer includes all 82. The fixture set was curated from an existing research archive and has not had an independent clinical audit.
 
 ## Provenance and licensing
 
