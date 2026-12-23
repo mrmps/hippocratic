@@ -1,4 +1,4 @@
-import {cases, settings, type Setting} from './cases'
+import {cases, focus, settings, type Setting} from './cases'
 import {readFileSync, writeFileSync} from 'node:fs'
 
 const source = JSON.parse(readFileSync('maude/results.json','utf8')).cases
@@ -14,12 +14,12 @@ const records = cases.map(c => {
   }
   ids.add(c.id)
   const {source:url, summary, mechanism, reconstruction, evidence:kind} = evidence
-  return {...c, illustration, source:url, summary, mechanism, reconstruction,
+  return {...c, focus:focus[c.id], illustration, source:url, summary, mechanism, reconstruction,
     evidence:kind ?? (c.id.startsWith('maude-')?'Device report':'Guidance')}
 })
 const quote = (text:string) => '"'+text.replaceAll('"','""')+'"'
 const rows = records.flatMap(c=>c.appearsIn.map((place:Setting)=>
-  [c.id,c.text,c.mistakenFor,place,settings[place],c.kind,c.evidence,c.source,'#'+c.id+'~'+place].map(quote).join(',')))
-writeFileSync('dist/room/placements.csv','id,text,mistakenFor,setting,environment,kind,evidence,source,anchor\r\n'+rows.join('\r\n'))
+  [c.id,c.text,c.mistakenFor,place,settings[place],c.kind,c.evidence,c.source,(focus[c.id]?.where as readonly Setting[] | undefined)?.includes(place)?'yes':'no','#'+c.id+'~'+place].map(quote).join(',')))
+writeFileSync('dist/room/placements.csv','id,text,mistakenFor,setting,environment,kind,evidence,source,focus,anchor\r\n'+rows.join('\r\n'))
 writeFileSync('dist/room/writing.json',JSON.stringify({settings,cases:records},null,2))
 console.log(records.length,'writing cases,',rows.length,'placements')

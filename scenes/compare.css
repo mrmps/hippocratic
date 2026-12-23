@@ -54,3 +54,19 @@ thead select{font-size:13px;padding:7px 1px}
 tbody th small{font-size:12px}tbody th b{font-size:16px}
 .sample{font-size:16px;min-height:3.3em}
 }
+#ids{border-radius:14px;background:#e9efe9;padding:16px 20px;margin:18px 0 24px}
+.line{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#38544b;font-size:14px}
+.line a{font-weight:650}
+h2{font:normal 24px Georgia;color:#152f29;margin:0}
+#variants{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+#variants h3{font-size:14px;margin:0 0 7px;font-weight:600}
+#variants .film{height:146px;position:relative;overflow:hidden;background:#1d303e;border-radius:8px}
+#variants .codes{font-size:24px;margin-top:6px;text-align:center;white-space:pre}
+tbody th .reason{font-size:13px;margin-top:7px;color:#38564c}
+@media(max-width:850px){
+#ids{padding:14px}
+#variants{grid-template-columns:1fr}
+#variants .film{height:116px}
+#variants .codes{font-size:21px}
+tbody th .reason{width:100%}
+}

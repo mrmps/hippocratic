@@ -61,14 +61,29 @@ function updateFonts(){
   const limited=frames.some(el=>el.value==='Atkinson')
   $('fallback').hidden=!limited
 }
+function showIDs(){
+  const specimen=all.find(({p})=>p==='film').c
+  const variants=[['Current I · Tight spacing','Hippocratic','-1.6px'],['Current I · Normal spacing','Hippocratic','normal'],['ID prototype · Normal spacing','IDTrial','normal']]
+  for(const [title,face,spacing] of variants){
+    const panel=document.createElement('div')
+    panel.innerHTML=`<h3>${title}</h3><div class="film"></div><div class="codes" style="font-family:${face};letter-spacing:${spacing}">O1I8   0118   01I8</div>`
+    const root=panel.querySelector('.film').attachShadow({mode:'open'})
+    root.innerHTML=`<style>*{box-sizing:border-box}.crop{position:absolute;left:min(0px,50% - 190px);top:calc(50% - 90px);width:1000px;height:660px;--film-spacing:${spacing}}
+      .crop [data-focus]{font-family:${face},Hippocratic!important}</style>
+      <div class="crop">${records({a:specimen.text,b:specimen.mistakenFor},specimen.illustration,'film')}</div>`
+    $('variants').append(panel)
+  }
+}
 function compare(){
   observer?.disconnect()
   for(const tr of mounted)unmount(tr)
   const q=$('search').value.toLowerCase().trim()
+  const priority=$('scope').value==='focus'
   const data=all.filter(({c,p})=>
+    (!priority||c.focus?.where.includes(p))&&
     (!$('kind').value||c.kind===$('kind').value)&&(!$('place').value||p===$('place').value)&&
-    ($('changed').ariaPressed!=='true'||/[.I]/.test(c.text+c.mistakenFor))&&
     [c.id,c.text,c.mistakenFor,c.field,c.kind,c.summary,settings[p]].join(' ').toLowerCase().includes(q))
+  if(priority)data.sort((a,b)=>Number(b.p==='film')-Number(a.p==='film'))
   if($('order').value==='tour')data.sort((a,b)=>Number(b.primary)-Number(a.primary))
   if($('order').value==='place')data.sort((a,b)=>settings[a.p].localeCompare(settings[b.p]))
   const count=(n,label)=>n+' '+label+(n===1?'':'s')
@@ -84,7 +99,8 @@ function compare(){
     const a=esc(c.text),b=esc(c.mistakenFor)
     tr.innerHTML=`<th scope="row"><div class="setting">${settings[p]}</div>
       <small>Text</small><b>${a}</b><small>Could be read as</small><b>${b}</b>
-      <a href="${c.source}" target="_blank" rel="noopener" title="${esc(c.summary).replaceAll('"','&quot;')}">${labels[c.evidence]||c.evidence} ↗</a>
+      ${c.focus?.where.includes(p)?`<div class="reason">${esc(c.focus.reason)}</div>`:''}
+      <a href="${c.source}"  target="_blank" rel="noopener" title="${esc(c.summary).replaceAll('"','&quot;')}">${labels[c.evidence]||c.evidence} ↗</a>
       <small>${c.reconstruction?'Reconstructed · ':''}${c.id}</small></th>`+
       [0,1].map(n=>`<td style="--face:var(--font${n})">
       <div class="frame" aria-hidden="true" data-place="${p}"></div>
@@ -107,17 +123,25 @@ async function init(){
   settings=data.settings
   packCSS=css
   all=data.cases.flatMap(c=>c.appearsIn.map((p,i)=>({c,p,primary:i===0})))
-  for(const kind of [...new Set(data.cases.map(c=>c.kind))].sort())$('kind').add(new Option(kind,kind))
-  for(const [key,value] of Object.entries(settings).sort((a,b)=>a[1].localeCompare(b[1])))$('place').add(new Option(value,key))
+  function options(){
+    const included=$('scope').value==='all'?all:all.filter(({c,p})=>c.focus?.where.includes(p))
+    $('kind').length=$('place').length=1
+    for(const kind of [...new Set(included.map(({c})=>c.kind))].sort())$('kind').add(new Option(kind,kind))
+    for(const [key,value] of Object.entries(settings).filter(([key])=>included.some(r=>r.p===key)).sort((a,b)=>a[1].localeCompare(b[1])))$('place').add(new Option(value,key))
+  }
   for(const el of frames)el.onchange=updateFonts
+  const [id,requested]=location.hash.slice(1).split('~')
+  if(id&&!all.some(({c,p,primary})=>c.id===id&&(requested?p===requested:primary)&&c.focus?.where.includes(p)))$('scope').value='all'
+  options()
+  $('scope').onchange=()=>{options();compare()}
   $('kind').onchange=$('place').onchange=$('order').onchange=compare
   $('search').oninput=compare
-  $('changed').onclick=()=>{$('changed').ariaPressed=String($('changed').ariaPressed!=='true');compare()}
-  $('reset').onclick=()=>{$('search').value=$('kind').value=$('place').value='';$('changed').ariaPressed='false';compare()}
+  $('reset').onclick=()=>{$('search').value=$('kind').value=$('place').value='';$('scope').value='all';options();compare()}
   await Promise.all(Object.keys(fonts).flatMap(font=>[400,700].map(w=>document.fonts.load(w+' 20px '+font,'123I.μ'))))
+  await document.fonts.load('24px IDTrial','I0')
+  showIDs()
   updateFonts()
   compare()
-  const [id]=location.hash.slice(1).split('~')
   if(id)($(location.hash.slice(1))||$(id))?.scrollIntoView()
 }
 init().catch(e=>{$('matches').textContent='The comparison could not load. Please reload.';console.error(e)})

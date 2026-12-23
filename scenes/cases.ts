@@ -255,3 +255,21 @@ export const cases = [
   { id: "clinical-82", text: "metFORMIN", mistakenFor: "metroNIDAZOLE",
     appearsIn: ["ehr", "bottle", "chart", "mar", "paper", "fax"], kind: "Selective capitalization", field: "Medication" },
 ] as const satisfies readonly WritingCase[]
+
+// Editorial shortlist. A placement must isolate a specific visible cue.
+// These reasons do not estimate the rate of errors in readers.
+type Focus = { [C in typeof cases[number] as C['id']]?: {
+  where: readonly C['appearsIn'][number][]
+  reason: string
+} }
+export const focus: Focus = {
+  'maude-559503': {where:['film','pacs'], reason:'Fictional ID. Check O against 0, then I against 1. The report describes crowding only.'},
+  'clinical-1': {where:['fax'], reason:'A faint point in the fax separates 4.5 from 45.'},
+  'maude-1544104': {where:['pump'], reason:'Without a leading zero, the entire distinction rests on one mark.'},
+  'maude-976225': {where:['meter'], reason:'A reader reportedly missed the point. This simulation substitutes type for display segments.'},
+  'maude-11681726': {where:['scale'], reason:'A small point between tick marks separates 1.0 from 10.'},
+  'ismp-boundary': {where:['chart','paper'], reason:'The last letter of propranolol can join the dose as a leading 1. Word spacing matters here.'},
+  'ismp-units': {where:['chart'], reason:'The number and U have no space between them. Check the boundary after 10.'},
+  'maude-2965163': {where:['pack'], reason:'A hyphen and a 1 sit under wrapper glare. Inspect where their strokes appear to meet.'},
+  'maude-340956': {where:['syringe'], reason:'Only the first digit in the small corner label distinguishes the volumes.'},
+}

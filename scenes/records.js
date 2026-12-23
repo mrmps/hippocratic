@@ -25,7 +25,7 @@ function records(c, i, type) {
     return wrap(`
       .rx-demo{background:linear-gradient(100deg,#acc6ca,#fff 30%,#e9fcfd)}
       .rx-film{position:absolute;inset:24px 54px -90px 69px;background:radial-gradient(ellipse at 76% 56%,#2c404c,#071420 63%,#182634);transform:rotate(-1deg);overflow:hidden;box-shadow:0 6px 15px #1229}
-      .rx-film [data-focus]{color:#101922;letter-spacing:-1.6px;font-size:24px}
+      .rx-film [data-focus]{color:#101922;letter-spacing:var(--film-spacing,normal);font-size:24px}
     `,`<div class="rx-film">
       <svg width="870" height="720" style="filter:blur(3px)"><defs><linearGradient id="rx-bone"><stop stop-color="#daf7ff"/><stop offset=".5" stop-color="#6b8288"/><stop offset="1" stop-color="#edfaff"/></linearGradient></defs>
       <g transform="translate(495 210) scale(1.48) rotate(10)" opacity=".75"><ellipse cy="428" rx="208" ry="215" fill="#c2e5ff" opacity=".23"/>${fingers}</g></svg>

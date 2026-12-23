@@ -10,13 +10,19 @@
 <a href="read.html">Reading room</a><a href="cases.ts" download>TypeScript ↓</a><a href="writing.json" download>JSON ↓</a><a href="placements.csv" download>CSV ↓</a></header>
 <main>
 <h1>Clinical writing, side by side</h1>
-<p>Each row shows the same text in the same setting. The pair below each image isolates the possible confusion.</p>
+<p>Start with the smallest differences a reader could miss. These are design priorities. Reader error rates are unknown.</p>
+<section id="ids">
+  <div class="line"><h2>Can you pick out the I between 1 and 8?</h2><a href="trial.html">Try a blind reading test →</a></div>
+  <div id="variants"></div>
+  <div class="line"><span>Same size throughout. The ID prototype widens I and dots zero. Check the extra width and whether 0 starts to resemble 8.</span></div>
+</section>
 <div class="filters">
+<select id="scope" aria-label="Review set"><option value="focus">Priority examples</option><option value="all">All placements</option></select>
 <input id="search" type="search" aria-label="Search writing" placeholder="Search text or report ID">
 <select id="kind" aria-label="Writing category"><option value="">All writing</option></select>
 <select id="place" aria-label="Setting"><option value="">All settings</option></select>
-<select id="order" aria-label="Row order"><option value="tour">One per case, then the rest</option><option value="case">Group by writing</option><option value="place">Group by setting</option></select>
-<button id="changed" aria-pressed="false">Period or capital I</button>
+<select id="order" aria-label="Row order"><option value="tour">First settings first</option><option value="case">Group by writing</option><option value="place">Group by setting</option></select>
+
 </div>
 <div class="status"><span id="matches" role="status">Loading writing…</span><span>Simulated settings · Never use for care</span></div>
 <p id="fallback" hidden>Atkinson uses Liberation Sans for μ and ↑ in this collection.</p>
