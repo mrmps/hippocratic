@@ -19,7 +19,7 @@ site = Path('dist/room')
 images = Path('dist/clinical-scenes')
 for folder in [site, images]:
     folder.mkdir(parents=True, exist_ok=True)
-for name in ['index.html','id.html','read.html','trial.html','trial.js','cases.ts','compare.css','compare.js','workstation.js','room.css','room.js','devices.js','records.js','pack.js','pack.css','products.js']:
+for name in ['index.html','id.html','specimen.html','id-table.js','id-pairs.ts','read.html','trial.html','trial.js','cases.ts','compare.css','compare.js','workstation.js','room.css','room.js','devices.js','records.js','pack.js','pack.css','products.js']:
     shutil.copyfile(Path('scenes') / name, site / name)
 for style in ['Regular','Bold']:
     font = TTFont(f'upstream/LiberationSans-{style}.ttf')
@@ -122,6 +122,8 @@ async def build():
             await page.goto(url)
             await page.wait_for_selector('#rows [data-focus]')
             data = json.loads((site/'writing.json').read_text())
+            assert await page.locator('#rows tr').count()==sum(len(c['appearsIn']) for c in data['cases'])
+            await page.select_option('#scope','focus')
             assert await page.locator('#rows tr').count()==sum(len(c.get('focus',{}).get('where',[])) for c in data['cases'])
             await page.screenshot(path=f'dist/focus-{width}.png')
             await page.select_option('#scope','all')

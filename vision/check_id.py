@@ -14,6 +14,20 @@ with sync_playwright() as pw:
             errors=[]
             page.on('pageerror',lambda e:errors.append(str(e)))
             page.goto(root+'/id.html')
+            page.wait_for_selector('tbody tr')
+            assert page.locator('tbody tr').count()==874
+            assert page.locator('tbody td').count()==3496
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            page.evaluate('document.fonts.ready')
+            page.screenshot(path=f'dist/id-table-{engine.name}-{width}.png')
+            page.select_option('#origin','Model error')
+            assert page.locator('tbody tr').count()==320
+            page.select_option('#place','pacs')
+            page.fill('#search','O1I8')
+            assert page.locator('tbody tr').count()>0
+            page.click('#bold')
+            page.select_option('thead select >> nth=0','Inter')
+            page.goto(root+'/specimen.html')
             page.wait_for_selector('.widths span')
             page.evaluate('document.fonts.ready')
             assert page.evaluate("""document.fonts.check('24px Candidate') &&

@@ -8,7 +8,7 @@ A clinical typeface experiment for software that already fits its text tightly. 
 
 ## Hippocratic ID 0.200
 
-[Try an imaging label](https://hollow-walrus-e2aq.here.now/id.html) · [Download TTF, WOFF2, CSS and OFL](https://hollow-walrus-e2aq.here.now/HippocraticID.zip) · [Review measurements](https://hollow-walrus-e2aq.here.now/id-results.html)
+[Compare 437 ID pairs](https://hollow-walrus-e2aq.here.now/id.html) · [Try a custom label](https://hollow-walrus-e2aq.here.now/specimen.html) · [Download TTF, WOFF2, CSS and OFL](https://hollow-walrus-e2aq.here.now/HippocraticID.zip) · [Review measurements](https://hollow-walrus-e2aq.here.now/id-results.html)
 
 This opt-in face supports uppercase A–Z, digits, space and hyphen. It changes the capital I, digit 1 and zero. Use only for matching identifier fields and preserve the original text. The ID prefix and the identifier may take extra space. Check fit with real field widths before adopting. [Installation notes](fonts/id/INSTALL.txt)
 
@@ -18,7 +18,7 @@ After building the room, regenerate the recorded design search in the model envi
 
 ## Compare clinical writing
 
-The [scrolling table](https://hollow-walrus-e2aq.here.now/) expands 117 writing pairs into 583 rows across 18 settings. Each font column uses the same crop and text. The default shortlist has nine cases in 11 placements selected for a specific visual mechanism. It does not estimate error probability. Choose **All placements** for the full table. Its first 117 rows show one setting per pair. Choose **Group by writing** to keep all settings for a pair together. Try the [dropper bottles](https://hollow-walrus-e2aq.here.now/#maude-349530), [truncated names](https://hollow-walrus-e2aq.here.now/#maude-17564476) or [radiology viewer](https://hollow-walrus-e2aq.here.now/#maude-559503~pacs).
+The [scrolling table](https://hollow-walrus-e2aq.here.now/) opens with 554 writing pairs in 1,457 rows across 18 settings. The original 117 examples account for 583 rows. The [ID table](https://hollow-walrus-e2aq.here.now/id.html) compares four fonts across the other 874 rows. Its [437 fictional pairs](scenes/id-pairs.ts) include 160 distinct substitutions observed in saved model runs and 277 constructed contrasts. A linked CSV documents one observation of the named error on a synthetic crop. The surrounding label is illustrative. The **Priority examples** filter keeps nine cases in 11 placements selected for a specific visual mechanism. Choose **Group by writing** to keep all settings for a pair together. Try the [dropper bottles](https://hollow-walrus-e2aq.here.now/#maude-349530), [truncated names](https://hollow-walrus-e2aq.here.now/#maude-17564476) or [radiology viewer](https://hollow-walrus-e2aq.here.now/#maude-559503~pacs).
 
 The [identifier exercise](https://hollow-walrus-e2aq.here.now/trial.html) compares four styles on 32 fictional IDs. Each style sees eight different codes, balanced across the four combinations of O/0 and I/1. It is an informal transcription exercise. Duration depends on browser scheduling, content differs across styles and responses can include memory and typing errors. The prototype in [identifier.py](scenes/identifier.py) changes the width of I and dots zero. It is limited to the demonstration and does not replace the released fonts.
 

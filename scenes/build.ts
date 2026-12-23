@@ -1,3 +1,4 @@
+import {identifiers} from './id-pairs'
 import {cases, focus, settings, type Setting} from './cases'
 import {readFileSync, writeFileSync} from 'node:fs'
 
@@ -18,8 +19,19 @@ const records = cases.map(c => {
     evidence:kind ?? (c.id.startsWith('maude-')?'Device report':'Guidance')}
 })
 const quote = (text:string) => '"'+text.replaceAll('"','""')+'"'
-const rows = records.flatMap(c=>c.appearsIn.map((place:Setting)=>
-  [c.id,c.text,c.mistakenFor,place,settings[place],c.kind,c.evidence,c.source,(focus[c.id]?.where as readonly Setting[] | undefined)?.includes(place)?'yes':'no','#'+c.id+'~'+place].map(quote).join(',')))
+const unique = new Set<string>()
+for (const c of identifiers) {
+  const key = [c.text,c.mistakenFor].sort().join('|')
+  if (unique.has(key) || ids.has(c.id) || !c.mechanism || c.text.length!==c.mistakenFor.length)
+    throw new Error('Invalid identifier pair '+key)
+  unique.add(key)
+  ids.add(c.id)
+}
+const combined = [...records,...identifiers]
+const rows = combined.flatMap(c=>c.appearsIn.map((place:Setting)=>
+  [c.id,c.text,c.mistakenFor,place,settings[place],c.kind,c.evidence,c.source??'',
+    ('focus' in c && (c.focus?.where as readonly Setting[] | undefined)?.includes(place))?'yes':'no',
+    '#'+c.id+'~'+place].map(quote).join(',')))
 writeFileSync('dist/room/placements.csv','id,text,mistakenFor,setting,environment,kind,evidence,source,focus,anchor\r\n'+rows.join('\r\n'))
-writeFileSync('dist/room/writing.json',JSON.stringify({settings,cases:records},null,2))
-console.log(records.length,'writing cases,',rows.length,'placements')
+writeFileSync('dist/room/writing.json',JSON.stringify({settings,cases:combined},null,2))
+console.log(combined.length,'writing cases,',rows.length,'placements')
