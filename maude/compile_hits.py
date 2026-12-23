@@ -68,7 +68,7 @@ def probes(code, text):
     return status, PROBES[code]
 
 
-def scan(root, folder, paths, recall):
+def scan(root, folder, paths, recall, screen):
     rules = {'point':'decimal','digit':'glyph','read':'glyph','type':'legibility',
              'clip':'clipping','spacing':'legibility'}
     by_row = defaultdict(list)
@@ -83,6 +83,13 @@ def scan(root, folder, paths, recall):
             for category in sorted({rules[c] for c in codes} - covered):
                 by_row[row].append(('recall', dict(id=key, row=row, offset=0,
                                                    code=category, confidence=None)))
+    if screen.exists():
+        with gzip.open(screen, 'rt') as f:
+            for line in f:
+                row,key,margin = line.split('\t')
+                if float(margin) >= 0 and int(row) not in by_row:
+                    by_row[int(row)].append(('screen', dict(id=key, row=int(row), offset=0,
+                        code='legibility', margin=float(margin), confidence=None)))
     if not by_row:
         return
     with gzip.open(root/'shards'/(folder.name+'.tsv.gz'), 'rt', encoding='utf-8') as f:
@@ -96,7 +103,9 @@ def scan(root, folder, paths, recall):
                 if (key != hit['id'] or kind != hit.get('type', kind) or not key.isdecimal()
                         or not 0 <= offset < len(text)):
                     raise ValueError(f'Hit does not match {folder.name} row {index}')
-                status, pairs = probes(hit['code'], text if name=='recall' else text[offset:offset+8000])
+                if name == 'screen' and not VISUAL.search(text):
+                    continue
+                status, pairs = probes(hit['code'], text if name in ('recall','screen') else text[offset:offset+8000])
                 yield dict(hit, batch=name, shard=folder.name, status=status, pairs=pairs)
             if not by_row:
                 break
@@ -123,11 +132,12 @@ def compile_hits(root):
             slug = source.name.removesuffix('.tsv.gz')
             folder = root/'results'/slug
             recall = root/'recall'/(slug+'.json')
+            screen = root/'screen'/(slug+'.tsv.gz')
             paths = sorted(folder.glob('*.json.gz'))
-            if not paths and not recall.exists():
+            if not paths and not recall.exists() and not screen.exists():
                 continue
             batches += len(paths)
-            stamp = [version, source.stat().st_mtime_ns, recall.stat().st_mtime_ns if recall.exists() else None,
+            stamp = [version, source.stat().st_mtime_ns, screen.stat().st_mtime_ns if screen.exists() else None, recall.stat().st_mtime_ns if recall.exists() else None,
                      [[p.name, p.stat().st_mtime_ns] for p in paths]]
             dest = cache/(folder.name+'.json.gz')
             if dest.exists():
@@ -136,14 +146,14 @@ def compile_hits(root):
             else:
                 data = {}
             if data.get('stamp') != stamp:
-                data = dict(stamp=stamp, hits=list(scan(root, folder, paths, recall)))
+                data = dict(stamp=stamp, hits=list(scan(root, folder, paths, recall, screen)))
                 with gzip.open(dest.with_suffix('.tmp'), 'wt') as f:
                     json.dump(data, f)
                 dest.with_suffix('.tmp').replace(dest)
             for h in data['hits']:
                 key, status, code = h['id'], h['status'], h['code']
                 ledger.write(json.dumps(h)+'\n')
-                model_hits += h['batch'] != 'recall'
+                model_hits += h['batch'] not in ('recall','screen')
                 distinct.add(key)
                 counts[status] += 1
                 classes[code] += 1

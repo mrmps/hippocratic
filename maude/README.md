@@ -59,3 +59,9 @@ python maude/classify.py "$work" --audit
 The fallback downloads the same FDA partitions to the compute environment, verifies archive and text hashes against the local snapshot and skips saved batches. It needs up to 20 H100 workers. The time argument limits scheduling and is not a billing guarantee. Preserve rank.json privately with the original receipts. The linear ranker learned from Jev outputs, not expert labels. It suppresses weak model hits unless supported by visual keywords. Every raw positive index, class and ranking margin is retained for reprocessing. Confidence is not comparable between models. Audit counts each model's decisions separately. A complete audit establishes processing coverage only.
 
 The optimizer restricts the ratio of period height to width to 0.90–1.13. This design choice keeps a larger mark compact. It prevents the pixel survival objective from pushing the shape toward a vertical bar.
+
+## Audit the complete export
+
+Run `python maude/screen.py "$work"` after training to apply the same lexical model independently to every nonempty narrative, including blocks Laya did not flag. This CPU pass does not count toward GPU or hosted inference coverage. The compiler also considers nonnegative lexical margins with visual evidence on rows that would otherwise be missed. Neither a margin nor a pattern match is confirmation.
+
+Run the text search, compiler and evaluation again after inference stops. Write evaluation results to `$work/compiled/all-results.json` and then run `python maude/report.py "$work"`. The report checks the archive inventory, input hashes, row counts, result counts and whether every flagged report has at least one probe. The inference completion field is independent of the archive counts. Estimated USD in inference receipts covers only provider responses that returned a price. Modal compute is separate.
