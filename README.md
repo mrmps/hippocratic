@@ -28,6 +28,14 @@ The setting and layout are illustrative. Some pairs are reconstructions or contr
 
 With Bun, the project requirements and Playwright Chromium installed, run `npm ci --prefix compare` and `python scenes/render.py` from the repository root. Serve `dist/room` over HTTP. The build also creates `dist/clinical-scenes.zip` with the original 117 reading-room images. Keep the ID order in `scenes/settings.json` stable because the illustrations use those variant indices.
 
+## Transcription in context
+
+The [full table](https://hollow-walrus-e2aq.here.now/) and [ID comparison](https://hollow-walrus-e2aq.here.now/id.html) show live type next to the fixed 320 × 160 model inputs. The [CSV](https://hollow-walrus-e2aq.here.now/bench.csv) includes each target, prompt, reading, comparison with Liberation Sans and SHA-256 of the decoded RGB bytes. Base means Liberation Sans, Candidate means Hippocratic ID and IDTrial means the first ID trial.
+
+The ID set has 874 placements with two independently rendered codes in six fonts. The other 583 placements have four fonts plus Hippocratic ID for two radiology scenes. Both Qwen3.5 models use greedy decoding on the same images. Identical pixels and prompts share a prediction. Counts include repeats. A win fixes a baseline error and a loss introduces one. Scoring trims outer whitespace and requires the entire remaining string to match, including case, units and any requested separator. Model failures can reflect cropping, surrounding labels or formatting. These examples cannot estimate human reading error rates.
+
+The room build uses the frozen inputs and results in `vision/table`. To regenerate them, build the room, run `python vision/id_capture.py` and `python vision/clinical_capture.py`, then run `python vision/read_table.py` and `python vision/read_table.py --2b` in the Apple Silicon environment below. These two jobs can run together. They resume from `dist/benchmark/{08b,2b}.jsonl`, so move those files aside for a fresh run or when changing model settings. Run `python vision/pack_table.py` and serve the room. Run `python vision/check_table.py http://127.0.0.1:8000` against that server to verify the pixels, labels, font changes and filters. Screenshots and a report go to `dist/table-check`.
+
 ## Machine transcription experiment
 
 [Explore the matched readings](https://hollow-walrus-e2aq.here.now/vision.html) or inspect [the CSV](vision/results.csv). Qwen3.5 0.8B and 2B read 1,476 distinct synthetic crops per model, covering 1,792 font and condition combinations each. Identical pixels share one prediction. For the 192 difficult identifier conditions per font, the 2B model read 121 exactly in Liberation Sans, 141 in Hippocratic and 171 in the ID trial. The corresponding 0.8B counts were 61, 76 and 88. Both models read every decimal and integer crop correctly.

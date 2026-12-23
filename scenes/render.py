@@ -19,7 +19,7 @@ site = Path('dist/room')
 images = Path('dist/clinical-scenes')
 for folder in [site, images]:
     folder.mkdir(parents=True, exist_ok=True)
-for name in ['index.html','id.html','specimen.html','id-table.js','id-pairs.ts','read.html','trial.html','trial.js','cases.ts','compare.css','compare.js','workstation.js','room.css','room.js','devices.js','records.js','pack.js','pack.css','products.js']:
+for name in ['bench.js','index.html','id.html','specimen.html','id-table.js','id-pairs.ts','read.html','trial.html','trial.js','cases.ts','compare.css','compare.js','workstation.js','room.css','room.js','devices.js','records.js','pack.js','pack.css','products.js']:
     shutil.copyfile(Path('scenes') / name, site / name)
 for style in ['Regular','Bold']:
     font = TTFont(f'upstream/LiberationSans-{style}.ttf')
@@ -27,6 +27,8 @@ for style in ['Regular','Bold']:
     font.save(site / (style.lower()+'.woff2'))
 subprocess.run(['bun','scenes/build.ts'],check=True)
 subprocess.run([sys.executable,'vision/stage.py'],check=True)
+if Path('vision/table/bench.json.gz').exists():
+    subprocess.run([sys.executable,'vision/pack_table.py','--stage'],check=True)
 licenses = [Path('upstream/LICENSE').read_text()]
 faces = build_identifier(site)
 subprocess.run([sys.executable,'vision/package_id.py'],check=True)
@@ -119,7 +121,7 @@ async def build():
             await page.close()
         for width in [1360,390]:
             page = await browser.new_page(viewport={'width':width,'height':1000})
-            await page.goto(url)
+            await page.goto(url+'?capture=1')
             await page.wait_for_selector('#rows [data-focus]')
             data = json.loads((site/'writing.json').read_text())
             assert await page.locator('#rows tr').count()==sum(len(c['appearsIn']) for c in data['cases'])

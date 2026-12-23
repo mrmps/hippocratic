@@ -2,79 +2,132 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hippocratic ID · Identifier comparisons</title>
+<title>Hippocratic ID · Model readings</title>
 <link rel="stylesheet" href="faces.css">
 <link rel="stylesheet" href="compare.css">
 <style>
-body{max-width:1880px}
+body{max-width:1810px}
 header{padding-bottom:12px}
 h1{font-size:clamp(32px,3vw,48px)}
 p{margin:7px 0 15px}
 .status{margin:12px 0}
-thead th:first-child{width:18%}
+thead th:first-child{width:17%}
 thead th{padding:9px 6px}
 thead select{font-size:15px}
-tbody th,td{padding:10px 6px}
-tbody th{padding-left:14px}
-tbody th .setting{margin:0 0 3px;font-size:14px}
-tbody th a{margin-top:5px;font-size:12px}
-tbody th small{font-size:12px}
-td{--face:Base;vertical-align:middle}
-.pair{font:600 17px/1.6 Base;white-space:nowrap}
-.pair span{color:#83948e;margin:0 5px}
-.label{font:var(--weight,400) var(--pt,24px)/1.25 var(--face),Base;padding:8px 13px;border-radius:7px;overflow:hidden;position:relative;color:#17222c;background:linear-gradient(107deg,#d3dfe5,#edf1f2 70%,#ced9dc);border:1px solid #0e2f4217}
-.label small{display:block;font:11px/1.4 monospace;letter-spacing:.05em;opacity:.82;margin-bottom:3px}
-.label div{display:flex;gap:12px;align-items:center;white-space:pre}
-.label i{font:11px monospace;opacity:.65}
-.pacs{background:radial-gradient(circle at 110% 150%,#4f6171,transparent 60%),linear-gradient(120deg,#1a2b36,#0c1722);color:#ffe79b}
-.pacs small,.pacs i{color:#d7e3e7}
-.inventory{background:linear-gradient(107deg,#e4e3da,#fffef8 50%,#ebece7);color:#20252b}
-.inventory:after{content:"";position:absolute;top:9px;right:10px;width:24%;height:12px;background:repeating-linear-gradient(90deg,#333 0 2px,transparent 2px 4px,#333 4px 5px,transparent 5px 8px,#333 8px 12px,transparent 12px 14px)}
-.label.cut{outline:2px solid #ba5813}
-.label.cut:before{content:"Clipped";position:absolute;right:0;bottom:0;font:12px system-ui;background:#924513;color:white;padding:1px 4px;z-index:1}
-#pt{width:110px;accent-color:#184b40}
-.mode{display:flex;align-items:center;gap:6px}
+tbody th,td{vertical-align:top;padding:12px 6px}
+tbody th{padding-left:12px}
+tbody th .setting{margin:4px 0;font-size:15px}
+tbody th a{margin-top:8px;font-size:12px}
+tbody th small{font-size:13px}
+.pair{font:600 clamp(14px,1.2vw,19px)/1.6 Base;white-space:nowrap}
+.pair span{color:#83948e;margin:0 4px}
+.mode,.comparison,.totals,.counts,.options{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#pt{width:96px;accent-color:#184b40}
 #size{min-width:39px;font-variant-numeric:tabular-nums}
-@media(min-width:851px) and (max-width:1150px){.pair{font-size:14px}.label{padding:8px}.label div{gap:6px}thead select{font-size:13px}.inventory:after{display:none}}
+.mode,.options{font-size:13px;color:#425e55}
+.options{margin-top:8px;gap:14px}
+.comparison{justify-content:space-between;padding:11px 14px;background:#e9eee7;border-radius:10px;margin-bottom:12px}
+.comparison b{font-size:14px;display:block}
+.comparison small{color:#547064}
+.totals button{font-variant-numeric:tabular-nums}
+.totals button[aria-pressed=true]{background:#184b40;color:white;border-color:#184b40}
+.win{color:#006345;background:#d9eee2}
+.loss{color:#9a3216;background:#ffe2d6}
+button.win,button.loss{border-color:transparent;font-weight:650}
+button.win:hover,button.loss:hover{border-color:currentColor}
+.counts{gap:4px;margin:12px 0}
+.counts span{font-size:12px;font-weight:600;padding:3px 6px;border-radius:5px}
+td{min-width:0}
+.entry{max-width:320px;margin:0 auto}
+.entry+.entry{margin-top:10px}
+.live{display:flex;gap:9px;align-items:center;white-space:pre;font:var(--weight,400) var(--pt,24px)/1.35 var(--face),Base}
+.live i{font:600 12px system-ui;color:#627369;background:#e4eae1;border-radius:4px;padding:2px 6px;flex:none}
+.live span{overflow:auto;scrollbar-width:none;min-width:0;display:block}
+.live span.cut{color:#97361c;box-shadow:inset -10px 0 9px -10px #b15835}
+.shot{display:grid;place-content:center stretch;color:#46564c;font-size:13px;text-align:center;margin-top:4px}
+.comparison #model{order:0}
+#note{font-size:13px;margin:0 0 10px}
+#bold{font-size:13px;padding:7px 10px}
+@media(min-width:851px) and (max-width:1150px){.pair{font-size:13px}.pair span{margin:0 2px}thead select{font-size:13px}tbody th{padding-left:6px}}
 @media(max-width:850px){
 thead th:first-child{display:none}
 tbody th{display:block;padding:4px 0}
 tbody th .setting,.pair,tbody th small{display:inline;margin-right:8px}
 tbody th a{margin:0}
-tbody tr{padding:10px 6px;gap:5px}
+.counts{display:inline-flex;margin:0 4px}
+tbody tr{padding:10px 4px;gap:10px}
 td{border:0;padding:0}
-.label{padding:6px 9px}
-.label div{gap:6px}
-.label small{font-size:10px}
-td:before{content:attr(data-name);display:block;font-size:12px;color:#375a52;margin-bottom:3px}
+td:before{content:attr(data-name);display:block;font-size:12px;color:#375a52;margin-bottom:3px;font-weight:650}
 thead select{font-size:13px;padding:5px}
 thead th{padding:3px}
 thead{padding:4px}
 tr{scroll-margin-top:94px}
-.inventory:after{display:none}
+.comparison{padding:10px}
+.totals{gap:4px}.totals button{font-size:13px;padding:7px}
 }
-@media(max-width:500px){.label{padding:6px}.label div{gap:4px}.pair{font-size:15px}header{gap:8px 12px}}
+footer nav{display:none}
+@media(max-width:500px){
+footer nav{display:block;margin:10px 0}
+header{gap:8px 12px;padding-bottom:0}
+header .brand{width:auto}
+header a:nth-child(n+3){display:none}
+h1{font-size:27px}
+p{margin:5px 0 10px}
+.comparison{display:grid;grid-template-columns:1fr auto;gap:5px;padding:8px}
+.comparison b,.comparison small,#note,.status,.options{font-size:12px}
+.comparison select{grid-row:1;grid-column:2;padding:4px;font-size:12px}
+.totals{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.totals button{padding:5px}
+.totals button:first-child{grid-column:1/-1}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#search{grid-column:1/-1}
+.filters select,#search{width:100%;padding:7px 4px;font-size:12px}
+thead tr{gap:0}
+tbody tr{padding:6px 3px}
+.pair{font-size:15px}
+.readout small{min-width:26px;font-size:11px}
+.readout strong{font-size:11px;padding:1px 4px}
+.mode{font-size:12px;gap:4px}
+.options{gap:5px}
+.live{gap:5px}
+}
 </style>
 <body>
 <header><a class="brand" href="./"><b>H</b> Hippocratic</a>
 <a href="./">All clinical writing</a><a href="specimen.html">Custom specimen</a><a href="id-results.html">ID results</a><a href="trial.html">Blind test</a><a href="HippocraticID.zip" download>Font kit ↓</a></header>
 <main>
-<h1>Identifier comparisons</h1>
-<p>Read A and B down each column. Each row keeps the setting, size and weight fixed across fonts. All codes are fictional.</p>
+<h1>How the models read IDs</h1>
+<p>Compare the live type with the exact image each Qwen3.5 model saw. Each ID was read separately.</p>
+<div class="comparison">
+<div><b>Hippocratic ID vs Liberation Sans</b><small id="denominator">One comparison per image and model</small></div>
+<div class="totals" aria-label="Filter rows by Hippocratic ID result">
+<button data-result="" aria-pressed="true">All rows</button>
+<button data-result="win" class="win" aria-pressed="false">Wins</button>
+<button data-result="loss" class="loss" aria-pressed="false">Regressions</button>
+<button data-result="error" aria-pressed="false">Both wrong</button>
+<button data-result="correct" aria-pressed="false">Both correct</button>
+</div>
+<select id="model" aria-label="Model for outcome filters and totals"><option value="">Both models</option><option value="small">0.8B</option><option value="large">2B</option></select>
+</div>
+<p id="note">A win fixes a Liberation Sans error. A loss introduces one. Rows can contain both. Totals include repeated IDs. Exact matches preserve case and punctuation.</p>
 <div class="filters">
 <input id="search" type="search" aria-label="Search identifiers" placeholder="Search either code">
-<select id="origin" aria-label="Evidence"><option value="">All pairs</option><option>Model error</option><option>Controlled pair</option></select>
+<select id="origin" aria-label="Evidence"><option value="">All pairs</option><option value="Model error">Prior model error</option><option>Controlled pair</option></select>
 <select id="diff" aria-label="Characters"><option value="">All characters</option></select>
 <select id="place" aria-label="Environment"><option value="">All settings</option></select>
-<label class="mode"><input type="range" id="pt" min="12" max="34" value="24"><output id="size" for="pt">24 px</output></label>
-<button id="bold" aria-pressed="false">Bold</button>
 </div>
-<div class="status"><strong id="count" role="status">Loading comparisons…</strong><span><a href="id-pairs.ts" download>TypeScript ↓</a> &nbsp; <a href="placements.csv" download>All placements ↓</a></span></div>
-<table aria-label="Identifier comparisons"><thead><tr><th>Writing &amp; setting</th>
+<div class="options">
+<label class="mode">Live text only <input type="range" id="pt" min="12" max="34" value="24"><output id="size" for="pt">24 px</output></label>
+<button id="bold" aria-pressed="false">Bold</button>
+<span>Images use 24 px regular. All IDs are fictional.</span>
+</div>
+<div class="status"><strong id="count" role="status">Loading comparisons…</strong><span><a href="bench.csv" download>Readings ↓</a> &nbsp; <a href="id-pairs.ts" download>TypeScript ↓</a> &nbsp; <a href="placements.csv" download>All placements ↓</a></span></div>
+<table aria-label="Identifier comparisons"><thead><tr><th>Setting &amp; expected IDs</th>
 <th><select aria-label="Font 1"></select></th><th><select aria-label="Font 2"></select></th><th><select aria-label="Font 3"></select></th><th><select aria-label="Font 4"></select></th></tr></thead>
 <tbody></tbody></table>
-<p id="empty" hidden>No matching codes. <button id="clear">Clear filters</button></p>
-<footer>Model error means one of the recorded models returned B for A on a synthetic crop. The link opens the matching run. These settings are illustrations, not the model inputs. Controlled pairs change one character and have no implied error rate. Orange marks a clipped example. Never use for care.</footer>
+<p id="empty" hidden>No matching rows. <button id="clear">Clear filters</button></p>
+<footer><nav><a href="specimen.html">Custom specimen</a> · <a href="id-results.html">ID results</a> · <a href="trial.html">Blind test</a> · <a href="HippocraticID.zip" download>Font kit ↓</a></nav>“Prior error” links to an earlier model run on an isolated crop. A controlled pair changes one character. Neither is evidence of a patient incident. Totals count each placement, including repeated codes. Machine performance cannot establish human safety. Never use for care.</footer>
 </main>
+<script src="bench.js"></script>
 <script src="id-table.js"></script>
 </body></html>

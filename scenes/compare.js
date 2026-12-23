@@ -87,13 +87,83 @@ function inScope({c,p}){
     default:return true
   }
 }
+const models={small:'0.8B',large:'2B'}
+const outcomes={win:'Wins',loss:'Regressions',error:'Both wrong',correct:'Both correct'}
+let tested=false,filter=''
+const idCase=c=>c.synthetic||c.id==='maude-559503'
+const result=({c,p},font,side)=>Bench.get(c.id,p,font==='Auto'?(idCase(c)?'Candidate':'Hippocratic'):font,side)
+function classify(reading,base,model){
+  if(typeof reading?.[model]!=='string')return 'missing'
+  const ok=reading[model]===reading.expected
+  if(typeof base?.[model]==='string'&&base.expected===reading.expected&&ok!==(base[model]===base.expected))return ok?'win':'loss'
+  return ok?'correct':'error'
+}
+function summarize(records){
+  const totals={win:0,loss:0,error:0,correct:0}
+  const font=$('right').value==='Base'?$('left').value:$('right').value
+  const selected=records.filter(r=>{
+    let match=!filter
+    for(const side of r.sides){
+      const reading=result(r,font,side),base=result(r,'Base',side)
+      for(const model of Object.keys(models)){
+        if($('model').value&&$('model').value!==model)continue
+        if(typeof base?.[model]!=='string'||reading?.expected!==base.expected)continue
+        const state=classify(reading,base,model)
+        if(state==='missing')continue
+        totals[state]++
+        if(state===filter)match=true
+      }
+    }
+    return match
+  })
+  $('against').textContent=fonts[font]+' vs Liberation Sans'
+  $('total').textContent=Bench.summary(totals)
+  for(const button of $('outcomes').children){
+    const key=button.dataset.result
+    button.setAttribute('aria-pressed',key===filter)
+    if(key)button.textContent=outcomes[key]+' '+totals[key].toLocaleString('en-US')
+  }
+  return selected
+}
+function readingHTML(record,font,side){
+  const reading=result(record,font,side),base=result(record,'Base',side)
+  if(!reading)return '<div>Reading unavailable</div>'
+  const labels={win:'Win',loss:'Loss',error:'Wrong',correct:'Exact',missing:'Missing'}
+  const predictions=Object.entries(models).map(([model,name])=>{
+    const state=classify(reading,base,model)
+    return `<div class="readout" data-result="${state}"><small>${name}</small><code></code><strong>${labels[state]}</strong></div>`
+  }).join('')
+  const specimen=record.c.synthetic?`<div class="sample"><span>${esc(reading.expected)}</span></div>`:''
+  return `<div class="test">${specimen}<div class="shot" data-side="${side}"></div>
+    <div class="expected">Expected <code>${esc(reading.expected)}</code></div>${predictions}</div>`
+}
+function paint(tr){
+  for(const host of tr.querySelectorAll('.shot')){
+    const canvas=document.createElement('canvas')
+    canvas.width=320
+    canvas.height=160
+    const reading=host.reading
+    canvas.setAttribute('aria-label',settings[tr.record.p]+' · '+reading.expected)
+    host.replaceChildren(canvas)
+    Promise.resolve(Bench.paint(canvas,reading)).catch(()=>{
+      if(canvas.isConnected)host.textContent='Image unavailable'
+    })
+  }
+  mounted.add(tr)
+}
+function release(tr){
+  if(!tested)return unmount(tr)
+  for(const host of tr.querySelectorAll('.shot'))host.replaceChildren()
+  mounted.delete(tr)
+}
 function compare(){
   observer?.disconnect()
-  for(const tr of mounted)unmount(tr)
+  for(const tr of mounted)release(tr)
   const q=$('search').value.toLowerCase().trim()
-  const data=all.filter(inScope).filter(({c,p})=>
+  let data=all.filter(inScope).filter(({c,p})=>
     (!$('kind').value||c.kind===$('kind').value)&&(!$('place').value||p===$('place').value)&&
     [c.id,c.text,c.mistakenFor,c.field,c.kind,c.summary,settings[p]].join(' ').toLowerCase().includes(q))
+  if(tested)data=summarize(data)
   const rank=({c,p})=>c.id==='maude-559503'?0:c.focus?.where.includes(p)?1:c.evidence==='Model error'?2:c.synthetic?4:3
   if($('order').value==='tour')data.sort((a,b)=>rank(a)-rank(b))
   if($('order').value==='tour')data.sort((a,b)=>Number(b.primary)-Number(a.primary))
@@ -109,16 +179,34 @@ function compare(){
     tr.id=c.id+(primary?'':'~'+p)
     tr.record=record
     const a=esc(c.text),b=esc(c.mistakenFor)
-    const idFont=c.synthetic||c.id==='maude-559503'
-    const origin=c.source?`<a href="${c.source}" target="_blank" rel="noopener" title="${esc(c.summary).replaceAll('"','&quot;')}">${labels[c.evidence]||c.evidence} ↗</a>`:'<small>Controlled pair</small>'
+    const idFont=idCase(c)
+    const origin=c.source?`<a href="${c.source}" target="_blank" rel="noopener" title="${esc(c.summary).replaceAll('"','&quot;')}">${c.synthetic?'Prior model error':labels[c.evidence]||c.evidence} ↗</a>`:'<small>Controlled pair</small>'
     tr.innerHTML=`<th scope="row"><div class="setting">${settings[p]}</div>
       <small>Text</small><b>${a}</b><small>Could be read as</small><b>${b}</b>
       ${c.focus?.where.includes(p)?`<div class="reason">${esc(c.focus.reason)}</div>`:''}
       ${origin}
       <small>${c.synthetic?(c.model?c.model+' · '+c.font:'Synthetic')+' · '+c.mechanism:(c.reconstruction?'Reconstructed · ':'')+c.id}</small></th>`+
-      [0,1].map(n=>`<td style="--face:var(--${idFont?'idfont':'font'}${n})">
-      <div class="frame" aria-hidden="true" data-place="${p}"></div>
-      <div class="sample" style="font-family:var(--face),Base"><span>${a}</span><span>${b}</span></div></td>`).join('')
+      frames.map(({value},n)=>{
+        const sample=`<div class="sample" style="font-family:var(--face),Base"><span>${a}</span><span>${b}</span></div>`
+        const content=tested?(c.synthetic?'':sample)+`<div class="tests">${record.sides.map(side=>readingHTML(record,value,side)).join('')}</div>`:
+          `<div class="frame" aria-hidden="true" data-place="${p}"></div>`+sample
+        return `<td style="--face:var(--${idFont?'idfont':'font'}${n})">${content}</td>`
+      }).join('')
+    if(tested){
+      for(const host of tr.querySelectorAll('.shot')){
+        const value=frames[host.closest('td').cellIndex-1].value
+        host.reading=result(record,value,host.dataset.side)
+        host.parentElement.querySelectorAll('.readout code').forEach((code,i)=>{
+          const text=host.reading[Object.keys(models)[i]]
+          const expected=host.reading.expected
+          code.innerHTML=Bench.transcription(text,expected)
+          if(text&&text!==expected&&text.replace(/[\s|]/g,'')===expected.replace(/[\s|]/g,'')){
+            const note=expected.includes('|')?'Spacing or separator only':'Spacing only'
+            code.parentElement.insertAdjacentHTML('beforeend','<small class="format">'+note+'</small>')
+          }
+        })
+      }
+    }
     fragment.append(tr)
   }
   rows.replaceChildren(fragment)
@@ -126,8 +214,11 @@ function compare(){
     for(const entry of entries){
       const tr=entry.target
       if(!tr.isConnected)continue
-      if(entry.isIntersecting&&!mounted.has(tr))mount(tr)
-      if(!entry.isIntersecting&&mounted.has(tr))unmount(tr)
+      if(entry.isIntersecting&&!mounted.has(tr)){
+        if(tested)paint(tr)
+        else mount(tr)
+      }
+      if(!entry.isIntersecting&&mounted.has(tr))release(tr)
     }
   },{rootMargin:'1500px 0px'})
   for(const tr of rows.children)observer.observe(tr)
@@ -136,20 +227,36 @@ async function init(){
   const [data,css]=await Promise.all([fetch('writing.json').then(r=>r.json()),fetch('pack.css').then(r=>r.text())])
   settings=data.settings
   packCSS=css
-  all=data.cases.flatMap(c=>c.appearsIn.map((p,i)=>({c,p,primary:i===0})))
+  all=data.cases.flatMap(c=>c.appearsIn.map((p,i)=>({c,p,primary:i===0,sides:c.synthetic?['a','b']:['a']})))
   function options(){
     const included=all.filter(inScope)
     $('kind').length=$('place').length=1
     for(const kind of [...new Set(included.map(({c})=>c.kind))].sort())$('kind').add(new Option(kind,kind))
     for(const [key,value] of Object.entries(settings).filter(([key])=>included.some(r=>r.p===key)).sort((a,b)=>a[1].localeCompare(b[1])))$('place').add(new Option(value,key))
   }
-  for(const el of frames)el.onchange=updateFonts
+  if(!capture){
+    try{
+      await Bench.ready
+      filter=Bench.initialFilter()
+      if(new URLSearchParams(location.search).get('scope')==='source')$('scope').value='source'
+      tested=true
+      document.body.classList.add('tested')
+      $('score').hidden=false
+      $('intro').textContent='Live type appears above the image each Qwen3.5 model saw. Hippocratic + ID uses Hippocratic ID for identifiers and Hippocratic elsewhere.'
+    }catch(e){
+      $('intro').textContent='Model results could not load. Showing live renderings only.'
+      console.error(e)
+    }
+  }
+  for(const el of frames)el.onchange=()=>{updateFonts();if(tested)compare()}
+  for(const button of $('outcomes').children)button.onclick=()=>{filter=button.dataset.result;compare()}
+  $('model').onchange=compare
   const [id]=location.hash.slice(1).split('~')
   options()
   $('scope').onchange=()=>{options();compare()}
   $('kind').onchange=$('place').onchange=$('order').onchange=compare
   $('search').oninput=compare
-  $('reset').onclick=()=>{$('search').value=$('kind').value=$('place').value='';$('scope').value='all';options();compare()}
+  $('reset').onclick=()=>{filter=$('model').value=$('search').value=$('kind').value=$('place').value='';$('scope').value='all';options();compare()}
   await Promise.all([...Object.keys(fonts).slice(1),"Candidate"].flatMap(font=>[400,700].map(w=>document.fonts.load(w+' 20px '+font,'123I.μ'))))
   await document.fonts.load('24px IDTrial','I0')
   showIDs()

@@ -7,17 +7,31 @@
 <link rel="stylesheet" href="compare.css">
 <body>
 <header><a class="brand" href="./"><b>H</b> Hippocratic</a>
-<a href="id.html">ID table</a><a href="vision.html">Vision results</a><a href="read.html">Reading room</a><a href="cases.ts" download>Cases.ts ↓</a><a href="id-pairs.ts" download>ID pairs.ts ↓</a><a href="writing.json" download>JSON ↓</a><a href="placements.csv" download>CSV ↓</a></header>
+<a href="id.html">ID table</a><a href="vision.html">Vision results</a><a href="read.html">Reading room</a><a href="bench.csv" download>Readings ↓</a><details id="datasets"><summary>Sources</summary><div class="downloads"><a href="cases.ts" download>Cases.ts ↓</a><a href="id-pairs.ts" download>ID pairs.ts ↓</a><a href="writing.json" download>JSON ↓</a><a href="placements.csv" download>Placements CSV ↓</a></div></details></header>
 <main>
 <h1>Clinical writing, side by side</h1>
-<p>Compare the same writing in matched settings. The default right column uses Hippocratic ID for identifiers and Hippocratic elsewhere.</p>
+<p id="intro">Compare the same writing in matched settings. Hippocratic + ID uses Hippocratic ID for identifiers and Hippocratic elsewhere.</p>
+<div id="score" hidden>
+  <div class="scoreline">
+    <div><strong id="against"></strong><small id="total"></small></div>
+    <div id="outcomes" role="group" aria-label="Filter by reading outcome">
+      <button data-result="">All rows</button>
+      <button data-result="win">Wins</button>
+      <button data-result="loss">Regressions</button>
+      <button data-result="error">Both wrong</button>
+      <button data-result="correct">Both correct</button>
+    </div>
+    <select id="model" aria-label="Model for totals and filters"><option value="">Both models</option><option value="small">Qwen3.5 0.8B</option><option value="large">Qwen3.5 2B</option></select>
+  </div>
+  <div class="line"><span>Each placement counts once per model, including repeats. A win fixes a Liberation Sans error. A regression introduces one. Rows can include both. Exact matches include spacing and case.</span></div>
+</div>
 <details id="ids"><summary>Inspect the original ID spacing experiment</summary>
   <div class="line"><h2>Can you pick out the I between 1 and 8?</h2><a href="trial.html">Try a blind reading test →</a></div>
   <div id="variants"></div>
   <div class="line"><span>Same size throughout. The first ID trial widens I and dots zero. Check the extra width and whether 0 starts to resemble 8.</span></div>
 </details>
 <div class="filters">
-<select id="scope" aria-label="Review set"><option value="all">All placements</option><option value="focus">Priority examples</option><option value="source">Clinical sources</option><option value="model">Model errors</option><option value="control">Controlled pairs</option></select>
+<select id="scope" aria-label="Review set"><option value="all">All placements</option><option value="focus">Priority examples</option><option value="source">Clinical sources</option><option value="model">Prior model errors</option><option value="control">Controlled pairs</option></select>
 <input id="search" type="search" aria-label="Search writing" placeholder="Search text or report ID">
 <select id="kind" aria-label="Writing category"><option value="">All writing</option></select>
 <select id="place" aria-label="Setting"><option value="">All settings</option></select>
@@ -36,5 +50,14 @@
 <footer>Pairs include reconstructed examples, reports and policy controls. The order of a pair does not establish direction or frequency of error. Settings are illustrative, including the typeset meter simulations. Hippocratic 0.102 changes the period and capital I in Liberation Sans. Differences in appearance alone cannot establish clinical benefit. <a href="LICENSE.txt">Font licenses</a></footer>
 </main>
 <script src="devices.js"></script><script src="pack.js"></script><script src="products.js"></script>
-<script src="records.js"></script><script src="workstation.js"></script><script src="compare.js"></script>
+<script src="records.js"></script><script src="workstation.js"></script>
+<script>
+const capture=new URLSearchParams(location.search).get('capture')==='1'
+for(const name of capture?['compare.js']:['bench.js','compare.js']){
+  const script=document.createElement('script')
+  script.src=name
+  script.async=false
+  document.body.append(script)
+}
+</script>
 </body></html>
