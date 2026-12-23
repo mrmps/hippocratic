@@ -22,11 +22,11 @@
   "styles": {
     "Regular": [
       "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
-      "4e9758304028389f65556b620b1e278c34b486e885f335831a6ccb7bac2e3093"
+      "e13ad05f5c6ad45997864a981491a46218a3fd0ced3f502405e6fdce3794a86e"
     ],
     "Bold": [
       "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
-      "b4148ef780d17800bcfebce65d6fd2218f17e10797a7f3b709666d4aa7b3b278"
+      "683c5ec6baed212b7f5622abf4b83085ee7df940e20efb897c6bffa59fbd337a"
     ]
   },
   "cases": [
@@ -43,8 +43,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 18,
-          "rescued": 10,
+          "after": 17,
+          "rescued": 11,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -88,7 +88,6 @@
             16,
             17,
             23,
-            24,
             25,
             26,
             32,
@@ -102,8 +101,8 @@
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 11,
-          "rescued": 4,
+          "after": 10,
+          "rescued": 5,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -131,11 +130,1052 @@
             14,
             16,
             17,
-            23,
             25,
             26,
             35,
             44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-767816",
+      "title": "One pixel after the 2",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:767816",
+      "summary": "A glucose meter report describes a single pixel between the tail of the digit 2 and the decimal point. The original reading was unknown. These values isolate that gap.",
+      "mechanism": "decimal",
+      "a": "2.4",
+      "b": "24",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 17,
+          "rescued": 11,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 10,
+          "rescued": 5,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-976225",
+      "title": "A tiny decimal on a glucose meter",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:976225",
+      "summary": "A family member reported that the reader missed the small point on the display. Both readings were in mmol/L.",
+      "mechanism": "decimal",
+      "a": "1.7",
+      "b": "17",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 17,
+          "rescued": 11,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 10,
+          "rescued": 5,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-648844",
+      "title": "Two digits after a leading point",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:648844",
+      "summary": "A clinician reported missing the point while programming a pump. The intended and entered daily amounts differ by a factor of 100.",
+      "mechanism": "decimal",
+      "a": ".10",
+      "b": "10",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 17,
+          "rescued": 11,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 10,
+          "rescued": 5,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-340956",
+      "title": "The only difference was in a corner",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:340956",
+      "summary": "The reporter described two fill volumes in identical-size syringes. Small print in the upper right corner distinguished the labels.",
+      "mechanism": "digits",
+      "a": "3ML",
+      "b": "5ML",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 13,
+          "after": 13,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 4,
+          "after": 4,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            35
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-327226",
+      "title": "Units change between pump screens",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:327226",
+      "summary": "An infusion calculator reportedly switched from micrograms to milligrams between screens. The comparison isolates the letter that disappears.",
+      "mechanism": "letters",
+      "a": "MCG",
+      "b": "MG",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 13,
+          "after": 13,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-772389",
+      "title": "A point and a change of units",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:772389",
+      "summary": "A meter user reportedly interpreted a value in mmol/L as a different number in mg/dL. These strings represent the reported confusion, not equivalent measurements.",
+      "mechanism": "digits",
+      "a": "5.4 mmol/L",
+      "b": "54 mg/dL",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 1,
+          "after": 1,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8
+          ],
+          "afterAt": [
+            8
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-624911",
+      "title": "A point mistaken for a stray mark",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:624911",
+      "summary": "When asked about this example, a meter user described discounting the point while interpreting readings in an unexpected unit.",
+      "mechanism": "decimal",
+      "a": "31.4",
+      "b": "314",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 17,
+          "rescued": 11,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 10,
+          "rescued": 5,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-428000",
+      "title": "A zero after the decimal",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:428000",
+      "summary": "A pump programming report gives these intended and entered hourly amounts. The cause of the misplaced point was not established.",
+      "mechanism": "digits",
+      "a": "0.076",
+      "b": "0.76",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-494732",
+      "title": "A syringe caught at double-check",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:494732",
+      "summary": "A nurse reportedly selected a tuberculin syringe instead of an insulin syringe. Small lettering and color coding were cited. The comparison reconstructs the two descriptions.",
+      "mechanism": "name",
+      "a": "U-100 insulin syringe",
+      "b": "Tuberculin syringe",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-349530",
+      "title": "Similar dropper bottles",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:349530",
+      "summary": "A report describes a mix-up between an eye medication and a glucose control solution. Both bottles had yellow caps and small black lettering. The names here are shortened.",
+      "mechanism": "name",
+      "a": "Timolol 0.5%",
+      "b": "Glucose control solution",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-540887",
+      "title": "The point on an oxygen flow meter",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:540887",
+      "summary": "The reporter described flow meters withdrawn over hard-to-see decimal points. The first value was recorded. The second simulates a missing mark.",
+      "mechanism": "decimal",
+      "a": ".2",
+      "b": "2",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 17,
+          "rescued": 11,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 14,
+          "after": 9,
+          "rescued": 5,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-559503",
+      "title": "A crowded radiology label",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:559503",
+      "summary": "A reporter described difficulty verifying identifying information in a fixed space on radiology film. The identifiers are fictional.",
+      "mechanism": "letters",
+      "a": "ID O1I8",
+      "b": "ID 0118",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-8605495",
+      "title": "Reading a bolus on a small display",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:8605495",
+      "summary": "The reporter attributed an entry error to the small size of the pump type. No amounts were given. These synthetic values test adjacent numerals.",
+      "mechanism": "digits",
+      "a": "1.6",
+      "b": "1.8",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
           ]
         }
       }
@@ -971,8 +2011,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 18,
-          "rescued": 10,
+          "after": 17,
+          "rescued": 11,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1016,7 +2056,6 @@
             16,
             17,
             23,
-            24,
             25,
             26,
             32,
@@ -1030,8 +2069,8 @@
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 11,
-          "rescued": 4,
+          "after": 10,
+          "rescued": 5,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1059,7 +2098,6 @@
             14,
             16,
             17,
-            23,
             25,
             26,
             35,
@@ -1082,8 +2120,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 18,
-          "rescued": 10,
+          "after": 17,
+          "rescued": 11,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1127,7 +2165,6 @@
             16,
             17,
             23,
-            24,
             25,
             26,
             32,
@@ -1141,8 +2178,8 @@
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 11,
-          "rescued": 4,
+          "after": 10,
+          "rescued": 5,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1170,7 +2207,6 @@
             14,
             16,
             17,
-            23,
             25,
             26,
             35,
@@ -1193,8 +2229,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 18,
-          "rescued": 10,
+          "after": 17,
+          "rescued": 11,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1238,7 +2274,6 @@
             16,
             17,
             23,
-            24,
             25,
             26,
             32,
@@ -1252,8 +2287,8 @@
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 11,
-          "rescued": 4,
+          "after": 10,
+          "rescued": 5,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1281,7 +2316,6 @@
             14,
             16,
             17,
-            23,
             25,
             26,
             35,
@@ -6268,10 +7302,10 @@
     }
   ],
   "totals": {
-    "total": 11844,
-    "before": 1321,
-    "after": 1261,
-    "rescued": 60,
+    "total": 13482,
+    "before": 1635,
+    "after": 1487,
+    "rescued": 148,
     "regressed": 0,
     "advanceChanged": 0
   }

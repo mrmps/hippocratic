@@ -20,6 +20,8 @@ jobs:
           name: rendering-evidence
           path: |
             artifacts/
+            maude/results.json
+            dist/atlas-*.png
             examples/
             fonts/
   windows-layout:

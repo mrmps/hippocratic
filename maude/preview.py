@@ -1,5 +1,6 @@
 """Stage only reviewed data, fonts and licenses, then verify desktop and mobile."""
 import argparse
+import json
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -45,8 +46,13 @@ with sync_playwright() as p:
         page.goto(args.url,wait_until='domcontentloaded')
         page.locator('.panel').first.wait_for(timeout=12000)
         page.evaluate('document.fonts.ready')
+        page.evaluate('Promise.all(Array.from(document.images, img => img.decode()))')
         assert page.evaluate("document.fonts.check('38px Hippocratic') && document.fonts.check('38px Base')")
         assert page.locator('.plot span').count()==126
+        expected = json.loads(Path('maude/results.json').read_text())
+        assert page.locator('#list button').count() == len(expected['cases'])
+        assert page.evaluate("async () => (await (await fetch('results.json')).json()).styles") == expected['styles']
+        assert page.evaluate("Array.from(document.images).every(i=>i.complete && i.naturalWidth>0)")
         page.screenshot(path=f'dist/atlas-{width}.png')
         page.select_option('#filter','maude')
         assert page.locator('#list button').count() >= 7

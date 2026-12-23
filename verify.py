@@ -12,6 +12,8 @@ for step in (
     ["tests/contextual.py"],
     ["tests/browser.py", "--all"],
     ["tests/examples.py"],
+    ["maude/evaluate.py"],
+    ["maude/preview.py"],
     ["package.py"],
 ):
     subprocess.run([sys.executable, *step], check=True)
