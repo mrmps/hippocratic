@@ -1,0 +1,6278 @@
+{
+  "sizes": [
+    10,
+    11,
+    12,
+    14,
+    16,
+    20,
+    24
+  ],
+  "blur": [
+    0,
+    0.55,
+    0.9
+  ],
+  "thresholds": [
+    96,
+    144,
+    192
+  ],
+  "freetype": "2.14.3",
+  "styles": {
+    "Regular": [
+      "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+      "4e9758304028389f65556b620b1e278c34b486e885f335831a6ccb7bac2e3093"
+    ],
+    "Bold": [
+      "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+      "b4148ef780d17800bcfebce65d6fd2218f17e10797a7f3b709666d4aa7b3b278"
+    ]
+  },
+  "cases": [
+    {
+      "id": "maude-1544104",
+      "title": "The missing point",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1544104",
+      "summary": "A pump displayed a concentration without a leading zero. A nurse reportedly read the fractional value as a whole number.",
+      "mechanism": "decimal",
+      "a": ".1",
+      "b": "1",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 18,
+          "rescued": 10,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            24,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 11,
+          "rescued": 4,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-18654",
+      "title": "A hard-to-read implant size",
+      "a": "MEDIUM/LARGE",
+      "b": "LARGE",
+      "mechanism": "name",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18654",
+      "summary": "A surgical team reportedly found the label hard to read. It initially implanted the larger size and corrected the selection during the operation.",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-1079816",
+      "title": "Two similar heparin vials",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1079816",
+      "summary": "The reporter described similar packaging and tiny print on the stronger vial. The wrong vial was selected and the error caught before use.",
+      "mechanism": "digits",
+      "a": "10 UNIT/ML",
+      "b": "1000 UNIT/ML",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-2973890",
+      "title": "Smaller digits after the point",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2973890",
+      "summary": "A report describes a pump update that reduced the size of fractional digits. A clinician reportedly misread the display from a distance. The values here are illustrative.",
+      "mechanism": "digits",
+      "a": "0.18",
+      "b": "0.16",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-8624035",
+      "title": "A shifted decimal",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:8624035",
+      "summary": "A caregiver reportedly missed a decimal while entering an insulin bolus. The report does not establish what the screen displayed. These are the two amounts in the account.",
+      "mechanism": "decimal",
+      "a": ".20",
+      "b": "20.0",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-841535",
+      "title": "Small type in a glucose log",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:841535",
+      "summary": "A meter user attributed a misreading to the small type in the logbook. The record does not identify the two readings, so this comparison uses invented values.",
+      "mechanism": "digits",
+      "a": "168",
+      "b": "188",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-17564476",
+      "title": "Medication names cut short",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:17564476",
+      "summary": "A report describes medication names already truncated when imported. A font cannot restore missing text. This synthetic pair tests whether a narrow field hides the distinguishing suffix.",
+      "mechanism": "truncation",
+      "a": "metoprolol tartrate",
+      "b": "metoprolol succinate",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 38,
+          "after": 38,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            29,
+            31,
+            32,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            29,
+            31,
+            32,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 39,
+          "after": 39,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-1752549",
+      "title": "Strength in the smallest print",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1752549",
+      "summary": "A reporter found the strength on a syringe much smaller than the preceding label text. Only the first strength is documented. The second tests loss of one zero.",
+      "mechanism": "digits",
+      "a": "100 UNITS/ML",
+      "b": "10 UNITS/ML",
+      "reconstruction": true,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "ismp-boundary",
+      "title": "When a letter joins a dose",
+      "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+      "summary": "ISMP guideline 6 describes the final lowercase L being read as a leading digit when a drug name and dose ran together.",
+      "mechanism": "boundary",
+      "a": "propranolol20 mg",
+      "b": "propranolol 120 mg",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "ismp-units",
+      "title": "The U next to a zero",
+      "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+      "summary": "ISMP guideline 27 describes confusion when a number ran into its unit. The interface must also supply a space.",
+      "mechanism": "boundary",
+      "a": "10Units",
+      "b": "100 units",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "ismp-route",
+      "title": "Units or route?",
+      "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+      "summary": "ISMP documents the abbreviation for international units being read as an intravenous route. The guideline recommends spelling out units.",
+      "mechanism": "letters",
+      "a": "IU",
+      "b": "IV",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 15,
+          "after": 12,
+          "rescued": 3,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            44,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 4,
+          "after": 4,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            35
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "ismp-micro",
+      "title": "Micrograms or milligrams?",
+      "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+      "summary": "ISMP describes confusion between Greek mu and lowercase m in abbreviations. It recommends mcg.",
+      "mechanism": "letters",
+      "a": "μg",
+      "b": "mg",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-1",
+      "title": "Faxed strength with a faint decimal.",
+      "summary": "Faxed strength with a faint decimal.",
+      "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2014-9_NewStrengthHYDROmorph-1.pdf",
+      "mechanism": "decimal",
+      "a": "4.5 mg",
+      "b": "45 mg",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 18,
+          "rescued": 10,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            24,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 11,
+          "rescued": 4,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-2",
+      "title": "No zero before the decimal in an infant’s order.",
+      "summary": "No zero before the decimal in an infant’s order.",
+      "source": "https://psnet.ahrq.gov/issue/please-dont-sleep-through-wake-call",
+      "mechanism": "decimal",
+      "a": ".5 mg",
+      "b": "5 mg",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 18,
+          "rescued": 10,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            24,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 11,
+          "rescued": 4,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-3",
+      "title": "A trailing zero made the order vulnerable to tenfold misreading.",
+      "summary": "A trailing zero made the order vulnerable to tenfold misreading.",
+      "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+      "mechanism": "decimal",
+      "a": "1.0 mg",
+      "b": "10 mg",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 18,
+          "rescued": 10,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            23,
+            24,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 11,
+          "rescued": 4,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-4",
+      "title": "The reader focused on the digits after the point.",
+      "summary": "The reader focused on the digits after the point.",
+      "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+      "mechanism": "decimal",
+      "a": "32.400MG",
+      "b": "400MG",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 1,
+          "after": 1,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8
+          ],
+          "afterAt": [
+            8
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-5",
+      "title": "A final lowercase L was adjacent to a dose.",
+      "summary": "A final lowercase L was adjacent to a dose.",
+      "source": "https://ismpcanada.ca/bulletin/improve-medication-information/",
+      "mechanism": "join",
+      "a": "Propranolol20mg",
+      "b": "Propranolol 120 mg",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-6",
+      "title": "U read as a zero in an insulin record.",
+      "summary": "U read as a zero in an insulin record.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "notation",
+      "a": "5U",
+      "b": "50",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 14,
+          "after": 14,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53,
+            62
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 4,
+          "after": 4,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            35
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-7",
+      "title": "U read as a four in a medication history.",
+      "summary": "U read as a four in a medication history.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "notation",
+      "a": "4U",
+      "b": "44",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 1,
+          "after": 1,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8
+          ],
+          "afterAt": [
+            8
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-8",
+      "title": "Frequency abbreviation misread before administration.",
+      "summary": "Frequency abbreviation misread before administration.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "notation",
+      "a": "QD",
+      "b": "QID",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 12,
+          "after": 11,
+          "rescued": 1,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            34,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-9",
+      "title": "Alternate days confused with daily administration.",
+      "summary": "Alternate days confused with daily administration.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "notation",
+      "a": "QOD",
+      "b": "QD",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 12,
+          "after": 12,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-10",
+      "title": "Opposite comparison operators in an INR instruction.",
+      "summary": "Opposite comparison operators in an INR instruction.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "sign",
+      "a": "INR < 2.5",
+      "b": "INR > 2.5",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 15,
+          "after": 15,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            41,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            41,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-11",
+      "title": "Opposite comparison operators beside a pressure threshold.",
+      "summary": "Opposite comparison operators beside a pressure threshold.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "sign",
+      "a": "SBP<180",
+      "b": "SBP>180",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 15,
+          "after": 15,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            41,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            41,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-12",
+      "title": "Increase arrow mistaken for a leading digit.",
+      "summary": "Increase arrow mistaken for a leading digit.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+      "mechanism": "sign",
+      "a": "↑80",
+      "b": "180",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 14,
+          "after": 14,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53,
+            62
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 4,
+          "after": 4,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            35
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-13",
+      "title": "A suffix with multiple meanings. A font cannot resolve the intended time period.",
+      "summary": "A suffix with multiple meanings. A font cannot resolve the intended time period.",
+      "source": "https://psnet.ahrq.gov/web-mm/medication-overdose",
+      "mechanism": "notation",
+      "a": "mg/kg/d",
+      "b": "mg/kg/dose",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-14",
+      "title": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text.",
+      "summary": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+      "mechanism": "join",
+      "a": "Amaryl 2 mg",
+      "b": "Amaryl 12 mg",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-15",
+      "title": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text.",
+      "summary": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+      "mechanism": "join",
+      "a": "lisinopril 2.5 mg",
+      "b": "lisinopril 12.5 mg",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-16",
+      "title": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text.",
+      "summary": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+      "mechanism": "join",
+      "a": "NovoLog 5 units",
+      "b": "NovoLog 54 units",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-17",
+      "title": "Printed prescription transcribed into pharmacy software.",
+      "summary": "Printed prescription transcribed into pharmacy software.",
+      "source": "https://www.pharmacytimes.com/view/lookalike-drug-names-lead-to-decades-of-confusion",
+      "mechanism": "name",
+      "a": "hydroxyzine",
+      "b": "hydralazine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-18",
+      "title": "Partial search followed by a wrong selection.",
+      "summary": "Partial search followed by a wrong selection.",
+      "source": "https://www.pharmacytimes.com/view/brand-name-confusion",
+      "mechanism": "name",
+      "a": "Brintellix",
+      "b": "Brilinta",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-19",
+      "title": "A prior authorization check caught an order selection error.",
+      "summary": "A prior authorization check caught an order selection error.",
+      "source": "https://www.pharmacytimes.com/view/medicationsafety-0610",
+      "mechanism": "name",
+      "a": "Vesicare",
+      "b": "Vesanoid",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-20",
+      "title": "Wrong item queued and signed.",
+      "summary": "Wrong item queued and signed.",
+      "source": "https://psnet.ahrq.gov/web-mm/multiple-levels-involved-prescribing-wrong-medication",
+      "mechanism": "name",
+      "a": "Tigan",
+      "b": "Topamax",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-21",
+      "title": "Entry mismatch caught during nursing review.",
+      "summary": "Entry mismatch caught during nursing review.",
+      "source": "https://www.pharmacytimes.com/view/two-examples-of-name-related-medication-errors",
+      "mechanism": "name",
+      "a": "eribulin",
+      "b": "epirubicin",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-22",
+      "title": "Dispensed product differed from the electronic order.",
+      "summary": "Dispensed product differed from the electronic order.",
+      "source": "https://psnet.ahrq.gov/web-mm/medication-mix-bad-worse",
+      "mechanism": "name",
+      "a": "minoxidil",
+      "b": "midodrine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-23",
+      "title": "Syringe contents differed from the requested drug.",
+      "summary": "Syringe contents differed from the requested drug.",
+      "source": "https://psnet.ahrq.gov/web-mm/misread-label",
+      "mechanism": "name",
+      "a": "naloxone",
+      "b": "Lanoxin",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-24",
+      "title": "A substitution identified during follow-up.",
+      "summary": "A substitution identified during follow-up.",
+      "source": "https://ismpcanada.ca/bulletin/midodrine-midamor/",
+      "mechanism": "name",
+      "a": "midodrine",
+      "b": "Midamor",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-25",
+      "title": "Longer name selected in electronic prescribing.",
+      "summary": "Longer name selected in electronic prescribing.",
+      "source": "https://www.pharmacytimes.com/view/drug-name-confusions",
+      "mechanism": "name",
+      "a": "penicillin",
+      "b": "penicillamine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-26",
+      "title": "Brand and generic name confusion during prescribing.",
+      "summary": "Brand and generic name confusion during prescribing.",
+      "source": "https://psnet.ahrq.gov/web-mm/when-looks-arent-all-they-appear-be-medication-error-uncommon-indication",
+      "mechanism": "name",
+      "a": "Thorazine",
+      "b": "thioridazine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-27",
+      "title": "An infant was prescribed the wrong drug.",
+      "summary": "An infant was prescribed the wrong drug.",
+      "source": "https://www.gov.uk/drug-safety-update/mercaptamine-and-mercaptopurine-confusion-between-drug-names",
+      "mechanism": "name",
+      "a": "mercaptamine",
+      "b": "mercaptopurine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-28",
+      "title": "Selection following a three-letter search.",
+      "summary": "Selection following a three-letter search.",
+      "source": "https://ismpcanada.ca/bulletin/improve-medication-information/",
+      "mechanism": "name",
+      "a": "metronidazole",
+      "b": "metformin",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-29",
+      "title": "Discrepancy in a medication history.",
+      "summary": "Discrepancy in a medication history.",
+      "source": "https://www.pharmacytimes.com/view/confused-drug-names",
+      "mechanism": "name",
+      "a": "cetirizine",
+      "b": "stavudine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-30",
+      "title": "Single-letter omission during lookup.",
+      "summary": "Single-letter omission during lookup.",
+      "source": "https://www.pharmacytimes.com/view/confused-drug-names",
+      "mechanism": "name",
+      "a": "Letairis",
+      "b": "Letaris",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-31",
+      "title": "Spoken order. Printed text provides a control only.",
+      "summary": "Spoken order. Printed text provides a control only.",
+      "source": "https://www.pharmacytimes.com/view/drug-name-confusions",
+      "mechanism": "name",
+      "a": "Fanapt",
+      "b": "Xanax",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-32",
+      "title": "An incorrect product discovered at refill.",
+      "summary": "An incorrect product discovered at refill.",
+      "source": "https://www.pharmacytimes.com/view/drug-name-confusions",
+      "mechanism": "name",
+      "a": "fluoxetine",
+      "b": "paroxetine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-33",
+      "title": "Dispensed product administered at a facility.",
+      "summary": "Dispensed product administered at a facility.",
+      "source": "https://www.pharmacytimes.com/view/drug-name-confusion-with-methotrexate-can-cause-fatal-errors",
+      "mechanism": "name",
+      "a": "metolazone",
+      "b": "methotrexate",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-34",
+      "title": "Prescription interpreted from a fax.",
+      "summary": "Prescription interpreted from a fax.",
+      "source": "https://www.pharmacytimes.com/view/older-drugs-are-still-involved-in-mix-ups",
+      "mechanism": "name",
+      "a": "Prilosec",
+      "b": "Prozac",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-35",
+      "title": "Wrong selection from an on-screen list.",
+      "summary": "Wrong selection from an on-screen list.",
+      "source": "https://www.pharmacytimes.com/view/medicationsafety-1210",
+      "mechanism": "name",
+      "a": "valganciclovir",
+      "b": "valacyclovir",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-36",
+      "title": "Recorded speech. Printed text provides a control only.",
+      "summary": "Recorded speech. Printed text provides a control only.",
+      "source": "https://www.pharmacytimes.com/view/medicationsafety-1210",
+      "mechanism": "name",
+      "a": "cetirizine",
+      "b": "sertraline",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-37",
+      "title": "Selection corrected while retrieving a product.",
+      "summary": "Selection corrected while retrieving a product.",
+      "source": "https://www.pharmacytimes.com/view/2008-06-8584",
+      "mechanism": "name",
+      "a": "Yaz",
+      "b": "Yasmin",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-38",
+      "title": "Transcription followed by repeated dispensing.",
+      "summary": "Transcription followed by repeated dispensing.",
+      "source": "https://www.pharmacytimes.com/view/2005-08-9751",
+      "mechanism": "name",
+      "a": "Zetia",
+      "b": "Zestril",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-39",
+      "title": "Patient recall during medication reconciliation.",
+      "summary": "Patient recall during medication reconciliation.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "Plavix",
+      "b": "Paxil",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-40",
+      "title": "Electronic selection of an injectable product.",
+      "summary": "Electronic selection of an injectable product.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "nitroglycerin",
+      "b": "nitroprusside",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-41",
+      "title": "Patient-supplied medication checked before surgery.",
+      "summary": "Patient-supplied medication checked before surgery.",
+      "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2011-04-DrugNameAlert_PotentialForConfusion_PradaxAndPlavix.pdf",
+      "mechanism": "name",
+      "a": "Plavix",
+      "b": "Pradax",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-42",
+      "title": "Wrong steroid and wrong strength.",
+      "summary": "Wrong steroid and wrong strength.",
+      "source": "https://ismpcanada.ca/bulletin/prednisone-prednisolone-therapy/",
+      "mechanism": "name",
+      "a": "prednisolone",
+      "b": "prednisone",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-43",
+      "title": "Dispensing discrepancy discovered after laboratory testing.",
+      "summary": "Dispensing discrepancy discovered after laboratory testing.",
+      "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2007-01Hypoglycemia.pdf",
+      "mechanism": "name",
+      "a": "galantamine",
+      "b": "glimepiride",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-44",
+      "title": "A volume match did not imply a product match.",
+      "summary": "A volume match did not imply a product match.",
+      "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2007-01Hypoglycemia.pdf",
+      "mechanism": "name",
+      "a": "heparin",
+      "b": "insulin",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 4,
+          "after": 4,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            35
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-45",
+      "title": "Two formulations with a common suffix.",
+      "summary": "Two formulations with a common suffix.",
+      "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-02Medrol.pdf",
+      "mechanism": "product",
+      "a": "Solu-Medrol",
+      "b": "Depo-Medrol",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-46",
+      "title": "A formulation substitution. The font cannot determine interchangeability.",
+      "summary": "A formulation substitution. The font cannot determine interchangeability.",
+      "source": "https://ismpcanada.ca/bulletin/non-interchangeable-medications/",
+      "mechanism": "product",
+      "a": "Cortiment",
+      "b": "Entocort",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-47",
+      "title": "An order misread during dispensing.",
+      "summary": "An order misread during dispensing.",
+      "source": "https://psnet.ahrq.gov/web-mm/medication-overdose",
+      "mechanism": "name",
+      "a": "Isordil",
+      "b": "Plendil",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-48",
+      "title": "Parent identified a discrepancy in a child’s prescription.",
+      "summary": "Parent identified a discrepancy in a child’s prescription.",
+      "source": "https://www.england.nhs.uk/wp-content/uploads/2021/02/ps-review-and-response-report-april-sept-2016.pdf",
+      "mechanism": "name",
+      "a": "clobazam",
+      "b": "clonazepam",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-49",
+      "title": "Pharmacy supplied a different drug.",
+      "summary": "Pharmacy supplied a different drug.",
+      "source": "https://www.communitypharmacy.scot.nhs.uk/documents/nhs_boards/forth_valley/Newsletters/PharmacyNewsApr15.pdf",
+      "mechanism": "name",
+      "a": "prednisolone",
+      "b": "propranolol",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-50",
+      "title": "Package appearance was another possible contributor.",
+      "summary": "Package appearance was another possible contributor.",
+      "source": "https://www.england.nhs.uk/wp-content/uploads/2018/01/B0203_How-we-acted-on-patient-safety-issues-you-reported-Report_.pdf",
+      "mechanism": "name",
+      "a": "vancomycin",
+      "b": "vecuronium",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-51",
+      "title": "Wrong drug prescribed.",
+      "summary": "Wrong drug prescribed.",
+      "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+      "mechanism": "name",
+      "a": "metoclopramide",
+      "b": "metoprolol",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-52",
+      "title": "Order sent to pharmacy for a different drug.",
+      "summary": "Order sent to pharmacy for a different drug.",
+      "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+      "mechanism": "name",
+      "a": "fluoxetine",
+      "b": "fluconazole",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-53",
+      "title": "An incorrect product dispensed.",
+      "summary": "An incorrect product dispensed.",
+      "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+      "mechanism": "name",
+      "a": "prochlorperazine",
+      "b": "procyclidine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-54",
+      "title": "Similar names during prescribing.",
+      "summary": "Similar names during prescribing.",
+      "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+      "mechanism": "name",
+      "a": "lorazepam",
+      "b": "lormetazepam",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-55",
+      "title": "Confusion between product variants.",
+      "summary": "Confusion between product variants.",
+      "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+      "mechanism": "product",
+      "a": "Shortec",
+      "b": "Longtec",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-56",
+      "title": "Prescription and supplied drug differed.",
+      "summary": "Prescription and supplied drug differed.",
+      "source": "https://www.fda.gov/media/74134/download",
+      "mechanism": "name",
+      "a": "duloxetine",
+      "b": "paroxetine",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-57",
+      "title": "Wrong medication supplied for an order.",
+      "summary": "Wrong medication supplied for an order.",
+      "source": "https://www.fda.gov/media/74134/download",
+      "mechanism": "name",
+      "a": "carbidopa",
+      "b": "Cymbalta",
+      "reconstruction": true,
+      "evidence": "incident",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-58",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://www.pharmacytimes.com/view/older-drugs-are-still-involved-in-mix-ups",
+      "mechanism": "name",
+      "a": "Losec",
+      "b": "Lasix",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-59",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://www.pharmacytimes.com/view/2008-06-8584",
+      "mechanism": "name",
+      "a": "Zyrtec",
+      "b": "Zyprexa",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-60",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "morphine",
+      "b": "meperidine",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-61",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "morphine",
+      "b": "hydromorphone",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-62",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "alprazolam",
+      "b": "lorazepam",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-63",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "Avandia",
+      "b": "Coumadin",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-64",
+      "title": "Reported brand or generic name mix-ups.",
+      "summary": "Reported brand or generic name mix-ups.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "name",
+      "a": "Depo-Provera",
+      "b": "Depo-Medrol",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-65",
+      "title": "Insulin product mix-ups reported to Pennsylvania.",
+      "summary": "Insulin product mix-ups reported to Pennsylvania.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "product",
+      "a": "NovoLog",
+      "b": "Humalog",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-66",
+      "title": "Insulin product mix-ups reported to Pennsylvania.",
+      "summary": "Insulin product mix-ups reported to Pennsylvania.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "product",
+      "a": "Humalog",
+      "b": "Humalog 75/25",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-67",
+      "title": "Insulin product mix-ups reported to Pennsylvania.",
+      "summary": "Insulin product mix-ups reported to Pennsylvania.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "product",
+      "a": "Humulin N",
+      "b": "Humulin R",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-68",
+      "title": "Insulin product mix-ups reported to Pennsylvania.",
+      "summary": "Insulin product mix-ups reported to Pennsylvania.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "product",
+      "a": "Humalog 75/25",
+      "b": "Humulin 70/30",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-69",
+      "title": "Insulin product mix-ups reported to Pennsylvania.",
+      "summary": "Insulin product mix-ups reported to Pennsylvania.",
+      "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+      "mechanism": "product",
+      "a": "NovoLog 70/30",
+      "b": "Novolin 70/30",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-70",
+      "title": "UK regulator summary of reported mix-ups.",
+      "summary": "UK regulator summary of reported mix-ups.",
+      "source": "https://www.gov.uk/drug-safety-update/drug-name-confusion-reminder-to-be-vigilant-for-potential-errors",
+      "mechanism": "name",
+      "a": "atenolol",
+      "b": "amlodipine",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-71",
+      "title": "UK regulator summary of reported mix-ups.",
+      "summary": "UK regulator summary of reported mix-ups.",
+      "source": "https://www.gov.uk/drug-safety-update/drug-name-confusion-reminder-to-be-vigilant-for-potential-errors",
+      "mechanism": "name",
+      "a": "risperidone",
+      "b": "ropinirole",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-72",
+      "title": "UK regulator summary of reported mix-ups.",
+      "summary": "UK regulator summary of reported mix-ups.",
+      "source": "https://www.gov.uk/drug-safety-update/drug-name-confusion-reminder-to-be-vigilant-for-potential-errors",
+      "mechanism": "name",
+      "a": "amlodipine",
+      "b": "nimodipine",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-73",
+      "title": "FDA review of name confusion reports.",
+      "summary": "FDA review of name confusion reports.",
+      "source": "https://www.fda.gov/media/93348/download",
+      "mechanism": "name",
+      "a": "Omacor",
+      "b": "Amicar",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-74",
+      "title": "FDA review of name confusion reports.",
+      "summary": "FDA review of name confusion reports.",
+      "source": "https://www.fda.gov/media/93348/download",
+      "mechanism": "name",
+      "a": "Kapidex",
+      "b": "Casodex",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-75",
+      "title": "FDA review of name confusion reports.",
+      "summary": "FDA review of name confusion reports.",
+      "source": "https://www.fda.gov/media/93348/download",
+      "mechanism": "name",
+      "a": "Risperdal",
+      "b": "Requip",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-76",
+      "title": "FDA review of name confusion reports.",
+      "summary": "FDA review of name confusion reports.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022115s000_NameR.pdf",
+      "mechanism": "name",
+      "a": "Lamictal",
+      "b": "Seroquel",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-77",
+      "title": "FDA review of name confusion reports.",
+      "summary": "FDA review of name confusion reports.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022115s000_NameR.pdf",
+      "mechanism": "name",
+      "a": "lamotrigine",
+      "b": "levetiracetam",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-78",
+      "title": "FDA review of name confusion reports.",
+      "summary": "FDA review of name confusion reports.",
+      "source": "https://www.fda.gov/media/74134/download",
+      "mechanism": "name",
+      "a": "Cymbalta",
+      "b": "Strattera",
+      "reconstruction": true,
+      "evidence": "report",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-79",
+      "title": "North Shore, 2016.",
+      "summary": "North Shore, 2016.",
+      "source": "https://www.northwell.edu/sites/northwell.edu/files/d7/LASA%202016.NSUH_.pdf",
+      "mechanism": "case",
+      "a": "hydrALAZINE",
+      "b": "hydrOXYzine",
+      "reconstruction": true,
+      "evidence": "policy",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-80",
+      "title": "Stony Brook, 2017.",
+      "summary": "Stony Brook, 2017.",
+      "source": "https://www.stonybrookmedicine.edu/sites/default/files/2017lasa_002.pdf",
+      "mechanism": "case",
+      "a": "hydrALAzine",
+      "b": "hydrOXYzine",
+      "reconstruction": true,
+      "evidence": "policy",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 9,
+          "after": 9,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-81",
+      "title": "BJWCH pharmacy, 2012.",
+      "summary": "BJWCH pharmacy, 2012.",
+      "source": "https://media.bjc.org/bjwc/Tall%20Man%20Lettering%20and%20Look%20Alike%20Sound%20Alike%20Drug%20Plan%202012.02.pdf",
+      "mechanism": "case",
+      "a": "HydrALAzine",
+      "b": "HydrOXYzine",
+      "reconstruction": true,
+      "evidence": "policy",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "clinical-82",
+      "title": "St. Cloud Epic display examples, 2007.",
+      "summary": "St. Cloud Epic display examples, 2007.",
+      "source": "https://digitalcommons.centracare.com/cgi/viewcontent.cgi?article=1120&context=patient-care-news",
+      "mechanism": "case",
+      "a": "metFORMIN",
+      "b": "metroNIDAZOLE",
+      "reconstruction": true,
+      "evidence": "policy",
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "total": 11844,
+    "before": 1321,
+    "after": 1261,
+    "rescued": 60,
+    "regressed": 0,
+    "advanceChanged": 0
+  }
+}

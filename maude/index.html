@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic · Clinical type specimens</title>
+<link rel="stylesheet" href="../fonts/hippocratic.css">
+<style>
+@font-face{font-family:Base;src:url('../upstream/LiberationSans-Regular.ttf')}
+@font-face{font-family:Base;font-weight:700;src:url('../upstream/LiberationSans-Bold.ttf')}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f5;color:#162e29;font:16px/1.45 Hippocratic,Arial,sans-serif}
+main{max-width:1110px;margin:auto;padding:30px 32px 70px}
+a{color:#07644e;text-underline-offset:4px}
+header,nav,.line,.tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header a:first-child{font:bold 24px Georgia;text-decoration:none;letter-spacing:-1px}
+h1,h2{font:normal clamp(38px,5vw,62px)/1.05 Georgia;letter-spacing:-.045em;margin:44px 0 12px}
+h2{font-size:30px;margin:0 0 10px}
+p{max-width:740px;margin:8px 0 16px}
+button,input,select{font:inherit;color:inherit;max-width:100%;border:1px solid #bacbc2;background:white;border-radius:8px;padding:9px 13px}
+button,select{cursor:pointer}
+button:hover,button[aria-current=true]{background:#d4e9df}
+input[type=range]{accent-color:#007458;width:120px;vertical-align:middle;padding:0}
+input[type=checkbox]{accent-color:#007458}
+nav{margin:28px 0 14px}
+nav input{flex:1;min-width:135px}
+section{background:white;border:1px solid #d6ded6;border-radius:16px;padding:clamp(16px,3vw,32px)}
+small,footer,.meta{color:#4e655e;font-size:14px}
+.tools{justify-content:flex-start;gap:24px;margin:20px 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.panel{background:#edf0eb;padding:20px;min-width:0;border-radius:10px}
+.panel:last-child{background:#dff1e8}
+.sample{overflow-wrap:anywhere;line-height:1.35;font-size:var(--size,38px);margin:20px 0;font-family:Base,sans-serif}
+.panel:last-child .sample{font-family:Hippocratic,sans-serif}
+.plot{display:grid;clear:both;grid-template-columns:repeat(63,1fr);gap:1px;margin:10px 0 6px}
+.plot span{height:20px;background:#287258}
+.plot .miss{background:#d67646}
+.list{margin-top:22px;display:grid;gap:6px}
+.list button{display:grid;gap:15px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-align:left;overflow-wrap:anywhere;align-items:baseline}
+.list button small{text-align:right}
+footer{margin-top:28px}
+@media(max-width:650px){main{padding:18px 14px 44px}.grid{grid-template-columns:1fr}.tools{gap:12px}h1{margin-top:30px}.panel{padding:14px}.sample{margin:10px 0}.list button{grid-template-columns:1fr;gap:4px}.list button small{text-align:left}nav select{width:100%}}
+</style>
+<main>
+<header><a href="https://pastel-pulsar-kq2h.here.now/">Hippocratic</a><a href="results.json" download>Download results ↓</a></header>
+<h1>When a decimal disappears</h1>
+<p>Explore reported mix-ups and clinical spelling conventions. Compare two fonts under the same conditions. These examples include unsafe notation and are never dosing instructions.</p>
+<nav><input type="search" id="query" aria-label="Find a case" placeholder="Search names, values or report IDs"><select id="filter" aria-label="Filter by source"><option value="">All sources</option><option value="maude">FDA MAUDE</option><option value="ismp">ISMP guidance</option><option value="clinical">Clinical collection</option></select><button id="prev" aria-label="Previous case">←</button><span id="count" aria-live="polite"></span><button id="next" aria-label="Next case">→</button></nav>
+<section id="detail" aria-live="polite">
+<h2 id="title"></h2>
+<p id="summary"></p>
+<div class="line"><a target="_blank" rel="noopener" id="source">Read source ↗</a><small id="origin"></small></div>
+<div class="tools">
+<label>Size <input id="size" type="range" min="10" max="54" value="38"> <output id="px"></output></label>
+<label><input type="checkbox" id="bold"> Bold</label>
+<label><input type="checkbox" id="blur"> Blur preview</label>
+</div>
+<div class="grid" id="grid"></div>
+<p id="method"></p>
+<div class="meta">Each strip shows 63 fixed raster tests. Green passes, orange fails. The live preview is independent of the tests. <span id="proofnote"></span></div>
+<details><summary>How to interpret this result</summary>
+<p>Each group of nine spans three blur radii and three thresholds. Groups use 10, 11, 12, 14, 16, 20 and 24 px. A failure means the test renders identical pixels or an empty label. One changed pixel can pass. These scores measure raster survival, not human accuracy or clinical benefit.</p>
+<p>Reports may be incomplete or unverified. A pair can isolate one feature of the account or use illustrative values. Some cases concern packaging, handwriting or data entry. The original display is not reproduced.</p></details>
+</section>
+<div class="list" id="list"></div>
+<footer>Hippocratic · Research preview · <a href="../fonts/OFL.txt">Font license</a> · <a href="../upstream/LICENSE">Control license</a></footer>
+</main>
+<script type="module">
+const el=id=>document.getElementById(id)
+const data=await (await fetch('results.json')).json()
+let rows=data.cases, pos=0
+function node(tag,text,cls){
+ const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n
+}
+function show(){
+ const r=rows[pos]
+ el('detail').hidden=!r
+ el('count').textContent=rows.length? (pos+1)+' / '+rows.length:'No matches'
+ el('list').replaceChildren()
+ if(!r)return
+ el('title').textContent=r.title
+ el('summary').textContent=r.title===r.summary?'':r.summary
+ el('source').href=r.source
+ el('source').textContent=(r.id.startsWith('maude-')?'MAUDE '+r.id.slice(6):new URL(r.source).hostname)+' ↗'
+ el('origin').textContent=(r.evidence||r.mechanism)+' · '+(r.reconstruction?'Reconstructed pair':'Source values')
+ const weight=el('bold').checked?'Bold':'Regular', scores=r.scores[weight]
+ el('proofnote').textContent=r.id==='maude-1544104'&&weight==='Regular'?'The enlarged pixels at right show .1 at 14 px, blur 0.55, threshold 144.':''
+ el('px').textContent=el('size').value+' px'
+ el('grid').replaceChildren()
+ for(const [name,side] of [['Liberation Sans','before'],['Hippocratic','after']]){
+  const panel=node('div','','panel'), sample=node('div','','sample'), plot=node('div','','plot')
+  sample.append(node('div',r.a),node('div',r.b))
+  sample.style.fontWeight=weight==='Bold'?700:400
+  sample.style.filter=el('blur').checked?'blur(.9px)':''
+  sample.style.fontSize=el('size').value+'px'
+  for(let i=0;i<scores.total;i++){
+   const miss=scores[side+'At'].includes(i)
+   const cell=node('span','',miss?'miss':'')
+   cell.title=data.sizes[Math.floor(i/9)]+' px · blur '+data.blur[Math.floor(i/3)%3]+' · threshold '+data.thresholds[i%3]+(miss?' · fails':' · passes')
+   plot.append(cell)
+  }
+  panel.append(node('strong',name))
+  if(r.id==='maude-1544104'&&weight==='Regular'){
+   const proof=node('img','')
+   proof.alt=name+' thresholded .1'
+   proof.src=side==='before'?'control.png':'candidate.png'
+   proof.style.cssText='float:right;image-rendering:pixelated;width:108px;margin-top:28px'
+   panel.append(proof)
+  }
+  panel.append(sample,plot,node('small',scores[side]+' of '+scores.total+' failed'))
+  el('grid').append(panel)
+ }
+ el('method').textContent=r.mechanism==='decimal'&&r.a.replace('.','')===r.b?'Did the point leave any ink? The test hides it without shifting the following characters.':r.mechanism==='truncation'?'Can the first 72 pixels distinguish the labels? The preview shows the complete words.':'Do the two strings leave different patterns of ink?'
+ for(let [i,item] of rows.entries()){
+  let b=node('button','')
+  b.append(node('span',item.a+'  /  '+item.b),node('small',item.title))
+  b.setAttribute('aria-current',String(i===pos))
+  b.onclick=()=>{pos=i;select();el('detail').scrollIntoView({block:'start'})}
+  el('list').append(b)
+ }
+}
+function select(){if(rows[pos])history.replaceState(null,'','#'+rows[pos].id);show()}
+function search(){
+ const term=el('query').value.toLowerCase()
+ rows=data.cases.filter(r=>r.id.startsWith(el('filter').value)&&[r.a,r.b,r.title,r.id,r.mechanism,r.summary].join(' ').toLowerCase().includes(term))
+ pos=0;select()
+}
+el('query').oninput=el('filter').onchange=search
+for(const key of ['size','bold','blur'])el(key).oninput=show
+for(const [id,step] of [['next',1],['prev',-1]])el(id).onclick=()=>{if(rows.length){pos=(pos+step+rows.length)%rows.length;select()}}
+pos=Math.max(0,rows.findIndex(r=>r.id===location.hash.slice(1)));show()
+</script>
+</html>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "maude-1544104",
+    "title": "The missing point",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1544104",
+    "summary": "A pump displayed a concentration without a leading zero. A nurse reportedly read the fractional value as a whole number.",
+    "mechanism": "decimal",
+    "a": ".1",
+    "b": "1",
+    "reconstruction": false
+  },
+  {
+    "id": "maude-18654",
+    "title": "A hard-to-read implant size",
+    "a": "MEDIUM/LARGE",
+    "b": "LARGE",
+    "mechanism": "name",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18654",
+    "summary": "A surgical team reportedly found the label hard to read. It initially implanted the larger size and corrected the selection during the operation.",
+    "reconstruction": false
+  },
+  {
+    "id": "maude-1079816",
+    "title": "Two similar heparin vials",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1079816",
+    "summary": "The reporter described similar packaging and tiny print on the stronger vial. The wrong vial was selected and the error caught before use.",
+    "mechanism": "digits",
+    "a": "10 UNIT/ML",
+    "b": "1000 UNIT/ML",
+    "reconstruction": false
+  },
+  {
+    "id": "maude-2973890",
+    "title": "Smaller digits after the point",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2973890",
+    "summary": "A report describes a pump update that reduced the size of fractional digits. A clinician reportedly misread the display from a distance. The values here are illustrative.",
+    "mechanism": "digits",
+    "a": "0.18",
+    "b": "0.16",
+    "reconstruction": true
+  },
+  {
+    "id": "maude-8624035",
+    "title": "A shifted decimal",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:8624035",
+    "summary": "A caregiver reportedly missed a decimal while entering an insulin bolus. The report does not establish what the screen displayed. These are the two amounts in the account.",
+    "mechanism": "decimal",
+    "a": ".20",
+    "b": "20.0",
+    "reconstruction": false
+  },
+  {
+    "id": "maude-841535",
+    "title": "Small type in a glucose log",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:841535",
+    "summary": "A meter user attributed a misreading to the small type in the logbook. The record does not identify the two readings, so this comparison uses invented values.",
+    "mechanism": "digits",
+    "a": "168",
+    "b": "188",
+    "reconstruction": true
+  },
+  {
+    "id": "maude-17564476",
+    "title": "Medication names cut short",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:17564476",
+    "summary": "A report describes medication names already truncated when imported. A font cannot restore missing text. This synthetic pair tests whether a narrow field hides the distinguishing suffix.",
+    "mechanism": "truncation",
+    "a": "metoprolol tartrate",
+    "b": "metoprolol succinate",
+    "reconstruction": true
+  },
+  {
+    "id": "maude-1752549",
+    "title": "Strength in the smallest print",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1752549",
+    "summary": "A reporter found the strength on a syringe much smaller than the preceding label text. Only the first strength is documented. The second tests loss of one zero.",
+    "mechanism": "digits",
+    "a": "100 UNITS/ML",
+    "b": "10 UNITS/ML",
+    "reconstruction": true
+  },
+  {
+    "id": "ismp-boundary",
+    "title": "When a letter joins a dose",
+    "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+    "summary": "ISMP guideline 6 describes the final lowercase L being read as a leading digit when a drug name and dose ran together.",
+    "mechanism": "boundary",
+    "a": "propranolol20 mg",
+    "b": "propranolol 120 mg",
+    "reconstruction": false
+  },
+  {
+    "id": "ismp-units",
+    "title": "The U next to a zero",
+    "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+    "summary": "ISMP guideline 27 describes confusion when a number ran into its unit. The interface must also supply a space.",
+    "mechanism": "boundary",
+    "a": "10Units",
+    "b": "100 units",
+    "reconstruction": false
+  },
+  {
+    "id": "ismp-route",
+    "title": "Units or route?",
+    "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+    "summary": "ISMP documents the abbreviation for international units being read as an intravenous route. The guideline recommends spelling out units.",
+    "mechanism": "letters",
+    "a": "IU",
+    "b": "IV",
+    "reconstruction": false
+  },
+  {
+    "id": "ismp-micro",
+    "title": "Micrograms or milligrams?",
+    "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+    "summary": "ISMP describes confusion between Greek mu and lowercase m in abbreviations. It recommends mcg.",
+    "mechanism": "letters",
+    "a": "μg",
+    "b": "mg",
+    "reconstruction": false
+  }
+]
