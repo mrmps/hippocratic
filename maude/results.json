@@ -348,6 +348,673 @@
       }
     },
     {
+      "id": "maude-2965163",
+      "title": "When a hyphen and 1 resemble a 4",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2965163",
+      "summary": "A report describes a wrong device handoff. Small print and reflections on the wrapping reportedly made the suffix -1 resemble a 4.",
+      "mechanism": "letters",
+      "a": "DF-1",
+      "b": "DF4",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 7,
+          "after": 7,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-3519478",
+      "title": "An error code that looked like brackets",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:3519478",
+      "summary": "A reader described seeing a dash between brackets until the manual clarified the code. On the meter, E and 3 appeared to mirror each other.",
+      "mechanism": "letters",
+      "a": "E-3",
+      "b": "{-}",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 15,
+          "after": 15,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            44,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            44,
+            53,
+            62
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 4,
+          "after": 4,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26,
+            35
+          ],
+          "afterAt": [
+            8,
+            17,
+            26,
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-18639792",
+      "title": "Implant size or neck length?",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18639792",
+      "summary": "A surgeon reportedly interpreted the size marking on an implant label as a different neck specification. Both strings come from the report.",
+      "mechanism": "name",
+      "a": "X-LARGE R4",
+      "b": "XL-NECK R4",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 1,
+          "after": 1,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8
+          ],
+          "afterAt": [
+            8
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-24883905",
+      "title": "An extra year on the label",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:24883905",
+      "summary": "The expiry year on a product label reportedly looked like 2026 instead of 2025. The hospital returned the unused product.",
+      "mechanism": "digits",
+      "a": "2025",
+      "b": "2026",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 11,
+          "after": 11,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-5220005",
+      "title": "One letter in a pump menu",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:5220005",
+      "summary": "A nurse selected a volume rate instead of a mass rate. The reporter questioned both the large text and which option appeared first.",
+      "mechanism": "letters",
+      "a": "MG/H",
+      "b": "ML/H",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-1456887",
+      "title": "A prefix on an infusion label",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1456887",
+      "summary": "A reporter concerned about small, uniform pharmacy labels described a near miss involving two similar drug names. The original label layout is unknown.",
+      "mechanism": "name",
+      "a": "EPINEPHRINE",
+      "b": "NOREPINEPHRINE",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 2,
+          "after": 2,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17
+          ],
+          "afterAt": [
+            8,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-11681726",
+      "title": "The last zero on a syringe",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:11681726",
+      "summary": "A veterinary report includes an account of a syringe scale marking read as ten. The reader missed the point separating the digits.",
+      "mechanism": "decimal",
+      "a": "1.0",
+      "b": "10",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 28,
+          "after": 13,
+          "rescued": 15,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            41,
+            43,
+            44,
+            50,
+            52,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 15,
+          "after": 11,
+          "rescued": 4,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            6,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            32,
+            34,
+            35,
+            43,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-2334703",
+      "title": "The last digit on a pump",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2334703",
+      "summary": "The reporter described a rate of 180 being read as 18 during a heparin infusion. The report does not establish why the zero was overlooked.",
+      "mechanism": "digits",
+      "a": "180",
+      "b": "18",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 14,
+          "after": 14,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53,
+            62
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23,
+            25,
+            26,
+            34,
+            35,
+            44,
+            53,
+            62
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 6,
+          "after": 6,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            7,
+            8,
+            17,
+            26,
+            35,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-24532863",
+      "title": "Two fours appeared to be ones",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:24532863",
+      "summary": "A white line reportedly crossed a package lot number. The comparison isolates the original and perceived digits without simulating the print defect.",
+      "mechanism": "digits",
+      "a": "6064784",
+      "b": "6061781",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 8,
+          "after": 8,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            16,
+            17,
+            26,
+            35,
+            44
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "maude-5682275",
+      "title": "A battery percentage in doubt",
+      "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:5682275",
+      "summary": "A pump user reported an apparent jump in battery level. A possible misreading of the first digit was offered as an explanation, but was not confirmed.",
+      "mechanism": "digits",
+      "a": "45%",
+      "b": "95%",
+      "reconstruction": false,
+      "scores": {
+        "Regular": {
+          "total": 63,
+          "before": 10,
+          "after": 10,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44,
+            53
+          ],
+          "afterAt": [
+            5,
+            7,
+            8,
+            14,
+            16,
+            17,
+            26,
+            35,
+            44,
+            53
+          ]
+        },
+        "Bold": {
+          "total": 63,
+          "before": 3,
+          "after": 3,
+          "rescued": 0,
+          "regressed": 0,
+          "advanceChanged": false,
+          "minPixels": 0,
+          "beforeAt": [
+            8,
+            17,
+            26
+          ],
+          "afterAt": [
+            8,
+            17,
+            26
+          ]
+        }
+      }
+    },
+    {
       "id": "maude-648844",
       "title": "Two digits after a leading point",
       "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:648844",
@@ -7280,10 +7947,10 @@
     }
   ],
   "totals": {
-    "total": 13482,
-    "before": 1635,
-    "after": 1465,
-    "rescued": 170,
+    "total": 14742,
+    "before": 1788,
+    "after": 1599,
+    "rescued": 189,
     "regressed": 0,
     "advanceChanged": 0
   }
