@@ -1,0 +1,658 @@
+[
+  {
+    "a": "4.5 mg",
+    "b": "45 mg",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2014-9_NewStrengthHYDROmorph-1.pdf",
+    "kind": "decimal",
+    "evidence": "incident",
+    "note": "Faxed strength with a faint decimal."
+  },
+  {
+    "a": ".5 mg",
+    "b": "5 mg",
+    "source": "https://psnet.ahrq.gov/issue/please-dont-sleep-through-wake-call",
+    "kind": "decimal",
+    "evidence": "incident",
+    "note": "No zero before the decimal in an infant’s order."
+  },
+  {
+    "a": "1.0 mg",
+    "b": "10 mg",
+    "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+    "kind": "decimal",
+    "evidence": "incident",
+    "note": "A trailing zero made the order vulnerable to tenfold misreading."
+  },
+  {
+    "a": "32.400MG",
+    "b": "400MG",
+    "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+    "kind": "decimal",
+    "evidence": "incident",
+    "note": "The reader focused on the digits after the point."
+  },
+  {
+    "a": "Propranolol20mg",
+    "b": "Propranolol 120 mg",
+    "source": "https://ismpcanada.ca/bulletin/improve-medication-information/",
+    "kind": "join",
+    "evidence": "incident",
+    "note": "A final lowercase L was adjacent to a dose."
+  },
+  {
+    "a": "5U",
+    "b": "50",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "notation",
+    "evidence": "incident",
+    "note": "U read as a zero in an insulin record."
+  },
+  {
+    "a": "4U",
+    "b": "44",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "notation",
+    "evidence": "incident",
+    "note": "U read as a four in a medication history."
+  },
+  {
+    "a": "QD",
+    "b": "QID",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "notation",
+    "evidence": "incident",
+    "note": "Frequency abbreviation misread before administration."
+  },
+  {
+    "a": "QOD",
+    "b": "QD",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "notation",
+    "evidence": "incident",
+    "note": "Alternate days confused with daily administration."
+  },
+  {
+    "a": "INR < 2.5",
+    "b": "INR > 2.5",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "sign",
+    "evidence": "incident",
+    "note": "Opposite comparison operators in an INR instruction."
+  },
+  {
+    "a": "SBP<180",
+    "b": "SBP>180",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "sign",
+    "evidence": "incident",
+    "note": "Opposite comparison operators beside a pressure threshold."
+  },
+  {
+    "a": "↑80",
+    "b": "180",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "kind": "sign",
+    "evidence": "incident",
+    "note": "Increase arrow mistaken for a leading digit."
+  },
+  {
+    "a": "mg/kg/d",
+    "b": "mg/kg/dose",
+    "source": "https://psnet.ahrq.gov/web-mm/medication-overdose",
+    "kind": "notation",
+    "evidence": "incident",
+    "note": "A suffix with multiple meanings. A font cannot resolve the intended time period."
+  },
+  {
+    "a": "Amaryl 2 mg",
+    "b": "Amaryl 12 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "kind": "join",
+    "evidence": "incident",
+    "note": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text."
+  },
+  {
+    "a": "lisinopril 2.5 mg",
+    "b": "lisinopril 12.5 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "kind": "join",
+    "evidence": "incident",
+    "note": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text."
+  },
+  {
+    "a": "NovoLog 5 units",
+    "b": "NovoLog 54 units",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "kind": "join",
+    "evidence": "incident",
+    "note": "Reconstructed with standardized spacing from a handwriting incident. Checks the boundary in typeset text."
+  },
+  {
+    "a": "hydroxyzine",
+    "b": "hydralazine",
+    "source": "https://www.pharmacytimes.com/view/lookalike-drug-names-lead-to-decades-of-confusion",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Printed prescription transcribed into pharmacy software."
+  },
+  {
+    "a": "Brintellix",
+    "b": "Brilinta",
+    "source": "https://www.pharmacytimes.com/view/brand-name-confusion",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Partial search followed by a wrong selection."
+  },
+  {
+    "a": "Vesicare",
+    "b": "Vesanoid",
+    "source": "https://www.pharmacytimes.com/view/medicationsafety-0610",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "A prior authorization check caught an order selection error."
+  },
+  {
+    "a": "Tigan",
+    "b": "Topamax",
+    "source": "https://psnet.ahrq.gov/web-mm/multiple-levels-involved-prescribing-wrong-medication",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Wrong item queued and signed."
+  },
+  {
+    "a": "eribulin",
+    "b": "epirubicin",
+    "source": "https://www.pharmacytimes.com/view/two-examples-of-name-related-medication-errors",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Entry mismatch caught during nursing review."
+  },
+  {
+    "a": "minoxidil",
+    "b": "midodrine",
+    "source": "https://psnet.ahrq.gov/web-mm/medication-mix-bad-worse",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Dispensed product differed from the electronic order."
+  },
+  {
+    "a": "naloxone",
+    "b": "Lanoxin",
+    "source": "https://psnet.ahrq.gov/web-mm/misread-label",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Syringe contents differed from the requested drug."
+  },
+  {
+    "a": "midodrine",
+    "b": "Midamor",
+    "source": "https://ismpcanada.ca/bulletin/midodrine-midamor/",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "A substitution identified during follow-up."
+  },
+  {
+    "a": "penicillin",
+    "b": "penicillamine",
+    "source": "https://www.pharmacytimes.com/view/drug-name-confusions",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Longer name selected in electronic prescribing."
+  },
+  {
+    "a": "Thorazine",
+    "b": "thioridazine",
+    "source": "https://psnet.ahrq.gov/web-mm/when-looks-arent-all-they-appear-be-medication-error-uncommon-indication",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Brand and generic name confusion during prescribing."
+  },
+  {
+    "a": "mercaptamine",
+    "b": "mercaptopurine",
+    "source": "https://www.gov.uk/drug-safety-update/mercaptamine-and-mercaptopurine-confusion-between-drug-names",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "An infant was prescribed the wrong drug."
+  },
+  {
+    "a": "metronidazole",
+    "b": "metformin",
+    "source": "https://ismpcanada.ca/bulletin/improve-medication-information/",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Selection following a three-letter search."
+  },
+  {
+    "a": "cetirizine",
+    "b": "stavudine",
+    "source": "https://www.pharmacytimes.com/view/confused-drug-names",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Discrepancy in a medication history."
+  },
+  {
+    "a": "Letairis",
+    "b": "Letaris",
+    "source": "https://www.pharmacytimes.com/view/confused-drug-names",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Single-letter omission during lookup."
+  },
+  {
+    "a": "Fanapt",
+    "b": "Xanax",
+    "source": "https://www.pharmacytimes.com/view/drug-name-confusions",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Spoken order. Printed text provides a control only."
+  },
+  {
+    "a": "fluoxetine",
+    "b": "paroxetine",
+    "source": "https://www.pharmacytimes.com/view/drug-name-confusions",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "An incorrect product discovered at refill."
+  },
+  {
+    "a": "metolazone",
+    "b": "methotrexate",
+    "source": "https://www.pharmacytimes.com/view/drug-name-confusion-with-methotrexate-can-cause-fatal-errors",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Dispensed product administered at a facility."
+  },
+  {
+    "a": "Prilosec",
+    "b": "Prozac",
+    "source": "https://www.pharmacytimes.com/view/older-drugs-are-still-involved-in-mix-ups",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Prescription interpreted from a fax."
+  },
+  {
+    "a": "valganciclovir",
+    "b": "valacyclovir",
+    "source": "https://www.pharmacytimes.com/view/medicationsafety-1210",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Wrong selection from an on-screen list."
+  },
+  {
+    "a": "cetirizine",
+    "b": "sertraline",
+    "source": "https://www.pharmacytimes.com/view/medicationsafety-1210",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Recorded speech. Printed text provides a control only."
+  },
+  {
+    "a": "Yaz",
+    "b": "Yasmin",
+    "source": "https://www.pharmacytimes.com/view/2008-06-8584",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Selection corrected while retrieving a product."
+  },
+  {
+    "a": "Zetia",
+    "b": "Zestril",
+    "source": "https://www.pharmacytimes.com/view/2005-08-9751",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Transcription followed by repeated dispensing."
+  },
+  {
+    "a": "Plavix",
+    "b": "Paxil",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Patient recall during medication reconciliation."
+  },
+  {
+    "a": "nitroglycerin",
+    "b": "nitroprusside",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Electronic selection of an injectable product."
+  },
+  {
+    "a": "Plavix",
+    "b": "Pradax",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2011-04-DrugNameAlert_PotentialForConfusion_PradaxAndPlavix.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Patient-supplied medication checked before surgery."
+  },
+  {
+    "a": "prednisolone",
+    "b": "prednisone",
+    "source": "https://ismpcanada.ca/bulletin/prednisone-prednisolone-therapy/",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Wrong steroid and wrong strength."
+  },
+  {
+    "a": "galantamine",
+    "b": "glimepiride",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2007-01Hypoglycemia.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Dispensing discrepancy discovered after laboratory testing."
+  },
+  {
+    "a": "heparin",
+    "b": "insulin",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2007-01Hypoglycemia.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "A volume match did not imply a product match."
+  },
+  {
+    "a": "Solu-Medrol",
+    "b": "Depo-Medrol",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-02Medrol.pdf",
+    "kind": "product",
+    "evidence": "incident",
+    "note": "Two formulations with a common suffix."
+  },
+  {
+    "a": "Cortiment",
+    "b": "Entocort",
+    "source": "https://ismpcanada.ca/bulletin/non-interchangeable-medications/",
+    "kind": "product",
+    "evidence": "incident",
+    "note": "A formulation substitution. The font cannot determine interchangeability."
+  },
+  {
+    "a": "Isordil",
+    "b": "Plendil",
+    "source": "https://psnet.ahrq.gov/web-mm/medication-overdose",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "An order misread during dispensing."
+  },
+  {
+    "a": "clobazam",
+    "b": "clonazepam",
+    "source": "https://www.england.nhs.uk/wp-content/uploads/2021/02/ps-review-and-response-report-april-sept-2016.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Parent identified a discrepancy in a child’s prescription."
+  },
+  {
+    "a": "prednisolone",
+    "b": "propranolol",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/documents/nhs_boards/forth_valley/Newsletters/PharmacyNewsApr15.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Pharmacy supplied a different drug."
+  },
+  {
+    "a": "vancomycin",
+    "b": "vecuronium",
+    "source": "https://www.england.nhs.uk/wp-content/uploads/2018/01/B0203_How-we-acted-on-patient-safety-issues-you-reported-Report_.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Package appearance was another possible contributor."
+  },
+  {
+    "a": "metoclopramide",
+    "b": "metoprolol",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Wrong drug prescribed."
+  },
+  {
+    "a": "fluoxetine",
+    "b": "fluconazole",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Order sent to pharmacy for a different drug."
+  },
+  {
+    "a": "prochlorperazine",
+    "b": "procyclidine",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "An incorrect product dispensed."
+  },
+  {
+    "a": "lorazepam",
+    "b": "lormetazepam",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Similar names during prescribing."
+  },
+  {
+    "a": "Shortec",
+    "b": "Longtec",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+    "kind": "product",
+    "evidence": "incident",
+    "note": "Confusion between product variants."
+  },
+  {
+    "a": "duloxetine",
+    "b": "paroxetine",
+    "source": "https://www.fda.gov/media/74134/download",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Prescription and supplied drug differed."
+  },
+  {
+    "a": "carbidopa",
+    "b": "Cymbalta",
+    "source": "https://www.fda.gov/media/74134/download",
+    "kind": "name",
+    "evidence": "incident",
+    "note": "Wrong medication supplied for an order."
+  },
+  {
+    "a": "Losec",
+    "b": "Lasix",
+    "source": "https://www.pharmacytimes.com/view/older-drugs-are-still-involved-in-mix-ups",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "Zyrtec",
+    "b": "Zyprexa",
+    "source": "https://www.pharmacytimes.com/view/2008-06-8584",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "morphine",
+    "b": "meperidine",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "morphine",
+    "b": "hydromorphone",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "alprazolam",
+    "b": "lorazepam",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "Avandia",
+    "b": "Coumadin",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "Depo-Provera",
+    "b": "Depo-Medrol",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "name",
+    "evidence": "report",
+    "note": "Reported brand or generic name mix-ups."
+  },
+  {
+    "a": "NovoLog",
+    "b": "Humalog",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "product",
+    "evidence": "report",
+    "note": "Insulin product mix-ups reported to Pennsylvania."
+  },
+  {
+    "a": "Humalog",
+    "b": "Humalog 75/25",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "product",
+    "evidence": "report",
+    "note": "Insulin product mix-ups reported to Pennsylvania."
+  },
+  {
+    "a": "Humulin N",
+    "b": "Humulin R",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "product",
+    "evidence": "report",
+    "note": "Insulin product mix-ups reported to Pennsylvania."
+  },
+  {
+    "a": "Humalog 75/25",
+    "b": "Humulin 70/30",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "product",
+    "evidence": "report",
+    "note": "Insulin product mix-ups reported to Pennsylvania."
+  },
+  {
+    "a": "NovoLog 70/30",
+    "b": "Novolin 70/30",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "kind": "product",
+    "evidence": "report",
+    "note": "Insulin product mix-ups reported to Pennsylvania."
+  },
+  {
+    "a": "atenolol",
+    "b": "amlodipine",
+    "source": "https://www.gov.uk/drug-safety-update/drug-name-confusion-reminder-to-be-vigilant-for-potential-errors",
+    "kind": "name",
+    "evidence": "report",
+    "note": "UK regulator summary of reported mix-ups."
+  },
+  {
+    "a": "risperidone",
+    "b": "ropinirole",
+    "source": "https://www.gov.uk/drug-safety-update/drug-name-confusion-reminder-to-be-vigilant-for-potential-errors",
+    "kind": "name",
+    "evidence": "report",
+    "note": "UK regulator summary of reported mix-ups."
+  },
+  {
+    "a": "amlodipine",
+    "b": "nimodipine",
+    "source": "https://www.gov.uk/drug-safety-update/drug-name-confusion-reminder-to-be-vigilant-for-potential-errors",
+    "kind": "name",
+    "evidence": "report",
+    "note": "UK regulator summary of reported mix-ups."
+  },
+  {
+    "a": "Omacor",
+    "b": "Amicar",
+    "source": "https://www.fda.gov/media/93348/download",
+    "kind": "name",
+    "evidence": "report",
+    "note": "FDA review of name confusion reports."
+  },
+  {
+    "a": "Kapidex",
+    "b": "Casodex",
+    "source": "https://www.fda.gov/media/93348/download",
+    "kind": "name",
+    "evidence": "report",
+    "note": "FDA review of name confusion reports."
+  },
+  {
+    "a": "Risperdal",
+    "b": "Requip",
+    "source": "https://www.fda.gov/media/93348/download",
+    "kind": "name",
+    "evidence": "report",
+    "note": "FDA review of name confusion reports."
+  },
+  {
+    "a": "Lamictal",
+    "b": "Seroquel",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022115s000_NameR.pdf",
+    "kind": "name",
+    "evidence": "report",
+    "note": "FDA review of name confusion reports."
+  },
+  {
+    "a": "lamotrigine",
+    "b": "levetiracetam",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022115s000_NameR.pdf",
+    "kind": "name",
+    "evidence": "report",
+    "note": "FDA review of name confusion reports."
+  },
+  {
+    "a": "Cymbalta",
+    "b": "Strattera",
+    "source": "https://www.fda.gov/media/74134/download",
+    "kind": "name",
+    "evidence": "report",
+    "note": "FDA review of name confusion reports."
+  },
+  {
+    "a": "hydrALAZINE",
+    "b": "hydrOXYzine",
+    "kind": "case",
+    "source": "https://www.northwell.edu/sites/northwell.edu/files/d7/LASA%202016.NSUH_.pdf",
+    "evidence": "policy",
+    "note": "North Shore, 2016."
+  },
+  {
+    "a": "hydrALAzine",
+    "b": "hydrOXYzine",
+    "kind": "case",
+    "source": "https://www.stonybrookmedicine.edu/sites/default/files/2017lasa_002.pdf",
+    "evidence": "policy",
+    "note": "Stony Brook, 2017."
+  },
+  {
+    "a": "HydrALAzine",
+    "b": "HydrOXYzine",
+    "kind": "case",
+    "source": "https://media.bjc.org/bjwc/Tall%20Man%20Lettering%20and%20Look%20Alike%20Sound%20Alike%20Drug%20Plan%202012.02.pdf",
+    "evidence": "policy",
+    "note": "BJWCH pharmacy, 2012."
+  },
+  {
+    "a": "metFORMIN",
+    "b": "metroNIDAZOLE",
+    "kind": "case",
+    "source": "https://digitalcommons.centracare.com/cgi/viewcontent.cgi?article=1120&context=patient-care-news",
+    "evidence": "policy",
+    "note": "St. Cloud Epic display examples, 2007."
+  }
+]

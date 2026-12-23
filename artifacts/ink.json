@@ -1,0 +1,126 @@
+{
+  "freetype": "2.14.3",
+  "sizes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "phases": [
+    0
+  ],
+  "Regular": {
+    "Il": {
+      "total": 135,
+      "before": 54,
+      "after": 27,
+      "gained": 27,
+      "lost": 0
+    },
+    "I1": {
+      "total": 135,
+      "before": 24,
+      "after": 10,
+      "gained": 14,
+      "lost": 0
+    },
+    "l1": {
+      "total": 135,
+      "before": 26,
+      "after": 26,
+      "gained": 0,
+      "lost": 0
+    },
+    "O0": {
+      "total": 135,
+      "before": 20,
+      "after": 20,
+      "gained": 0,
+      "lost": 0
+    },
+    "58": {
+      "total": 135,
+      "before": 17,
+      "after": 17,
+      "gained": 0,
+      "lost": 0
+    },
+    "point": {
+      "total": 135,
+      "before": 39,
+      "after": 27,
+      "gained": 12,
+      "lost": 0
+    },
+    "spacing": {
+      "total": 555,
+      "before": 3,
+      "after": 3,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "Bold": {
+    "Il": {
+      "total": 135,
+      "before": 65,
+      "after": 23,
+      "gained": 42,
+      "lost": 0
+    },
+    "I1": {
+      "total": 135,
+      "before": 5,
+      "after": 5,
+      "gained": 0,
+      "lost": 0
+    },
+    "l1": {
+      "total": 135,
+      "before": 5,
+      "after": 5,
+      "gained": 0,
+      "lost": 0
+    },
+    "O0": {
+      "total": 135,
+      "before": 5,
+      "after": 5,
+      "gained": 0,
+      "lost": 0
+    },
+    "58": {
+      "total": 135,
+      "before": 5,
+      "after": 5,
+      "gained": 0,
+      "lost": 0
+    },
+    "point": {
+      "total": 135,
+      "before": 15,
+      "after": 9,
+      "gained": 6,
+      "lost": 0
+    },
+    "spacing": {
+      "total": 555,
+      "before": 7,
+      "after": 7,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "pass": true
+}

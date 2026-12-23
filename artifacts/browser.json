@@ -1,0 +1,173 @@
+{
+  "uniqueStrings": 204,
+  "sizesPx": [
+    11,
+    13,
+    16,
+    24
+  ],
+  "columnsPx": [
+    100,
+    164
+  ],
+  "weights": [
+    400,
+    700
+  ],
+  "overflowOrder": [
+    "Liberation Sans",
+    "Hippocratic"
+  ],
+  "engines": {
+    "chromium": {
+      "comparisons": 3264,
+      "overflow": [
+        322,
+        322
+      ],
+      "newOverflow": 0,
+      "layoutChanges": 0,
+      "failures": [],
+      "modal": [
+        {
+          "face": "Control",
+          "points": 14,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Control",
+          "points": 21,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Control",
+          "points": 28,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 14,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 21,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 28,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        }
+      ],
+      "version": "161.0.8219.4",
+      "pass": true
+    },
+    "firefox": {
+      "comparisons": 3264,
+      "overflow": [
+        322,
+        322
+      ],
+      "newOverflow": 0,
+      "layoutChanges": 0,
+      "failures": [],
+      "modal": [
+        {
+          "face": "Control",
+          "points": 14,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Control",
+          "points": 21,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Control",
+          "points": 28,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 14,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 21,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 28,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        }
+      ],
+      "version": "162.0.1",
+      "pass": true
+    },
+    "webkit": {
+      "comparisons": 3264,
+      "overflow": [
+        322,
+        322
+      ],
+      "newOverflow": 0,
+      "layoutChanges": 0,
+      "failures": [],
+      "modal": [
+        {
+          "face": "Control",
+          "points": 14,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Control",
+          "points": 21,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Control",
+          "points": 28,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 14,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 21,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        },
+        {
+          "face": "Hippocratic",
+          "points": 28,
+          "fixedHeightClipDetected": true,
+          "pass": true
+        }
+      ],
+      "version": "27.2",
+      "pass": true
+    }
+  }
+}
