@@ -1,4 +1,4 @@
-Hippocratic 0.100 • evaluation build • regular and bold
+Hippocratic 0.101 • evaluation build • regular and bold
 
 Desktop
 Install both TTF files under the family Hippocratic on a test workstation.

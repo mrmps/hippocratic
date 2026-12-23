@@ -60,21 +60,21 @@ def draw(style, bars, dot, pad=0, thick=211):
     for key, value in {
         1: "Hippocratic",
         2: style,
-        3: f"Hippocratic 0.100 {style}",
+        3: f"Hippocratic 0.101 {style}",
         4: f"Hippocratic {style}",
-        5: "Version 0.100",
+        5: "Version 0.101",
         6: f"Hippocratic-{style}",
         8: "Hippocratic contributors",
         10: "Modified from Liberation Sans 2.1.5. Changes to I and period.",
     }.items():
         for platform, encoding, language in [(3, 1, 1033), (1, 0, 0)]:
             names.setName(value, key, platform, encoding, language)
-    f["head"].fontRevision = 0.100
+    f["head"].fontRevision = 0.101
     f["OS/2"].achVendID = "NONE"
     return f
 
 
-PROFILES = {"Regular": (100, 90), "Bold": (24, 60, 18, 420)}
+PROFILES = {"Regular": (100, 150), "Bold": (24, 80, 18, 420)}
 
 if __name__ == "__main__":
     for style, params in PROFILES.items():

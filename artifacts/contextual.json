@@ -15,37 +15,37 @@
       "4.5 mg": {
         "total": 72,
         "before": 26,
-        "after": 16,
-        "gained": 10,
+        "after": 14,
+        "gained": 12,
         "lost": 0
       },
       ".5 mg": {
         "total": 72,
         "before": 22,
-        "after": 14,
-        "gained": 8,
+        "after": 11,
+        "gained": 11,
         "lost": 0
       },
       "1.0 mg": {
         "total": 72,
         "before": 25,
-        "after": 15,
-        "gained": 10,
+        "after": 13,
+        "gained": 12,
         "lost": 0
       },
       "32.400MG": {
         "total": 72,
         "before": 24,
-        "after": 14,
-        "gained": 10,
+        "after": 12,
+        "gained": 12,
         "lost": 0
       }
     },
     "synthetic": {
       "total": 7200,
       "before": 2541,
-      "after": 1556,
-      "gained": 985,
+      "after": 1357,
+      "gained": 1184,
       "lost": 0
     }
   },
@@ -54,8 +54,8 @@
       "4.5 mg": {
         "total": 72,
         "before": 10,
-        "after": 6,
-        "gained": 4,
+        "after": 4,
+        "gained": 6,
         "lost": 0
       },
       ".5 mg": {
@@ -83,8 +83,8 @@
     "synthetic": {
       "total": 7200,
       "before": 941,
-      "after": 555,
-      "gained": 386,
+      "after": 519,
+      "gained": 422,
       "lost": 0
     }
   }

@@ -1,8 +1,8 @@
 # Hippocratic
 
-A clinical typeface experiment for software that already fits its text tightly. Version 0.100 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A taller period gives a faint decimal more ink. Both changes apply everywhere, including ordinary prose.
+A clinical typeface experiment for software that already fits its text tightly. Version 0.101 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A taller period gives a faint decimal more ink. Both changes apply everywhere, including ordinary prose.
 
-[Try the comparison](https://pastel-pulsar-kq2h.here.now/) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md)
+[Try the comparison](https://pastel-pulsar-kq2h.here.now/) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
@@ -30,9 +30,9 @@ macOS arm64, Python 3.12. Lower counts are better. Each count describes a render
 | --- | ---: | ---: | ---: |
 | I and l identical or either blank | 119 | 50 | 270 |
 | I and 1 identical or either blank | 29 | 15 | 270 |
-| Standalone period lost | 54 | 36 | 270 |
-| Decimal invisible in four incident-derived strings | 135 | 83 | 576 |
-| Decimal invisible in 100 synthetic strings | 3,482 | 2,111 | 14,400 |
+| Standalone period lost | 54 | 30 | 270 |
+| Decimal invisible in four incident-derived strings | 135 | 72 | 576 |
+| Decimal invisible in 100 synthetic strings | 3,482 | 1,876 | 14,400 |
 | No clear column between adjacent glyphs | 10 | 10 | 1,110 |
 | Text wider than a fixed column across three engines | 966 | 966 | 9,792 |
 
@@ -56,7 +56,7 @@ Run `python tests/browser.py --arial` separately on a machine with Arial and Ari
 
 - [Shaping](tests/shaping.py) compares both shipped formats with the source outlines, coverage and advance widths. HarfBuzz compares glyph IDs, clusters, positions and advances for printable ASCII pairs, 10,000 decimal strings and the source fixtures, with kerning on and off.
 - [FreeType](tests/ink.py) renders at integer sizes 10–24 px with a fixed origin, three Gaussian blurs and three cutoffs. Reject any newly failed condition and require fewer I/l and period failures per weight. At threshold 128, 37 adjacent pairs per size also face a spacing check. This grid informed the design. Added ink can compete with white space.
-- [Chromium](tests/contextual.py) renders WOFF2 at eight fractional sizes. It compares each decimal with an equal-width space in the same string after three blurs and three cutoffs. A failure means both masks are identical. The blank is a measurement control. It differs from deleting a point and closing the gap. Require a net improvement on synthetic strings in each weight and no worse total for any individual incident string. This separate grid was run after choosing the outlines.
+- [Chromium](tests/contextual.py) renders WOFF2 at eight fractional sizes. It compares each decimal with an equal-width space in the same string after three blurs and three cutoffs. A failure means both masks are identical. The blank is a measurement control. It differs from deleting a point and closing the gap. Require a net improvement on synthetic strings in each weight and no worse total for any individual incident string. This grid also informed the decision to adopt the taller period in 0.101. It is a regression test, not a blind evaluation.
 - [Layout](tests/browser.py) exercises Chromium, Firefox and WebKit at four sizes, two widths and two weights. Reject any new overflow or layout change. Deliberately clip a synthetic order dialog and verify detection and recovery at 14, 21 and 28 pt. Inspired by [VA CPRS release notes](https://www.va.gov/vdl/documents/Clinical/Comp_Patient_Recrd_Sys_\(CPRS\)/or_3_0_629_rn.pdf).
 - [Examples](tests/examples.py) checks desktop and mobile layouts, the threshold control, PDF text and face names, and DOCX style references. It regenerates screenshots and example documents. Actual Word rendering and physical printing remain untested.
 
