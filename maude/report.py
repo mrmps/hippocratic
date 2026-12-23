@@ -51,7 +51,11 @@ def check(root):
     if (sum(counts.values()) != summary['hits'] or counts['model'] != classified['hits'] or
             seen != {key for row in evals['cases'] for key in row['report_ids']}):
         raise ValueError('Missing probe provenance')
-    return dict(export_date=source['export_date'], source='https://api.fda.gov/download.json',
+    grouped = evals['cases']
+    return dict(unique_pairs=len({(r['a'],r['b']) for r in grouped}),
+                unique_candidate_reports=len({k for r in grouped if r['status']=='candidate'
+                                              for k in r['report_ids']}),
+                export_date=source['export_date'], source='https://api.fda.gov/download.json',
                 partitions=len(receipts), archive_fingerprint=hashes.hexdigest(), archive=totals,
                 inference=classified, flags_by_route=counts, unreviewed=summary,
                 probe_checks=evals['totals'], font_hashes=evals['styles'])

@@ -13,6 +13,7 @@ for step in (
     ["tests/browser.py", "--all"],
     ["tests/examples.py"],
     ["maude/evaluate.py"],
+    ["maude/evaluate.py", "--cases", "maude/probes.json", "--out", "artifacts/probes.json"],
     ["maude/preview.py"],
     ["package.py"],
 ):

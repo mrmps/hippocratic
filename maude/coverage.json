@@ -1,0 +1,86 @@
+{
+  "unique_pairs": 97,
+  "unique_candidate_reports": 13242,
+  "export_date": "2026-12-18",
+  "source": "https://api.fda.gov/download.json",
+  "partitions": 380,
+  "archive_fingerprint": "be12df2fde65d94ecc36185e7d06f409f8cd0461a38d3197d17d76747bd56623",
+  "archive": {
+    "records": 27115485,
+    "empty": 505028,
+    "rows": 61353172,
+    "lexical_nonnegative": 492924,
+    "rule_matches": 13691
+  },
+  "inference": {
+    "batches": 62049,
+    "windows": 62857293,
+    "rows": 61353172,
+    "decisions": 61446695,
+    "hits": 516859,
+    "estimated_usd": 2.108287734,
+    "records": 27115485,
+    "available_rows": 61353172,
+    "without_text": 505028,
+    "completed_shards": 380,
+    "laya_positive_before_ranking": 13526021,
+    "laya_positive_after_ranking": 516412,
+    "by_model": {
+      "jev-1.13.0": 153636,
+      "laya-0.3.4/english@1c5edc17a7acd8701df6fc341c0d179f1c62c982": 61293059
+    },
+    "complete": true,
+    "expected_parts": 380,
+    "expected_records": 27115485,
+    "export_date": "2026-12-18"
+  },
+  "flags_by_route": {
+    "recall": 12004,
+    "model": 516859,
+    "screen": 1581
+  },
+  "unreviewed": {
+    "batches": 62049,
+    "hits": 530444,
+    "model_hits": 516859,
+    "supplemental": 13585,
+    "unique_flagged_reports": 497210,
+    "hit_status": {
+      "unsupported": 369835,
+      "candidate": 15114,
+      "likely_false_positive": 145495
+    },
+    "hit_classes": {
+      "glyph": 14639,
+      "legibility": 192419,
+      "clipping": 56936,
+      "name": 59291,
+      "unit": 175434,
+      "decimal": 31725
+    },
+    "probes": 153,
+    "probes_by_status": {
+      "candidate": 125,
+      "likely_false_positive": 14,
+      "unsupported": 14
+    }
+  },
+  "probe_checks": {
+    "total": 19278,
+    "before": 4641,
+    "after": 3161,
+    "rescued": 1480,
+    "regressed": 0,
+    "advanceChanged": 0
+  },
+  "font_hashes": {
+    "Regular": [
+      "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+      "eb69923af4ca7e4e9ecfb00882beffd8370f647354c0f84370fa22276863395f"
+    ],
+    "Bold": [
+      "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+      "717512f0a892b70376a4c1633ecf0fc9a0ea47479078f5d6814928701bcd6d38"
+    ]
+  }
+}

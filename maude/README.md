@@ -10,6 +10,16 @@ A nurse reportedly read a pump's [fractional concentration as a whole number](ht
 
 This is a controlled reproduction of one failure mode. The source does not identify the original raster. The examples include unsafe notation. Do not use them as medical instructions.
 
+## December 18, 2026 archive
+
+[Coverage receipt](coverage.json) · [Synthetic fixtures](probes.json) · [Search results](search.json)
+
+All 380 openFDA partitions reconciled. Of 27,115,485 reports, 505,028 had no usable text. The other reports yielded 61,353,172 nonempty blocks. Overlapping chunks produced 153,636 hosted Jev decisions and 61,293,059 Laya decisions in the Context workspace. The second route uses the classifier.dev checkpoint with a separate ranking model. The hosted API did not process the entire archive.
+
+The pipeline flagged 497,210 report IDs for review. Many concern damaged screens or have insufficient evidence. The narrower candidate group comprises 15,114 flags across 13,242 reports. A model prediction cannot establish an actual typography failure. The 153 grouped probes use 97 distinct pairs, with repeat pairs across failure mechanisms and evidence categories. Of these probes, 125 are candidates and 28 are diagnostic controls. The search uses unique candidate inputs after removing reviewed pairs. No raw narratives, learned vocabulary or unreviewed report associations are published.
+
+Run `python maude/evaluate.py --cases maude/probes.json --out artifacts/probes.json` to replay all 19,278 synthetic rendering checks. Run `python maude/climb.py --probes maude/probes.json` to replay the 30-profile search. The retained configuration matched version 0.102 in both weights. The archive workflow is optional for reproducing the font evaluation.
+
 ## Repeat the experiment
 
 From the repo root, install the main requirements and Playwright Chromium. Use Python 3.12.

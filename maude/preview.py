@@ -14,7 +14,7 @@ parser.add_argument('--url')
 args = parser.parse_args()
 site = Path('dist/atlas')
 if not args.url:
-    for f in ['maude/index.html','maude/results.json','fonts/OFL.txt','fonts/hippocratic.css',
+    for f in ['maude/index.html','maude/results.json','maude/probes.json','fonts/OFL.txt','fonts/hippocratic.css',
               'upstream/LICENSE', *[f'fonts/Hippocratic-{s}.{ext}' for s in ['Regular','Bold']
                                     for ext in ['ttf','woff2']],
               'upstream/LiberationSans-Regular.ttf','upstream/LiberationSans-Bold.ttf']:
@@ -49,6 +49,7 @@ with sync_playwright() as p:
         page.evaluate('Promise.all(Array.from(document.images, img => img.decode()))')
         assert page.evaluate("document.fonts.check('38px Hippocratic') && document.fonts.check('38px Base')")
         assert page.locator('.plot span').count()==126
+        assert page.evaluate("async () => (await (await fetch('probes.json')).json()).length") == 153
         expected = json.loads(Path('maude/results.json').read_text())
         assert page.locator('#list button').count() == len(expected['cases'])
         assert page.evaluate("async () => (await (await fetch('results.json')).json()).styles") == expected['styles']

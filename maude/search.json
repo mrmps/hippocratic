@@ -1,0 +1,1097 @@
+{
+  "training": [
+    {
+      "id": "train-0",
+      "mechanism": "clipping",
+      "a": "0.5 U",
+      "b": "0.6 U"
+    },
+    {
+      "id": "train-2",
+      "mechanism": "clipping",
+      "a": "10 mL/h",
+      "b": "100 mL/h"
+    },
+    {
+      "id": "train-3",
+      "mechanism": "clipping",
+      "a": "108",
+      "b": "188"
+    },
+    {
+      "id": "train-4",
+      "mechanism": "clipping",
+      "a": "2\u00b0C",
+      "b": "8\u00b0C"
+    },
+    {
+      "id": "train-5",
+      "mechanism": "clipping",
+      "a": "4.0 mm",
+      "b": "4.8 mm"
+    },
+    {
+      "id": "train-6",
+      "mechanism": "clipping",
+      "a": "B08",
+      "b": "808"
+    },
+    {
+      "id": "train-7",
+      "mechanism": "clipping",
+      "a": "LOT 1I0",
+      "b": "LOT 110"
+    },
+    {
+      "id": "train-9",
+      "mechanism": "decimal",
+      "a": ".09",
+      "b": "09"
+    },
+    {
+      "id": "train-13",
+      "mechanism": "decimal",
+      "a": ".20",
+      "b": "20"
+    },
+    {
+      "id": "train-14",
+      "mechanism": "decimal",
+      "a": ".3",
+      "b": "3"
+    },
+    {
+      "id": "train-15",
+      "mechanism": "decimal",
+      "a": ".5",
+      "b": "5"
+    },
+    {
+      "id": "train-16",
+      "mechanism": "decimal",
+      "a": "0.05",
+      "b": "005"
+    },
+    {
+      "id": "train-17",
+      "mechanism": "decimal",
+      "a": "0.06",
+      "b": "006"
+    },
+    {
+      "id": "train-18",
+      "mechanism": "decimal",
+      "a": "0.1",
+      "b": "01"
+    },
+    {
+      "id": "train-19",
+      "mechanism": "decimal",
+      "a": "0.2",
+      "b": "02"
+    },
+    {
+      "id": "train-20",
+      "mechanism": "decimal",
+      "a": "0.21",
+      "b": "021"
+    },
+    {
+      "id": "train-21",
+      "mechanism": "decimal",
+      "a": "0.3",
+      "b": "03"
+    },
+    {
+      "id": "train-22",
+      "mechanism": "decimal",
+      "a": "0.4",
+      "b": "04"
+    },
+    {
+      "id": "train-23",
+      "mechanism": "decimal",
+      "a": "0.5",
+      "b": "05"
+    },
+    {
+      "id": "train-24",
+      "mechanism": "decimal",
+      "a": "0.6",
+      "b": "06"
+    },
+    {
+      "id": "train-25",
+      "mechanism": "decimal",
+      "a": "0.76",
+      "b": "076"
+    },
+    {
+      "id": "train-26",
+      "mechanism": "decimal",
+      "a": "0.8",
+      "b": "08"
+    },
+    {
+      "id": "train-27",
+      "mechanism": "decimal",
+      "a": "0.87",
+      "b": "087"
+    },
+    {
+      "id": "train-28",
+      "mechanism": "decimal",
+      "a": "0.9",
+      "b": "09"
+    },
+    {
+      "id": "train-30",
+      "mechanism": "decimal",
+      "a": "1.00",
+      "b": "100"
+    },
+    {
+      "id": "train-31",
+      "mechanism": "decimal",
+      "a": "1.4",
+      "b": "14"
+    },
+    {
+      "id": "train-33",
+      "mechanism": "decimal",
+      "a": "1.8",
+      "b": "18"
+    },
+    {
+      "id": "train-34",
+      "mechanism": "decimal",
+      "a": "11.0",
+      "b": "110"
+    },
+    {
+      "id": "train-35",
+      "mechanism": "decimal",
+      "a": "11.3",
+      "b": "113"
+    },
+    {
+      "id": "train-36",
+      "mechanism": "decimal",
+      "a": "11.5",
+      "b": "115"
+    },
+    {
+      "id": "train-37",
+      "mechanism": "decimal",
+      "a": "12.5",
+      "b": "125"
+    },
+    {
+      "id": "train-38",
+      "mechanism": "decimal",
+      "a": "13.5",
+      "b": "135"
+    },
+    {
+      "id": "train-39",
+      "mechanism": "decimal",
+      "a": "14.8",
+      "b": "148"
+    },
+    {
+      "id": "train-40",
+      "mechanism": "decimal",
+      "a": "15.7",
+      "b": "157"
+    },
+    {
+      "id": "train-41",
+      "mechanism": "decimal",
+      "a": "16.3",
+      "b": "163"
+    },
+    {
+      "id": "train-42",
+      "mechanism": "decimal",
+      "a": "17.6",
+      "b": "176"
+    },
+    {
+      "id": "train-43",
+      "mechanism": "decimal",
+      "a": "18.2",
+      "b": "182"
+    },
+    {
+      "id": "train-44",
+      "mechanism": "decimal",
+      "a": "18.4",
+      "b": "184"
+    },
+    {
+      "id": "train-45",
+      "mechanism": "decimal",
+      "a": "18.6",
+      "b": "186"
+    },
+    {
+      "id": "train-46",
+      "mechanism": "decimal",
+      "a": "19.1",
+      "b": "191"
+    },
+    {
+      "id": "train-47",
+      "mechanism": "decimal",
+      "a": "19.7",
+      "b": "197"
+    },
+    {
+      "id": "train-48",
+      "mechanism": "decimal",
+      "a": "19.8",
+      "b": "198"
+    },
+    {
+      "id": "train-49",
+      "mechanism": "decimal",
+      "a": "19.9",
+      "b": "199"
+    },
+    {
+      "id": "train-50",
+      "mechanism": "decimal",
+      "a": "2.19",
+      "b": "219"
+    },
+    {
+      "id": "train-51",
+      "mechanism": "decimal",
+      "a": "2.2",
+      "b": "22"
+    },
+    {
+      "id": "train-53",
+      "mechanism": "decimal",
+      "a": "2.5",
+      "b": "25"
+    },
+    {
+      "id": "train-54",
+      "mechanism": "decimal",
+      "a": "2.7",
+      "b": "27"
+    },
+    {
+      "id": "train-55",
+      "mechanism": "decimal",
+      "a": "2.9",
+      "b": "29"
+    },
+    {
+      "id": "train-56",
+      "mechanism": "decimal",
+      "a": "20.0",
+      "b": "200"
+    },
+    {
+      "id": "train-57",
+      "mechanism": "decimal",
+      "a": "23.3",
+      "b": "233"
+    },
+    {
+      "id": "train-58",
+      "mechanism": "decimal",
+      "a": "23.5",
+      "b": "235"
+    },
+    {
+      "id": "train-59",
+      "mechanism": "decimal",
+      "a": "25.4",
+      "b": "254"
+    },
+    {
+      "id": "train-60",
+      "mechanism": "decimal",
+      "a": "26.3",
+      "b": "263"
+    },
+    {
+      "id": "train-61",
+      "mechanism": "decimal",
+      "a": "29.0",
+      "b": "290"
+    },
+    {
+      "id": "train-62",
+      "mechanism": "decimal",
+      "a": "3.0",
+      "b": "30"
+    },
+    {
+      "id": "train-63",
+      "mechanism": "decimal",
+      "a": "3.1",
+      "b": "31"
+    },
+    {
+      "id": "train-64",
+      "mechanism": "decimal",
+      "a": "3.3",
+      "b": "33"
+    },
+    {
+      "id": "train-65",
+      "mechanism": "decimal",
+      "a": "3.4",
+      "b": "34"
+    },
+    {
+      "id": "train-66",
+      "mechanism": "decimal",
+      "a": "3.6",
+      "b": "36"
+    },
+    {
+      "id": "train-67",
+      "mechanism": "decimal",
+      "a": "3.7",
+      "b": "37"
+    },
+    {
+      "id": "train-69",
+      "mechanism": "decimal",
+      "a": "33.3",
+      "b": "333"
+    },
+    {
+      "id": "train-70",
+      "mechanism": "decimal",
+      "a": "33.4",
+      "b": "334"
+    },
+    {
+      "id": "train-71",
+      "mechanism": "decimal",
+      "a": "4.5",
+      "b": "45"
+    },
+    {
+      "id": "train-72",
+      "mechanism": "decimal",
+      "a": "4.9",
+      "b": "49"
+    },
+    {
+      "id": "train-73",
+      "mechanism": "decimal",
+      "a": "5.0",
+      "b": "50"
+    },
+    {
+      "id": "train-74",
+      "mechanism": "decimal",
+      "a": "5.4",
+      "b": "54"
+    },
+    {
+      "id": "train-75",
+      "mechanism": "decimal",
+      "a": "5.5",
+      "b": "55"
+    },
+    {
+      "id": "train-76",
+      "mechanism": "decimal",
+      "a": "5.7",
+      "b": "57"
+    },
+    {
+      "id": "train-77",
+      "mechanism": "decimal",
+      "a": "6.2",
+      "b": "62"
+    },
+    {
+      "id": "train-78",
+      "mechanism": "decimal",
+      "a": "6.3",
+      "b": "63"
+    },
+    {
+      "id": "train-79",
+      "mechanism": "decimal",
+      "a": "6.5",
+      "b": "65"
+    },
+    {
+      "id": "train-80",
+      "mechanism": "decimal",
+      "a": "6.7",
+      "b": "67"
+    },
+    {
+      "id": "train-81",
+      "mechanism": "decimal",
+      "a": "6.9",
+      "b": "69"
+    },
+    {
+      "id": "train-82",
+      "mechanism": "decimal",
+      "a": "7.2",
+      "b": "72"
+    },
+    {
+      "id": "train-83",
+      "mechanism": "decimal",
+      "a": "7.3",
+      "b": "73"
+    },
+    {
+      "id": "train-84",
+      "mechanism": "decimal",
+      "a": "7.5",
+      "b": "75"
+    },
+    {
+      "id": "train-85",
+      "mechanism": "decimal",
+      "a": "8.0",
+      "b": "80"
+    },
+    {
+      "id": "train-86",
+      "mechanism": "decimal",
+      "a": "8.1",
+      "b": "81"
+    },
+    {
+      "id": "train-87",
+      "mechanism": "decimal",
+      "a": "9.0",
+      "b": "90"
+    },
+    {
+      "id": "train-88",
+      "mechanism": "decimal",
+      "a": "9.1",
+      "b": "91"
+    },
+    {
+      "id": "train-89",
+      "mechanism": "decimal",
+      "a": "9.7",
+      "b": "97"
+    },
+    {
+      "id": "train-90",
+      "mechanism": "decimal",
+      "a": "9.8",
+      "b": "98"
+    },
+    {
+      "id": "train-91",
+      "mechanism": "glyph",
+      "a": "0.5 U",
+      "b": "0.6 U"
+    },
+    {
+      "id": "train-92",
+      "mechanism": "glyph",
+      "a": "0I0",
+      "b": "0l0"
+    },
+    {
+      "id": "train-94",
+      "mechanism": "glyph",
+      "a": "10 mL/h",
+      "b": "100 mL/h"
+    },
+    {
+      "id": "train-95",
+      "mechanism": "glyph",
+      "a": "100 UNITS/ML",
+      "b": "1000 UNITS/ML"
+    },
+    {
+      "id": "train-96",
+      "mechanism": "glyph",
+      "a": "108",
+      "b": "188"
+    },
+    {
+      "id": "train-97",
+      "mechanism": "glyph",
+      "a": "1I1",
+      "b": "1l1"
+    },
+    {
+      "id": "train-98",
+      "mechanism": "glyph",
+      "a": "2I2",
+      "b": "2l2"
+    },
+    {
+      "id": "train-99",
+      "mechanism": "glyph",
+      "a": "2\u00b0C",
+      "b": "8\u00b0C"
+    },
+    {
+      "id": "train-100",
+      "mechanism": "glyph",
+      "a": "3I3",
+      "b": "3l3"
+    },
+    {
+      "id": "train-101",
+      "mechanism": "glyph",
+      "a": "4.0 mm",
+      "b": "4.8 mm"
+    },
+    {
+      "id": "train-102",
+      "mechanism": "glyph",
+      "a": "4I4",
+      "b": "4l4"
+    },
+    {
+      "id": "train-103",
+      "mechanism": "glyph",
+      "a": "5I5",
+      "b": "5l5"
+    },
+    {
+      "id": "train-104",
+      "mechanism": "glyph",
+      "a": "68",
+      "b": "88"
+    },
+    {
+      "id": "train-105",
+      "mechanism": "glyph",
+      "a": "6I6",
+      "b": "6l6"
+    },
+    {
+      "id": "train-106",
+      "mechanism": "glyph",
+      "a": "7I7",
+      "b": "7l7"
+    },
+    {
+      "id": "train-107",
+      "mechanism": "glyph",
+      "a": "8I8",
+      "b": "8l8"
+    },
+    {
+      "id": "train-108",
+      "mechanism": "glyph",
+      "a": "9I9",
+      "b": "9l9"
+    },
+    {
+      "id": "train-109",
+      "mechanism": "glyph",
+      "a": "B08",
+      "b": "808"
+    },
+    {
+      "id": "train-110",
+      "mechanism": "glyph",
+      "a": "I1l",
+      "b": "IIl"
+    },
+    {
+      "id": "train-111",
+      "mechanism": "glyph",
+      "a": "LOT 1I0",
+      "b": "LOT 110"
+    },
+    {
+      "id": "train-112",
+      "mechanism": "glyph",
+      "a": "O2",
+      "b": "02"
+    },
+    {
+      "id": "train-114",
+      "mechanism": "legibility",
+      "a": "0.5 U",
+      "b": "0.6 U"
+    },
+    {
+      "id": "train-117",
+      "mechanism": "legibility",
+      "a": "10 mL/h",
+      "b": "100 mL/h"
+    },
+    {
+      "id": "train-118",
+      "mechanism": "legibility",
+      "a": "100 UNITS/ML",
+      "b": "1000 UNITS/ML"
+    },
+    {
+      "id": "train-119",
+      "mechanism": "legibility",
+      "a": "108",
+      "b": "188"
+    },
+    {
+      "id": "train-121",
+      "mechanism": "legibility",
+      "a": "2\u00b0C",
+      "b": "8\u00b0C"
+    },
+    {
+      "id": "train-122",
+      "mechanism": "legibility",
+      "a": "4.0 mm",
+      "b": "4.8 mm"
+    },
+    {
+      "id": "train-123",
+      "mechanism": "legibility",
+      "a": "B08",
+      "b": "808"
+    },
+    {
+      "id": "train-124",
+      "mechanism": "legibility",
+      "a": "LOT 1I0",
+      "b": "LOT 110"
+    },
+    {
+      "id": "train-126",
+      "mechanism": "legibility",
+      "a": "predniSONE",
+      "b": "prednisoLONE"
+    },
+    {
+      "id": "train-127",
+      "mechanism": "name",
+      "a": "0.5 U",
+      "b": "0.6 U"
+    },
+    {
+      "id": "train-129",
+      "mechanism": "name",
+      "a": "10 mL/h",
+      "b": "100 mL/h"
+    },
+    {
+      "id": "train-130",
+      "mechanism": "name",
+      "a": "100 UNITS/ML",
+      "b": "1000 UNITS/ML"
+    },
+    {
+      "id": "train-131",
+      "mechanism": "name",
+      "a": "108",
+      "b": "188"
+    },
+    {
+      "id": "train-132",
+      "mechanism": "name",
+      "a": "2\u00b0C",
+      "b": "8\u00b0C"
+    },
+    {
+      "id": "train-133",
+      "mechanism": "name",
+      "a": "4.0 mm",
+      "b": "4.8 mm"
+    },
+    {
+      "id": "train-134",
+      "mechanism": "name",
+      "a": "B08",
+      "b": "808"
+    },
+    {
+      "id": "train-135",
+      "mechanism": "name",
+      "a": "LOT 1I0",
+      "b": "LOT 110"
+    },
+    {
+      "id": "train-137",
+      "mechanism": "name",
+      "a": "predniSONE",
+      "b": "prednisoLONE"
+    },
+    {
+      "id": "train-138",
+      "mechanism": "name",
+      "a": "vinBLAStine",
+      "b": "vinCRIStine"
+    }
+  ],
+  "grid": [
+    {
+      "style": "Regular",
+      "bars": 88,
+      "dot": 58,
+      "gains": 0,
+      "losses": 234,
+      "widths": 0,
+      "fused": 0,
+      "controls": 10,
+      "aspect": 0.95517
+    },
+    {
+      "style": "Regular",
+      "bars": 88,
+      "dot": 73,
+      "gains": 0,
+      "losses": 193,
+      "widths": 0,
+      "fused": 0,
+      "controls": 9,
+      "aspect": 1.0069
+    },
+    {
+      "style": "Regular",
+      "bars": 88,
+      "dot": 88,
+      "gains": 0,
+      "losses": 101,
+      "widths": 0,
+      "fused": 0,
+      "controls": 8,
+      "aspect": 1.05862
+    },
+    {
+      "style": "Regular",
+      "bars": 88,
+      "dot": 103,
+      "gains": 0,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 6,
+      "aspect": 1.11034
+    },
+    {
+      "style": "Regular",
+      "bars": 88,
+      "dot": 118,
+      "gains": 48,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 6,
+      "aspect": 1.16207
+    },
+    {
+      "style": "Regular",
+      "bars": 100,
+      "dot": 58,
+      "gains": 0,
+      "losses": 234,
+      "widths": 0,
+      "fused": 0,
+      "controls": 4,
+      "aspect": 0.95517
+    },
+    {
+      "style": "Regular",
+      "bars": 100,
+      "dot": 73,
+      "gains": 0,
+      "losses": 193,
+      "widths": 0,
+      "fused": 0,
+      "controls": 3,
+      "aspect": 1.0069
+    },
+    {
+      "style": "Regular",
+      "bars": 100,
+      "dot": 88,
+      "gains": 0,
+      "losses": 101,
+      "widths": 0,
+      "fused": 0,
+      "controls": 2,
+      "aspect": 1.05862
+    },
+    {
+      "style": "Regular",
+      "bars": 100,
+      "dot": 103,
+      "gains": 0,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 0,
+      "aspect": 1.11034
+    },
+    {
+      "style": "Regular",
+      "bars": 100,
+      "dot": 118,
+      "gains": 48,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 0,
+      "aspect": 1.16207
+    },
+    {
+      "style": "Regular",
+      "bars": 112,
+      "dot": 58,
+      "gains": 5,
+      "losses": 234,
+      "widths": 0,
+      "fused": 1,
+      "controls": 4,
+      "aspect": 0.95517
+    },
+    {
+      "style": "Regular",
+      "bars": 112,
+      "dot": 73,
+      "gains": 5,
+      "losses": 193,
+      "widths": 0,
+      "fused": 1,
+      "controls": 3,
+      "aspect": 1.0069
+    },
+    {
+      "style": "Regular",
+      "bars": 112,
+      "dot": 88,
+      "gains": 5,
+      "losses": 101,
+      "widths": 0,
+      "fused": 1,
+      "controls": 2,
+      "aspect": 1.05862
+    },
+    {
+      "style": "Regular",
+      "bars": 112,
+      "dot": 103,
+      "gains": 5,
+      "losses": 0,
+      "widths": 0,
+      "fused": 1,
+      "controls": 0,
+      "aspect": 1.11034
+    },
+    {
+      "style": "Regular",
+      "bars": 112,
+      "dot": 118,
+      "gains": 53,
+      "losses": 0,
+      "widths": 0,
+      "fused": 1,
+      "controls": 0,
+      "aspect": 1.16207
+    },
+    {
+      "style": "Bold",
+      "bars": 12,
+      "dot": 12,
+      "gains": 21,
+      "losses": 168,
+      "widths": 0,
+      "fused": 0,
+      "controls": 10,
+      "aspect": 0.98447
+    },
+    {
+      "style": "Bold",
+      "bars": 12,
+      "dot": 27,
+      "gains": 21,
+      "losses": 168,
+      "widths": 0,
+      "fused": 0,
+      "controls": 8,
+      "aspect": 1.03106
+    },
+    {
+      "style": "Bold",
+      "bars": 12,
+      "dot": 42,
+      "gains": 21,
+      "losses": 80,
+      "widths": 0,
+      "fused": 0,
+      "controls": 8,
+      "aspect": 1.07764
+    },
+    {
+      "style": "Bold",
+      "bars": 12,
+      "dot": 57,
+      "gains": 21,
+      "losses": 31,
+      "widths": 0,
+      "fused": 0,
+      "controls": 7,
+      "aspect": 1.12422
+    },
+    {
+      "style": "Bold",
+      "bars": 12,
+      "dot": 72,
+      "gains": 96,
+      "losses": 31,
+      "widths": 0,
+      "fused": 0,
+      "controls": 7,
+      "aspect": 1.17081
+    },
+    {
+      "style": "Bold",
+      "bars": 24,
+      "dot": 12,
+      "gains": 0,
+      "losses": 137,
+      "widths": 0,
+      "fused": 0,
+      "controls": 3,
+      "aspect": 0.98447
+    },
+    {
+      "style": "Bold",
+      "bars": 24,
+      "dot": 27,
+      "gains": 0,
+      "losses": 137,
+      "widths": 0,
+      "fused": 0,
+      "controls": 1,
+      "aspect": 1.03106
+    },
+    {
+      "style": "Bold",
+      "bars": 24,
+      "dot": 42,
+      "gains": 0,
+      "losses": 49,
+      "widths": 0,
+      "fused": 0,
+      "controls": 1,
+      "aspect": 1.07764
+    },
+    {
+      "style": "Bold",
+      "bars": 24,
+      "dot": 57,
+      "gains": 0,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 0,
+      "aspect": 1.12422
+    },
+    {
+      "style": "Bold",
+      "bars": 24,
+      "dot": 72,
+      "gains": 75,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 0,
+      "aspect": 1.17081
+    },
+    {
+      "style": "Bold",
+      "bars": 36,
+      "dot": 12,
+      "gains": 36,
+      "losses": 141,
+      "widths": 0,
+      "fused": 0,
+      "controls": 6,
+      "aspect": 0.98447
+    },
+    {
+      "style": "Bold",
+      "bars": 36,
+      "dot": 27,
+      "gains": 36,
+      "losses": 141,
+      "widths": 0,
+      "fused": 0,
+      "controls": 4,
+      "aspect": 1.03106
+    },
+    {
+      "style": "Bold",
+      "bars": 36,
+      "dot": 42,
+      "gains": 36,
+      "losses": 53,
+      "widths": 0,
+      "fused": 0,
+      "controls": 4,
+      "aspect": 1.07764
+    },
+    {
+      "style": "Bold",
+      "bars": 36,
+      "dot": 57,
+      "gains": 36,
+      "losses": 4,
+      "widths": 0,
+      "fused": 0,
+      "controls": 3,
+      "aspect": 1.12422
+    },
+    {
+      "style": "Bold",
+      "bars": 36,
+      "dot": 72,
+      "gains": 111,
+      "losses": 4,
+      "widths": 0,
+      "fused": 0,
+      "controls": 3,
+      "aspect": 1.17081
+    }
+  ],
+  "selected": [
+    {
+      "style": "Regular",
+      "bars": 100,
+      "dot": 103,
+      "gains": 0,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 0,
+      "aspect": 1.11034
+    },
+    {
+      "style": "Bold",
+      "bars": 24,
+      "dot": 57,
+      "gains": 0,
+      "losses": 0,
+      "widths": 0,
+      "fused": 0,
+      "controls": 0,
+      "aspect": 1.12422
+    }
+  ],
+  "reviewed": {
+    "gained": 0,
+    "lost": 0,
+    "widthChanges": 0
+  }
+}
