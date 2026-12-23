@@ -43,3 +43,19 @@ python maude/climb.py --probes "$work/compiled/candidates.json"
 Ingestion extracts nonempty narrative blocks. One report may have multiple blocks, multiple reports can concern one event and some have no text. Long narratives are split with overlap. The compiler retains source keys and groups equivalent synthetic probes. It separates possible candidates, unsupported hits and likely false positives. Mapping a report to a stress test does not verify the cause or identify the exact characters. False negatives are possible. Verify the narrative, source and comparison values before adding anything to curated.json. Keep illustrative values labeled. Only the reviewed list and clinical collection feed the public explorer.
 
 Font licenses travel with the files. The repository software license does not grant rights to third-party incident narratives. No bulk narratives are bundled.
+
+## Additional coverage and fallback
+
+Run `python maude/recall.py "$work" --workers 6` before compilation to include the independent text search. The compiler adds a probe for a matching category that the model did not flag on that same narrative row. It keeps an internal ledger with row locators and supplemental matches. The results count tests and flags, not distinct injuries.
+
+After the hosted Jev run exhausted available provider credits, the fallback used the open Laya checkpoint from the classifier.dev implementation on Context Modal. These are different routes and models. To resume from an existing set of Jev receipts, install scikit-learn 1.7.2 alongside NumPy 2.5.5 for training. Use the Modal CLI with an authenticated Context profile and the same working directory.
+
+```sh
+python maude/train_rank.py "$work"
+MODAL_PROFILE=context modal run maude/laya_batch.py --root "$work" --seconds 8400
+python maude/classify.py "$work" --audit
+```
+
+The fallback downloads the same FDA partitions to the compute environment, verifies archive and text hashes against the local snapshot and skips saved batches. It needs up to 20 H100 workers. The time argument limits scheduling and is not a billing guarantee. Preserve rank.json privately with the original receipts. The linear ranker learned from Jev outputs, not expert labels. It suppresses weak model hits unless supported by visual keywords. Every raw positive index, class and ranking margin is retained for reprocessing. Confidence is not comparable between models. Audit counts each model's decisions separately. A complete audit establishes processing coverage only.
+
+The optimizer restricts the ratio of period height to width to 0.90–1.13. This design choice keeps a larger mark compact. It prevents the pixel survival objective from pushing the shape toward a vertical bar.

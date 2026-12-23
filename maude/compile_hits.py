@@ -68,13 +68,21 @@ def probes(code, text):
     return status, PROBES[code]
 
 
-def scan(root, folder, paths):
+def scan(root, folder, paths, recall):
+    rules = {'point':'decimal','digit':'glyph','read':'glyph','type':'legibility',
+             'clip':'clipping','spacing':'legibility'}
     by_row = defaultdict(list)
     for path in paths:
         with gzip.open(path) as f:
             batch = json.load(f)
         for hit in batch['hits']:
             by_row[hit['row']].append((path.name, hit))
+    if recall.is_file():
+        for row,key,codes in json.loads(recall.read_text())['matches']:
+            covered = {hit['code'] for _,hit in by_row[row]}
+            for category in sorted({rules[c] for c in codes} - covered):
+                by_row[row].append(('recall', dict(id=key, row=row, offset=0,
+                                                   code=category, confidence=None)))
     if not by_row:
         return
     with gzip.open(root/'shards'/(folder.name+'.tsv.gz'), 'rt', encoding='utf-8') as f:
@@ -85,10 +93,10 @@ def scan(root, folder, paths):
             key, kind, text = line.rstrip('\n').split('\t', 2)
             for name, hit in entries:
                 offset = hit['offset']
-                if (key != hit['id'] or kind != hit['type'] or not key.isdecimal()
+                if (key != hit['id'] or kind != hit.get('type', kind) or not key.isdecimal()
                         or not 0 <= offset < len(text)):
                     raise ValueError(f'Hit does not match {folder.name} row {index}')
-                status, pairs = probes(hit['code'], text[offset:offset+8000])
+                status, pairs = probes(hit['code'], text if name=='recall' else text[offset:offset+8000])
                 yield dict(hit, batch=name, shard=folder.name, status=status, pairs=pairs)
             if not by_row:
                 break
@@ -109,15 +117,17 @@ def compile_hits(root):
     version = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     groups = defaultdict(set)
     counts, classes, distinct = Counter(), Counter(), set()
-    batches = 0
+    batches = model_hits = 0
     with gzip.open(out/'hits.tmp', 'wt') as ledger:
-        for folder in sorted((root/'results').glob('*')):
+        for source in sorted((root/'shards').glob('*.tsv.gz')):
+            slug = source.name.removesuffix('.tsv.gz')
+            folder = root/'results'/slug
+            recall = root/'recall'/(slug+'.json')
             paths = sorted(folder.glob('*.json.gz'))
-            if not paths:
+            if not paths and not recall.exists():
                 continue
             batches += len(paths)
-            source = root/'shards'/(folder.name+'.tsv.gz')
-            stamp = [version, source.stat().st_mtime_ns,
+            stamp = [version, source.stat().st_mtime_ns, recall.stat().st_mtime_ns if recall.exists() else None,
                      [[p.name, p.stat().st_mtime_ns] for p in paths]]
             dest = cache/(folder.name+'.json.gz')
             if dest.exists():
@@ -126,13 +136,14 @@ def compile_hits(root):
             else:
                 data = {}
             if data.get('stamp') != stamp:
-                data = dict(stamp=stamp, hits=list(scan(root, folder, paths)))
+                data = dict(stamp=stamp, hits=list(scan(root, folder, paths, recall)))
                 with gzip.open(dest.with_suffix('.tmp'), 'wt') as f:
                     json.dump(data, f)
                 dest.with_suffix('.tmp').replace(dest)
             for h in data['hits']:
                 key, status, code = h['id'], h['status'], h['code']
                 ledger.write(json.dumps(h)+'\n')
+                model_hits += h['batch'] != 'recall'
                 distinct.add(key)
                 counts[status] += 1
                 classes[code] += 1
@@ -147,7 +158,8 @@ def compile_hits(root):
                          summary='Synthetic comparison. The reported values and visual cause have not been verified.',
                          source='https://api.fda.gov/device/event.json?search=mdr_report_key:'+keys[0],
                          report_ids=keys, status=status, reviewed=False))
-    summary = dict(batches=batches, hits=sum(counts.values()), unique_flagged_reports=len(distinct),
+    summary = dict(batches=batches, hits=sum(counts.values()), model_hits=model_hits,
+                   supplemental=sum(counts.values())-model_hits, unique_flagged_reports=len(distinct),
                    hit_status=dict(counts), hit_classes=dict(classes), probes=len(rows),
                    probes_by_status=dict(Counter(r['status'] for r in rows)))
     (out/'hits.tmp').replace(out/'hits.jsonl.gz')

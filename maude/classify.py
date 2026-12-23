@@ -106,8 +106,11 @@ def classify(folder, index, batch, infer=request):
                              confidence=score))
     output = dict(sha256=digest, count=len(batch), hits=hits,
                   decisions=decisions, model=response["model"],
+                  windows=response.get("windows", len(batch)),
                   pricing=response.get("pricing"), first=batch[0][0], last=batch[-1][0],
                   rows=sum(row[3] == 0 for row in batch))
+    if "ranking" in response:
+        output["ranking"] = response["ranking"]
     tmp = target.with_suffix(".part")
     with gzip.open(tmp, "wt", compresslevel=2) as f:
         json.dump(output, f)
@@ -122,6 +125,7 @@ def audit(root):
     results = root / "results"
     totals = Counter()
     coverage = {}
+    by_model = Counter()
     for slug, receipt in sorted(manifest["completed"].items()):
         count = Counter()
         paths = sorted((results / slug).glob("*.json.gz"))
@@ -129,6 +133,7 @@ def audit(root):
         for i, path in enumerate(paths):
             with gzip.open(path) as f:
                 b = json.load(f)
+            by_model[b["model"]] += b["count"]
             signatures.append([b["sha256"], b["count"]])
             if b["count"] != len(b["decisions"]) or len(b["hits"]) != sum(
                 code != "other" for code, _ in b["decisions"]
@@ -136,7 +141,10 @@ def audit(root):
                 raise ValueError(f"Invalid decisions: {path}")
             if path.name != f"{i:06}.json.gz":
                 count["gaps"] += 1
-            count.update(batches=1, rows=b["rows"], decisions=b["count"], hits=len(b["hits"]),
+            if "ranking" in b:
+                count["laya_positive_before_ranking"] += len(b["ranking"]["positives"])
+                count["laya_positive_after_ranking"] += len(b["hits"])
+            count.update(batches=1, windows=b.get("windows", b["count"]), rows=b["rows"], decisions=b["count"], hits=len(b["hits"]),
                          estimated_usd=(b["pricing"] or {}).get("estimated_usd", 0))
         if count["rows"] > receipt["rows"]:
             raise ValueError(f"Too many rows: {slug}")
@@ -164,7 +172,7 @@ def audit(root):
         coverage[slug] = dict(count, expected_rows=receipt["rows"], complete=complete)
     complete = (not manifest["errors"] and totals["completed_shards"] == manifest["expected_parts"]
                 and totals["records"] == manifest["expected_records"])
-    summary = dict(totals, complete=complete, expected_parts=manifest["expected_parts"],
+    summary = dict(totals, by_model=dict(by_model), complete=complete, expected_parts=manifest["expected_parts"],
                    expected_records=manifest["expected_records"], export_date=manifest["export_date"])
     tmp = root / f"classification.{os.getpid()}.tmp"
     tmp.write_text(json.dumps(dict(summary=summary, coverage=coverage), indent=2))

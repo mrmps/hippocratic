@@ -8,7 +8,6 @@ import json
 from pathlib import Path
 import sys
 
-import numpy as np
 from evaluate import faces, fixtures, measure, run
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,7 +19,10 @@ from ink import render
 def rank(task):
     style, bars, dot, out, rows = task
     target = out / f'{style}-{bars}-{dot}.ttf'
-    draw(style,bars,dot,*PROFILES[style][2:]).save(target)
+    font = draw(style,bars,dot,*PROFILES[style][2:])
+    mark = font['glyf']['period']
+    ratio = (mark.yMax - mark.yMin) / (mark.xMax - mark.xMin)
+    font.save(target)
     ref = ROOT/f'fonts/Hippocratic-{style}.ttf'
     a, b = faces(ref), faces(target)
     gains = losses = widths = 0
@@ -35,7 +37,7 @@ def rank(task):
     fused = sum(int((new[k] & ~gaps[k]).sum()) for k in gaps)
     controls = sum(int((after[k] & ~before[k]).sum()) for k in before)
     return dict(style=style,bars=bars,dot=dot,gains=gains,losses=losses,
-                widths=widths,fused=fused,controls=controls)
+                widths=widths,fused=fused,controls=controls,aspect=round(ratio,5))
 
 
 if __name__ == '__main__':
@@ -55,12 +57,12 @@ if __name__ == '__main__':
     rows = [dict(id=f'train-{i}',mechanism=k,a=a,b=b)
             for i,(k,a,b) in enumerate(sorted(set(pairs))) if (a,b) not in holdout]
     tasks = [(s,x+dx,y+dy,args.out,rows) for s,(x,y,*_) in PROFILES.items()
-             for dx in (-12,0,12) for dy in (-20,0,20,40,60)]
+             for dx in (-12,0,12) for dy in (-45,-30,-15,0,15)]
     with ProcessPoolExecutor(args.workers) as pool:
         scores = list(pool.map(rank,tasks))
     winners = []
     for style,(x,y,*_) in PROFILES.items():
-        valid = [s for s in scores if s['style']==style and
+        valid = [s for s in scores if s['style']==style and 0.9 <= s['aspect'] <= 1.13 and
                  not any(s[k] for k in ['losses','widths','fused','controls'])]
         best = min(valid,key=lambda s:(-s['gains'],abs(x-s['bars'])+abs(y-s['dot'])))
         winners.append(best)
