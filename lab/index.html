@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hippocratic Scan · The dose boundary experiment</title>
+  <style>
+    @font-face {
+      font-family: Scan;
+      src: url(HippocraticScan-Regular.woff2);
+    }
+    @font-face {
+      font-family: Scan;
+      src: url(HippocraticScan-Bold.woff2);
+      font-weight: 700;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0 auto;
+      padding: 30px 5vw 64px;
+      max-width: 1060px;
+      font:
+        16px/1.5 system-ui,
+        sans-serif;
+      color: #162e2b;
+      background: #fcfcf9;
+    }
+    nav,
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    a {
+      color: #106656;
+      text-underline-offset: 3px;
+    }
+    nav a:first-child {
+      margin-right: auto;
+      font-weight: 650;
+    }
+    h1 {
+      font-size: clamp(34px, 6vw, 56px);
+      letter-spacing: -0.045em;
+      line-height: 1.05;
+      margin: 45px 0 12px;
+    }
+    h2 {
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      margin: 32px 0 8px;
+    }
+    p {
+      max-width: 76ch;
+      color: #435856;
+      margin: 8px 0 18px;
+    }
+    label {
+      cursor: pointer;
+    }
+    [contenteditable] {
+      padding: 18px;
+      background: #e1f3ea;
+      border-radius: 8px;
+      margin: 10px 0;
+      overflow-wrap: anywhere;
+      font:
+        30px/1.6 Scan,
+        sans-serif;
+      white-space: pre-wrap;
+    }
+    input {
+      accent-color: #106656;
+    }
+    #off:checked ~ [contenteditable],
+    .before {
+      font-feature-settings: "calt" 0;
+    }
+    #bold:checked ~ [contenteditable] {
+      font-weight: bold;
+    }
+    small {
+      font-size: 14px;
+      color: #50635e;
+      display: block;
+    }
+    .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    section {
+      background: white;
+      padding: 16px;
+      border: 1px solid #d6dfd9;
+      border-radius: 8px;
+    }
+    section b {
+      font-size: 14px;
+    }
+    section div {
+      font:
+        22px/1.7 Scan,
+        sans-serif;
+      margin-top: 8px;
+      color: #171c1b;
+    }
+    section:last-child b {
+      color: #106656;
+    }
+    img {
+      width: 100%;
+      max-width: 840px;
+      display: block;
+      margin: 14px auto;
+    }
+    summary {
+      cursor: pointer;
+      color: #106656;
+    }
+    footer {
+      margin-top: 32px;
+    }
+    @media (max-width: 660px) {
+      .cols {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        gap: 10px;
+      }
+      h1 {
+        margin-top: 26px;
+      }
+      [contenteditable] {
+        font-size: 24px;
+      }
+    }
+    @media print {
+      nav,
+      footer,
+      input,
+      label,
+      summary {
+        display: none;
+      }
+    }
+  </style>
+  <nav>
+    <a href="../index.html">Hippocratic</a
+    ><a href="HippocraticScan-Regular.ttf" download>Regular TTF</a
+    ><a href="HippocraticScan-Bold.ttf" download>Bold TTF</a
+    ><a href="OFL.txt">License</a>
+  </nav>
+  <h1>Where does the dose start?</h1>
+  <p>
+    In a
+    <a href="https://ismpcanada.ca/bulletin/improve-medication-information/"
+      >reported prescription error</a
+    >, the last letter of Propranolol looked like a 1. Someone read 20 mg as 120
+    mg. Scan draws a line under the number as soon as it recognizes a unit.
+  </p>
+  <label for="sample"><strong>Try typing a dose</strong></label>
+  <input id="off" type="checkbox" /><label for="off">Turn marking off</label>
+  <input id="bold" type="checkbox" /><label for="bold">Bold</label>
+  <div
+    id="sample"
+    role="textbox"
+    aria-label="Try typing a dose"
+    contenteditable="plaintext-only"
+    spellcheck="false"
+  >Propranolol20mg</div>
+  <small
+    >Delete the g and type it again. The font does the work. No JavaScript. Use
+    fictional text only.</small
+  >
+  <h2>Same text, same width</h2>
+  <div class="cols">
+    <section>
+      <b>Scan with marking off</b>
+      <div class="before">
+        Propranolol20mg<br />10Units<br />.10 MG/DAY<br />1.7 MMOL/L<br />Room
+        12 · 08:30
+      </div>
+    </section>
+    <section>
+      <b>Hippocratic Scan</b>
+      <div>
+        Propranolol20mg<br />10Units<br />.10 MG/DAY<br />1.7 MMOL/L<br />Room
+        12 · 08:30
+      </div>
+    </section>
+  </div>
+  <p>
+    Research examples include unsafe notation. A line means the font recognized
+    a pattern. It says nothing about whether a dose is correct.
+  </p>
+  <details>
+    <summary>What does the font recognize?</summary>
+    <p>
+      Digits with internal periods, commas, hyphens or slashes followed by zero or one ordinary
+      space and mg, g, mL, mcg, mmol, IU, U, unit or units, ignoring ASCII case.
+      The original text stays intact. A missing leading zero stays missing.
+    </p>
+    <p>
+      This is a local pattern match. It can mark measurements outside medicine,
+      match only part of a spaced range or grouped number, or disappear when text is
+      split across styles, lines or unsupported shaping engines. A cropped unit
+      can still trigger a line. Keep it out of clinical workflows.
+    </p>
+  </details>
+  <h2>Cramped screens</h2>
+  <p>
+    These are simulated rows at three text sizes. Look at the last letters of
+    each unit. When a whole field gets cut off, the line cannot restore it.
+  </p>
+  <a href="screen.png"
+    ><img
+      src="screen.png"
+      alt="Screen samples comparing numeric marks and clipping in 96 pixel cells"
+  /></a>
+  <a href="screen.json">Screen measurements</a>
+  <h2>Small labels</h2>
+  <p>
+    Two simulated thermal printers, enlarged for inspection. Ink spread can join
+    the point to a neighboring digit. These images are simulations of 16 mm
+    fields, not physical print tests.
+  </p>
+  <a href="print.png"
+    ><img
+      src="print.png"
+      alt="Simulated thermal labels at 203 and 300 dpi, clean, spread and copied"
+  /></a>
+  <a href="print.json">Print measurements</a>
+  <footer>
+    <a href="HippocraticScan-Regular.woff2">Regular WOFF2</a
+    ><a href="HippocraticScan-Bold.woff2">Bold WOFF2</a
+    ><a href="shaping.json">Shaping checks</a>
+  </footer>
+</html>

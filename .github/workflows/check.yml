@@ -15,6 +15,11 @@ jobs:
       - run: python verify.py
       - run: git diff --exit-code -- fonts
       - run: npm ci --prefix compare --ignore-scripts
+      - run: |
+          python lab/build.py
+          python lab/screen.py
+          python lab/print.py
+          python lab/check.py
       - run: python compare/build.py
       - run: python compare/check.py
       - uses: actions/upload-artifact@v4
@@ -27,6 +32,7 @@ jobs:
             dist/atlas-*.png
             dist/comparison-*.png
             dist/gallery-*.png
+            dist/lab/
             dist/explorer/comparison/index.json
             examples/
             fonts/

@@ -194,5 +194,12 @@ for directory, files in {
     target.mkdir(exist_ok=True)
     for file in files:
         shutil.copyfile(Path(directory) / file, target / file)
-shutil.copyfile("compare/gallery.html", OUT.parent / "index.html")
+if Path("dist/lab/screen.json").exists() and Path("dist/lab/print.json").exists():
+    shutil.copytree("dist/lab", OUT.parent / "lab", dirs_exist_ok=True)
+    shutil.copyfile("compare/gallery.html", OUT.parent / "index.html")
+else:
+    gallery = Path("compare/gallery.html").read_text()
+    (OUT.parent / "index.html").write_text(
+        gallery.replace('href="lab/', 'href="https://pastel-pulsar-kq2h.here.now/lab/')
+    )
 print(len(cases), list(sources))

@@ -6,6 +6,21 @@ A clinical typeface experiment for software that already fits its text tightly. 
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
+## [Try Hippocratic Scan](https://pastel-pulsar-kq2h.here.now/lab/index.html)
+
+This separate experimental font uses OpenType contextual alternates to underline the numeric part of a measurement. Type `Propranolol20mg` and remove the final letter to see the cue disappear. The rules match local character patterns. They cannot validate a dose or recover clipped text. Style boundaries and unsupported separators can split a match. Research only.
+
+After installing the Python dependencies and Playwright Chromium, run these from the repository root before building the explorer.
+
+```sh
+python lab/build.py
+python lab/screen.py
+python lab/print.py
+python lab/check.py
+```
+
+Open `dist/lab/index.html` for the script-free demo. The adjacent JSON and PNG files record shaping, screen and print results. The screen check measures added ink under the number, including in low contrast. The thermal simulation checks whether a decimal remains separate from surrounding ink at 5–8 pt in a 16 mm field. The two numeric strings come from [report 648844](https://api.fda.gov/device/event.json?search=mdr_report_key:648844) and [report 976225](https://api.fda.gov/device/event.json?search=mdr_report_key:976225). These are simulated conditions. Physical printers and clinical decisions remain untested.
+
 ## Explore the cases
 
 [Start with a reported misread](https://pastel-pulsar-kq2h.here.now/#case=maude-1544104&test=31&group=reading) or [inspect a remaining failure](https://pastel-pulsar-kq2h.here.now/#case=maude-17564476&test=37). Pick a baseline in **Before**. Select **Next failure** to inspect an image where Hippocratic still fails, or **Next improvement** to see an image the baseline failed and Hippocratic passed.
