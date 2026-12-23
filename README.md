@@ -18,6 +18,14 @@ The setting and layout are illustrative. Some pairs are reconstructions or contr
 
 With Bun, the project requirements and Playwright Chromium installed, run `npm ci --prefix compare` and `python scenes/render.py` from the repository root. Serve `dist/room` over HTTP. The build also creates `dist/clinical-scenes.zip` with the original 117 reading-room images. Keep the ID order in `scenes/settings.json` stable because the illustrations use those variant indices.
 
+## Machine transcription experiment
+
+[Explore the matched readings](https://hollow-walrus-e2aq.here.now/vision.html) or inspect [the CSV](vision/results.csv). Qwen3.5 0.8B and 2B read 1,476 distinct synthetic crops per model, covering 1,792 font and condition combinations each. Identical pixels share one prediction. For the 192 difficult identifier conditions per font, the 2B model read 121 exactly in Liberation Sans, 141 in Hippocratic and 171 in the ID trial. The corresponding 0.8B counts were 61, 76 and 88. Both models read every decimal and integer crop correctly.
+
+The trial gained 32 and lost 2 versus Hippocratic on 2B, using 5.6% more width in aggregate. These are repeated conditions on a deliberately difficult set. The fonts share many glyphs, both models are from the same family, and token probabilities are uncalibrated. Errors can come from language priors, casing or the image processor. Human speed, reading effort and preference require independent measurements. The model result alone cannot establish a safer design.
+
+To repeat on Apple Silicon, first build the reading room as above. In a separate Python 3.12 environment install [vision/requirements.txt](vision/requirements.txt). Run `python vision/run.py`, then `python vision/run.py --2b`, then `python vision/report.py` to replace the recorded results. [Model revisions, prompt and input font hashes](vision/models.json) accompany the predictions. The source images are arranged by sorted pixel hash in [crops.png](vision/crops.png), 32 per row. Serve `dist/room` and run `python vision/check.py http://127.0.0.1:8000` in the Playwright environment with the appropriate port.
+
 ## [Try Hippocratic Scan](https://pastel-pulsar-kq2h.here.now/lab/index.html)
 
 This separate experimental font uses OpenType contextual alternates to underline the numeric part of a measurement. Type `Propranolol20mg` and remove the final letter to see the cue disappear. The rules match local character patterns. They cannot validate a dose or recover clipped text. Style boundaries and unsupported separators can split a match. Research only.

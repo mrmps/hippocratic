@@ -25,6 +25,7 @@ for style in ['Regular','Bold']:
     font.flavor = 'woff2'
     font.save(site / (style.lower()+'.woff2'))
 subprocess.run(['bun','scenes/build.ts'],check=True)
+subprocess.run(['python3','vision/stage.py'],check=True)
 licenses = [Path('upstream/LICENSE').read_text()]
 faces = build_identifier(site)
 for family, slug in [('Base',None),('Hippocratic',None),('Inter','inter'),('Atkinson','atkinson-hyperlegible-next')]:

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic · Machine reading study</title>
+<link rel="stylesheet" href="compare.css">
+<link rel="stylesheet" href="faces.css">
+<style>
+main{max-width:1360px;margin:auto}
+h2{margin:26px 0 8px}
+.filters{position:sticky;top:0;padding:12px 0;z-index:4;background:#f8f9f5}
+.filters>*{flex:0 1 auto}
+.grid{display:grid;gap:2px;grid-template-columns:1.35fr repeat(4,1fr)}
+.grid>*{padding:12px 10px;background:#ebf0eb;display:grid;align-content:center;min-width:0}
+.grid b{background:#184b40;color:white;font-weight:550}
+.grid strong{font-weight:650}
+.grid small{color:#50655d}
+.grid .rate{background:linear-gradient(to right,#cce6d5 var(--p),#eff1ed var(--p))}
+#examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr));gap:12px}
+.example{background:white;border:1px solid #dee3db;padding:15px;border-radius:12px}
+.example h3{font-size:16px;margin:0 0 9px;display:flex;justify-content:space-between;align-items:baseline}
+.read{display:grid;grid-template-columns:85px 160px 1fr;align-items:center;font-size:13px;border-top:1px solid #e7ece5}
+.crop{background-image:url(crops.png);height:64px;width:160px}
+.output{overflow-wrap:anywhere;font:bold 16px monospace;padding-left:8px;color:#206446}
+.output small{font:12px system-ui;display:block;color:#617267}
+.bad{color:#ab3a18}
+#findings{line-height:1.7}
+details{margin:18px 0;max-width:900px}
+summary{cursor:pointer;font-weight:600;color:#175345}
+#panel{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#panel div{display:grid;align-content:center;text-align:center;background:#eff2ec;padding:16px 4px;border-radius:8px;font-size:22px}
+#panel small{font:14px system-ui;margin-bottom:6px}
+fieldset{display:flex;gap:14px;flex-wrap:wrap;border:0;padding:8px 0}
+fieldset label{cursor:pointer}
+@media(max-width:660px){
+.grid>*{font-size:12px;padding:7px 4px}.grid small{font-size:10px}
+.read{grid-template-columns:78px 160px minmax(0,1fr);font-size:12px}.output{font-size:14px;padding-left:4px}.example{padding:10px}
+.filters select{max-width:48%}.filters{gap:4px}
+}
+@media(max-width:355px){.read{grid-template-columns:160px 1fr}.read>span:first-child{grid-column:1/-1}}
+</style>
+<header><a class="brand" href="./"><b>H</b> Hippocratic</a>
+<a href="./">Comparison table</a><a href="trial.html">Blind ID test</a><a href="results.csv" download>Raw CSV ↓</a></header>
+<main>
+<h1>What did the model read?</h1>
+<p>Two small vision models read the same synthetic crops. A correct answer requires an exact match, including capitalization and punctuation. Human reading and visual preference need separate tests.</p>
+<div class="filters">
+<select aria-label="Vision model" id="model"><option value="7">Qwen3.5 · 0.8B</option><option value="9">Qwen3.5 · 2B</option></select>
+<select aria-label="Size" id="size"><option value="">Both sizes</option><option>12</option><option>20</option></select>
+<select aria-label="Blur" id="blur"><option value="">Both conditions</option><option value="0">Clear</option><option value="0.65">Slight blur</option></select>
+<select aria-label="Scoring" id="mode"><option value="exact">Exact match</option><option value="upper">Ignore case</option></select>
+</div>
+<div id="grid" class="grid"></div>
+<p id="findings"></p>
+<h2>Can it tell two IDs apart?</h2>
+<p>Each pair changes one character. A collision means the model returned the same string for both images. Lower is better. The last column counts pairs where both readings were correct.</p>
+<div id="pairs" class="grid"></div>
+<details><summary>How to interpret the scores</summary>
+<p>48 four-character IDs rotate O/0 and I/1 in 12 contexts. Sixteen control codes avoid that combination. Sixteen decimals are paired with the same digits without a point. We rendered each at 12 and 20 px in regular weight, clear or blurred with a 0.65 px Gaussian radius. Each 160 × 64 crop was enlarged 3× using bicubic interpolation. The images below are the native crops.</p>
+<p>Each model received a single image and the same transcription instruction, with greedy decoding and no examples. Identical pixels share one prediction per model. The ID trial was only used on identifiers and controls. These are related checkpoints with 4-bit weights running locally via MLX. The cases repeat across conditions and do not estimate real-world frequency.</p>
+<p>The percentage beside a prediction is the lowest probability assigned to any generated content token. It is uncalibrated. A model can be confident and still wrong. <a href="models.json">Model revisions, instruction and font hashes</a></p></details>
+<h2>Human review</h2>
+<p>Try the <a href="trial.html">timed ID exercise</a> for transcription accuracy and speed. Then judge reading effort and visual preference independently below. Ratings stay on this device.</p>
+<div id="panel"></div>
+<form id="taste">
+<fieldset><legend>Easier to read</legend><label><input type="radio" name="ease" value="A" required>A</label><label><input type="radio" name="ease" value="Tie">Tie</label><label><input type="radio" name="ease" value="B">B</label></fieldset>
+<fieldset><legend>Better looking</legend><label><input type="radio" name="appearance" value="A" required>A</label><label><input type="radio" name="appearance" value="Tie">Tie</label><label><input type="radio" name="appearance" value="B">B</label></fieldset>
+<button>Reveal &amp; save locally</button> <span id="reveal"></span></form>
+<h2>Check the individual readings</h2>
+<select id="kind" aria-label="Example category"><option value="">All categories</option><option>ID</option><option>Control</option><option>Decimal</option><option>Integer</option></select>
+<select id="filter" aria-label="Example subset"><option value="split">Fonts disagree on accuracy</option><option value="error">Any error</option><option value="high">Confident errors</option><option value="all">All examples</option></select>
+<p id="total"></p><div id="examples"></div>
+</main>
+<script src="vision.js"></script>
+</html>

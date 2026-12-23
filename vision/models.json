@@ -1,0 +1,30 @@
+{
+  "0.8B": {
+    "model": "mlx-community/Qwen3.5-0.8B-4bit",
+    "revision": "da28692b5f139cb0ec58a356b437486b7dac7462",
+    "prompt": "Transcribe the text exactly. Output only the text in the image, preserving case and punctuation.",
+    "fonts": {
+      "Liberation Sans": "f191e6ecef3b71607d7452773061f76f722289913e96985dc448d639a0a8cb74",
+      "Hippocratic": "a6092c59ddf0d775b2def29db514588df6b50bd4394437ebed76bfc46846aa55",
+      "Inter": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "Atkinson": "5cb240a4d99ab7e6fc3a4d4e6d11d89789fdffe9c86a8384000d662c53283f6f",
+      "ID trial": "c4b01e5d6b5d23436993a8ca0ff5e4c52c21ab2f937fea79e446564848dff2b1"
+    },
+    "images": 1476,
+    "observations": 1792
+  },
+  "2B": {
+    "model": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "prompt": "Transcribe the text exactly. Output only the text in the image, preserving case and punctuation.",
+    "fonts": {
+      "Liberation Sans": "f191e6ecef3b71607d7452773061f76f722289913e96985dc448d639a0a8cb74",
+      "Hippocratic": "a6092c59ddf0d775b2def29db514588df6b50bd4394437ebed76bfc46846aa55",
+      "Inter": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "Atkinson": "5cb240a4d99ab7e6fc3a4d4e6d11d89789fdffe9c86a8384000d662c53283f6f",
+      "ID trial": "c4b01e5d6b5d23436993a8ca0ff5e4c52c21ab2f937fea79e446564848dff2b1"
+    },
+    "images": 1476,
+    "observations": 1792
+  }
+}
