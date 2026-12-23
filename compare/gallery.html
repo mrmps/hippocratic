@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hippocratic · Medical text comparisons</title>
+  <script>
+    if (new URLSearchParams(location.hash.slice(1)).has("case"))
+      location.replace("comparison/index.html" + location.hash);
+  </script>
+  <style>
+    @font-face {
+      font-family: Hippocratic;
+      src: url(fonts/Hippocratic-Regular.woff2);
+    }
+    @font-face {
+      font-family: Hippocratic;
+      src: url(fonts/Hippocratic-Bold.woff2);
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: Liberation;
+      src: url(upstream/LiberationSans-Regular.ttf);
+    }
+    @font-face {
+      font-family: Liberation;
+      src: url(upstream/LiberationSans-Bold.ttf);
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: Reference;
+      src: local("Arial"), local("ArialMT");
+    }
+    @font-face {
+      font-family: Reference;
+      src: local("Arial Bold"), local("Arial-BoldMT");
+      font-weight: 700;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      max-width: 1220px;
+      padding: 0 4vw 60px;
+      color: #152e2c;
+      font:
+        15px/1.45 system-ui,
+        sans-serif;
+      --size: 22px;
+      --weight: 400;
+    }
+    nav,
+    .controls,
+    .meta,
+    .heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    nav {
+      padding: 24px 0 32px;
+      font-size: 14px;
+    }
+    nav strong {
+      margin-right: auto;
+      font-size: 19px;
+      letter-spacing: -0.6px;
+    }
+    a {
+      color: #126657;
+      text-underline-offset: 3px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(27px, 4vw, 42px);
+      letter-spacing: -0.045em;
+      line-height: 1.15;
+    }
+    p {
+      color: #526563;
+      margin: 10px 0 20px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 1;
+    }
+    .controls {
+      padding: 10px 0 14px;
+      gap: 8px;
+    }
+    select,
+    input,
+    button {
+      background: white;
+      border: 1px solid #c6d1ce;
+      padding: 9px 11px;
+      border-radius: 8px;
+      color: inherit;
+      font: inherit;
+      min-width: 0;
+    }
+    input {
+      flex: 1;
+    }
+    button,
+    select {
+      cursor: pointer;
+    }
+    button {
+      font-weight: 700;
+    }
+    button[aria-pressed="true"] {
+      color: white;
+      background: #126657;
+    }
+    #count {
+      font-size: 14px;
+      margin-left: 5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .heading {
+      padding: 10px 16px;
+      background: #eef2f1;
+      font-size: 14px;
+      font-weight: 650;
+    }
+    .heading:last-child {
+      background: #d5f2e6;
+      color: #075345;
+    }
+    .meta {
+      padding: 18px 16px 5px;
+      gap: 6px 14px;
+      font-size: 13px;
+      color: #506461;
+    }
+    .meta strong {
+      color: #192f2f;
+      font-size: 15px;
+      margin-right: auto;
+    }
+    article {
+      border-bottom: 1px solid #dfe7e4;
+    }
+    .sample {
+      padding: 9px 16px 19px;
+      font-size: var(--size);
+      font-weight: var(--weight);
+      line-height: 1.35;
+      color: #121818;
+      overflow-wrap: anywhere;
+      white-space: pre-wrap;
+      font-synthesis: none;
+    }
+    .sample:nth-child(1) {
+      font-family: Reference, sans-serif;
+    }
+    .sample:nth-child(2) {
+      font-family: Liberation;
+    }
+    .sample:nth-child(3) {
+      font-family: Hippocratic;
+    }
+    small {
+      display: block;
+      color: #526563;
+      font: 12px/1.5 system-ui;
+      margin: 7px 0 1px;
+    }
+    article p {
+      margin: 0 16px 14px;
+      font-size: 14px;
+    }
+    details {
+      margin: 0 16px 14px;
+      font-size: 13px;
+    }
+    summary {
+      cursor: pointer;
+      color: #42635e;
+    }
+    details p {
+      margin: 6px 0;
+    }
+    .mobile {
+      display: none;
+    }
+    @media (max-width: 720px) {
+      body {
+        padding: 0 14px 40px;
+      }
+      nav {
+        padding: 15px 0 24px;
+        gap: 10px;
+        font-size: 13px;
+      }
+      nav strong {
+        width: 100%;
+      }
+      input {
+        flex-basis: 100%;
+        order: -1;
+      }
+      .controls {
+        font-size: 13px;
+        border-bottom: 1px solid #dfe7e4;
+      }
+      #scope {
+        flex: 1;
+      }
+      #count {
+        display: none;
+      }
+      #titles {
+        display: none;
+      }
+      .grid {
+        display: block;
+      }
+      .meta {
+        padding: 18px 0 8px;
+      }
+      .meta strong {
+        width: 100%;
+      }
+      .sample {
+        padding: 8px 0 12px;
+      }
+      .sample span {
+        display: block;
+      }
+      .mobile {
+        font: 600 13px/1.6 system-ui;
+        color: #166654;
+      }
+      small {
+        margin-top: 3px;
+      }
+      details,
+      article p {
+        margin-left: 0;
+      }
+    }
+  </style>
+  <nav>
+    <strong>Hippocratic</strong
+    ><a id="lab" href="comparison/index.html">Pixel tests</a
+    ><a href="examples/index.html">Chart &amp; print</a
+    ><a href="fonts/Hippocratic.zip">Download fonts</a>
+  </nav>
+  <h1>Same medical text, three fonts</h1>
+  <p>
+    Compare each pair at the same size and weight. The first examples use the
+    wording in the reports. Original screens may differ. Unsafe examples for
+    review only.
+  </p>
+  <header>
+    <div class="controls">
+      <select id="scope" aria-label="Examples">
+        <option value="all">All source-linked pairs</option>
+        <option value="quoted">Reported misreads with exact text</option>
+        <option value="reading">All reported misreads</option>
+        <option value="original">Source terms</option>
+        <option value="reconstructed">Reconstructed pairs</option>
+      </select>
+      <input
+        type="search"
+        id="find"
+        placeholder="Search drug, dose or report…"
+        aria-label="Search examples"
+      />
+      <select id="points" aria-label="Text size"></select>
+      <button id="bold" aria-pressed="false">Bold</button>
+      <span id="count" aria-live="polite"></span>
+    </div>
+    <div id="titles" class="grid"></div>
+  </header>
+  <main>Loading examples…</main>
+  <script type="module">
+    const $ = (id) => document.getElementById(id);
+    const main = document.querySelector("main");
+    const node = (tag, text, cls = "") =>
+      Object.assign(document.createElement(tag), {
+        textContent: text,
+        className: cls,
+      });
+    // Transcribed spans of public report narratives. Preserve spacing, units and case.
+    const excerpts = new Map([
+      ["maude-976225", ["Glucose meter", "1.7 MMOL/L", "17 MMOL/L", "Read as"]],
+      [
+        "maude-648844",
+        ["Pump programming", ".10 MG/DAY", "10 MG/DAY", "Set to"],
+      ],
+      ["maude-1544104", ["Pump concentration", ".1", "1", "Read as"]],
+      ["maude-624911", ["Glucose reading", "31.4", "314", "Interpreted as"]],
+      [
+        "maude-8624035",
+        ["Insulin bolus", ".20 UNITS", "20.0 UNITS", "Entered as"],
+      ],
+      [
+        "maude-772389",
+        [
+          "Glucose meter · different units",
+          "5.4 MMOL/L",
+          "54 MG/DL",
+          "Interpreted as",
+        ],
+      ],
+      [
+        "maude-428000",
+        ["Programmed rate", "0.076MG/HR", "0.76MG/HR", "Programmed as"],
+      ],
+      [
+        "maude-1079816",
+        [
+          "Heparin packaging",
+          "10 UNIT/ML 10 ML VIAL",
+          "1000 UNIT/ML 10 ML VIAL",
+          "Other vial",
+        ],
+      ],
+    ]);
+    const preferred = [
+      "maude-976225",
+      "maude-1079816",
+      "maude-648844",
+      ...excerpts.keys(),
+      "ismp-boundary",
+      "ismp-units",
+      "maude-1456887",
+      "ismp-route",
+      "ismp-micro",
+    ];
+    let rows = [];
+    const fonts = ["Arial", "Liberation Sans", "Hippocratic"];
+    for (const size of [12, 14, 16, 18, 20, 22, 24, 28, 32])
+      $("points").add(new Option(size + " px", size, false, size === 22));
+    function paint() {
+      const q = $("find").value.trim().toLowerCase();
+      const group = $("scope").value;
+      const list = rows.filter(
+        (r) =>
+          (group === "all" ||
+            (group === "reading" && r.reading) ||
+            (group === "quoted" && r.reading && excerpts.has(r.id)) ||
+            (group === "original" &&
+              (excerpts.has(r.id) || !r.reconstruction)) ||
+            (group === "reconstructed" &&
+              r.reconstruction &&
+              !excerpts.has(r.id))) &&
+          [r.id, r.title, r.summary, r.a, r.b, ...(excerpts.get(r.id) || [])]
+            .join(" ")
+            .toLowerCase()
+            .includes(q),
+      );
+      $("count").textContent = list.length + " pairs";
+      const frag = document.createDocumentFragment();
+      for (const r of list) {
+        const excerpt = excerpts.get(r.id);
+        const [title, a, b, relation] = excerpt || [
+          r.title,
+          r.a,
+          r.b,
+          "Compare with",
+        ];
+        const card = node("article", "");
+        const meta = node("div", "", "meta");
+        const kind = excerpt
+          ? "Report wording"
+          : r.reconstruction
+            ? r.evidence
+              ? "Reconstructed · " + r.evidence
+              : "Reconstructed"
+            : "Source terms";
+        const link = (text, href) => Object.assign(node("a", text), { href });
+        const source = link(
+          r.id.startsWith("maude-") ? "FDA " + r.id.slice(6) : "Source",
+          r.source,
+        );
+        source.target = "_blank";
+        source.rel = "noopener";
+        meta.append(
+          node("strong", title),
+          node("span", kind),
+          source,
+          link("Pixels", "comparison/index.html#case=" + r.id),
+        );
+        const grid = node("div", "", "grid");
+        for (const font of fonts) {
+          const sample = node("div", "", "sample");
+          sample.append(
+            node("span", font, "mobile"),
+            node("span", a),
+            node("small", relation),
+            node("span", b),
+          );
+          grid.append(sample);
+        }
+        card.append(meta, grid);
+        if (r.summary !== title) {
+          const more = node("details", "");
+          more.append(node("summary", "What happened?"), node("p", r.summary));
+          if (a !== r.a || b !== r.b)
+            more.append(
+              node(
+                "p",
+                "Pixel test uses the shorter or normalized pair “" +
+                  r.a +
+                  "” and “" +
+                  r.b +
+                  "”.",
+              ),
+            );
+          card.append(more);
+        }
+        frag.append(card);
+      }
+      main.replaceChildren(
+        list.length
+          ? frag
+          : node("p", "No matching pairs. Try another term or collection."),
+      );
+    }
+    function update() {
+      const params = new URLSearchParams();
+      if ($("scope").value !== "all") params.set("scope", $("scope").value);
+      history.replaceState(
+        null,
+        "",
+        location.pathname + (params.size ? "?" + params : ""),
+      );
+      window.scrollTo(0, 0);
+      paint();
+    }
+    const scope = new URLSearchParams(location.search).get("scope");
+    if ([...$("scope").options].some((o) => o.value === scope))
+      $("scope").value = scope;
+    $("find").oninput = $("scope").onchange = update;
+    $("points").onchange = () =>
+      document.body.style.setProperty("--size", $("points").value + "px");
+    $("bold").onclick = () => {
+      $("bold").ariaPressed = String($("bold").ariaPressed !== "true");
+      document.body.style.setProperty(
+        "--weight",
+        $("bold").ariaPressed === "true" ? 700 : 400,
+      );
+    };
+    try {
+      const data = await (await fetch("comparison/index.json")).json();
+      await Promise.all(
+        [400, 700].map((w) => document.fonts.load(w + " 20px Reference")),
+      ).catch(() => (fonts[0] = "System sans (Arial unavailable)"));
+      for (const name of fonts)
+        $("titles").append(node("div", name, "heading"));
+      const rank = (r) =>
+        preferred.includes(r.id)
+          ? preferred.indexOf(r.id)
+          : r.reading
+            ? 20
+            : r.reconstruction
+              ? 40
+              : 30;
+      rows = data.cases
+        .filter((r) => !r.synthetic)
+        .sort((a, b) => rank(a) - rank(b));
+      paint();
+    } catch {
+      main.textContent = "Could not load the examples. Reload to try again.";
+    }
+  </script>
+</html>

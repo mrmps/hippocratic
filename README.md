@@ -2,7 +2,7 @@
 
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.
 
-[Try the comparison](https://pastel-pulsar-kq2h.here.now/) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
+[Compare medical text](https://pastel-pulsar-kq2h.here.now/) · [Pixel tests](https://pastel-pulsar-kq2h.here.now/comparison/index.html) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
@@ -85,7 +85,9 @@ python compare/check.py
 python -m http.server 8147 --bind 127.0.0.1 --directory dist/explorer
 ```
 
-The default comparison includes eight open faces. To include locally installed Arial, Tahoma and Verdana on macOS, use `python compare/build.py --desktop /System/Library/Fonts/Supplemental` instead. The comparison publishes rendered images and version hashes. Desktop font binaries stay local. The Latin subsets from Fontsource have limited glyph coverage. Missing characters exclude the affected face from that case. [Comparison data](https://pastel-pulsar-kq2h.here.now/comparison/index.json) stores failed and weak condition indices per weight. The index is 9 × size index + 3 × blur index + cutoff index, all zero based.
+The gallery sets each pair in local Arial, Liberation Sans and Hippocratic. It labels the fallback when Arial is unavailable. Eight pairs use exact excerpts from report narratives, including units where supplied. The pixel tests retain their original benchmark strings.
+
+The default pixel comparison includes eight open faces. To include locally installed Arial, Tahoma and Verdana on macOS, use `python compare/build.py --desktop /System/Library/Fonts/Supplemental` instead. The comparison publishes rendered images and version hashes. Desktop font binaries stay local. The Latin subsets from Fontsource have limited glyph coverage. Missing characters exclude the affected face from that case. [Comparison data](https://pastel-pulsar-kq2h.here.now/comparison/index.json) stores failed and weak condition indices per weight. The index is 9 × size index + 3 × blur index + cutoff index, all zero based.
 
 Run `python tests/browser.py --arial` separately on a machine with Arial and Arial Bold installed. The local face must load. A mismatch fails the audit. No Microsoft fonts are bundled.
 

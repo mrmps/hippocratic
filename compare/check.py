@@ -27,6 +27,26 @@ with sync_playwright() as pw:
         errors = []
         page.on("pageerror", lambda error, errors=errors: errors.append(str(error)))
         page.goto(url)
+        page.wait_for_selector("article")
+        page.evaluate("document.fonts.ready")
+        assert page.locator("article").count() == len(json.loads(Path("maude/results.json").read_text())["cases"])
+        for row in page.locator("article").all():
+            samples = row.locator(".sample span:not(.mobile)").all_text_contents()
+            assert len(samples) == 6 and samples[:2] == samples[2:4] == samples[4:]
+        first = page.locator(".sample span:not(.mobile)").first
+        assert first.inner_text() == "1.7 MMOL/L"
+        assert page.evaluate("document.body.scrollWidth<=innerWidth")
+        page.screenshot(path=output / f"gallery-{engine}.png")
+        page.select_option("#scope", "quoted")
+        assert page.locator("article").count() == 6
+        page.fill("#find", "MG/DAY")
+        assert page.locator("article").count() == 1
+        page.click("#bold")
+        page.select_option("#points", "16")
+        assert page.locator(".sample").last.evaluate(
+            "el => getComputedStyle(el).fontWeight + getComputedStyle(el).fontSize"
+        ) == "70016px"
+        page.click("#lab")
         page.wait_for_selector("#primary canvas")
         page.screenshot(path=output / f"comparison-{engine}.png")
         assert page.evaluate("document.body.scrollWidth<=innerWidth")

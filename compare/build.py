@@ -194,12 +194,5 @@ for directory, files in {
     target.mkdir(exist_ok=True)
     for file in files:
         shutil.copyfile(Path(directory) / file, target / file)
-(OUT.parent / "index.html").write_text(
-    (OUT / "index.html")
-    .read_text()
-    .replace(
-        '<meta charset="utf-8" />',
-        '<meta charset="utf-8" /><base href="comparison/" />',
-    )
-)
+shutil.copyfile("compare/gallery.html", OUT.parent / "index.html")
 print(len(cases), list(sources))
