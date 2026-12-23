@@ -68,6 +68,26 @@ def bundle():
 def stage():
     raw = gzip.decompress((DEST/'bench.json.gz').read_bytes())
     bench = json.loads(raw)
+    if (DEST/'cut.json.gz').exists():
+        from zipfile import ZipFile, ZIP_DEFLATED
+        extra=json.loads(gzip.decompress((DEST/'cut.json.gz').read_bytes()))
+        bench['held']=extra['held']
+        for field in ['images','rows']:
+            bench[field].extend(extra[field])
+        raw=json.dumps(bench,ensure_ascii=False,separators=(',',':')).encode()
+        if (DEST/'indicators.json.gz').exists():
+            (SITE/'indicators.json').write_bytes(gzip.decompress((DEST/'indicators.json.gz').read_bytes()))
+            shutil.copyfile(DEST/'indicators.bin',SITE/'indicators.bin')
+            shutil.copyfile('scenes/signals.html',SITE/'signals.html')
+        for family in ['Clinical','Signals']:
+            folder=Path('fonts')/family.lower()
+            if not folder.exists():continue
+            with ZipFile(SITE/(family+'.zip'),'w',ZIP_DEFLATED) as archive:
+                for path in sorted(folder.iterdir()):
+                    if path.suffix in ('.ttf','.woff2','.css','.txt'):
+                        archive.write(path,path.name)
+                        if path.suffix=='.woff2':shutil.copyfile(path,SITE/path.name)
+                    if path.suffix=='.csv':shutil.copyfile(path,SITE/(family.lower()+'-'+path.name))
     for name in {im[1] for im in bench['images']} | {'bench-'+p+'.png' for p in PATCH}:
         shutil.copyfile(DEST/name,SITE/name)
     (SITE/'bench.json').write_bytes(raw)

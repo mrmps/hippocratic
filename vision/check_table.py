@@ -2,13 +2,14 @@
 import json
 import sys
 from pathlib import Path
+from zipfile import ZipFile
 from playwright.sync_api import sync_playwright
 
 root = sys.argv[1].rstrip('/')+'/'
 out = Path('dist/table-check')
 out.mkdir(exist_ok=True)
 PIXELS = """async()=>{
- const {rows}=await (await fetch('bench.json')).json()
+ const {rows}=await (await fetch(document.querySelector('script[data-manifest]')?.dataset.manifest||'bench.json')).json()
  const checked=new Set(),errors=[]
  const canvas=document.createElement('canvas')
  canvas.width=320;canvas.height=160
@@ -74,7 +75,7 @@ with sync_playwright() as pw:
             if width==1360:
                 if ids:
                     report['pixels']=page.evaluate(PIXELS)
-                    assert report['pixels'][:2]==[7649,0],report
+                    assert report['pixels'][0]>=7649 and report['pixels'][1]==0,report
                     page.locator('thead select').nth(2).select_option('Inter')
                     page.locator('thead select').nth(3).select_option('Atkinson')
                     assert page.evaluate(CHECK,ids)==6992
@@ -94,7 +95,56 @@ with sync_playwright() as pw:
                 page.screenshot(path=out/f'{name}-{width}-{outcome}.png')
             page.select_option('#model','large')
             assert page.locator('tbody tr').count()
+            if not ids:
+                page.goto(root+'?scope=source&left=Hippocratic&right=Clinical')
+                page.wait_for_selector('tbody tr:first-child canvas[data-key]')
+                assert page.locator('tbody tr').count()==583
+                assert page.evaluate(CHECK,False)==1166
+                assert page.evaluate("document.fonts.check('20px Clinical')&&document.documentElement.scrollWidth<=innerWidth")
+                assert page.inner_text('#against')=='Hippocratic Clinical vs Hippocratic'
+                page.screenshot(path=out/f'cut-{width}.png')
+                for split,number in [('held',142),('search',441),('',583)]:
+                    page.select_option('#split',split)
+                    assert page.locator('tbody tr').count()==number
+                for outcome in ['win','loss']:
+                    page.click(f'button[data-result="{outcome}"]')
+                    page.wait_for_selector('tbody tr:first-child canvas[data-key]')
+                    assert page.evaluate('''k=>[...document.querySelectorAll('tbody tr')].every(
+                        tr=>tr.cells[2].querySelector('.readout[data-result='+k+']'))''',outcome)
+                    page.screenshot(path=out/f'cut-{width}-{outcome}.png')
+                page.click('button[data-result=""]')
+                page.select_option('#scope','all')
+                assert page.locator('tbody tr').count()==1457
             page.close()
+    for width in (1360,390):
+        page=browser.new_page(viewport={'width':width,'height':1000})
+        page.on('pageerror',lambda exc:errors.append(str(exc)))
+        page.goto(root+'signals.html')
+        page.wait_for_selector('canvas[data-key]')
+        assert page.locator('tbody tr').count()==128
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        assert '159 of 256' in page.inner_text('#plot')
+        page.screenshot(path=out/f'signals-{width}.png')
+        page.click('button[data-result="loss"]')
+        assert page.locator('tbody tr').count()==3
+        page.select_option('#set','source')
+        page.wait_for_selector('canvas[data-key]')
+        assert page.locator('tbody tr').count()==4
+        if width==1360:
+            report['signals']=page.evaluate(PIXELS)
+            assert report['signals'][0]>0 and report['signals'][1]==0
+            for family in ['Signals','Clinical']:
+                if family=='Clinical':
+                    page.goto(root+'?scope=source&left=Hippocratic&right=Clinical&split=held')
+                    page.wait_for_selector('canvas[data-key]')
+                    assert page.locator('tbody tr').count()==142
+                with page.expect_download() as download:
+                    page.click(f'a[href="{family}.zip"]')
+                with ZipFile(download.value.path()) as z:
+                    assert len(z.namelist())==7
+                    for file in z.namelist():
+                        assert z.read(file)==(Path('fonts')/family.lower()/file).read_bytes()
+        page.close()
     browser.close()
     assert not errors,errors
 (out/'report.json').write_text(json.dumps(report,indent=2))

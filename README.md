@@ -6,6 +6,28 @@ A clinical typeface experiment for software that already fits its text tightly. 
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
+## Experimental clinical fonts 0.300
+
+[Hippocratic Signals](https://hollow-walrus-e2aq.here.now/signals.html) changes only ↑ and ↓ in regular and bold. The arrows grow from 0.50 to 0.67 em. Check line fit before adopting the [font kit](https://hollow-walrus-e2aq.here.now/Signals.zip). All 579 original clinical placements without arrows matched the old images pixel for pixel. On the four ↑80 placements the new cut fixed six reads and lost none. After screening 12 designs on eight trend strings, we tested 32 more strings in four settings. Across both models, exact reads rose from 20 to 159 of 256, with 142 fixes and three regressions. This is a targeted stress test. Arrows are rare in the original table. [Raw readings](fonts/signals/results.csv) · [Visual proof](artifacts/Signals.png)
+
+[Hippocratic Clinical](https://hollow-walrus-e2aq.here.now/?scope=source&left=Hippocratic&right=Clinical) is a broader experiment. It changes the regular i, l, arrows and spacing around narrow letters. Bold stays unchanged. We screened 432 lowercase l variants at four sizes and compared [68 designs across successive rounds](fonts/clinical/search.csv). Compare scores within rounds because the inputs differ. Regular text used 1.85% more total width across 217 strings. Adjacent glyph contacts under the raster check fell from 14 to four. [Visual proof](artifacts/Clinical.png) · [Fit diagnostics](artifacts/Clinical.json)
+
+The Clinical finalist gained 18 exact reads across 1,166 comparisons with 0.102. On [142 placements withheld by first string](https://hollow-walrus-e2aq.here.now/?scope=source&left=Hippocratic&right=Clinical&split=held) it fixed seven and lost eight. On [fresh synthetic cases](fonts/clinical/fresh.csv), 107 new medication names appeared individually in four settings and in 53 EHR pairs. The finalist fixed 28 name readings and lost 32. Its gain on eight trend strings prompted the separate Signals search. Dew is a diagnostic variant with the i change and arrows. No human preference or patient safety benefit has been established.
+
+To repeat, build the room and use the two Python environments below. Each capture command writes a new working manifest and saves a copy under dist/climb. Run both model commands after **each** capture, before starting the next one. Checkpoints are shared by image hash and prompt.
+
+```sh
+python vision/climb.py all Clinical Hippocratic
+# In the MLX environment
+python vision/read_table.py --climb
+python vision/read_table.py --climb --2b
+# Back in the build environment
+python vision/clinical_kit.py Clinical
+python vision/type_review.py Clinical
+```
+
+For Signals use `python vision/climb.py blind Signals Hippocratic` and `python vision/climb.py all Signals Hippocratic`, reading each manifest as above before running `python vision/signals.py`. For the extra name challenge use `python vision/climb.py fresh Clinical Hippocratic Dew`, read that manifest and run `python vision/fresh.py`. Run `python vision/terminals.py` to replay the l geometry screen. Clinical font selection used the seed, train, detail, labels and curve phases in [climb.py](vision/climb.py). The isolate phase investigated regressions afterward. The original table, held subset and new challenges use the same two model revisions and exact-match rule.
+
 ## Hippocratic ID 0.200
 
 [Compare 437 ID pairs](https://hollow-walrus-e2aq.here.now/id.html) · [Try a custom label](https://hollow-walrus-e2aq.here.now/specimen.html) · [Download TTF, WOFF2, CSS and OFL](https://hollow-walrus-e2aq.here.now/HippocraticID.zip) · [Review measurements](https://hollow-walrus-e2aq.here.now/id-results.html)

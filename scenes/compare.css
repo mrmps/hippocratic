@@ -1,3 +1,6 @@
+@font-face{font-family:Clinical;font-weight:400;src:url(Clinical-Regular.woff2)}
+@font-face{font-family:Clinical;font-weight:700;src:url(Clinical-Bold.woff2)}
+#clinical{font-size:14px;margin:-7px 0 15px}
 *{box-sizing:border-box}
 body{margin:0 auto;max-width:1740px;background:#f8f9f5;color:#1a302c;font:15px/1.45 system-ui,sans-serif}
 header,.filters,.brand,.status{display:flex;align-items:center;gap:9px;flex-wrap:wrap}

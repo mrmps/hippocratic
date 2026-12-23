@@ -1,0 +1,5 @@
+Hippocratic Signals 0.300
+Install both TTFs or serve the WOFF2 files with signals.css.
+Only U+2191 and U+2193 differ from Hippocratic 0.102. Check line fit around these wider arrows.
+For evaluation only. The model experiment did not measure human legibility or clinical safety.
+Derived from Liberation Sans. Retain OFL.txt when redistributing.

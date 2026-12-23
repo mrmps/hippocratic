@@ -1,0 +1,1824 @@
+set,case,setting,expected,font,0.8B,2B,rgb_sha256
+blind,trend-0,chart,↑4,Hippocratic,14,14,61e2f3406480d483e03b957a51277a94f3b393bfdad2a9dcfccd8b3976a835ca
+blind,trend-0,chart,↑4,Signals,4,↑4,ba1e406106cced573ec87f2c7955d76fe11594b2ed667296b1a4871741284370
+blind,trend-0,fax,↑4,Hippocratic,14,14,611069d6e69419975d848c85975c852603b99d6377ca4c97414f415304487e52
+blind,trend-0,fax,↑4,Signals,↑4,↑4,02c8d3a750a7636891d975456298c94b2b8563de87db9f2472c065730c11f7bf
+blind,trend-0,mar,↑4,Hippocratic,Change: t4,14,c1e2717a6e84aabb1ac4d817cebe4ea5ec141b4189c7f15b9d80c9f5157364c5
+blind,trend-0,mar,↑4,Signals,↑4Change,↑4,7b7efa9be20785059b5df8323e518e7cb0ba13f1e8d2a882949f96a1f29e841b
+blind,trend-0,paper,↑4,Hippocratic,14,14,6a2f2ea73578a1697233300cf424f9c403bac01bfefbac310032f2709a474671
+blind,trend-0,paper,↑4,Signals,↑4,↑4,2b6f18e61c6a6bcd2ac32c25d9edbe3837b43e4b05f751a3658b44dc9b600fe5
+blind,trend-1,chart,↓4,Hippocratic,:4,1.4,e2d2996d4e2bf2046ba9e099fccdf8fd95cbefb68348e8e48273ea672f854f05
+blind,trend-1,chart,↓4,Signals,↓4,↓4,e1076bce9e4319f7c9431a7823138c22d57314ebe489512ad4995c10a43ab6c2
+blind,trend-1,fax,↓4,Hippocratic,14,14,72bc4d7f1980a09b676fa45d2d3364a0196ee73f46fdb28cc4904d401841d1d0
+blind,trend-1,fax,↓4,Signals,4,↓4,bc18d4495b869bb997919eb1de825392627aa47811eed0b14af7688ed92bc5ef
+blind,trend-1,mar,↓4,Hippocratic,"Change
+</think>
+
+Change",Change,af3f055b1806ac33580a2da58b941703761a2566ea3f8caa445ed74a62baf28f
+blind,trend-1,mar,↓4,Signals,Change↓4,↓4,b1aadd95e2c9ebab32f3c9140a4dff4ebb870928001b614eed62f2727319098a
+blind,trend-1,paper,↓4,Hippocratic,↓4,14,fd04d9b1839a79aa223065f3679409b921e76e4c701b0f6366f910bed0286219
+blind,trend-1,paper,↓4,Signals,4,↓4,90dabff39a28e1ed03de812a7feb20f273e649e6ddeb4420fd8c949afbed444c
+blind,trend-10,chart,↑38,Hippocratic,138,138,1de66022145b6a4292587596b5bd500b8f3b205295a3ff2ed45a08510af56d89
+blind,trend-10,chart,↑38,Signals,38,↑38,a007cf1a1b6cc72b9215061e1ea0c1b749e61225dffea9f8fcf6338720cdc749
+blind,trend-10,fax,↑38,Hippocratic,138,138,2a2d6e3bcaed2bce4e289b5b1bbd0bed8b13f6f671fa1d5ad903c6037977c819
+blind,trend-10,fax,↑38,Signals,↑38,↑38,29ce2aeb67b5e1154d8f57ec44e205a1cb4f8e7d9123f184be4bd281ba6f2c5b
+blind,trend-10,mar,↑38,Hippocratic,138,↑38,7d8739124d362e6a1e24e263aa5332bdee70cb0b1ea6272f5d72311427a026a3
+blind,trend-10,mar,↑38,Signals,38,↑38,8d381a89863c81ce4a0c95961904a537530340c071dc2adfb830f56e26f0a444
+blind,trend-10,paper,↑38,Hippocratic,138,138,af5053d97394d1b2b084b5bc8df853998c6dcc9410138c04de4456ae07b0a76c
+blind,trend-10,paper,↑38,Signals,38,↑38,a64cebadd67e5b3faf7c10e4c2b579de45216fe2c942c7507d2ff01ed3a7a477
+blind,trend-11,chart,↓38,Hippocratic,:38,.38,89450753b0feef6b5776d08ae3b4a1a5e188f9afcdb129d28dd9e778e7c7e57c
+blind,trend-11,chart,↓38,Signals,08:38,↓38,af2689e978dc0653bde78e0c50ac036d22182204e5e89617cf81c9a52c18a310
+blind,trend-11,fax,↓38,Hippocratic,38,.38,68cefb325b8f21896a111ca9c7de804c704f3ad10d9025e1c14c528328d77e64
+blind,trend-11,fax,↓38,Signals,38,↓38,512d7bcad85ccc6d33fb63e0661ed59e7e084849be2ba851b72eca266e2d8aa4
+blind,trend-11,mar,↓38,Hippocratic,138,138,0ba52d127a74d4aeaa9529622dd332f554cdefb24be381a34a04b6a4881e8b02
+blind,trend-11,mar,↓38,Signals,"Change
+</think>
+
+Change",↓-38,33cb66567d519c73d3b3e36944388e37172c4cf6cc24ed5e4c54d33b617c7c5d
+blind,trend-11,paper,↓38,Hippocratic,138,↓38,25deb584c0224e34aa6ce9da4ec40d358ee46726e3346b81fc65df803ac2b5eb
+blind,trend-11,paper,↓38,Signals,38,↓38,892a91e88e7d8ee2af73a9f6710997ff446f8d3cfc2995f1f85dba5a9466312c
+blind,trend-12,chart,↑51,Hippocratic,151,151,ec2e1450c33d570f9b5ccd1b29f30e70e15fd0f85cc6918f02ff9e71c6420065
+blind,trend-12,chart,↑51,Signals,$\uparrow$51,↑51,ee3b376350d6ebba1c597b04df64a4b5e9abca3de48aebeb04b5f8c2fc3a8cc9
+blind,trend-12,fax,↑51,Hippocratic,151,151,c27ffdfa87e97bd5b50aff0a74f19d5b7f72bf5d4f4641b4907b46de16552fe6
+blind,trend-12,fax,↑51,Signals,↑51,↑51,bf10c0680030eb532527ac294a7ec48b7c2c6427d89a4a15f1040e019ab04ed8
+blind,trend-12,mar,↑51,Hippocratic,$51,151,ff5ee1625ae26629fe1e25b7907f1a7a8947f33cbb975919ebb6cb263c120118
+blind,trend-12,mar,↑51,Signals,"Change
+</think>
+
+Change",↑51,21bfdff4f161237c1dc4ced02e7a67ee440a52b5a5f1541b32398cb2395c1741
+blind,trend-12,paper,↑51,Hippocratic,151,151,c6f49703bbf5edaae6333fea2c345fb4b65f60775ecca6677a568cac5b4142d8
+blind,trend-12,paper,↑51,Signals,↑51,↑51,2d9a1c6145aa0408ce8e3aaadcc021cbd502637e1064c8475d0e63bd9a74a461
+blind,trend-13,chart,↓51,Hippocratic,:51,.51,6c1c4399180c5ed576309de3eb8c4d258e3096309e2ddfeba9ad0b2290dc9ac4
+blind,trend-13,chart,↓51,Signals,↓51,J-51,a02b25fe71b223b07d3db1b2a0f59e4f1bd3dd35d5801538400db5ac64d790f7
+blind,trend-13,fax,↓51,Hippocratic,:51,.51,8fac99419205f39e3c9d53e98d1e52f9bc3a67f9940fc7acd58c9138bb74d95f
+blind,trend-13,fax,↓51,Signals,$51,↓51,23744d1518ac1a5d840d53031f452948a718a2a0a3f4f53149bda313dbce3f18
+blind,trend-13,mar,↓51,Hippocratic,[/image],i51,20ad92dcf77dfa25eb7cbd64d1c4b8fa9717896c8f9a398de605eba975c0fd38
+blind,trend-13,mar,↓51,Signals,451,$\downarrow 51$,1e4b734274fb2a854be8ee7a122488782fb2acb827114aef51fd3127a806d710
+blind,trend-13,paper,↓51,Hippocratic,.51,.51,af1672cbdab0414bcbef80b3f86aecd1b30c30e382815444e0901789c0c93499
+blind,trend-13,paper,↓51,Signals,↓51,↓51,d404218d370f7db99fb6bc0a72f9f5bd0d1d7004d0a20793436c3abe9bac52a9
+blind,trend-14,chart,↑64,Hippocratic,164,164,6d4c38c0bbc8da298b4aac57be4f68395ef49fce25b57ba18cde8017555be5a8
+blind,trend-14,chart,↑64,Signals,$\uparrow64$,↑64,bd1ccf052b768da4d5ab8880522ac83aa64d368c6c23b5ae92b7463bff6311c8
+blind,trend-14,fax,↑64,Hippocratic,164,164,4cf37f0a4097891d53edb7ed5202141f53ea69c19db6c9d7cb40cf27ee24a05c
+blind,trend-14,fax,↑64,Signals,↑64,↑64,0ffb4975cfaa6f054ed838c14f9ca6fbbe704ffa98f3930635a5b6057738e9dd
+blind,trend-14,mar,↑64,Hippocratic,r64,↑64,a9ff2b1bfebf3b40cca2026247120f2cf41d29f0eead4519864aeca23675ae21
+blind,trend-14,mar,↑64,Signals,↑64,↑64,c41816c8499d56a548676b138e59a54cfcd71c28bf98d17e8a25915f4f3a733e
+blind,trend-14,paper,↑64,Hippocratic,164,164,68a80ab1792e31177a592883c0ab628395eeb2fe0f467a34d52b4830c1887319
+blind,trend-14,paper,↑64,Signals,↑64,↑64,991ce8ac8af6094d89d90049be0d216bbf891012b56f48f7413417537e582efc
+blind,trend-15,chart,↓64,Hippocratic,:64,1.64,1226fd9256020a73cfb9e763ad7053373f1b8caf4937a416e07305947ac5dc88
+blind,trend-15,chart,↓64,Signals,↓64,"Change
+↓64",04feedd03c9360d6dce01110e342ee53ff563d59b2a4a6d6744e8f132d57ef3b
+blind,trend-15,fax,↓64,Hippocratic,164,.64,a16fe0f4c8c6c6e114129d63f39bf73065e14a75bc3a3b01c29e05748b9c206d
+blind,trend-15,fax,↓64,Signals,$64,↓64,8034e7993416840cf9c70c6778099f8e386bf8a76c41bb70e0fd2745654a6fc8
+blind,trend-15,mar,↓64,Hippocratic,J64,164,c49d022cec9c3bf0c926876dc3de9196eb3a603c87a896f502c7cd02cd4cd01b
+blind,trend-15,mar,↓64,Signals,"Change
+</think>
+
+Change",↓54,fd3e1d842af141738c7e04b24e1026d7becc67a692d31b8dd149d49f1c1380ca
+blind,trend-15,paper,↓64,Hippocratic,164,↓ 64,10bb12ddf2faeaaacf95c78d4548330e801317d219d89e01307fffa06807a267
+blind,trend-15,paper,↓64,Signals,↓64,↓64,db77c007bcab45eee79b4c4879b5a18a486c074fc0eca2786ba870d7aad206a6
+blind,trend-16,chart,↑73,Hippocratic,73,173,bbfb6bbe1bf129c72ceb6fcd66f08d8339d712d85467a13f724c90c06588ebf1
+blind,trend-16,chart,↑73,Signals,73,↑73,c53230d175c06a93dfe6947ef87b35a832afde9660c50b89a0daae7930488809
+blind,trend-16,fax,↑73,Hippocratic,173,173,27c3fb183d0f3fa703a8ef4defc0aa66cf04d958f3c0d704d0ef7410cc3f2c1e
+blind,trend-16,fax,↑73,Signals,↑73,73,40a26e48b34725a87a4da73fad8ec4eef4a48c520c3f9c7c000d13d8e7068103
+blind,trend-16,mar,↑73,Hippocratic,173,173,79ead7266d715bf214f0db47282866c95d4e24f022e6449984cd46a01c5d07a8
+blind,trend-16,mar,↑73,Signals,↑73,↑73,93215d50a31ad5935544ee2e5a26b794be94076bf1ec08e2e8817396f36089c0
+blind,trend-16,paper,↑73,Hippocratic,173,173,9bfca95a3b7f877677b92b18a9fec59e39a2f946775782c7edd6c624223ec471
+blind,trend-16,paper,↑73,Signals,73,↑73,4cae40894e567374d1b3c7cd9679fce5b95215b424879cdab27b49b88c2a07fc
+blind,trend-17,chart,↓73,Hippocratic,:73,173,41b90510cc1b07f59d6b791bbd01d6a825e194267075be46f24e6c7e54ba5159
+blind,trend-17,chart,↓73,Signals,Change ↓73,↓73,f17a189ff0171439b1d0fe52f88d6d8598d46fa486b017ca980c5f1d9e8213f2
+blind,trend-17,fax,↓73,Hippocratic,.73,.73,9ee7d38bce910c9c985150c06fe746813ede7b83a2621c05228c7bc7a801de2c
+blind,trend-17,fax,↓73,Signals,↓73,↓73,905bc36e95943fd163504ecf1adb27432ec7e24b33b8abbcb6c2b28892bd48f4
+blind,trend-17,mar,↓73,Hippocratic,173,173,167b50c52db699efb277c355a7e60c7e1954203f9c1232d0d0740ebdc5802ca8
+blind,trend-17,mar,↓73,Signals,↓73,↓73,7bb1e23448b5d3588040515c0e9c0737b262db26b30006c94ec2378d7d5c597c
+blind,trend-17,paper,↓73,Hippocratic,1.73,.73,8341fab106b86cd02f423d87d1fb587f92518d1f0364f50fdd12ff1cc5e679de
+blind,trend-17,paper,↓73,Signals,73,↓73,b240cc9b742a2dd71ebd38047520e5fd8182c6b7bf18ddff95916b16397a2d2a
+blind,trend-18,chart,↑99,Hippocratic,199,199,055619d8a47bffe520f9685f0225d3adf16a56e3f9ef28d5ba92a448c6d9f0b7
+blind,trend-18,chart,↑99,Signals,+99,↑99,0574bc836439e20b9ddfd5fc9cafc2779824affd57d260d299f6b4481735f2ec
+blind,trend-18,fax,↑99,Hippocratic,199,199,fbba5a754097762481836542e9f174dfb8459428646d50da55a812f532f60104
+blind,trend-18,fax,↑99,Signals,↑99,↑99,47a10353fd3ab600a6873c5967d7c1c1025ff96e48b752c0cf2f26268f29acf8
+blind,trend-18,mar,↑99,Hippocratic,199,199,8835842838c15c52557de20c6387fd1e04cc2d170e1a4f8de234309d52dcf657
+blind,trend-18,mar,↑99,Signals,"Change
+</think>
+
+Change",↑99,c352125a70a45371fe1bb9079957428653c80753849db82a3b3c531fec15b323
+blind,trend-18,paper,↑99,Hippocratic,199,199,300f950740ab8fd626e9a3d84508d663ee6cb5170d3196d01f991a9b63098386
+blind,trend-18,paper,↑99,Signals,↑99,↑99,45beecf59838bd307cfba429124c2e077f77a6d2ab32ae565be51a85fa683190
+blind,trend-19,chart,↓99,Hippocratic,:99,.99,507676d47ab2e6ba298c7573c1d7a517145fb0608ea5f21b84ed2989e8f8ff4f
+blind,trend-19,chart,↓99,Signals,"Change
+</think>
+
+Change",↓99,41f6b197298b76fa889b6074d676c1eb43169a9cace0509c8af5dfab654c463d
+blind,trend-19,fax,↓99,Hippocratic,199,.99,3d6153b7dd4b4d2e062a0c17119779b99d0fd46e616292d0c767ab651ebc6b36
+blind,trend-19,fax,↓99,Signals,$99,↓99,36dcb51d613ce276fa5c22371338b4fe6f1c7c830566ca7f487f864db22d0a5f
+blind,trend-19,mar,↓99,Hippocratic,199,.99,1b1a8ba2b7cdc9398213694c2663d1fb7324940ff70542ac956c1a77cb7edbc7
+blind,trend-19,mar,↓99,Signals,"Change
+</think>
+
+Change",↓99,60de799ad882064b7872b4a47b07620f050f6f5890b1b2c5e1fd4c4e85dfe9ef
+blind,trend-19,paper,↓99,Hippocratic,1.99,.99,d6bd39e4f4c92bf4670ba5d88d973030a292c5cb8c6af6db41b5e361e3b86083
+blind,trend-19,paper,↓99,Signals,99,↓99,9ee7c6d236e43898ab3afff3e3cfbb33085dda1779713ea17d7781c23b1c59d0
+blind,trend-2,chart,↑9,Hippocratic,19,19,3877038d6f4c576fb94be19f53f45fb81f84d28bdcb492d54a486b48f360a6d6
+blind,trend-2,chart,↑9,Signals,"Change
+</think>
+
+Change",↑9,0802628282e242510235798f686d243599eb64ac70b9f9b80847056d34463122
+blind,trend-2,fax,↑9,Hippocratic,19,↑9,c16677470c7e374586cc96fb8cf838be3321816a1e932311a512265fdf3e3667
+blind,trend-2,fax,↑9,Signals,9,↑9,851d34138958f108e250411c710a06afe6aea2c52bf23bc14adebc520bd01d9a
+blind,trend-2,mar,↑9,Hippocratic,19,↑9,b31a4aa09a06531ca49132c8909c59d6cc8842ab1edefea72df257582d111120
+blind,trend-2,mar,↑9,Signals,"Change
+</think>
+
+Change",↑9,735b0eac4c08b092f714fd20ee83aea046b41df7770dbe2a3c1e87d4a718ce67
+blind,trend-2,paper,↑9,Hippocratic,19,↑9,960e70a0509021c847d1c849899c24f6f402604234fcf4c1141d6aa55e2d0f79
+blind,trend-2,paper,↑9,Signals,↑9,↑9,ce2fe055ecad956a3e9670d8ca4ca0b20d8e0da59ce9cc7790b1d2cb8666fb21
+blind,trend-20,chart,↑102,Hippocratic,102,1102,170e944edb4ad8e869c47be2ab85b0c575d3cbbf1cfcba8411a34d0b3d3b076e
+blind,trend-20,chart,↑102,Signals,102,↑102,23662faf4fae5652c3c11bb1106148b6f3f1d393405b910890468678586e1811
+blind,trend-20,fax,↑102,Hippocratic,1102,1102,b03d09c44a835ac9e195fa804e7e84260b4f3d9cb371025e89d60146181c33f6
+blind,trend-20,fax,↑102,Signals,↑102,↑102,e133a9c7e4b98dda562d2839b057e5af21ef59e97b7f52044bd853ebf861abfc
+blind,trend-20,mar,↑102,Hippocratic,1102,1102,0d7142dbf617958bc3af62de5f604c854864c94a00a0c560163467ef8006ed83
+blind,trend-20,mar,↑102,Signals,102,↑102,540def5365c9093161b2cf86ef9875ca24f00beec8434cfc73c42b9921452306
+blind,trend-20,paper,↑102,Hippocratic,1102,↑102,5db89d61f0a04dbb2e73025e5f956d19539f7f14c1ebe52b563130df66624cdc
+blind,trend-20,paper,↑102,Signals,102,↑102,b6e91a6ffc6c6d4977ace9ba155b763825a472c6c761071104b401c9a3d0e672
+blind,trend-21,chart,↓102,Hippocratic,1102,1.102,537155edf498778ffc3dd9005a34eb965874a1617d87c83714ccb9a669c8d10c
+blind,trend-21,chart,↓102,Signals,102,↓102,84d389e1a59d910960cde058140ab763b337ab9d063d4a78466e23725ebb0294
+blind,trend-21,fax,↓102,Hippocratic,1102,1102,6b5dd37237c7ae46128d14d2e002932237fa3e48c31340a781860658a71c66b4
+blind,trend-21,fax,↓102,Signals,↓102,↓102,5a89e5fb69691560d9eb77c919fb6110d37694783df720803713ec1a65b4b44c
+blind,trend-21,mar,↓102,Hippocratic,I102,1.102,eabfd944e69b2a9d4b1f082eb85f9d32ed58ce285dfcaa3b853885dfe94d6346
+blind,trend-21,mar,↓102,Signals,"Change
+</think>
+
+Change",↓102,f9eca154ff6b067dab15fb530a58f7f251a5fe2858633914ece4997da95d8ca1
+blind,trend-21,paper,↓102,Hippocratic,1102,↓102,1b83380a9d69ed8c0c37b71eaf2cee3f79ce64ef68874e6037c447546425ab67
+blind,trend-21,paper,↓102,Signals,↓102,↓102,cc64f40c1c15e62fb07da9064c2ab1416c34c932489231aa45a2620bae7b4372
+blind,trend-22,chart,↑138,Hippocratic,138,1138,ad7ba94add0ab9d7b4c13e98be196db01c3da818fdc01c940987862bada67753
+blind,trend-22,chart,↑138,Signals,138,↑138,b4d00965e149cb03000232da74764441027c6ec908c301dfa1c7a0488f56fb80
+blind,trend-22,fax,↑138,Hippocratic,1138,1138,0343f009de6a5c9fc8866553f601d487a96fd44298edfcbfdffddfe5f0efaa67
+blind,trend-22,fax,↑138,Signals,138,↑138,31704cc2cd1c3053bd8af644aa0a9ec79107c674671d7f54e3e175bc2668d007
+blind,trend-22,mar,↑138,Hippocratic,138,138,a75ea4c8e171fb0e4251872623efd0a46cca45e3d80efe2d2238c54b62d0a271
+blind,trend-22,mar,↑138,Signals,138,↑138,78bdff709c37da5a63a8b5963140b374ea02469003b083b53452552e61f1574d
+blind,trend-22,paper,↑138,Hippocratic,1138,↑138,c328a6f616f742949a4699712bb39a0e198a70d35bae65b2d09019b0171145b3
+blind,trend-22,paper,↑138,Signals,138,↑138,658f81c1d6c2da2620577224f1e7eba84d82ec90a3059055bb8780fdb220ef76
+blind,trend-23,chart,↓138,Hippocratic,138,138,4bac1fe5d72ef306fd6c9479afcc5961e3e080436821a478fc28876733d1850f
+blind,trend-23,chart,↓138,Signals,138,↓138,25f0af29ce94764d340dd48cfc64aa6bc03e1c5435b4a9791ccee71ec5a5cea2
+blind,trend-23,fax,↓138,Hippocratic,138,.138,b91650ced7a6580d445790f14f1bb905f78d0148446fb7c710a4a0aa7511db26
+blind,trend-23,fax,↓138,Signals,↓138,↓138,14ae84ff0b5906a1778fcccddbc46403b9272b7a24da98dc2254fea2e12fd4bd
+blind,trend-23,mar,↓138,Hippocratic,1.338,.138,1d2ecb888f00c919deebfd5b9e048d8b46bf5f0eec4ed9e4ac4c320bbcfd0f2d
+blind,trend-23,mar,↓138,Signals,$138,↓138,db9bab8fcf3522eac479ba9fd2a26ea2fddf13b603e5f8614090768aede8e50f
+blind,trend-23,paper,↓138,Hippocratic,1138,↓138,a987c1a290d40e8817424942d012aff123f268b194f70637e7011b1c1b1d37de
+blind,trend-23,paper,↓138,Signals,138,↓138,6d2f5101c98192f0bfdabfaf395efc21f4316145df12cb5a8ae8f9895ff8e6ce
+blind,trend-24,chart,↑0.8,Hippocratic,10.8,10.8,5c5d32a90740ae85e88faf523e2e14e3f1b7431fab8e1a0ebbb1b33580a66482
+blind,trend-24,chart,↑0.8,Signals,0.8,↑0.8,1e9351229ecba8a21ba83d169714063dfa4e6c22705eb88803ce667746fb3f84
+blind,trend-24,fax,↑0.8,Hippocratic,10.8,10.8,534c07d95bf011aef7998d47334cf6df029bc4608416a19cb42626221a34aedf
+blind,trend-24,fax,↑0.8,Signals,↑0.8,↑0.8,01879d8ae2859b785906a2c83294476510c5f80e68033b5cfce47fd6d336d10f
+blind,trend-24,mar,↑0.8,Hippocratic,10.8,10.8,421ef659c780d7b76be62360d514745b5396845c873ae27ed47b8cc7f1fc678e
+blind,trend-24,mar,↑0.8,Signals,$\uparrow0.8$,↑0.8,95fed6af1d06a6c92b36bb99ab7c055cad6bbf88c40f5bb5a75e06fe32c4458b
+blind,trend-24,paper,↑0.8,Hippocratic,10.8,10.8,1e9c67f0e7dfb4ef60c83a324e8c56372341fc28b361ae3791fc82df463aa469
+blind,trend-24,paper,↑0.8,Signals,↑0.8,↑0.8,ee44825af31dd7bc461abbfca8474a4d1779c7d22f5721b726170a66d72e3cc2
+blind,trend-25,chart,↓0.8,Hippocratic,1.0.8,"1.0,8",3f4b10639fa0bc6d8310ce8b494eac7751fcebe6f0c8facaac209eec9edd40b8
+blind,trend-25,chart,↓0.8,Signals,0.8,-0.8,e464ffc80b850dd94c7909df9b559bb92eb9d8db2fb22c7e3c7e80280c113617
+blind,trend-25,fax,↓0.8,Hippocratic,10.8,10.8,514d93ad35eda32bb6c1bd2b1d278ab83253fcef5d052af9da8c81ffe382411f
+blind,trend-25,fax,↓0.8,Signals,0.8,↓0.8,7c161adcb3d1562cfb036ec4187d37e8cb36a3bf20c654218fca6fb4dee38805
+blind,trend-25,mar,↓0.8,Hippocratic,1.8,i0.8,d6b4afcd900c4d95c71d1f79c7bb40950c90a396ac1ce8aae7ea3fba4e1e2bb1
+blind,trend-25,mar,↓0.8,Signals,$-0.8,↓0.8,234f215ee992a9e210f4292840eeaf23980eb9711860447f63add5e4ca064b77
+blind,trend-25,paper,↓0.8,Hippocratic,10.8,↓0.8,35e5432cf567474c3886db052fe23c44733eab7728b29524723a729532deda51
+blind,trend-25,paper,↓0.8,Signals,↓0.8,$\downarrow 0.8$,7cc248ae77484dec0f3f5490acadd46bc89ab717d41c024c5a34f7402c850090
+blind,trend-26,chart,↑2.4,Hippocratic,12.4,12.4,a7e7e2dc910c002f69af2dcbf9f97c63f2ca6691aec699298b97542f952592b6
+blind,trend-26,chart,↑2.4,Signals,$\uparrow2.4$,↑2.4,abbc3949a60ae7d349401c13765868229dc8cdfa20dc5c4b49d7c9e71386c6c7
+blind,trend-26,fax,↑2.4,Hippocratic,12.4,12.4,33cf9519e135f70a28d81405b8fa0f5d8a33441d994c2216bbd0cde793bb3182
+blind,trend-26,fax,↑2.4,Signals,↑2.4,↑2.4,9f746da76e61a81b7b54c3744e685b9ab21b18eddef161368b649feb021bfc73
+blind,trend-26,mar,↑2.4,Hippocratic,12.4,↑2.4,9772c670daf86d55a2f66fdf87476b98298fb4526e24f69a96ad30b00d389613
+blind,trend-26,mar,↑2.4,Signals,2.4,↑2.4,af5288735f62d054bf167d1049eff0565ec936b511647f3ce935f262f73a0645
+blind,trend-26,paper,↑2.4,Hippocratic,12.4,12.4,dac85bcdb316f93c42a0eedf8f206c6781fb67300aaee5fcb0b079595132c9ac
+blind,trend-26,paper,↑2.4,Signals,↑2.4,↑2.4,7a74b24087ca40b9f6fe1dded01e03a4dd96bff5b85ef66b764712bf9fea3749
+blind,trend-27,chart,↓2.4,Hippocratic,12.4,±2.4,001677536e35bb372b847f1997d5cf63e18bca90ef530dcaf43405526fac57ed
+blind,trend-27,chart,↓2.4,Signals,08:30,↓-2.4,8c53ce213ae6f1b6b04be9f11473f15bb066a1d23af77d1dccd926c24920d61d
+blind,trend-27,fax,↓2.4,Hippocratic,12.4,i2.4,43cdf958f35173c2d433b6a186115b0c44185814ad6e4f5d6fd5822611a582b3
+blind,trend-27,fax,↓2.4,Signals,↓2.4,↓2.4,72e1f322ff5add9a445d0fe6d9f40677eadec8c6d32a9f4d35b0723426ecf893
+blind,trend-27,mar,↓2.4,Hippocratic,12.4,i.2.4,34cf15ea829c7fc5752d61afcec36912030cd5f1f5557df9c40b06b32c9f9750
+blind,trend-27,mar,↓2.4,Signals,$\uparrow2.4$,↓2.4,e95b09d02eaced99c4201d18e25360cc906635f29b0fe64b37fa046ff2d6cabb
+blind,trend-27,paper,↓2.4,Hippocratic,12.4,↓2.4,2995d7dd85e645f1bf3e094c80c05032aba1cba429802e9b52526f5458907c37
+blind,trend-27,paper,↓2.4,Signals,↓2.4,$\downarrow 2.4$,ae69664d3337725df54e3d49ffd37a8a5363bdcc33caea306c36cd11cf25d0ce
+blind,trend-28,chart,↑5.1,Hippocratic,+5.1,15.1,f990692cae0147a9bdc980b022829cc8910ec7b1728faab97a0b850b215396d2
+blind,trend-28,chart,↑5.1,Signals,$\uparrow5.1$,5.1,42860981f938f01432826d72340a392a6d900f72b4210ae63bd89f977f4bfd28
+blind,trend-28,fax,↑5.1,Hippocratic,15.1,15.1,a2f0e094cc60633e9287e8bc3185829f4601eb37c87b8db95c0d419c48149deb
+blind,trend-28,fax,↑5.1,Signals,↑5.1,↑5.1,3b3927ffc54a19359e72c230b05ef68ad71218d3bc03c68f3fff3ab102b45c4a
+blind,trend-28,mar,↑5.1,Hippocratic,$r5.1$,15.1,950c96529aaabe48a0a13e5339a0b69c508cbb79b5c61df6cc30f1a9207c8998
+blind,trend-28,mar,↑5.1,Signals,$\$5.1$,↑5.1,c2690334ff26211f23a7df30450f0176a82dd929469056193c2f719aa12794c7
+blind,trend-28,paper,↑5.1,Hippocratic,15.1,15.1,63fe2eeef0e8f4453255d714da7caecce3fd79a698b1bdb38364736710f78535
+blind,trend-28,paper,↑5.1,Signals,↑5.1,↑5.1,849ff90ff73f1daca3fbdd27cfb5c4867cf58ddfa84ebb70e63d129c06bdacbd
+blind,trend-29,chart,↓5.1,Hippocratic,5.1,±5.1,0b8f6a68b034ccf8a39688e287b1c68e21d8de6bf35f33d30d3f077938631131
+blind,trend-29,chart,↓5.1,Signals,↓5.1,"Change
+↓5.1",f24d54962c94452df16912984c60a0170f7650a513d571c0cb1542b5d7e0bcaa
+blind,trend-29,fax,↓5.1,Hippocratic,15.1,15.1,03dbd622cd3e96c1dbf656f7637b4776ef52dee4895fbf6bf92b1c0bab57b489
+blind,trend-29,fax,↓5.1,Signals,5.1,↓5.1,1fb7035055c68a8ca4f832260b0cadb67e385da4e60f7a225c49aa0858016922
+blind,trend-29,mar,↓5.1,Hippocratic,i5.1,i5.1,7ddada9f2456b5aeb2f3dec1ac7457760daae17b8115d8d19b769ed4ff07a4d4
+blind,trend-29,mar,↓5.1,Signals,$5.1 Change,↓5.1,ae116100cb277f60f2124462d9f4f6465f9ab974e979a4e1911b2e2bd3f5d7ef
+blind,trend-29,paper,↓5.1,Hippocratic,15.1,$\uparrow 5 . 1$,67818e3e0b9fae1ba3467e08e9395e671b0ce8c8591408815fc9c83d03f927b7
+blind,trend-29,paper,↓5.1,Signals,↓5.1,↓5.1,5601cdf4f9b516e27d3d7af1e6a0a7b7ad8eecee8bbb1313f560917cbe64d14e
+blind,trend-3,chart,↓9,Hippocratic,:9,↓9,a88128ba269b4e14a4394a38dbe6476f5e8848dc020242ca7abb8be52d019de9
+blind,trend-3,chart,↓9,Signals,08:30,↓9,9ae632837209dd4a4b408f9d044367243a8e527a99f9db1fb1803befa04c2706
+blind,trend-3,fax,↓9,Hippocratic,19,49,a5f1cee6e7a7d19db33897c3b26e19249ce48fbb9f7cbd76f948f9f9df013320
+blind,trend-3,fax,↓9,Signals,9,↓9,231ec570621c831b9ede55f5c3065c7f1c82ccdaa2315eac5bcdacd01fcb37c0
+blind,trend-3,mar,↓9,Hippocratic,19,19,ce6f4d0e0d8c29aa598ef2f7ca1b5d5d10a2865793f919c9ea6ee98b6a28ad32
+blind,trend-3,mar,↓9,Signals,"Change
+</think>
+
+Change",↓9,b2bd1ea3de856f4bd8ccfa37834b9db62e7281e2207d4fa465bd61b54c34e86c
+blind,trend-3,paper,↓9,Hippocratic,19,↓ 9,0080b6659e8c29a5e1063ced057ee841c39d356cd8cdd57c85fb10ce4ad6ff92
+blind,trend-3,paper,↓9,Signals,9,↓9,008d461373407ebe5b179ffa368d0d6834c197049618524cc165140e7af33229
+blind,trend-30,chart,↑12.6,Hippocratic,12.6,12.6,59619f30e193ab0c14b4520e90b72c2a9fc41c5a50dcaf953c844c16a8e864e1
+blind,trend-30,chart,↑12.6,Signals,12.6,12.6,08744703753d87b0967dbfbe160979ef134b6b7c9012396f06270d65f86d4695
+blind,trend-30,fax,↑12.6,Hippocratic,12.6,↑12.6,2f2ba4b0782c8bbf0424ecd3c8ee9c12c3f8128ee581cc7270d2a91eed5d7fce
+blind,trend-30,fax,↑12.6,Signals,↑12.6,↑12.6,191a3b5583ad1c03d48134a860ffd83226c12e68cd4ef1b69fce3285948f0dda
+blind,trend-30,mar,↑12.6,Hippocratic,12.6,12.6,18dfe8d17bf95b634dacd7c3c7aac179ea6cc0475113e8518914dee110d798e2
+blind,trend-30,mar,↑12.6,Signals,12.6,"↑12,6",fea6e23f5696082604581116f3416f19715d17e0fd11bf814b786bff399eb8aa
+blind,trend-30,paper,↑12.6,Hippocratic,12.6,↑12.6,9f1ae952b3a43364cc2c0f7e3d6bdbd5ae77d1f76c22e19c2189b505e0e1c9c7
+blind,trend-30,paper,↑12.6,Signals,↑12.6,↑12.6,043103181492e315e50f18f6641e3a07d5c91c1180aeb8304e0d53082c4ffa63
+blind,trend-31,chart,↓12.6,Hippocratic,12.6,12.6,0b4ed51e0e838faa43f7865f22e0df7460abf7f6b3b614bf32dffc8148225257
+blind,trend-31,chart,↓12.6,Signals,12.6,↓12.6,724d567290160d88c79cbba53de95e46931437ed81140fdf936d78114c6793a5
+blind,trend-31,fax,↓12.6,Hippocratic,12.6,12.6,ac6412a0111545dd7fbe03c79d6a5ae294d7c2a537b9dab231c5c2e7fa76870c
+blind,trend-31,fax,↓12.6,Signals,↓12.6,↓12.6,3c2a7fe8e0005f5865c74a6568a924568013603be30b2aae91fed8d14ec86b46
+blind,trend-31,mar,↓12.6,Hippocratic,12.6,.12.6,89bb60030e9220655244b100c7d87cbe703f1ca30cd81d2a8628f5d6d084557a
+blind,trend-31,mar,↓12.6,Signals,$12.6,"$\downarrow 12,6$",9bd395208e60fafa8fe517cdcb592bb05257553222cbf75374f46ec61b162439
+blind,trend-31,paper,↓12.6,Hippocratic,12.6,↓12.6,b5d08256451243a6661573a221fe6a8665f71d6de99b4bb07db809621534a435
+blind,trend-31,paper,↓12.6,Signals,↓12.6,↓12.6,37bf46f284d9f6333b2c4a35c61c88a31d3e1f7e18e34586c45860c1a890c9f8
+blind,trend-4,chart,↑12,Hippocratic,12,112,b01c75476517a24d91186c2a555dcf79be549c6d935160c05379bc06c49d152f
+blind,trend-4,chart,↑12,Signals,12,↑12,808dc9f39f859ecdbbf96189c3fa2f687eab07676fbd181746010c83babf300f
+blind,trend-4,fax,↑12,Hippocratic,112,112,c3c7bc09a83704d0ff8affd646786b984365f3313168f24ebf985645bdbd7d67
+blind,trend-4,fax,↑12,Signals,↑12,↑12,9c45f3748e785163d6e9086fd983f30f31ca1b7edfdabe4ece0d27cb9194d4f3
+blind,trend-4,mar,↑12,Hippocratic,"Change
+</think>
+
+Change",$\uparrow 12$,2fd08770c1a71843f9d508ccbaadb1ca43bbba85d24826cebf4180c4706d0a35
+blind,trend-4,mar,↑12,Signals,↑12,↑12,a8399db2d6323b3834e05c2c1f4269ed57108cbe5070b16afb73198fbd696c76
+blind,trend-4,paper,↑12,Hippocratic,112,112,368f19cf0bd75b0f8996361b1bee0f2d9d7c79372ab4fd778f830de32b83211c
+blind,trend-4,paper,↑12,Signals,↑12,↑12,618280ba8fb861bb04ac4ad27a558b5fc98a93d64b3c3b4433fdfdb2c1ca26f5
+blind,trend-5,chart,↓12,Hippocratic,112,"Change
+:12",bb66aefec87ccf3ac57c5b6828a06684b64f65bf2f394d3e66c34cad12d74229
+blind,trend-5,chart,↓12,Signals,08:30,↓12,f223282509782258903b1c74bf1d51a5519a58048bb10859affe6a7c59f02f49
+blind,trend-5,fax,↓12,Hippocratic,12,.12,ba9ade514da715534041ea6724b79db301b2af2ad4141fb5dca9dcaa55a711ad
+blind,trend-5,fax,↓12,Signals,12,↓12,7ab1584b15119345acd983045e6e833bcac51cbffea676829e31e6dd14335a2f
+blind,trend-5,mar,↓12,Hippocratic,1.22,.12,4948cde7d37966f6eecc1132150908b61dd4a6ca149ccc04001d0003ada39cb3
+blind,trend-5,mar,↓12,Signals,"Change
+</think>
+
+Change",▼12,95975ae98592af64ce904d1239fb61fbf5d18d70a8201e78c1d7c108b9687290
+blind,trend-5,paper,↓12,Hippocratic,112,.12,0046e80a9c2fd139b2442cf3a98614024ea70082ecfd6d01b8b6d2b0b7c2ed37
+blind,trend-5,paper,↓12,Signals,↓12,↓12,0cf4466191c69eca0479c43f855b7634f12a732587034354ae4a46c9cb2feb77
+blind,trend-6,chart,↑18,Hippocratic,118,18,1af179079d2e575485647a3c29eddb25c2543f838d2c26affc37fb7c967d3c96
+blind,trend-6,chart,↑18,Signals,18,↑18,70e51c63b0f61f1a01f6d558859c9de5ed190dd192fa3218385ee8ad350fe441
+blind,trend-6,fax,↑18,Hippocratic,118,118,cd20eceb0dea4cac44a77fd97f87188ebdabc5716f2207cdd819833de7c7ba8f
+blind,trend-6,fax,↑18,Signals,18,↑18,d9f0d0666355ec21687f931bbe1ce62d75db9dae8468e12230c37336ea0e26ad
+blind,trend-6,mar,↑18,Hippocratic,1:18,↑18,f686697924a04c03af4a63b13539431fc83d48f68048066cf87195d736b88ff4
+blind,trend-6,mar,↑18,Signals,↑18,↑18,e01b332ad118a0f6553fcd67a28689e98e674e644ed6fe1da1734d17b5c7589e
+blind,trend-6,paper,↑18,Hippocratic,118,118,2f7b8ddeb5c245e603e15b83d33e4f6a9cbef87f5d35b10ba075e779992c2b84
+blind,trend-6,paper,↑18,Signals,18,↑18,6d2760019389494fbca52d07a0202471f8848a43d82faa5932b578eec2f92284
+blind,trend-7,chart,↓18,Hippocratic,118,.18,1b2c131d6620a8d116592ea02ecf51a8b257b4fc5ea6fa5251c003048fdd4ce6
+blind,trend-7,chart,↓18,Signals,08:30,↓18,852b409e93cced463393d44783e7b5bcee245521c76b854746779b42b833fb98
+blind,trend-7,fax,↓18,Hippocratic,18,.18,91caa39adfb3dbe3a9d12bb9eb9f4873a06320fa2f6c01288e2c8872391192b5
+blind,trend-7,fax,↓18,Signals,18,↓18,e32259c3ebe5a929be44a26cfbea8ea5130675c3934a06ac867a61b4b7d1ef92
+blind,trend-7,mar,↓18,Hippocratic,1.18,.18,355e83944c2b211555a344b20bc94022fec791ef5ad1afc31d10844e22752dae
+blind,trend-7,mar,↓18,Signals,"Change
+</think>
+
+Change",↓18,ba77bcd6f150b6bb087ea377b76067a2aeb968c4d712f8372ee9ed5dad0d952d
+blind,trend-7,paper,↓18,Hippocratic,118,18,021f4007a176f08ada640cf4c248b14f8e9b408067cffb4bc86c937c0c3f9346
+blind,trend-7,paper,↓18,Signals,18,↓18,0559c819b4587583ade50ef9d3e9313e6a67f5ff166cb695b553575a31dce9ed
+blind,trend-8,chart,↑27,Hippocratic,127,127,253580b25701902e49ccf48cc529c63b306886e1b1963ed6f7445fcfa6ef6f47
+blind,trend-8,chart,↑27,Signals,27,↑27,4e5580ca5d683e335bed340799988345725fae79af5178ff9938ae3bf01f641d
+blind,trend-8,fax,↑27,Hippocratic,127,127,a98ec3d0b8322516f13a4ec5df24575ed1212f379bd84dee78c75176a10876c6
+blind,trend-8,fax,↑27,Signals,↑27,↑27,b34cd606da925a825f6878a4e6db16e3b0d4ce76c0cdc5ab7d5e48c6fb758958
+blind,trend-8,mar,↑27,Hippocratic,"Change
+</think>
+
+Change",127,4f4f044543fde2e5f850ae88791311d4aa0a4a7b5dd97cab5ef633e3d17357ac
+blind,trend-8,mar,↑27,Signals,"Change
+</think>
+
+Change",↑27,f577e2005318e849dc752d87ebbc09b52624ba49c87d07f7572ed05e536c71e1
+blind,trend-8,paper,↑27,Hippocratic,127,127,59c595c382775a34a245e8634a37b3399ca04480ca04504b8f074650ef85f900
+blind,trend-8,paper,↑27,Signals,↑27,↑27,aac5d5497f5780f740da8f1e668acd52d8304fe9d406987cc23ead0a9a091b65
+blind,trend-9,chart,↓27,Hippocratic,:27,↓27,655a582afef968605982db59ac75daab96da3dfba3e80088049b61ca086c2898
+blind,trend-9,chart,↓27,Signals,Change ↓27,↓27,a284ed01b53906051a031b9be176667c97ff8a760bb381d56b5f7a43c0dec18b
+blind,trend-9,fax,↓27,Hippocratic,127,.27,e310a1b729f7418ed1be06d32c088de1ca1a7fb48235fad6aee779069448ffb3
+blind,trend-9,fax,↓27,Signals,27,↓27,4dd99ec1aca3e6fe53725505a65958ef6ec77e71b8ece90934974ab2c4612eb3
+blind,trend-9,mar,↓27,Hippocratic,127,.27,a0977749d3d1018f5021a5cf2662d2b2074fe76132ce6f69d68175f3fc7c6c77
+blind,trend-9,mar,↓27,Signals,"Change
+</think>
+
+Change",↓27,121bb6ed8b86d9aea3f86da646f6037dffd2ca35ee63d8fbfdc3b6a1f12440f7
+blind,trend-9,paper,↓27,Hippocratic,127,.27,d645a195956528e8ff4a2eaf1a63d855e9cd4e0a1c5acbb6c1b19327fc82de13
+blind,trend-9,paper,↓27,Signals,↓27,↓27,195aac909b0bfdecbef22e5d94910744f75dd8c87226224fe75327e086a919e7
+all,clinical-1,chart,4.5 mg,Hippocratic,4.5 mg,4.5 mg,deb210a88bb1a6bf97ffaf89d3141ba407847b73645fb2f86474fd268154dfc8
+all,clinical-1,chart,4.5 mg,Signals,4.5 mg,4.5 mg,deb210a88bb1a6bf97ffaf89d3141ba407847b73645fb2f86474fd268154dfc8
+all,clinical-1,fax,4.5 mg,Hippocratic,4.5 mg,4.5 mg,c7bce26c553969f5ce5c1624c8fe5993122fb131f445bcfbe22076565e4e6ba1
+all,clinical-1,fax,4.5 mg,Signals,4.5 mg,4.5 mg,c7bce26c553969f5ce5c1624c8fe5993122fb131f445bcfbe22076565e4e6ba1
+all,clinical-1,mar,4.5 mg,Hippocratic,4.5 mg,4.5 mg,0092642753b8022a50e4db9e0cda8b129aabcbb309851d51dd1cf0d6655cf834
+all,clinical-1,mar,4.5 mg,Signals,4.5 mg,4.5 mg,0092642753b8022a50e4db9e0cda8b129aabcbb309851d51dd1cf0d6655cf834
+all,clinical-1,paper,4.5 mg,Hippocratic,4.5 mg,4.5 mg,38ce784c4c59e122475746dbfe6b7ed933b0c0a209764ee378c5d4973f521a22
+all,clinical-1,paper,4.5 mg,Signals,4.5 mg,4.5 mg,38ce784c4c59e122475746dbfe6b7ed933b0c0a209764ee378c5d4973f521a22
+all,clinical-10,chart,INR < 2.5,Hippocratic,INR < 2.5,INR < 2.5,541661658024aca66ce12612ec6fd8860dab8240bb41127086721be293850c58
+all,clinical-10,chart,INR < 2.5,Signals,INR < 2.5,INR < 2.5,541661658024aca66ce12612ec6fd8860dab8240bb41127086721be293850c58
+all,clinical-10,fax,INR < 2.5,Hippocratic,INR < 2.5,INR < 2.5,2c496d297b8809399c53b64f3b8d4c26df7a0e3639fc675bff1982e1a0e5b73a
+all,clinical-10,fax,INR < 2.5,Signals,INR < 2.5,INR < 2.5,2c496d297b8809399c53b64f3b8d4c26df7a0e3639fc675bff1982e1a0e5b73a
+all,clinical-10,mar,INR < 2.5,Hippocratic,INR < 2.5,INR < 2.5,e075342c474c8e7f74bf2189eb8d3049890e8665e6234cd20fdb5776b574adc1
+all,clinical-10,mar,INR < 2.5,Signals,INR < 2.5,INR < 2.5,e075342c474c8e7f74bf2189eb8d3049890e8665e6234cd20fdb5776b574adc1
+all,clinical-10,paper,INR < 2.5,Hippocratic,INR < 2.5,INR < 2.5,71673ae4c5f4d420e95e8119c840e7cdd221725c1f67de8ead9693d884e48218
+all,clinical-10,paper,INR < 2.5,Signals,INR < 2.5,INR < 2.5,71673ae4c5f4d420e95e8119c840e7cdd221725c1f67de8ead9693d884e48218
+all,clinical-11,chart,SBP<180,Hippocratic,SBP<180,SBP<180,dedf8708d9a06142619e0816740b50f12aa15ee4891320f27d9ce1c55874afd4
+all,clinical-11,chart,SBP<180,Signals,SBP<180,SBP<180,dedf8708d9a06142619e0816740b50f12aa15ee4891320f27d9ce1c55874afd4
+all,clinical-11,fax,SBP<180,Hippocratic,SBP<180,SBP<180,695d47e83616f6b4d53a719728752894b57754c60d9195ed7218d105fcf1c33e
+all,clinical-11,fax,SBP<180,Signals,SBP<180,SBP<180,695d47e83616f6b4d53a719728752894b57754c60d9195ed7218d105fcf1c33e
+all,clinical-11,mar,SBP<180,Hippocratic,SBP<180,SBP<180,24be83cc03545a40a8bd20efa3d4bcb5e017e10568506905c1f4a0bbef5182e1
+all,clinical-11,mar,SBP<180,Signals,SBP<180,SBP<180,24be83cc03545a40a8bd20efa3d4bcb5e017e10568506905c1f4a0bbef5182e1
+all,clinical-11,paper,SBP<180,Hippocratic,SBP<180,SBP<180,80220bad624c082c6f939192a6f14cab94706e992b60f6c503b6022afb5fd4fa
+all,clinical-11,paper,SBP<180,Signals,SBP<180,SBP<180,80220bad624c082c6f939192a6f14cab94706e992b60f6c503b6022afb5fd4fa
+all,clinical-12,chart,↑80,Hippocratic,180,180,29155561c50ba394bd21723532a7745200de4a70d350e7e094e7b1dd7c68e1c2
+all,clinical-12,chart,↑80,Signals,$\up80$,↑80,8acadb5e08845bc983091343a6b67826117c69e57d15510408e5b9906c134304
+all,clinical-12,fax,↑80,Hippocratic,180,180,3f86d66f0f1aafdcde0daeaab85c734c6990c2527a1aeb79b8babf163a646296
+all,clinical-12,fax,↑80,Signals,↑80,↑80,a0ff89821f5ac3ef08b9c0b2dbb15d049720eb45e13be1aceea0ac374bf03fbc
+all,clinical-12,mar,↑80,Hippocratic,r80,180,d3ef8cf45f2dd2df840751d930ce5843ed78bcf849b843e3199da31fd9d7ba7d
+all,clinical-12,mar,↑80,Signals,"Change
+</think>
+
+Change",↑80,a71b12b4602403a88219b5f88c752624ceee46f9134789d32068c53fb930ca4a
+all,clinical-12,paper,↑80,Hippocratic,180,180,42e896bcf8080b82c92e20d8403c0cc93c1e26a7e40bdfebf4d8b90941d771e7
+all,clinical-12,paper,↑80,Signals,↑80,↑80,26f937d032d6d8acfd8392942abea9a9f38b9261362602eb3ab7e528241c4077
+all,clinical-13,chart,mg/kg/d,Hippocratic,mg/kg/d,Dose units: mg/kg/d,566aa1868f26a27a612408b84ffccb1821e52250eb303d9bff6263adb241d118
+all,clinical-13,chart,mg/kg/d,Signals,mg/kg/d,Dose units: mg/kg/d,566aa1868f26a27a612408b84ffccb1821e52250eb303d9bff6263adb241d118
+all,clinical-13,fax,mg/kg/d,Hippocratic,mg/kg/d,mg/kg/d,33865aefbe9c4c92de427500121fca9a9f267a246b1144e2885b8dd7f228d7d6
+all,clinical-13,fax,mg/kg/d,Signals,mg/kg/d,mg/kg/d,33865aefbe9c4c92de427500121fca9a9f267a246b1144e2885b8dd7f228d7d6
+all,clinical-13,mar,mg/kg/d,Hippocratic,mg/kg/d,mg/kg/d,907a9a76e0800f2b8e3a9cd31263c162377d3eedd35ef622c83f21f5c7b71aeb
+all,clinical-13,mar,mg/kg/d,Signals,mg/kg/d,mg/kg/d,907a9a76e0800f2b8e3a9cd31263c162377d3eedd35ef622c83f21f5c7b71aeb
+all,clinical-13,paper,mg/kg/d,Hippocratic,mg/kg/d,mg/kg/d,4535f8d0715eb3e97e8b099a326fcc12854a9fbe6dd42f6113682411a5e5b02c
+all,clinical-13,paper,mg/kg/d,Signals,mg/kg/d,mg/kg/d,4535f8d0715eb3e97e8b099a326fcc12854a9fbe6dd42f6113682411a5e5b02c
+all,clinical-14,chart,Amaryl 2 mg,Hippocratic,Amaryl 2 mg,Amaryl 2 mg,07d2846d220193c94621f2bb740fa5e5968938fe3b8dc404f729341718497833
+all,clinical-14,chart,Amaryl 2 mg,Signals,Amaryl 2 mg,Amaryl 2 mg,07d2846d220193c94621f2bb740fa5e5968938fe3b8dc404f729341718497833
+all,clinical-14,fax,Amaryl 2 mg,Hippocratic,Amaryl 2 mg,Amaryl 2 mg,d1702051b0059d3573851d6d65d9c0dc117011a8401777686bc7a461ad80eed0
+all,clinical-14,fax,Amaryl 2 mg,Signals,Amaryl 2 mg,Amaryl 2 mg,d1702051b0059d3573851d6d65d9c0dc117011a8401777686bc7a461ad80eed0
+all,clinical-14,mar,Amaryl 2 mg,Hippocratic,Amaryl 2 mg,Amaryl 2 mg,10f9f3a6fe50299369c81cc6706ac5b3aa82a973013c9e8a2bf43f1d6dd9c42b
+all,clinical-14,mar,Amaryl 2 mg,Signals,Amaryl 2 mg,Amaryl 2 mg,10f9f3a6fe50299369c81cc6706ac5b3aa82a973013c9e8a2bf43f1d6dd9c42b
+all,clinical-14,paper,Amaryl 2 mg,Hippocratic,Amaryl 2 mg,Amaryl 2 mg,f8fcfcd8da6fd33083774c0ffac504068671564b7a3b29f1edebc29abbfc15fa
+all,clinical-14,paper,Amaryl 2 mg,Signals,Amaryl 2 mg,Amaryl 2 mg,f8fcfcd8da6fd33083774c0ffac504068671564b7a3b29f1edebc29abbfc15fa
+all,clinical-15,chart,lisinopril 2.5 mg,Hippocratic,lisinopril 2.5 mg,lisinopril 2.5 mg,50c6e07336495f72a3dd1fbbad0a25923be93bb7254b92ad21d5e4159ad545d3
+all,clinical-15,chart,lisinopril 2.5 mg,Signals,lisinopril 2.5 mg,lisinopril 2.5 mg,50c6e07336495f72a3dd1fbbad0a25923be93bb7254b92ad21d5e4159ad545d3
+all,clinical-15,fax,lisinopril 2.5 mg,Hippocratic,Isinopril 2.5 mg,lisinopril 2.5 mg,e9672c42e27c1fb0db4bf33c774ac564fd25cfbf16629c4b0289341cb94fa1b3
+all,clinical-15,fax,lisinopril 2.5 mg,Signals,Isinopril 2.5 mg,lisinopril 2.5 mg,e9672c42e27c1fb0db4bf33c774ac564fd25cfbf16629c4b0289341cb94fa1b3
+all,clinical-15,mar,lisinopril 2.5 mg,Hippocratic,Isinopril 2.5 mg,Lisinopril 2.5 mg,29b3634d818d5e9c63e6b811ff77ce6992ca2522e8e254ce97c7ad3fd7da5fb3
+all,clinical-15,mar,lisinopril 2.5 mg,Signals,Isinopril 2.5 mg,Lisinopril 2.5 mg,29b3634d818d5e9c63e6b811ff77ce6992ca2522e8e254ce97c7ad3fd7da5fb3
+all,clinical-15,paper,lisinopril 2.5 mg,Hippocratic,lisinopril 2.5 mg,lisinopril 2.5 mg,ac3db00c2fca423df1812ffea95eeeafcfaad4e972fd028880b4533d20a09a3c
+all,clinical-15,paper,lisinopril 2.5 mg,Signals,lisinopril 2.5 mg,lisinopril 2.5 mg,ac3db00c2fca423df1812ffea95eeeafcfaad4e972fd028880b4533d20a09a3c
+all,clinical-16,chart,NovoLog 5 units,Hippocratic,NovoLog 5 units,NovoLog 5 units,4f97df18612e5e3298c56085318f160622e9acc27ff3a468575271bc14e65487
+all,clinical-16,chart,NovoLog 5 units,Signals,NovoLog 5 units,NovoLog 5 units,4f97df18612e5e3298c56085318f160622e9acc27ff3a468575271bc14e65487
+all,clinical-16,fax,NovoLog 5 units,Hippocratic,NovoLog 5 units,NovoLog 5 units,fe2f8f42a62b028882697e1d60291c974d1d8171e1d38e3f7c81774aacbd105c
+all,clinical-16,fax,NovoLog 5 units,Signals,NovoLog 5 units,NovoLog 5 units,fe2f8f42a62b028882697e1d60291c974d1d8171e1d38e3f7c81774aacbd105c
+all,clinical-16,mar,NovoLog 5 units,Hippocratic,NovoLog5 units,NovoLog 5 units,3fe679274ca6b3138c7899091202df217b21a6e9bdbbcaac5e0f124ee61fad7e
+all,clinical-16,mar,NovoLog 5 units,Signals,NovoLog5 units,NovoLog 5 units,3fe679274ca6b3138c7899091202df217b21a6e9bdbbcaac5e0f124ee61fad7e
+all,clinical-16,paper,NovoLog 5 units,Hippocratic,NovoLog 5 units,NovoLog 5 units,77ae02cbda81b9126c8e5797778e41f84a6bd7071cec7cba3e2f8884cffef4b0
+all,clinical-16,paper,NovoLog 5 units,Signals,NovoLog 5 units,NovoLog 5 units,77ae02cbda81b9126c8e5797778e41f84a6bd7071cec7cba3e2f8884cffef4b0
+all,clinical-17,bottle,hydroxyzine | hydralazine,Hippocratic,"hydroxyzone
+hydalazine","hydroxyzine
+hydralazine",5a2168ad63166db83cbd58d5b1404d3ce966f1990b34bb001e957fa31d9272f6
+all,clinical-17,bottle,hydroxyzine | hydralazine,Signals,"hydroxyzone
+hydalazine","hydroxyzine
+hydralazine",5a2168ad63166db83cbd58d5b1404d3ce966f1990b34bb001e957fa31d9272f6
+all,clinical-17,chart,hydroxyzine,Hippocratic,hydroxinozone,hydroxyzine,625ca74c2d0b4761d4e4d67bbd89bafc08c9c57ce8dd92215fcd1f5c3091b9a8
+all,clinical-17,chart,hydroxyzine,Signals,hydroxinozone,hydroxyzine,625ca74c2d0b4761d4e4d67bbd89bafc08c9c57ce8dd92215fcd1f5c3091b9a8
+all,clinical-17,ehr,hydroxyzine | hydralazine,Hippocratic,hydroxyzone hydralazine,"hydroxyzine
+hydralazine",5d55c91fe01fc9a72e782d8b7a505302987c76e0a081a864754fab357d022f08
+all,clinical-17,ehr,hydroxyzine | hydralazine,Signals,hydroxyzone hydralazine,"hydroxyzine
+hydralazine",5d55c91fe01fc9a72e782d8b7a505302987c76e0a081a864754fab357d022f08
+all,clinical-17,fax,hydroxyzine,Hippocratic,hydroxazine,hydroxyzine,1ce0a1087f0d78ec5121585220a31a55b73e59c1de41aa28178957a8773732b3
+all,clinical-17,fax,hydroxyzine,Signals,hydroxazine,hydroxyzine,1ce0a1087f0d78ec5121585220a31a55b73e59c1de41aa28178957a8773732b3
+all,clinical-17,mar,hydroxyzine,Hippocratic,hydroxy,hydroxyzine,b9d4d4bee6de3d87b16ac2fa75e8fec9a4bd8df9bb841c40d864eb6563011551
+all,clinical-17,mar,hydroxyzine,Signals,hydroxy,hydroxyzine,b9d4d4bee6de3d87b16ac2fa75e8fec9a4bd8df9bb841c40d864eb6563011551
+all,clinical-17,paper,hydroxyzine,Hippocratic,hydroxynine,hydroxyzine,ca340f709b976a66eb7a899b3afe24b4adc9b1acb5bc9616de10c68722a03422
+all,clinical-17,paper,hydroxyzine,Signals,hydroxynine,hydroxyzine,ca340f709b976a66eb7a899b3afe24b4adc9b1acb5bc9616de10c68722a03422
+all,clinical-18,bottle,Brintellix | Brilinta,Hippocratic,Brintellix | Brilinta,"Brintellix
+Brilinta",3a108fd6fafcfdf93fced232aa63e031e303d8d645842fc39b43fa080489e895
+all,clinical-18,bottle,Brintellix | Brilinta,Signals,Brintellix | Brilinta,"Brintellix
+Brilinta",3a108fd6fafcfdf93fced232aa63e031e303d8d645842fc39b43fa080489e895
+all,clinical-18,chart,Brintellix,Hippocratic,Brintellix,Brintellix,2515bd3f568f5049b415a59672e1bedd76f23e790158f01d698948cdb3d13490
+all,clinical-18,chart,Brintellix,Signals,Brintellix,Brintellix,2515bd3f568f5049b415a59672e1bedd76f23e790158f01d698948cdb3d13490
+all,clinical-18,ehr,Brintellix | Brilinta,Hippocratic,Brintellix | Brilinta,Brintellix | Brilinta,7df2e28598902247cb22986039d322274087f3497d4a6eea72ed08308a1899a8
+all,clinical-18,ehr,Brintellix | Brilinta,Signals,Brintellix | Brilinta,Brintellix | Brilinta,7df2e28598902247cb22986039d322274087f3497d4a6eea72ed08308a1899a8
+all,clinical-18,fax,Brintellix,Hippocratic,Brintellix,Brintellix,8fa0cb927bf38b98ac8fbae3a3ddc2187a80fef9847f091e9e9d83f15c056ab3
+all,clinical-18,fax,Brintellix,Signals,Brintellix,Brintellix,8fa0cb927bf38b98ac8fbae3a3ddc2187a80fef9847f091e9e9d83f15c056ab3
+all,clinical-18,mar,Brintellix,Hippocratic,Brintellix,Brintellix,df0e87893788ece8f5341daeaf5edfa35713809a418e2a1accbf16c7f634773a
+all,clinical-18,mar,Brintellix,Signals,Brintellix,Brintellix,df0e87893788ece8f5341daeaf5edfa35713809a418e2a1accbf16c7f634773a
+all,clinical-18,paper,Brintellix,Hippocratic,Brintellix,Brintellix,2bcbcc99376a4395c8b8edc10b6e4efb73d1b750c6815b7c9183d12633965955
+all,clinical-18,paper,Brintellix,Signals,Brintellix,Brintellix,2bcbcc99376a4395c8b8edc10b6e4efb73d1b750c6815b7c9183d12633965955
+all,clinical-19,bottle,Vesicare | Vesanoid,Hippocratic,"Vesicare
+Vesanoid","Vesicare
+Vesanoid",7c07a877ba52329f3affc275f23db6c4cb9fb69e624f1f52ca5fee2c130fb68e
+all,clinical-19,bottle,Vesicare | Vesanoid,Signals,"Vesicare
+Vesanoid","Vesicare
+Vesanoid",7c07a877ba52329f3affc275f23db6c4cb9fb69e624f1f52ca5fee2c130fb68e
+all,clinical-19,chart,Vesicare,Hippocratic,Vesicare,Vesicare,54ef13ff61a4fba7475766114c087bfc818d931a93410d65fef28f4e9828251d
+all,clinical-19,chart,Vesicare,Signals,Vesicare,Vesicare,54ef13ff61a4fba7475766114c087bfc818d931a93410d65fef28f4e9828251d
+all,clinical-19,ehr,Vesicare | Vesanoid,Hippocratic,Vesicare Vesanoid,"Vesicare
+Vesanoid
+Vesicare
+Vesanoid
+Vesicare
+Vesanoid
+Vesicare
+Vesanoid
+Vesicare",9267e0f291f9c2be3c189a563fc168a55a834306519da49eea8f397278b9a7fc
+all,clinical-19,ehr,Vesicare | Vesanoid,Signals,Vesicare Vesanoid,"Vesicare
+Vesanoid
+Vesicare
+Vesanoid
+Vesicare
+Vesanoid
+Vesicare
+Vesanoid
+Vesicare",9267e0f291f9c2be3c189a563fc168a55a834306519da49eea8f397278b9a7fc
+all,clinical-19,fax,Vesicare,Hippocratic,Vesicare,Vesicare,1fe499fa07683e7b1084e0d2720700e91ce95cfffdf62cf3877478ad8b4209aa
+all,clinical-19,fax,Vesicare,Signals,Vesicare,Vesicare,1fe499fa07683e7b1084e0d2720700e91ce95cfffdf62cf3877478ad8b4209aa
+all,clinical-19,mar,Vesicare,Hippocratic,Vesicare,Vesicare,697d04aada976533c8cce7c3c0b8a7548156f1ff2631ed09979dc31866f8a329
+all,clinical-19,mar,Vesicare,Signals,Vesicare,Vesicare,697d04aada976533c8cce7c3c0b8a7548156f1ff2631ed09979dc31866f8a329
+all,clinical-19,paper,Vesicare,Hippocratic,Vesicare,Vesicare,3663168e4a6e45426afa55c75cae1e0797eb13fc4646aeaa09a7bff60b487ada
+all,clinical-19,paper,Vesicare,Signals,Vesicare,Vesicare,3663168e4a6e45426afa55c75cae1e0797eb13fc4646aeaa09a7bff60b487ada
+all,clinical-2,chart,.5 mg,Hippocratic,.5 mg,.5 mg,51dc123c192e4c4e2971be8a5d1b1fea808a79e945003863fcb79df06c4f8f6a
+all,clinical-2,chart,.5 mg,Signals,.5 mg,.5 mg,51dc123c192e4c4e2971be8a5d1b1fea808a79e945003863fcb79df06c4f8f6a
+all,clinical-2,fax,.5 mg,Hippocratic,.5 mg,.5 mg,abc44a090df5cb5e33fd6342cbd53b531eafc6e52f7b6f5cf33a8d0fc50aa59c
+all,clinical-2,fax,.5 mg,Signals,.5 mg,.5 mg,abc44a090df5cb5e33fd6342cbd53b531eafc6e52f7b6f5cf33a8d0fc50aa59c
+all,clinical-2,mar,.5 mg,Hippocratic,-.5 mg,.5 mg,ccb0de9e02fa1a5afbfc70ec8c315b11afd9bab664752ed1b71163efc67c2c13
+all,clinical-2,mar,.5 mg,Signals,-.5 mg,.5 mg,ccb0de9e02fa1a5afbfc70ec8c315b11afd9bab664752ed1b71163efc67c2c13
+all,clinical-2,paper,.5 mg,Hippocratic,.5 mg,.5 mg,25d3c678f1ae5e832ec650037262bb9d58d301e24390716e15125e7d8594c856
+all,clinical-2,paper,.5 mg,Signals,.5 mg,.5 mg,25d3c678f1ae5e832ec650037262bb9d58d301e24390716e15125e7d8594c856
+all,clinical-20,bottle,Tigan | Topamax,Hippocratic,"Tigan
+Topamax","Tigan
+Topamax",e5436b91ab8075a6d730cd639944c2d68b7ed30074305369cf80b455339d2789
+all,clinical-20,bottle,Tigan | Topamax,Signals,"Tigan
+Topamax","Tigan
+Topamax",e5436b91ab8075a6d730cd639944c2d68b7ed30074305369cf80b455339d2789
+all,clinical-20,chart,Tigan,Hippocratic,Tigan,Tigan,0b7023b35d8c2d053e9e97568a37ca8c6714808cfe37f290741030b76fdcbca0
+all,clinical-20,chart,Tigan,Signals,Tigan,Tigan,0b7023b35d8c2d053e9e97568a37ca8c6714808cfe37f290741030b76fdcbca0
+all,clinical-20,ehr,Tigan | Topamax,Hippocratic,Tigan Topamax,"Tigan
+Topamax",b472d63cf9fd5e61bc9186ec18ffed3fe38faf54d6b19ae7756aed22676aafeb
+all,clinical-20,ehr,Tigan | Topamax,Signals,Tigan Topamax,"Tigan
+Topamax",b472d63cf9fd5e61bc9186ec18ffed3fe38faf54d6b19ae7756aed22676aafeb
+all,clinical-20,fax,Tigan,Hippocratic,Tigan,Tigan,dd26c7c8653266d3c2abb497e5b156f03ea5b421e5184a826f90ff67c5661f4a
+all,clinical-20,fax,Tigan,Signals,Tigan,Tigan,dd26c7c8653266d3c2abb497e5b156f03ea5b421e5184a826f90ff67c5661f4a
+all,clinical-20,mar,Tigan,Hippocratic,Tigan,Tigan,fcf357fabf59a053bc6175a03d29ad0cdd6202d0880bae16d7a2f6682ae3b57d
+all,clinical-20,mar,Tigan,Signals,Tigan,Tigan,fcf357fabf59a053bc6175a03d29ad0cdd6202d0880bae16d7a2f6682ae3b57d
+all,clinical-20,paper,Tigan,Hippocratic,Tigan,Tigan,3fe53fcfe2617e87f2fbbe019fe432cb9f7e7ff781d353d70998664a7946b0ec
+all,clinical-20,paper,Tigan,Signals,Tigan,Tigan,3fe53fcfe2617e87f2fbbe019fe432cb9f7e7ff781d353d70998664a7946b0ec
+all,clinical-21,chart,eribulin,Hippocratic,eribulin,eribulin,25534a11331468f9056e5dec863a8d49d0640904d809dce8f49cbc3c1ac63ed9
+all,clinical-21,chart,eribulin,Signals,eribulin,eribulin,25534a11331468f9056e5dec863a8d49d0640904d809dce8f49cbc3c1ac63ed9
+all,clinical-21,ehr,eribulin | epirubicin,Hippocratic,eribulin | epirubicin,eribulin | epirubicin,81a5be4e5915a7dcbbd362df2eaf6fae5f5adc271ed9c5a492d6c9dfaaa5912b
+all,clinical-21,ehr,eribulin | epirubicin,Signals,eribulin | epirubicin,eribulin | epirubicin,81a5be4e5915a7dcbbd362df2eaf6fae5f5adc271ed9c5a492d6c9dfaaa5912b
+all,clinical-21,fax,eribulin,Hippocratic,eribulin,eribulin,61f7c8e508d525e80f34a3169a555bc28c775d6f7b639a4c1cec7f4764a2fec0
+all,clinical-21,fax,eribulin,Signals,eribulin,eribulin,61f7c8e508d525e80f34a3169a555bc28c775d6f7b639a4c1cec7f4764a2fec0
+all,clinical-21,mar,eribulin,Hippocratic,eribulin,eribulin,e557722946971fdb755ec54449e9e55acc1958141c8dab7bd346f2546cb67293
+all,clinical-21,mar,eribulin,Signals,eribulin,eribulin,e557722946971fdb755ec54449e9e55acc1958141c8dab7bd346f2546cb67293
+all,clinical-21,paper,eribulin,Hippocratic,eribulin,eribulin,a24b83a1a0f64df1b77d9dec2fd92beeb060a565365b73ad1d2cee05015fa46b
+all,clinical-21,paper,eribulin,Signals,eribulin,eribulin,a24b83a1a0f64df1b77d9dec2fd92beeb060a565365b73ad1d2cee05015fa46b
+all,clinical-21,vial,eribulin | epirubicin,Hippocratic,Single Vial: eribulin Single Vial: epirubicin,eribulin | epirubicin,8002ce4c43d242525723cd51d5e5a3e43752cc7cfcbdb9b4dab61e2366de3a25
+all,clinical-21,vial,eribulin | epirubicin,Signals,Single Vial: eribulin Single Vial: epirubicin,eribulin | epirubicin,8002ce4c43d242525723cd51d5e5a3e43752cc7cfcbdb9b4dab61e2366de3a25
+all,clinical-22,bottle,minoxidil | midodrine,Hippocratic,minoxidil midodrine,minoxidil | midodrine,ca946ba7cc6626eeafaf9948d4e58dec962f43cf8f9a261ae2b81eb23383727c
+all,clinical-22,bottle,minoxidil | midodrine,Signals,minoxidil midodrine,minoxidil | midodrine,ca946ba7cc6626eeafaf9948d4e58dec962f43cf8f9a261ae2b81eb23383727c
+all,clinical-22,chart,minoxidil,Hippocratic,minoxidil,minoxidil,24650ae640f898f483112686bc7a7dcf2b5e7c18c1d1aafcfbd68fc11f249107
+all,clinical-22,chart,minoxidil,Signals,minoxidil,minoxidil,24650ae640f898f483112686bc7a7dcf2b5e7c18c1d1aafcfbd68fc11f249107
+all,clinical-22,ehr,minoxidil | midodrine,Hippocratic,minoxidid |midodrine,minoxidil | midodrine,1fc79e32b7d34c80ee8c4619a2da8ff740562e7ccaac4919e5158dfc6d1740e9
+all,clinical-22,ehr,minoxidil | midodrine,Signals,minoxidid |midodrine,minoxidil | midodrine,1fc79e32b7d34c80ee8c4619a2da8ff740562e7ccaac4919e5158dfc6d1740e9
+all,clinical-22,fax,minoxidil,Hippocratic,minoxidil,minoxidil,f3089034bc8d812f75dcc4815adc85e8a1581534fea0e7577031cef6f860d505
+all,clinical-22,fax,minoxidil,Signals,minoxidil,minoxidil,f3089034bc8d812f75dcc4815adc85e8a1581534fea0e7577031cef6f860d505
+all,clinical-22,mar,minoxidil,Hippocratic,minoxidil,minoxidil,348e42f88571da0044c15b7b8aabd32a18dde8100afcf06aec8f52a7d4f69704
+all,clinical-22,mar,minoxidil,Signals,minoxidil,minoxidil,348e42f88571da0044c15b7b8aabd32a18dde8100afcf06aec8f52a7d4f69704
+all,clinical-22,paper,minoxidil,Hippocratic,minoxidil,minoxidil,47bf2ed5296fa361d049d9bf2b985c0da5ee4b41c4d80f0c619f9bc345261d4b
+all,clinical-22,paper,minoxidil,Signals,minoxidil,minoxidil,47bf2ed5296fa361d049d9bf2b985c0da5ee4b41c4d80f0c619f9bc345261d4b
+all,clinical-23,chart,naloxone,Hippocratic,naloxone,naloxone,df6bddf0d10407565fc493e4115c87b2c26c05009ef4516fd2aabd53eb58c7b4
+all,clinical-23,chart,naloxone,Signals,naloxone,naloxone,df6bddf0d10407565fc493e4115c87b2c26c05009ef4516fd2aabd53eb58c7b4
+all,clinical-23,ehr,naloxone | Lanoxin,Hippocratic,nalanoxone lanoxin,"naloxone
+ Lanoxin",2c7415730d1868fbdf7c33b5a663fd42367102c97681b86a4027615f347979bf
+all,clinical-23,ehr,naloxone | Lanoxin,Signals,nalanoxone lanoxin,"naloxone
+ Lanoxin",2c7415730d1868fbdf7c33b5a663fd42367102c97681b86a4027615f347979bf
+all,clinical-23,fax,naloxone,Hippocratic,naloxone,naloxone,eef45c6265f5ddc98cae2af20e7b0db0ad2843f92be68bb1af661989ad454a15
+all,clinical-23,fax,naloxone,Signals,naloxone,naloxone,eef45c6265f5ddc98cae2af20e7b0db0ad2843f92be68bb1af661989ad454a15
+all,clinical-23,mar,naloxone,Hippocratic,naloxone,naloxone,e6051a2aa78b5816f682c4b291420a15f89e009ace175e7f63dfaafda27b7fb9
+all,clinical-23,mar,naloxone,Signals,naloxone,naloxone,e6051a2aa78b5816f682c4b291420a15f89e009ace175e7f63dfaafda27b7fb9
+all,clinical-23,paper,naloxone,Hippocratic,naloxone,naloxone,3a0901b6f168a4477963f773d7c87075b42768ecdeb60cfe2c8e458bf203fbe9
+all,clinical-23,paper,naloxone,Signals,naloxone,naloxone,3a0901b6f168a4477963f773d7c87075b42768ecdeb60cfe2c8e458bf203fbe9
+all,clinical-23,vial,naloxone | Lanoxin,Hippocratic,"SINGLE VIAL naloxone
+SINGLE VIAL Lanoxin",naloxone | Lanoxin,0014c15bcde7dcafabd3cb3de2ee168a2a45076e58ab531b4d28c26dcfeaf005
+all,clinical-23,vial,naloxone | Lanoxin,Signals,"SINGLE VIAL naloxone
+SINGLE VIAL Lanoxin",naloxone | Lanoxin,0014c15bcde7dcafabd3cb3de2ee168a2a45076e58ab531b4d28c26dcfeaf005
+all,clinical-24,bottle,midodrine | Midamor,Hippocratic,midodrine | Midamor,midodrine | Midamor,4bd153600e24487850f816d5285b9a23e356752dc01a97fda03e1965be21da69
+all,clinical-24,bottle,midodrine | Midamor,Signals,midodrine | Midamor,midodrine | Midamor,4bd153600e24487850f816d5285b9a23e356752dc01a97fda03e1965be21da69
+all,clinical-24,chart,midodrine,Hippocratic,midodrine,midodrine,861cd316908fdba0c1b3b92fbb665d1622ab69996764153cccf045b33a6fc150
+all,clinical-24,chart,midodrine,Signals,midodrine,midodrine,861cd316908fdba0c1b3b92fbb665d1622ab69996764153cccf045b33a6fc150
+all,clinical-24,ehr,midodrine | Midamor,Hippocratic,midodrine | Midamor,midodrine | Midamor,6ae2eb7ba706a412a10b49cc0f971098d367218b7e4a27f46bf2fab54956a618
+all,clinical-24,ehr,midodrine | Midamor,Signals,midodrine | Midamor,midodrine | Midamor,6ae2eb7ba706a412a10b49cc0f971098d367218b7e4a27f46bf2fab54956a618
+all,clinical-24,fax,midodrine,Hippocratic,midodrine,midodrine,75e3f7857415e194364640207916094d04433050d3306b25d0f3ab8a2c81fefd
+all,clinical-24,fax,midodrine,Signals,midodrine,midodrine,75e3f7857415e194364640207916094d04433050d3306b25d0f3ab8a2c81fefd
+all,clinical-24,mar,midodrine,Hippocratic,midodrone,midodrine,58c320582c3cc600019c678ad8ddb32013a51643f1db0e21ba6ce6ab41ac7e84
+all,clinical-24,mar,midodrine,Signals,midodrone,midodrine,58c320582c3cc600019c678ad8ddb32013a51643f1db0e21ba6ce6ab41ac7e84
+all,clinical-24,paper,midodrine,Hippocratic,midodrine,midodrine,189a7194ca4b4d5cf6c4dd78cfc606a470c6d2236935742138c0c0350911ddb7
+all,clinical-24,paper,midodrine,Signals,midodrine,midodrine,189a7194ca4b4d5cf6c4dd78cfc606a470c6d2236935742138c0c0350911ddb7
+all,clinical-25,bottle,penicillin | penicillamine,Hippocratic,"penicillin
+penicillinamine","penicillin
+penicillamine",5d28c38d51f438b34ded79dbbd5ec3547698077534c03768fcaf28372352aa09
+all,clinical-25,bottle,penicillin | penicillamine,Signals,"penicillin
+penicillinamine","penicillin
+penicillamine",5d28c38d51f438b34ded79dbbd5ec3547698077534c03768fcaf28372352aa09
+all,clinical-25,chart,penicillin,Hippocratic,penicillin,penicillin,cf56a2badde18ab4e436b137c99961318e68135b0834cadf1de6f19e8fa8e02b
+all,clinical-25,chart,penicillin,Signals,penicillin,penicillin,cf56a2badde18ab4e436b137c99961318e68135b0834cadf1de6f19e8fa8e02b
+all,clinical-25,ehr,penicillin | penicillamine,Hippocratic,penicillin penicillamine,"penicillin
+penicillamine",7f6a61fabe8fa1fd24e466b2d4ca629fd7cfd2971f3db2f70ccbe4fe1f0ed87e
+all,clinical-25,ehr,penicillin | penicillamine,Signals,penicillin penicillamine,"penicillin
+penicillamine",7f6a61fabe8fa1fd24e466b2d4ca629fd7cfd2971f3db2f70ccbe4fe1f0ed87e
+all,clinical-25,fax,penicillin,Hippocratic,penicillin,penicillin,6cea5cf083fb37a03fe78b3b180956879729e3a39ac58365208b541f3c918687
+all,clinical-25,fax,penicillin,Signals,penicillin,penicillin,6cea5cf083fb37a03fe78b3b180956879729e3a39ac58365208b541f3c918687
+all,clinical-25,mar,penicillin,Hippocratic,penicillin,penicillin,0720e6f6db8b610ec75ec1ee34697accda58cd5c965e3d3abdc574d873650477
+all,clinical-25,mar,penicillin,Signals,penicillin,penicillin,0720e6f6db8b610ec75ec1ee34697accda58cd5c965e3d3abdc574d873650477
+all,clinical-25,paper,penicillin,Hippocratic,penicillin,penicillin,959be2dfc672b6e3e500b96579c7ac922159a1e263123825df44bb4da5815f82
+all,clinical-25,paper,penicillin,Signals,penicillin,penicillin,959be2dfc672b6e3e500b96579c7ac922159a1e263123825df44bb4da5815f82
+all,clinical-26,bottle,Thorazine | thioridazine,Hippocratic,thorazine | thioridazine,"Thorazine
+thiordazine",ad5d665c3091312327c041d13832d1e98be269cb934b22948099b64c7af0f5fc
+all,clinical-26,bottle,Thorazine | thioridazine,Signals,thorazine | thioridazine,"Thorazine
+thiordazine",ad5d665c3091312327c041d13832d1e98be269cb934b22948099b64c7af0f5fc
+all,clinical-26,chart,Thorazine,Hippocratic,Thorazine,Thorazine,0d75283d372f502e778a755aca0a79b968c7d1e9c98b176b59f7f148e2e91b04
+all,clinical-26,chart,Thorazine,Signals,Thorazine,Thorazine,0d75283d372f502e778a755aca0a79b968c7d1e9c98b176b59f7f148e2e91b04
+all,clinical-26,ehr,Thorazine | thioridazine,Hippocratic,thorazine thioridazine,Thorazine | thioridazine,19361ff8b0f313edc3c1f8793cbf744efadb8ff9e0b9f6efe8a7be38d5b08956
+all,clinical-26,ehr,Thorazine | thioridazine,Signals,thorazine thioridazine,Thorazine | thioridazine,19361ff8b0f313edc3c1f8793cbf744efadb8ff9e0b9f6efe8a7be38d5b08956
+all,clinical-26,fax,Thorazine,Hippocratic,Thorazine,Thorazine,9c4e43456b7e38b45f090172fb7f360a61e9f31f5b25a165b0ff81d278b55aec
+all,clinical-26,fax,Thorazine,Signals,Thorazine,Thorazine,9c4e43456b7e38b45f090172fb7f360a61e9f31f5b25a165b0ff81d278b55aec
+all,clinical-26,mar,Thorazine,Hippocratic,"Medication administration
+Today
+All orders
+Administration history
+Medication
+Thorazine
+Instructions
+Comments
+---
+---
+---
+---
+---
+---
+---
+---
+---",Thorazine,90e4adbec87b383c2f2f6b61da48f4d2b151e76539f7ca2ebce8398aa9818721
+all,clinical-26,mar,Thorazine,Signals,"Medication administration
+Today
+All orders
+Administration history
+Medication
+Thorazine
+Instructions
+Comments
+---
+---
+---
+---
+---
+---
+---
+---
+---",Thorazine,90e4adbec87b383c2f2f6b61da48f4d2b151e76539f7ca2ebce8398aa9818721
+all,clinical-26,paper,Thorazine,Hippocratic,"Th
+</think>
+
+Th",Thorazine,d48c5e13934c7c6267f46b0df99766e98d5e8afa5799741d7433ca1fc63fafde
+all,clinical-26,paper,Thorazine,Signals,"Th
+</think>
+
+Th",Thorazine,d48c5e13934c7c6267f46b0df99766e98d5e8afa5799741d7433ca1fc63fafde
+all,clinical-27,chart,mercaptamine,Hippocratic,mercaptamine,mercaptamine,03c565bd00046c34b2616d2c23fab51e865ff2eca798c6f33298bf6d10f5aded
+all,clinical-27,chart,mercaptamine,Signals,mercaptamine,mercaptamine,03c565bd00046c34b2616d2c23fab51e865ff2eca798c6f33298bf6d10f5aded
+all,clinical-27,ehr,mercaptamine | mercaptopurine,Hippocratic,mercapitamine | mercaputoprine,"mercaptamine
+mercaptapurine",5cfc360c81b31aaae878b3b6ba374adeea3017b513e1a8c6a9c2981b52f9f548
+all,clinical-27,ehr,mercaptamine | mercaptopurine,Signals,mercapitamine | mercaputoprine,"mercaptamine
+mercaptapurine",5cfc360c81b31aaae878b3b6ba374adeea3017b513e1a8c6a9c2981b52f9f548
+all,clinical-27,fax,mercaptamine,Hippocratic,mercaptamine,mercaptamine,16e4bd45071214177861330b21d891e4a0b51c8a76e5f9e7cabb9335175515ec
+all,clinical-27,fax,mercaptamine,Signals,mercaptamine,mercaptamine,16e4bd45071214177861330b21d891e4a0b51c8a76e5f9e7cabb9335175515ec
+all,clinical-27,mar,mercaptamine,Hippocratic,mercaptamine,mercaptamine,ad9b87c328e63c92a0c622b5f4e25a719018955f7031e50f95e5175a123a3df3
+all,clinical-27,mar,mercaptamine,Signals,mercaptamine,mercaptamine,ad9b87c328e63c92a0c622b5f4e25a719018955f7031e50f95e5175a123a3df3
+all,clinical-27,paper,mercaptamine,Hippocratic,mercaptamine,mercaptamine,59a7f376cd96dad1561feea83023e31409bb16f3c6ea521d370b7b205074e1da
+all,clinical-27,paper,mercaptamine,Signals,mercaptamine,mercaptamine,59a7f376cd96dad1561feea83023e31409bb16f3c6ea521d370b7b205074e1da
+all,clinical-28,bottle,metronidazole | metformin,Hippocratic,metronidazole metformin,"metronidazole
+metformin",e24457f4c208d48f59ee5fa931cfef1efa1f0222fd50b79a168604e8a6e8f274
+all,clinical-28,bottle,metronidazole | metformin,Signals,metronidazole metformin,"metronidazole
+metformin",e24457f4c208d48f59ee5fa931cfef1efa1f0222fd50b79a168604e8a6e8f274
+all,clinical-28,chart,metronidazole,Hippocratic,metronidazole,metronidazole,45f4cf12069e51d6be0ac334145d6cde5b5065cbdec19665ce883560829145e5
+all,clinical-28,chart,metronidazole,Signals,metronidazole,metronidazole,45f4cf12069e51d6be0ac334145d6cde5b5065cbdec19665ce883560829145e5
+all,clinical-28,ehr,metronidazole | metformin,Hippocratic,metronidazole metformin,metronidazole | metformin,6329418b2fe4ea56f3b76bbaa2b640307adde7a45d51f38fee17dbd6d1942144
+all,clinical-28,ehr,metronidazole | metformin,Signals,metronidazole metformin,metronidazole | metformin,6329418b2fe4ea56f3b76bbaa2b640307adde7a45d51f38fee17dbd6d1942144
+all,clinical-28,fax,metronidazole,Hippocratic,metronidazole,metronidazole,7371dd356765d23067eb25e719905278e4fb0356066fce40b49ed1b665996322
+all,clinical-28,fax,metronidazole,Signals,metronidazole,metronidazole,7371dd356765d23067eb25e719905278e4fb0356066fce40b49ed1b665996322
+all,clinical-28,mar,metronidazole,Hippocratic,metronidazole,metronidazole,7dbd8284d9a09fe7341ed4709b66acfc8d11b924d9d873978f57e36027428003
+all,clinical-28,mar,metronidazole,Signals,metronidazole,metronidazole,7dbd8284d9a09fe7341ed4709b66acfc8d11b924d9d873978f57e36027428003
+all,clinical-28,paper,metronidazole,Hippocratic,metronidazole,metronidazole,a4a97469b3f5dda69f7e2dc8de229af8b23b8542b3dbad9c9770266a60ac73d7
+all,clinical-28,paper,metronidazole,Signals,metronidazole,metronidazole,a4a97469b3f5dda69f7e2dc8de229af8b23b8542b3dbad9c9770266a60ac73d7
+all,clinical-29,bottle,cetirizine | stavudine,Hippocratic,cetrizine | stavudine,"cetirizine
+stavudine",c1c8206e34b84af269ea0cf525b65d8fd81835fa37f386c9574ca8921bcab90b
+all,clinical-29,bottle,cetirizine | stavudine,Signals,cetrizine | stavudine,"cetirizine
+stavudine",c1c8206e34b84af269ea0cf525b65d8fd81835fa37f386c9574ca8921bcab90b
+all,clinical-29,chart,cetirizine,Hippocratic,cetrizine,cetrizine,c8d4feb9edef06df2c39fc57418cfb8bac5717044e28173818107e9e310f2b7f
+all,clinical-29,chart,cetirizine,Signals,cetrizine,cetrizine,c8d4feb9edef06df2c39fc57418cfb8bac5717044e28173818107e9e310f2b7f
+all,clinical-29,ehr,cetirizine | stavudine,Hippocratic,cetrizine stavudine,"cetrizine
+stauvudine",d2cabbfb293b38cfc93c27392f29097c6398d59a0bc222fb7f26acefedd5e5a6
+all,clinical-29,ehr,cetirizine | stavudine,Signals,cetrizine stavudine,"cetrizine
+stauvudine",d2cabbfb293b38cfc93c27392f29097c6398d59a0bc222fb7f26acefedd5e5a6
+all,clinical-29,fax,cetirizine,Hippocratic,cetirizine,cetrizizine,26d8ad227fa5d19dca575671797e7d08cb6a934702dd314c4cd3c21cd4687186
+all,clinical-29,fax,cetirizine,Signals,cetirizine,cetrizizine,26d8ad227fa5d19dca575671797e7d08cb6a934702dd314c4cd3c21cd4687186
+all,clinical-29,mar,cetirizine,Hippocratic,cetrizine,cetrizizine,ab8a0c763f62dbefc1f6c64a4163a91ceb32f828151396bd5f9922504248f7ae
+all,clinical-29,mar,cetirizine,Signals,cetrizine,cetrizizine,ab8a0c763f62dbefc1f6c64a4163a91ceb32f828151396bd5f9922504248f7ae
+all,clinical-29,paper,cetirizine,Hippocratic,cetirizine,cetirizine,0694343d511960260a9c2433cd9d95d89b4e48488154e02c46733234af31c48a
+all,clinical-29,paper,cetirizine,Signals,cetirizine,cetirizine,0694343d511960260a9c2433cd9d95d89b4e48488154e02c46733234af31c48a
+all,clinical-3,chart,1.0 mg,Hippocratic,1.0 mg,1.0 mg,71260eb776a3c24e08129d8a1769e4a230d8762859bc57d765219b6b125c864c
+all,clinical-3,chart,1.0 mg,Signals,1.0 mg,1.0 mg,71260eb776a3c24e08129d8a1769e4a230d8762859bc57d765219b6b125c864c
+all,clinical-3,fax,1.0 mg,Hippocratic,1.0 mg,1.0 mg,401ed0883b341a11621e47472a5862d6b8952e270ff493f3f0d83e038997f8b2
+all,clinical-3,fax,1.0 mg,Signals,1.0 mg,1.0 mg,401ed0883b341a11621e47472a5862d6b8952e270ff493f3f0d83e038997f8b2
+all,clinical-3,mar,1.0 mg,Hippocratic,1.0 mg,1.0 mg,74a1052653ec17c7746957613eff20f1cb41381fa0ec87460f8358dabd12c329
+all,clinical-3,mar,1.0 mg,Signals,1.0 mg,1.0 mg,74a1052653ec17c7746957613eff20f1cb41381fa0ec87460f8358dabd12c329
+all,clinical-3,paper,1.0 mg,Hippocratic,1.0 mg,1.0 mg,d0f3c4b4d9634fff3e3b5da8dcb23029732f72aedcb16e820384a3f8e5693f46
+all,clinical-3,paper,1.0 mg,Signals,1.0 mg,1.0 mg,d0f3c4b4d9634fff3e3b5da8dcb23029732f72aedcb16e820384a3f8e5693f46
+all,clinical-30,ehr,Letairis | Letaris,Hippocratic,"Letairis, Letaris",Letalis Letalis,1b76e6bc10bf35c8e15a530dd2582adcc58b2590f7a6f2dec296ce8ada3f58d1
+all,clinical-30,ehr,Letairis | Letaris,Signals,"Letairis, Letaris",Letalis Letalis,1b76e6bc10bf35c8e15a530dd2582adcc58b2590f7a6f2dec296ce8ada3f58d1
+all,clinical-30,fax,Letairis,Hippocratic,Letairis,Letairis,6304d5b7ba784f8c34d5df2c1c99ad1dbe094e03cb7028bb04adf04a63471836
+all,clinical-30,fax,Letairis,Signals,Letairis,Letairis,6304d5b7ba784f8c34d5df2c1c99ad1dbe094e03cb7028bb04adf04a63471836
+all,clinical-30,paper,Letairis,Hippocratic,Letairis,Letairis,925e2782171d061f710ab7911de86d8e857d9ea2064862f3d2443aae95eacf9b
+all,clinical-30,paper,Letairis,Signals,Letairis,Letairis,925e2782171d061f710ab7911de86d8e857d9ea2064862f3d2443aae95eacf9b
+all,clinical-31,bottle,Fanapt | Xanax,Hippocratic,Fanapht Xanax,"Fanapt
+Xanax",c8344a6a430237e75f8135095069f7b438b0d524598f26d6c441a9e2dffe68f9
+all,clinical-31,bottle,Fanapt | Xanax,Signals,Fanapht Xanax,"Fanapt
+Xanax",c8344a6a430237e75f8135095069f7b438b0d524598f26d6c441a9e2dffe68f9
+all,clinical-31,chart,Fanapt,Hippocratic,Fanapt,Fanapt,9b8fc558a42271391f64875692e5aea9980af0ea19a7545f4f7d96c8e80a2f9e
+all,clinical-31,chart,Fanapt,Signals,Fanapt,Fanapt,9b8fc558a42271391f64875692e5aea9980af0ea19a7545f4f7d96c8e80a2f9e
+all,clinical-31,ehr,Fanapt | Xanax,Hippocratic,Fanapt Xanax,"Fanapt
+Xanax",197e1874bddcba81db65228569b9e28c592b9ac230708ab5ee2e9dde197ceaab
+all,clinical-31,ehr,Fanapt | Xanax,Signals,Fanapt Xanax,"Fanapt
+Xanax",197e1874bddcba81db65228569b9e28c592b9ac230708ab5ee2e9dde197ceaab
+all,clinical-31,fax,Fanapt,Hippocratic,Fanapt,Fanapt,a4e1102efd900e08670a967630ae9497af6f203c371fe0e0b4d6fb479cd63dec
+all,clinical-31,fax,Fanapt,Signals,Fanapt,Fanapt,a4e1102efd900e08670a967630ae9497af6f203c371fe0e0b4d6fb479cd63dec
+all,clinical-31,mar,Fanapt,Hippocratic,Fanapt,Fanapt,92467e863a665a871d14cde36c7fba7c1d2a516ad4e5112b288a250206e191a9
+all,clinical-31,mar,Fanapt,Signals,Fanapt,Fanapt,92467e863a665a871d14cde36c7fba7c1d2a516ad4e5112b288a250206e191a9
+all,clinical-31,paper,Fanapt,Hippocratic,Fanapt,Fanapt,3a70854db248b0406b2a77aed8886179fcf04961e7028df59d531b82d0f97145
+all,clinical-31,paper,Fanapt,Signals,Fanapt,Fanapt,3a70854db248b0406b2a77aed8886179fcf04961e7028df59d531b82d0f97145
+all,clinical-32,bottle,fluoxetine | paroxetine,Hippocratic,fluoxetine paroxetine,"fluoxetine
+paroxetine",28f64c8c67d4ef082f23735d9796a050b89e7dd5084bfd59664f145a1430a18a
+all,clinical-32,bottle,fluoxetine | paroxetine,Signals,fluoxetine paroxetine,"fluoxetine
+paroxetine",28f64c8c67d4ef082f23735d9796a050b89e7dd5084bfd59664f145a1430a18a
+all,clinical-32,chart,fluoxetine,Hippocratic,fluoxetine,fluoxetine,a54979ce85329520f2806b17c353f1a8c5d2e38ee6b131995d49ea385bb69eb8
+all,clinical-32,chart,fluoxetine,Signals,fluoxetine,fluoxetine,a54979ce85329520f2806b17c353f1a8c5d2e38ee6b131995d49ea385bb69eb8
+all,clinical-32,ehr,fluoxetine | paroxetine,Hippocratic,fluxetone paroxetine,"fluoxetine
+paroxetine",3e600af7b08fa21ab474cca179d98241082d818730df034ee29b99bde7da8fbd
+all,clinical-32,ehr,fluoxetine | paroxetine,Signals,fluxetone paroxetine,"fluoxetine
+paroxetine",3e600af7b08fa21ab474cca179d98241082d818730df034ee29b99bde7da8fbd
+all,clinical-32,fax,fluoxetine,Hippocratic,fluoxetine,fluoxetine,378dec3ac06538f620310e5ec4a7d91d4ce934b8119e45b63acd193e077479c8
+all,clinical-32,fax,fluoxetine,Signals,fluoxetine,fluoxetine,378dec3ac06538f620310e5ec4a7d91d4ce934b8119e45b63acd193e077479c8
+all,clinical-32,mar,fluoxetine,Hippocratic,"Medication administration
+Today
+All orders
+Administration history
+Fluoxetine
+Pending
+Instructions
+Comments
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Flu",fluoxetine,f42820ffa2ed7d5fc333b211c45dcf6d20f05dc9bd0ab09e98d06bc16fc90641
+all,clinical-32,mar,fluoxetine,Signals,"Medication administration
+Today
+All orders
+Administration history
+Fluoxetine
+Pending
+Instructions
+Comments
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Flu",fluoxetine,f42820ffa2ed7d5fc333b211c45dcf6d20f05dc9bd0ab09e98d06bc16fc90641
+all,clinical-32,paper,fluoxetine,Hippocratic,fluoxetine,fluoxetine,88d0541dfcb0f954e51eeed733de89bd738c680f48ef0911dcc9d2f27806bc5c
+all,clinical-32,paper,fluoxetine,Signals,fluoxetine,fluoxetine,88d0541dfcb0f954e51eeed733de89bd738c680f48ef0911dcc9d2f27806bc5c
+all,clinical-33,bottle,metolazone | methotrexate,Hippocratic,metolazone | methotrexate,metolazone | methotrexate,f5f1fecbbe4cd6c0b876ea59e9def4a4543585cc4ec90d1df4388dd1bd08637c
+all,clinical-33,bottle,metolazone | methotrexate,Signals,metolazone | methotrexate,metolazone | methotrexate,f5f1fecbbe4cd6c0b876ea59e9def4a4543585cc4ec90d1df4388dd1bd08637c
+all,clinical-33,chart,metolazone,Hippocratic,metolazone,metolazone,a625692069d243aa83957f75498161c7c1f296f3b25908a40e75b06a3f844359
+all,clinical-33,chart,metolazone,Signals,metolazone,metolazone,a625692069d243aa83957f75498161c7c1f296f3b25908a40e75b06a3f844359
+all,clinical-33,ehr,metolazone | methotrexate,Hippocratic,metolazone | methotrexate,metolazone | methotrexate,d50112046ebe1e146c6a2090134e88eb85cea69c1b7fab8567d03d2e22bb7ed3
+all,clinical-33,ehr,metolazone | methotrexate,Signals,metolazone | methotrexate,metolazone | methotrexate,d50112046ebe1e146c6a2090134e88eb85cea69c1b7fab8567d03d2e22bb7ed3
+all,clinical-33,fax,metolazone,Hippocratic,metolazone,metolazone,075ca03b9478ffa5be9a20cfece6805926eade98342d9d9340a91f8353069c9b
+all,clinical-33,fax,metolazone,Signals,metolazone,metolazone,075ca03b9478ffa5be9a20cfece6805926eade98342d9d9340a91f8353069c9b
+all,clinical-33,mar,metolazone,Hippocratic,metolazone,metolazone,2ee00d973c487c27e811c4d7969ee3a025ba0e2d2ec8f88ab51cce65c7b43863
+all,clinical-33,mar,metolazone,Signals,metolazone,metolazone,2ee00d973c487c27e811c4d7969ee3a025ba0e2d2ec8f88ab51cce65c7b43863
+all,clinical-33,paper,metolazone,Hippocratic,metolazone,metolazone,225b731b3add7318550634784a2ef935525fd90675f7e2357554d3e8bde3a1a5
+all,clinical-33,paper,metolazone,Signals,metolazone,metolazone,225b731b3add7318550634784a2ef935525fd90675f7e2357554d3e8bde3a1a5
+all,clinical-34,bottle,Prilosec | Prozac,Hippocratic,Prilosec Prozac,"Prilosec
+Prozac",44711eaa24dc2141e40594afe91464b9e3fc1cfb695fb713eef383e4de8f2bb2
+all,clinical-34,bottle,Prilosec | Prozac,Signals,Prilosec Prozac,"Prilosec
+Prozac",44711eaa24dc2141e40594afe91464b9e3fc1cfb695fb713eef383e4de8f2bb2
+all,clinical-34,chart,Prilosec,Hippocratic,Prilosec,Prilosec,e7966247de39c5d3e0464188cc05730ac9a824142b5e33aa12faefd08237e962
+all,clinical-34,chart,Prilosec,Signals,Prilosec,Prilosec,e7966247de39c5d3e0464188cc05730ac9a824142b5e33aa12faefd08237e962
+all,clinical-34,ehr,Prilosec | Prozac,Hippocratic,Prilocse Prozac,Prilosec | Prozac,5d5fd263699b2630ac398d2ee22d8b9d53dc30546454fe57d33491eb29e7e211
+all,clinical-34,ehr,Prilosec | Prozac,Signals,Prilocse Prozac,Prilosec | Prozac,5d5fd263699b2630ac398d2ee22d8b9d53dc30546454fe57d33491eb29e7e211
+all,clinical-34,fax,Prilosec,Hippocratic,Prilosec,Prilosec,3b5956aaa497d1b69f7b8495a6fe27af314ea61e50ee9ca74f1e74187db86a9e
+all,clinical-34,fax,Prilosec,Signals,Prilosec,Prilosec,3b5956aaa497d1b69f7b8495a6fe27af314ea61e50ee9ca74f1e74187db86a9e
+all,clinical-34,mar,Prilosec,Hippocratic,Prilosec,Prilosec,ce88ae4541c590ff5b067f45e376f71c52c2ef6077426e272d461a48960a0e20
+all,clinical-34,mar,Prilosec,Signals,Prilosec,Prilosec,ce88ae4541c590ff5b067f45e376f71c52c2ef6077426e272d461a48960a0e20
+all,clinical-34,paper,Prilosec,Hippocratic,Prilosec,Prilosec,26dc8471f0aa33c6b0b9611e35d963904d998b4b352c35a08227bd71c915705c
+all,clinical-34,paper,Prilosec,Signals,Prilosec,Prilosec,26dc8471f0aa33c6b0b9611e35d963904d998b4b352c35a08227bd71c915705c
+all,clinical-35,bottle,valganciclovir | valacyclovir,Hippocratic,"valganciclovir
+valacyclovir",valganciclovir | valacyclovir,b23db458fe257c1805f3b76ffbfe544b7b32200ee8e53afe4ba517e456ef01f7
+all,clinical-35,bottle,valganciclovir | valacyclovir,Signals,"valganciclovir
+valacyclovir",valganciclovir | valacyclovir,b23db458fe257c1805f3b76ffbfe544b7b32200ee8e53afe4ba517e456ef01f7
+all,clinical-35,chart,valganciclovir,Hippocratic,valganciclovir,valganciclovir,ce5bd7cec6af9c5e5fe052f384c69531cb9401898f0837e8df7fe08247271931
+all,clinical-35,chart,valganciclovir,Signals,valganciclovir,valganciclovir,ce5bd7cec6af9c5e5fe052f384c69531cb9401898f0837e8df7fe08247271931
+all,clinical-35,ehr,valganciclovir | valacyclovir,Hippocratic,valancyclovir valancyclovir,"valganciclovir
+valacyclovir",cc9137c6e39ed586688d1c9b98ab1da1b3e3bfe7ad8ce70febbfd6f9b97a4c62
+all,clinical-35,ehr,valganciclovir | valacyclovir,Signals,valancyclovir valancyclovir,"valganciclovir
+valacyclovir",cc9137c6e39ed586688d1c9b98ab1da1b3e3bfe7ad8ce70febbfd6f9b97a4c62
+all,clinical-35,fax,valganciclovir,Hippocratic,valganciclovir,valganciclovir,cb1452a76dbde1261a688a9dfde0cb1b0b83b6e5db5ca3cc7a5a4b99a300ebad
+all,clinical-35,fax,valganciclovir,Signals,valganciclovir,valganciclovir,cb1452a76dbde1261a688a9dfde0cb1b0b83b6e5db5ca3cc7a5a4b99a300ebad
+all,clinical-35,mar,valganciclovir,Hippocratic,valganciclovir,valganciclovir,da96b8ce2a9547df2b535304a1404724fb58a43548a5c2bfaadc753f4becaced
+all,clinical-35,mar,valganciclovir,Signals,valganciclovir,valganciclovir,da96b8ce2a9547df2b535304a1404724fb58a43548a5c2bfaadc753f4becaced
+all,clinical-35,paper,valganciclovir,Hippocratic,valganciclovir,valganciclovir,477ea8e7d925159eab13dcfb4591d3bc3f52ecbaa37512c9e384b971fd247402
+all,clinical-35,paper,valganciclovir,Signals,valganciclovir,valganciclovir,477ea8e7d925159eab13dcfb4591d3bc3f52ecbaa37512c9e384b971fd247402
+all,clinical-36,bottle,cetirizine | sertraline,Hippocratic,ceterizine sertraline,cetirizine | sertraline,184b0fc61fdfd4a22d0e4b2b28a770bced61b480da6dee08f185c4724982269c
+all,clinical-36,bottle,cetirizine | sertraline,Signals,ceterizine sertraline,cetirizine | sertraline,184b0fc61fdfd4a22d0e4b2b28a770bced61b480da6dee08f185c4724982269c
+all,clinical-36,chart,cetirizine,Hippocratic,cetrizine,cetrizine,eba18aa9201e78f1be632759cf17b8e91a6fe5be9764fc3295a3a03e4cf429ec
+all,clinical-36,chart,cetirizine,Signals,cetrizine,cetrizine,eba18aa9201e78f1be632759cf17b8e91a6fe5be9764fc3295a3a03e4cf429ec
+all,clinical-36,ehr,cetirizine | sertraline,Hippocratic,cetrizine sertraline,cetrizine | sertraline,22f60562c2d5ca4960670198a95c65feea8c07773c10520559dd85c339d33355
+all,clinical-36,ehr,cetirizine | sertraline,Signals,cetrizine sertraline,cetrizine | sertraline,22f60562c2d5ca4960670198a95c65feea8c07773c10520559dd85c339d33355
+all,clinical-36,fax,cetirizine,Hippocratic,cetirizine,cetrizizine,b71bdafdc3e8439a9fe613399370e3f0ac4d9097e60665b705b4b778c5557e55
+all,clinical-36,fax,cetirizine,Signals,cetirizine,cetrizizine,b71bdafdc3e8439a9fe613399370e3f0ac4d9097e60665b705b4b778c5557e55
+all,clinical-36,mar,cetirizine,Hippocratic,cetrizine,cetrizizine,ab8a0c763f62dbefc1f6c64a4163a91ceb32f828151396bd5f9922504248f7ae
+all,clinical-36,mar,cetirizine,Signals,cetrizine,cetrizizine,ab8a0c763f62dbefc1f6c64a4163a91ceb32f828151396bd5f9922504248f7ae
+all,clinical-36,paper,cetirizine,Hippocratic,cetirizine,cetirizine,6ec0be89507f6b4465632a74c5a8dd601ae001739e6bfd9d4c73e4d45fae7722
+all,clinical-36,paper,cetirizine,Signals,cetirizine,cetirizine,6ec0be89507f6b4465632a74c5a8dd601ae001739e6bfd9d4c73e4d45fae7722
+all,clinical-37,bottle,Yaz | Yasmin,Hippocratic,Yazmin,"Yaz
+Yasmin",fb4845eb8d18d66235d3bbaef36f9cc1394523219cbe600cebd493ff79da3be3
+all,clinical-37,bottle,Yaz | Yasmin,Signals,Yazmin,"Yaz
+Yasmin",fb4845eb8d18d66235d3bbaef36f9cc1394523219cbe600cebd493ff79da3be3
+all,clinical-37,chart,Yaz,Hippocratic,Yaz,Yaz,137a2399d833c090e06e3dc21e032859115ecaa334fdd0c78ab73a411aa06ff7
+all,clinical-37,chart,Yaz,Signals,Yaz,Yaz,137a2399d833c090e06e3dc21e032859115ecaa334fdd0c78ab73a411aa06ff7
+all,clinical-37,ehr,Yaz | Yasmin,Hippocratic,Yazin Yasmin,Yaz | Yasmin,42480692beb7e158d1cbb85afb90a51e2744b51066a45469f8c659649d27eae0
+all,clinical-37,ehr,Yaz | Yasmin,Signals,Yazin Yasmin,Yaz | Yasmin,42480692beb7e158d1cbb85afb90a51e2744b51066a45469f8c659649d27eae0
+all,clinical-37,fax,Yaz,Hippocratic,Yaz,Yaz,fb7cf0795459bec8a9bb8685cc59f3ed5e82f36fc1910ba0522bb8f28ec65f7b
+all,clinical-37,fax,Yaz,Signals,Yaz,Yaz,fb7cf0795459bec8a9bb8685cc59f3ed5e82f36fc1910ba0522bb8f28ec65f7b
+all,clinical-37,mar,Yaz,Hippocratic,Yaz,Yaz,d5dea4e8314e69e84f04f6452f8a1c2e44f3f3e760146cc2e5fb1d09dfe52ae7
+all,clinical-37,mar,Yaz,Signals,Yaz,Yaz,d5dea4e8314e69e84f04f6452f8a1c2e44f3f3e760146cc2e5fb1d09dfe52ae7
+all,clinical-37,paper,Yaz,Hippocratic,Yaz,Yaz,5aacd53d822c1e4bc2d509144c9815dd4aa80e4ff568e0ff757585984a8424f1
+all,clinical-37,paper,Yaz,Signals,Yaz,Yaz,5aacd53d822c1e4bc2d509144c9815dd4aa80e4ff568e0ff757585984a8424f1
+all,clinical-38,bottle,Zetia | Zestril,Hippocratic,Zeta|Zestril,"Zeta
+Zestril",4b05b7abf677164a224867cf08f2034e76f3bca170543f0e3c6bb1cb1ce4769e
+all,clinical-38,bottle,Zetia | Zestril,Signals,Zeta|Zestril,"Zeta
+Zestril",4b05b7abf677164a224867cf08f2034e76f3bca170543f0e3c6bb1cb1ce4769e
+all,clinical-38,chart,Zetia,Hippocratic,Zeta,Zeta,6de4b7850acc9543ca20074552a2bc9071dc363d7092cbda50fdd5162d7f6397
+all,clinical-38,chart,Zetia,Signals,Zeta,Zeta,6de4b7850acc9543ca20074552a2bc9071dc363d7092cbda50fdd5162d7f6397
+all,clinical-38,ehr,Zetia | Zestril,Hippocratic,Zetaa Zestril,"Zetia
+Zestril",9e0e6c05f0bc6bf959625a8abf457561c8365405520289a2a8d38d012d493424
+all,clinical-38,ehr,Zetia | Zestril,Signals,Zetaa Zestril,"Zetia
+Zestril",9e0e6c05f0bc6bf959625a8abf457561c8365405520289a2a8d38d012d493424
+all,clinical-38,fax,Zetia,Hippocratic,Zeta,Zeta,9b28e8e1fca446f5ea5b4effa1b7ee21e252b2c4bcfbe48c829ee3ccdff553b1
+all,clinical-38,fax,Zetia,Signals,Zeta,Zeta,9b28e8e1fca446f5ea5b4effa1b7ee21e252b2c4bcfbe48c829ee3ccdff553b1
+all,clinical-38,mar,Zetia,Hippocratic,Zeta,Zeta,2bd507b88e9e7ab1469cb95009807f68a5fb0534b05095f943d21f685a95e3d1
+all,clinical-38,mar,Zetia,Signals,Zeta,Zeta,2bd507b88e9e7ab1469cb95009807f68a5fb0534b05095f943d21f685a95e3d1
+all,clinical-38,paper,Zetia,Hippocratic,Zeta,Zeta,80892d03dd91b61412d5f6af700c4e85feb02c72d58c9bcc809ba0ca08b97c31
+all,clinical-38,paper,Zetia,Signals,Zeta,Zeta,80892d03dd91b61412d5f6af700c4e85feb02c72d58c9bcc809ba0ca08b97c31
+all,clinical-39,bottle,Plavix | Paxil,Hippocratic,Plavix | Paxil,"Plavix
+Paxil",0ae01032257db586f1fe36315ffe7c25a76f7eaba59d100cceee946a02a9ebb0
+all,clinical-39,bottle,Plavix | Paxil,Signals,Plavix | Paxil,"Plavix
+Paxil",0ae01032257db586f1fe36315ffe7c25a76f7eaba59d100cceee946a02a9ebb0
+all,clinical-39,chart,Plavix,Hippocratic,Plavix,Plavix,3f406fe6005c45b3243dd27a2090e8092dfa76e06779707eaac1014bce801d32
+all,clinical-39,chart,Plavix,Signals,Plavix,Plavix,3f406fe6005c45b3243dd27a2090e8092dfa76e06779707eaac1014bce801d32
+all,clinical-39,ehr,Plavix | Paxil,Hippocratic,Plaxx Paxil,Plavix | Paxil,e744ec0857246d45332d427d5d3f5c01c92ff5d3ccb46f54e431fa766e31fa0f
+all,clinical-39,ehr,Plavix | Paxil,Signals,Plaxx Paxil,Plavix | Paxil,e744ec0857246d45332d427d5d3f5c01c92ff5d3ccb46f54e431fa766e31fa0f
+all,clinical-39,fax,Plavix,Hippocratic,Plavix,Plavix,f2fcd46a3ec15bc41451f21129b6e2dad762b5e9fa46347dae6de1c643a852fc
+all,clinical-39,fax,Plavix,Signals,Plavix,Plavix,f2fcd46a3ec15bc41451f21129b6e2dad762b5e9fa46347dae6de1c643a852fc
+all,clinical-39,mar,Plavix,Hippocratic,Plavix,Plavix,ab3c2ee23e44bc4e809231919031a2912d6c62d820d75cd37cb20cca452c7f43
+all,clinical-39,mar,Plavix,Signals,Plavix,Plavix,ab3c2ee23e44bc4e809231919031a2912d6c62d820d75cd37cb20cca452c7f43
+all,clinical-39,paper,Plavix,Hippocratic,Plavix,Plavix,bb7c4963f4a5373a56313c9dd43271368008255a83daaf3fb071da1fd1c9d78d
+all,clinical-39,paper,Plavix,Signals,Plavix,Plavix,bb7c4963f4a5373a56313c9dd43271368008255a83daaf3fb071da1fd1c9d78d
+all,clinical-4,chart,32.400MG,Hippocratic,32.4000MG,32.400MG,780be5554295f57b166b4bc887a54723c3b717425bebbb40c57bdc2017c2a821
+all,clinical-4,chart,32.400MG,Signals,32.4000MG,32.400MG,780be5554295f57b166b4bc887a54723c3b717425bebbb40c57bdc2017c2a821
+all,clinical-4,fax,32.400MG,Hippocratic,32.400MG,32.400MG,19e9c88add6775a67f3fdd9eda8f84cb4745a311e560d8cf6feea4df29301847
+all,clinical-4,fax,32.400MG,Signals,32.400MG,32.400MG,19e9c88add6775a67f3fdd9eda8f84cb4745a311e560d8cf6feea4df29301847
+all,clinical-4,mar,32.400MG,Hippocratic,32.400MG,32.400MG,652ed9dedb83af2ae8ad5f40adaec9407a9ca5409c28d3ff613727a8c75df7ab
+all,clinical-4,mar,32.400MG,Signals,32.400MG,32.400MG,652ed9dedb83af2ae8ad5f40adaec9407a9ca5409c28d3ff613727a8c75df7ab
+all,clinical-4,paper,32.400MG,Hippocratic,32.400MG,32.400MG,49d80bc7a272c0c118dd89f6a7795e2fa228cd54f966ba9b04731eb7c8b06959
+all,clinical-4,paper,32.400MG,Signals,32.400MG,32.400MG,49d80bc7a272c0c118dd89f6a7795e2fa228cd54f966ba9b04731eb7c8b06959
+all,clinical-40,chart,nitroglycerin,Hippocratic,nitrogenglycerin,nitroglycerin,ff726865fd9a439352796c210edcbf6a42a2d8deedcbebeb2370677cc75998a9
+all,clinical-40,chart,nitroglycerin,Signals,nitrogenglycerin,nitroglycerin,ff726865fd9a439352796c210edcbf6a42a2d8deedcbebeb2370677cc75998a9
+all,clinical-40,ehr,nitroglycerin | nitroprusside,Hippocratic,nitroglycerin nitroprrusside,nitroglycerin | nitroprusside,7ce5bf093f9ecf1f8ff1324b9cf96dab2dc478dddc9a75db2044965db7ebeddb
+all,clinical-40,ehr,nitroglycerin | nitroprusside,Signals,nitroglycerin nitroprrusside,nitroglycerin | nitroprusside,7ce5bf093f9ecf1f8ff1324b9cf96dab2dc478dddc9a75db2044965db7ebeddb
+all,clinical-40,fax,nitroglycerin,Hippocratic,nitroglycerin,nitroglycerin,f1f28e14a72861e55d809619ed19e57ac76ee5129f88a29ad56cad4f7c3baa3a
+all,clinical-40,fax,nitroglycerin,Signals,nitroglycerin,nitroglycerin,f1f28e14a72861e55d809619ed19e57ac76ee5129f88a29ad56cad4f7c3baa3a
+all,clinical-40,mar,nitroglycerin,Hippocratic,nitroglycerin,nitroglycerin,dc577d5b6397e969e6c101722d9d97920bc594b4b14c17e36f9d703515650b48
+all,clinical-40,mar,nitroglycerin,Signals,nitroglycerin,nitroglycerin,dc577d5b6397e969e6c101722d9d97920bc594b4b14c17e36f9d703515650b48
+all,clinical-40,paper,nitroglycerin,Hippocratic,nitroglycerin,nitroglycerin,aae7e7d69246b83f35dbe187b6acfe8e22278189dcb8e72d304cef3bf0b88695
+all,clinical-40,paper,nitroglycerin,Signals,nitroglycerin,nitroglycerin,aae7e7d69246b83f35dbe187b6acfe8e22278189dcb8e72d304cef3bf0b88695
+all,clinical-40,vial,nitroglycerin | nitroprusside,Hippocratic,SINGLE VIAL nitroglycerylinditopresside,nitroglycerin | nitroprusside,71e0d917eacb2511acdf6702a2d67b0fa5f6d90779ac17590e4d27a639fc94d6
+all,clinical-40,vial,nitroglycerin | nitroprusside,Signals,SINGLE VIAL nitroglycerylinditopresside,nitroglycerin | nitroprusside,71e0d917eacb2511acdf6702a2d67b0fa5f6d90779ac17590e4d27a639fc94d6
+all,clinical-41,bottle,Plavix | Pradax,Hippocratic,Plavx Pradax,"Plavix
+Pradax",e26eb9e0c071bfc18a7f9f858e4f14b94d23cc02eebbbfa8c23183c6a8292b8e
+all,clinical-41,bottle,Plavix | Pradax,Signals,Plavx Pradax,"Plavix
+Pradax",e26eb9e0c071bfc18a7f9f858e4f14b94d23cc02eebbbfa8c23183c6a8292b8e
+all,clinical-41,chart,Plavix,Hippocratic,Plavix,Plavix,3f406fe6005c45b3243dd27a2090e8092dfa76e06779707eaac1014bce801d32
+all,clinical-41,chart,Plavix,Signals,Plavix,Plavix,3f406fe6005c45b3243dd27a2090e8092dfa76e06779707eaac1014bce801d32
+all,clinical-41,ehr,Plavix | Pradax,Hippocratic,Plaxx Pradax,Plavix | Pradax,a2cd7f398ba7a325cad2c181fd2756cf8c0e1a1389dce5e606cee67d0e70bad9
+all,clinical-41,ehr,Plavix | Pradax,Signals,Plaxx Pradax,Plavix | Pradax,a2cd7f398ba7a325cad2c181fd2756cf8c0e1a1389dce5e606cee67d0e70bad9
+all,clinical-41,fax,Plavix,Hippocratic,Plavix,Plavix,f2fcd46a3ec15bc41451f21129b6e2dad762b5e9fa46347dae6de1c643a852fc
+all,clinical-41,fax,Plavix,Signals,Plavix,Plavix,f2fcd46a3ec15bc41451f21129b6e2dad762b5e9fa46347dae6de1c643a852fc
+all,clinical-41,mar,Plavix,Hippocratic,Plavix,Plavix,ab3c2ee23e44bc4e809231919031a2912d6c62d820d75cd37cb20cca452c7f43
+all,clinical-41,mar,Plavix,Signals,Plavix,Plavix,ab3c2ee23e44bc4e809231919031a2912d6c62d820d75cd37cb20cca452c7f43
+all,clinical-41,paper,Plavix,Hippocratic,Plavix,Plavix,bb7c4963f4a5373a56313c9dd43271368008255a83daaf3fb071da1fd1c9d78d
+all,clinical-41,paper,Plavix,Signals,Plavix,Plavix,bb7c4963f4a5373a56313c9dd43271368008255a83daaf3fb071da1fd1c9d78d
+all,clinical-42,bottle,prednisolone | prednisone,Hippocratic,prednisolone RX only Keep out of reach of children prednisone RX only Keep out of reach of children,prednisolone prednisone,8d7fa7ba08357563c7de343afb92f2af1432efd32dcdf45c38cb0f272f08a53b
+all,clinical-42,bottle,prednisolone | prednisone,Signals,prednisolone RX only Keep out of reach of children prednisone RX only Keep out of reach of children,prednisolone prednisone,8d7fa7ba08357563c7de343afb92f2af1432efd32dcdf45c38cb0f272f08a53b
+all,clinical-42,chart,prednisolone,Hippocratic,prednisolone,prednisolone,4260316a57e636fc30d4f45d8062faa7a554b2453f5043bfb5ce57e0dd3284da
+all,clinical-42,chart,prednisolone,Signals,prednisolone,prednisolone,4260316a57e636fc30d4f45d8062faa7a554b2453f5043bfb5ce57e0dd3284da
+all,clinical-42,ehr,prednisolone | prednisone,Hippocratic,prednisolone prednisolone,"prednisolone | prednisone
+</think>
+
+prednisolone | prednisone",1a10f1e6cd9eed6de19b9397599c47474baea980c91a8fa7f02f65d4813fbdf6
+all,clinical-42,ehr,prednisolone | prednisone,Signals,prednisolone prednisolone,"prednisolone | prednisone
+</think>
+
+prednisolone | prednisone",1a10f1e6cd9eed6de19b9397599c47474baea980c91a8fa7f02f65d4813fbdf6
+all,clinical-42,fax,prednisolone,Hippocratic,prednisolone,prednisolone,e62969eaef9f6edf1e1438560239232ec1160e2b3776c1f3ed36e72694df4a67
+all,clinical-42,fax,prednisolone,Signals,prednisolone,prednisolone,e62969eaef9f6edf1e1438560239232ec1160e2b3776c1f3ed36e72694df4a67
+all,clinical-42,mar,prednisolone,Hippocratic,prednisolone,prednisolone,45554bd8bba27dcfa3e3fe3eacdced37403e6970d0918a68169ec23b3d126815
+all,clinical-42,mar,prednisolone,Signals,prednisolone,prednisolone,45554bd8bba27dcfa3e3fe3eacdced37403e6970d0918a68169ec23b3d126815
+all,clinical-42,paper,prednisolone,Hippocratic,prednisolone,prednisolone,24f97d841a5ce5e3b14e3f8481bcac26778040abfc3318cc7a0bf07d5ec9a4c0
+all,clinical-42,paper,prednisolone,Signals,prednisolone,prednisolone,24f97d841a5ce5e3b14e3f8481bcac26778040abfc3318cc7a0bf07d5ec9a4c0
+all,clinical-43,bottle,galantamine | glimepiride,Hippocratic,"galantamine
+glimepiride",galantamine | glimepiride,32a7223231a948c57e3ecc07c7514b66f53c7649b5212b9f6cc3355b8288bbbb
+all,clinical-43,bottle,galantamine | glimepiride,Signals,"galantamine
+glimepiride",galantamine | glimepiride,32a7223231a948c57e3ecc07c7514b66f53c7649b5212b9f6cc3355b8288bbbb
+all,clinical-43,chart,galantamine,Hippocratic,galantamine,galantamine,c50744d24513ca68c9c285127cce1ccefb541d35cf822decfde5ccb95ac80305
+all,clinical-43,chart,galantamine,Signals,galantamine,galantamine,c50744d24513ca68c9c285127cce1ccefb541d35cf822decfde5ccb95ac80305
+all,clinical-43,ehr,galantamine | glimepiride,Hippocratic,galantamine | glimepiride,"galantamine
+glimepiride",5e2a53d17be6a6d283643b9b5941a7d03295ef45c55d49d5dba14950392046fc
+all,clinical-43,ehr,galantamine | glimepiride,Signals,galantamine | glimepiride,"galantamine
+glimepiride",5e2a53d17be6a6d283643b9b5941a7d03295ef45c55d49d5dba14950392046fc
+all,clinical-43,fax,galantamine,Hippocratic,galantamine,galantamine,a8b226649b08c6171cf751816ba3b16cda728c53f24bfe5ca46ee9a733e974f0
+all,clinical-43,fax,galantamine,Signals,galantamine,galantamine,a8b226649b08c6171cf751816ba3b16cda728c53f24bfe5ca46ee9a733e974f0
+all,clinical-43,mar,galantamine,Hippocratic,galantamine,galantine,a02b26c80545aa7901f9ad7c45d3f81bd41b2696abad444a65dc90faeae24f5b
+all,clinical-43,mar,galantamine,Signals,galantamine,galantine,a02b26c80545aa7901f9ad7c45d3f81bd41b2696abad444a65dc90faeae24f5b
+all,clinical-43,paper,galantamine,Hippocratic,galantamine,galantamine,a161490c01fcc15db3868c4a11d179a694c521993e4c7320052ca371209c4b7e
+all,clinical-43,paper,galantamine,Signals,galantamine,galantamine,a161490c01fcc15db3868c4a11d179a694c521993e4c7320052ca371209c4b7e
+all,clinical-44,chart,heparin,Hippocratic,heparin,heparin,f0ebf82e4562fe6b864b53db28ce0d7f52f53d57d8e1272b684dde3b1c6e80db
+all,clinical-44,chart,heparin,Signals,heparin,heparin,f0ebf82e4562fe6b864b53db28ce0d7f52f53d57d8e1272b684dde3b1c6e80db
+all,clinical-44,ehr,heparin | insulin,Hippocratic,heparin insulin,heparin | insulin,eda8bb599704270958111ec0ec9f4cd840177715752b56ed6f15d63676199979
+all,clinical-44,ehr,heparin | insulin,Signals,heparin insulin,heparin | insulin,eda8bb599704270958111ec0ec9f4cd840177715752b56ed6f15d63676199979
+all,clinical-44,fax,heparin,Hippocratic,heparin,heparin,3fa0bb16c4971829e42379c232473ac9dcfa48077602787a267102a817ed0ae3
+all,clinical-44,fax,heparin,Signals,heparin,heparin,3fa0bb16c4971829e42379c232473ac9dcfa48077602787a267102a817ed0ae3
+all,clinical-44,mar,heparin,Hippocratic,heparin,heparin,928a08ad88820de8f96d39f393caeec22923fbe8093cf34b2c3967fe6da9a529
+all,clinical-44,mar,heparin,Signals,heparin,heparin,928a08ad88820de8f96d39f393caeec22923fbe8093cf34b2c3967fe6da9a529
+all,clinical-44,paper,heparin,Hippocratic,heparin,heparin,0b6f1c8ea09ef99cafe83541dc70187d128899e9a99051b7b913bdf6603ada3c
+all,clinical-44,paper,heparin,Signals,heparin,heparin,0b6f1c8ea09ef99cafe83541dc70187d128899e9a99051b7b913bdf6603ada3c
+all,clinical-44,vial,heparin | insulin,Hippocratic,heparin | insulin,heparin | insulin,6e7dc060cba94a7ba55e7dc8649dcfc2ebcdbc859d6e5ea3a77576500ab129fa
+all,clinical-44,vial,heparin | insulin,Signals,heparin | insulin,heparin | insulin,6e7dc060cba94a7ba55e7dc8649dcfc2ebcdbc859d6e5ea3a77576500ab129fa
+all,clinical-45,chart,Solu-Medrol,Hippocratic,Solu-Medrol,Solu-Medrol,e128026ce385b2467b83e7ab458ef4b1a87a2b222275a15b4701cd51e834fb5d
+all,clinical-45,chart,Solu-Medrol,Signals,Solu-Medrol,Solu-Medrol,e128026ce385b2467b83e7ab458ef4b1a87a2b222275a15b4701cd51e834fb5d
+all,clinical-45,ehr,Solu-Medrol | Depo-Medrol,Hippocratic,Solu-Medrol Depo-Medrol,"Sol u - Medrol
+Dep o - Medrol",ecbf144e2317173c0907198420c82a023c62e9a157702ad38e581adb04318f5e
+all,clinical-45,ehr,Solu-Medrol | Depo-Medrol,Signals,Solu-Medrol Depo-Medrol,"Sol u - Medrol
+Dep o - Medrol",ecbf144e2317173c0907198420c82a023c62e9a157702ad38e581adb04318f5e
+all,clinical-45,fax,Solu-Medrol,Hippocratic,Solu-Medrol,Sol u-Medrol,0c87c915e35c3b2699e8f95e16ba59a68789bf5e3fd37589289e4c2e85d9eaec
+all,clinical-45,fax,Solu-Medrol,Signals,Solu-Medrol,Sol u-Medrol,0c87c915e35c3b2699e8f95e16ba59a68789bf5e3fd37589289e4c2e85d9eaec
+all,clinical-45,mar,Solu-Medrol,Hippocratic,Solu-Medrol,Sol u-Medrol,1b9688d40fce2185f5c38160dbedd71780a8a362dd72da11f35348cd96312b37
+all,clinical-45,mar,Solu-Medrol,Signals,Solu-Medrol,Sol u-Medrol,1b9688d40fce2185f5c38160dbedd71780a8a362dd72da11f35348cd96312b37
+all,clinical-45,paper,Solu-Medrol,Hippocratic,Solu-Medrol,Sol,0ba0908df8af91e367a3a454b7cf0cea773d541fbc95e08566f1644f45b4b8cf
+all,clinical-45,paper,Solu-Medrol,Signals,Solu-Medrol,Sol,0ba0908df8af91e367a3a454b7cf0cea773d541fbc95e08566f1644f45b4b8cf
+all,clinical-45,vial,Solu-Medrol | Depo-Medrol,Hippocratic,Solu-Medrol Depo-Medrol,"Solu-Medrol
+Depo-Medrol",41aa2f14fca352d02f0ea73788a673b08807fd47692d844db9ccd60722bf2699
+all,clinical-45,vial,Solu-Medrol | Depo-Medrol,Signals,Solu-Medrol Depo-Medrol,"Solu-Medrol
+Depo-Medrol",41aa2f14fca352d02f0ea73788a673b08807fd47692d844db9ccd60722bf2699
+all,clinical-46,bottle,Cortiment | Entocort,Hippocratic,"Cortiment
+Ent cort","Cortiment
+Entocort",3f8113d80c2f0f62a46c5bb31a9b599caf6158d166b34835cc9431803468d821
+all,clinical-46,bottle,Cortiment | Entocort,Signals,"Cortiment
+Ent cort","Cortiment
+Entocort",3f8113d80c2f0f62a46c5bb31a9b599caf6158d166b34835cc9431803468d821
+all,clinical-46,chart,Cortiment,Hippocratic,Cortiment,Cortiment,676437df9e8b2e3be8ce769b25c7a93db26f9994aa5de2b0ee0df4d1d3399471
+all,clinical-46,chart,Cortiment,Signals,Cortiment,Cortiment,676437df9e8b2e3be8ce769b25c7a93db26f9994aa5de2b0ee0df4d1d3399471
+all,clinical-46,ehr,Cortiment | Entocort,Hippocratic,Cortint Ent cort,Cortiment | Entocort,06c517de91b275203d61ab42005b35adf25e125928dadb20a2e292efff648661
+all,clinical-46,ehr,Cortiment | Entocort,Signals,Cortint Ent cort,Cortiment | Entocort,06c517de91b275203d61ab42005b35adf25e125928dadb20a2e292efff648661
+all,clinical-46,fax,Cortiment,Hippocratic,Cortiment,Cortiment,db9ddcf67465351872f26aea7834437c1e531626ed15a5dc889aa78b54c8b4da
+all,clinical-46,fax,Cortiment,Signals,Cortiment,Cortiment,db9ddcf67465351872f26aea7834437c1e531626ed15a5dc889aa78b54c8b4da
+all,clinical-46,mar,Cortiment,Hippocratic,Cortiment,Medication,8356649992e4cad221496d17ecefba6a13f09a0aae85e0852ee51b613973a569
+all,clinical-46,mar,Cortiment,Signals,Cortiment,Medication,8356649992e4cad221496d17ecefba6a13f09a0aae85e0852ee51b613973a569
+all,clinical-46,paper,Cortiment,Hippocratic,Cortiment,Cortiment,fafef1762dd2b5dc0c2b0bd016d67580768b764c307dfa9e444c6917c843dab5
+all,clinical-46,paper,Cortiment,Signals,Cortiment,Cortiment,fafef1762dd2b5dc0c2b0bd016d67580768b764c307dfa9e444c6917c843dab5
+all,clinical-47,bottle,Isordil | Plendil,Hippocratic,Isordil | Plendil,"Isordil
+Plendil",37acb96afc4d111147886c5b3f6cd17bf302a0f5e372c56256efc956ab4b897d
+all,clinical-47,bottle,Isordil | Plendil,Signals,Isordil | Plendil,"Isordil
+Plendil",37acb96afc4d111147886c5b3f6cd17bf302a0f5e372c56256efc956ab4b897d
+all,clinical-47,chart,Isordil,Hippocratic,Isordil,Isordil,1c88fde2491ae484c85886f19e1c1189a277feae7135c7b0adf88b67afe5ad59
+all,clinical-47,chart,Isordil,Signals,Isordil,Isordil,1c88fde2491ae484c85886f19e1c1189a277feae7135c7b0adf88b67afe5ad59
+all,clinical-47,ehr,Isordil | Plendil,Hippocratic,Isordil | Plendil,Isordil | Plendil,1a676b067d92320c0b9d3a8018e667b0cdf0d1f0d5ab0e3e36bb5a4bda5f67cf
+all,clinical-47,ehr,Isordil | Plendil,Signals,Isordil | Plendil,Isordil | Plendil,1a676b067d92320c0b9d3a8018e667b0cdf0d1f0d5ab0e3e36bb5a4bda5f67cf
+all,clinical-47,fax,Isordil,Hippocratic,Isordil,Isordil,5517bd2ad283535e4fa106429a0e5af262138171dd1f15e03b32ce8105b42ea0
+all,clinical-47,fax,Isordil,Signals,Isordil,Isordil,5517bd2ad283535e4fa106429a0e5af262138171dd1f15e03b32ce8105b42ea0
+all,clinical-47,mar,Isordil,Hippocratic,Isordil,Isordil,608101eee9fef72286853923b43447e71b7fd421e4ce8682e52773a85f26e3c6
+all,clinical-47,mar,Isordil,Signals,Isordil,Isordil,608101eee9fef72286853923b43447e71b7fd421e4ce8682e52773a85f26e3c6
+all,clinical-47,paper,Isordil,Hippocratic,Isordil,Isordil,029ede8783bb5839c431ca746fd42906bd8487b34351dfd5c023943573dea14f
+all,clinical-47,paper,Isordil,Signals,Isordil,Isordil,029ede8783bb5839c431ca746fd42906bd8487b34351dfd5c023943573dea14f
+all,clinical-48,bottle,clobazam | clonazepam,Hippocratic,clobazam | clonazepam,"clobazam
+clonazepam",08c091662e475a031c00849abed30bf17705da2812f32b2f78bb41f86a308173
+all,clinical-48,bottle,clobazam | clonazepam,Signals,clobazam | clonazepam,"clobazam
+clonazepam",08c091662e475a031c00849abed30bf17705da2812f32b2f78bb41f86a308173
+all,clinical-48,chart,clobazam,Hippocratic,clobazam,clobazam,6676ba94f68197b995e39ba2e108a7d04aa9d255ed3b42ba0af9c56f3198ae06
+all,clinical-48,chart,clobazam,Signals,clobazam,clobazam,6676ba94f68197b995e39ba2e108a7d04aa9d255ed3b42ba0af9c56f3198ae06
+all,clinical-48,ehr,clobazam | clonazepam,Hippocratic,clobazam clonazepam,"clobazam
+clonazepam",0fe42eaeb54876de7c3fd5196da7420e5ded3cd485f84a636a19375152207f88
+all,clinical-48,ehr,clobazam | clonazepam,Signals,clobazam clonazepam,"clobazam
+clonazepam",0fe42eaeb54876de7c3fd5196da7420e5ded3cd485f84a636a19375152207f88
+all,clinical-48,fax,clobazam,Hippocratic,clobazam,clobazam,d1f77b1f8e3ad9cb25de6652d7255e10a76b172ac190921558134e751242d498
+all,clinical-48,fax,clobazam,Signals,clobazam,clobazam,d1f77b1f8e3ad9cb25de6652d7255e10a76b172ac190921558134e751242d498
+all,clinical-48,mar,clobazam,Hippocratic,clobazam,clobazam,243d0fbdf07f4b38949aa279e029cb418ca9b5375e3976b7025559d22904bde4
+all,clinical-48,mar,clobazam,Signals,clobazam,clobazam,243d0fbdf07f4b38949aa279e029cb418ca9b5375e3976b7025559d22904bde4
+all,clinical-48,paper,clobazam,Hippocratic,clobazam,clobazam,fae15df14d9c89a2cf77a560f5f0e37924c78a4e14bdee495777302465cff92c
+all,clinical-48,paper,clobazam,Signals,clobazam,clobazam,fae15df14d9c89a2cf77a560f5f0e37924c78a4e14bdee495777302465cff92c
+all,clinical-49,bottle,prednisolone | propranolol,Hippocratic,prednisolone propranolol,"prednisolone
+propranolol",ad0f2c0d405ec934e60e54e3cadbe78b4efe7f4b735fb52621cfebff42a59ecb
+all,clinical-49,bottle,prednisolone | propranolol,Signals,prednisolone propranolol,"prednisolone
+propranolol",ad0f2c0d405ec934e60e54e3cadbe78b4efe7f4b735fb52621cfebff42a59ecb
+all,clinical-49,chart,prednisolone,Hippocratic,prednisolone,prednisolone,ced76514a1dbf0c19a93e4f968bf16cff2e552da0bd933c600a63fd179e5ddcb
+all,clinical-49,chart,prednisolone,Signals,prednisolone,prednisolone,ced76514a1dbf0c19a93e4f968bf16cff2e552da0bd933c600a63fd179e5ddcb
+all,clinical-49,ehr,prednisolone | propranolol,Hippocratic,prednisolone propanol,prednisolone | propranolol,942c63e75b7c2aac6f8c2878c37068905418ba1453ee38d8551c70c6c6a45aab
+all,clinical-49,ehr,prednisolone | propranolol,Signals,prednisolone propanol,prednisolone | propranolol,942c63e75b7c2aac6f8c2878c37068905418ba1453ee38d8551c70c6c6a45aab
+all,clinical-49,fax,prednisolone,Hippocratic,prednisolone,prednisolone,e5a065a1fa74c72506df90e3fabb1a475872adde035a1a2dd74c6cfc13d1b3da
+all,clinical-49,fax,prednisolone,Signals,prednisolone,prednisolone,e5a065a1fa74c72506df90e3fabb1a475872adde035a1a2dd74c6cfc13d1b3da
+all,clinical-49,mar,prednisolone,Hippocratic,prednisolone,prednisolone,a00915d787d25611c23bec606267becedd881ec1d979b86b03cdb856ca464591
+all,clinical-49,mar,prednisolone,Signals,prednisolone,prednisolone,a00915d787d25611c23bec606267becedd881ec1d979b86b03cdb856ca464591
+all,clinical-49,paper,prednisolone,Hippocratic,prednisolone,prednisolone,62782738a3258b6837a8fc0b4bde812b642e4a9378156416a7a49fcee4f5605c
+all,clinical-49,paper,prednisolone,Signals,prednisolone,prednisolone,62782738a3258b6837a8fc0b4bde812b642e4a9378156416a7a49fcee4f5605c
+all,clinical-5,chart,Propranolol20mg,Hippocratic,Propranolol20mg,Propranolol20mg,702dae45b6e612005691a9d18c7fcf10140a345b27acfe6c205b5643df159a61
+all,clinical-5,chart,Propranolol20mg,Signals,Propranolol20mg,Propranolol20mg,702dae45b6e612005691a9d18c7fcf10140a345b27acfe6c205b5643df159a61
+all,clinical-5,fax,Propranolol20mg,Hippocratic,Propranolol20mg,Propranolol20mg,a289b53195c274d3ae7dbd2d773a3b92ecac318321dd4497d26d2f98a05d6185
+all,clinical-5,fax,Propranolol20mg,Signals,Propranolol20mg,Propranolol20mg,a289b53195c274d3ae7dbd2d773a3b92ecac318321dd4497d26d2f98a05d6185
+all,clinical-5,mar,Propranolol20mg,Hippocratic,Propranolol20mg,Propranolol20mg,cba0c93c7fa7637c59c3098381cf5dfd06c9ab0071bc5cdfe696a3da0c8c6242
+all,clinical-5,mar,Propranolol20mg,Signals,Propranolol20mg,Propranolol20mg,cba0c93c7fa7637c59c3098381cf5dfd06c9ab0071bc5cdfe696a3da0c8c6242
+all,clinical-5,paper,Propranolol20mg,Hippocratic,Propranolol20mg,Propranolol20mg,42bef36dab95699004d9f7f609a90151896a508d899792e22c1b5b430054e2f7
+all,clinical-5,paper,Propranolol20mg,Signals,Propranolol20mg,Propranolol20mg,42bef36dab95699004d9f7f609a90151896a508d899792e22c1b5b430054e2f7
+all,clinical-50,chart,vancomycin,Hippocratic,vancomycin,vancomycin,9da70f38bb38fe7f58308d31bfcd5bfc831c2ddf2c4bd034fd5dd905c8aa5c53
+all,clinical-50,chart,vancomycin,Signals,vancomycin,vancomycin,9da70f38bb38fe7f58308d31bfcd5bfc831c2ddf2c4bd034fd5dd905c8aa5c53
+all,clinical-50,ehr,vancomycin | vecuronium,Hippocratic,vancomycin | vercuronium,vancomycin | vecuronium,5442d7f848cf747a4640fd49db480bb457567cdc8f6fb30b22387639d21438f3
+all,clinical-50,ehr,vancomycin | vecuronium,Signals,vancomycin | vercuronium,vancomycin | vecuronium,5442d7f848cf747a4640fd49db480bb457567cdc8f6fb30b22387639d21438f3
+all,clinical-50,fax,vancomycin,Hippocratic,vancomycin,vancomycin,a8224af5b75fb644f7cf1fca92c11290543f084746581facfef97c4b44957b74
+all,clinical-50,fax,vancomycin,Signals,vancomycin,vancomycin,a8224af5b75fb644f7cf1fca92c11290543f084746581facfef97c4b44957b74
+all,clinical-50,mar,vancomycin,Hippocratic,vancomycin,vancomycin,068864c6593ef6656bdd4040883bc6126730edc38b1e146585e8dc0c04070c9d
+all,clinical-50,mar,vancomycin,Signals,vancomycin,vancomycin,068864c6593ef6656bdd4040883bc6126730edc38b1e146585e8dc0c04070c9d
+all,clinical-50,paper,vancomycin,Hippocratic,vancomycin,vancomycin,a5a9cd78349bb9486d408df7564329b7e7423d6eb5782d834f6969880903d0bc
+all,clinical-50,paper,vancomycin,Signals,vancomycin,vancomycin,a5a9cd78349bb9486d408df7564329b7e7423d6eb5782d834f6969880903d0bc
+all,clinical-50,vial,vancomycin | vecuronium,Hippocratic,vancomycin|vercuronium,vancomycin | vecuronium,f8e4c3a2b5a2b0822fb6faa4c8af8c5bd646e9d2227de7951dc4ee1c533b427f
+all,clinical-50,vial,vancomycin | vecuronium,Signals,vancomycin|vercuronium,vancomycin | vecuronium,f8e4c3a2b5a2b0822fb6faa4c8af8c5bd646e9d2227de7951dc4ee1c533b427f
+all,clinical-51,bottle,metoclopramide | metoprolol,Hippocratic,metoclopramide|metoprolol,metoclopramide metoprolol,f696e6fd758ab2b1241ad42a542a62c7bdb9e08ef71cea105b4d30fe07afa74b
+all,clinical-51,bottle,metoclopramide | metoprolol,Signals,metoclopramide|metoprolol,metoclopramide metoprolol,f696e6fd758ab2b1241ad42a542a62c7bdb9e08ef71cea105b4d30fe07afa74b
+all,clinical-51,chart,metoclopramide,Hippocratic,metoclopramide,metoclopramide,4f7c523df0fff781185c8ab77308139a3ecf9e61f65aa88a74a2a388c44cc63a
+all,clinical-51,chart,metoclopramide,Signals,metoclopramide,metoclopramide,4f7c523df0fff781185c8ab77308139a3ecf9e61f65aa88a74a2a388c44cc63a
+all,clinical-51,ehr,metoclopramide | metoprolol,Hippocratic,"metoprometrol
+metoprometrol",metoclopramide | metoprolol,13c4847d084dd93289f4526a8e6f26d2aee14f6d6a28e0a7180f290bd7eecd3e
+all,clinical-51,ehr,metoclopramide | metoprolol,Signals,"metoprometrol
+metoprometrol",metoclopramide | metoprolol,13c4847d084dd93289f4526a8e6f26d2aee14f6d6a28e0a7180f290bd7eecd3e
+all,clinical-51,fax,metoclopramide,Hippocratic,metoclopramide,metoclopramide,87e90eb6c9ab6ef5bb3ac0153b2872768a1b4748d99328eedd765eba7e873026
+all,clinical-51,fax,metoclopramide,Signals,metoclopramide,metoclopramide,87e90eb6c9ab6ef5bb3ac0153b2872768a1b4748d99328eedd765eba7e873026
+all,clinical-51,mar,metoclopramide,Hippocratic,metoprometamide,metoclopramide,d4a32b516005de4c0cf608778764afa22c636e17f3dfb5fa3e96c6f432b57e2c
+all,clinical-51,mar,metoclopramide,Signals,metoprometamide,metoclopramide,d4a32b516005de4c0cf608778764afa22c636e17f3dfb5fa3e96c6f432b57e2c
+all,clinical-51,paper,metoclopramide,Hippocratic,metoclopramide,metoclopramide,1bbe5beb3cfc324c2aeb73ac08c789aff2ff5e69b631dc020d6dc2d118ec46db
+all,clinical-51,paper,metoclopramide,Signals,metoclopramide,metoclopramide,1bbe5beb3cfc324c2aeb73ac08c789aff2ff5e69b631dc020d6dc2d118ec46db
+all,clinical-52,bottle,fluoxetine | fluconazole,Hippocratic,fluoxetine|fluonazole,"fluoxetine
+fluconazole",4020f5509854de4540ad8297d02e54bfbf6e84dd1a8c2941c5a9ee55fc429aea
+all,clinical-52,bottle,fluoxetine | fluconazole,Signals,fluoxetine|fluonazole,"fluoxetine
+fluconazole",4020f5509854de4540ad8297d02e54bfbf6e84dd1a8c2941c5a9ee55fc429aea
+all,clinical-52,chart,fluoxetine,Hippocratic,fluoxetine,fluoxetine,a54979ce85329520f2806b17c353f1a8c5d2e38ee6b131995d49ea385bb69eb8
+all,clinical-52,chart,fluoxetine,Signals,fluoxetine,fluoxetine,a54979ce85329520f2806b17c353f1a8c5d2e38ee6b131995d49ea385bb69eb8
+all,clinical-52,ehr,fluoxetine | fluconazole,Hippocratic,fluoxetine | fluconazole,"fluoxetine
+fluconazole",d0385bc26584ccdfe243bcc9dadf29f7303468a9dce7160302f319cae705f43e
+all,clinical-52,ehr,fluoxetine | fluconazole,Signals,fluoxetine | fluconazole,"fluoxetine
+fluconazole",d0385bc26584ccdfe243bcc9dadf29f7303468a9dce7160302f319cae705f43e
+all,clinical-52,fax,fluoxetine,Hippocratic,fluoxetine,fluoxetine,378dec3ac06538f620310e5ec4a7d91d4ce934b8119e45b63acd193e077479c8
+all,clinical-52,fax,fluoxetine,Signals,fluoxetine,fluoxetine,378dec3ac06538f620310e5ec4a7d91d4ce934b8119e45b63acd193e077479c8
+all,clinical-52,mar,fluoxetine,Hippocratic,"Medication administration
+Today
+All orders
+Administration history
+Fluoxetine
+Pending
+Instructions
+Comments
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Flu",fluoxetine,f42820ffa2ed7d5fc333b211c45dcf6d20f05dc9bd0ab09e98d06bc16fc90641
+all,clinical-52,mar,fluoxetine,Signals,"Medication administration
+Today
+All orders
+Administration history
+Fluoxetine
+Pending
+Instructions
+Comments
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Fluoxetine
+Flu",fluoxetine,f42820ffa2ed7d5fc333b211c45dcf6d20f05dc9bd0ab09e98d06bc16fc90641
+all,clinical-52,paper,fluoxetine,Hippocratic,fluoxetine,fluoxetine,88d0541dfcb0f954e51eeed733de89bd738c680f48ef0911dcc9d2f27806bc5c
+all,clinical-52,paper,fluoxetine,Signals,fluoxetine,fluoxetine,88d0541dfcb0f954e51eeed733de89bd738c680f48ef0911dcc9d2f27806bc5c
+all,clinical-53,bottle,prochlorperazine | procyclidine,Hippocratic,prochlorperazine | procyclidine,prochlorperazine | procyclidine,ce66665141dd2a024f69c00d867163ae2eb5b6bfc5dee34bbf5d553567c4e57d
+all,clinical-53,bottle,prochlorperazine | procyclidine,Signals,prochlorperazine | procyclidine,prochlorperazine | procyclidine,ce66665141dd2a024f69c00d867163ae2eb5b6bfc5dee34bbf5d553567c4e57d
+all,clinical-53,chart,prochlorperazine,Hippocratic,prochlorperazine,prochlorperazine,08a452fd0cea3dc575e5773ea065bdf5c40e2c786910db2d85555c54c05ac221
+all,clinical-53,chart,prochlorperazine,Signals,prochlorperazine,prochlorperazine,08a452fd0cea3dc575e5773ea065bdf5c40e2c786910db2d85555c54c05ac221
+all,clinical-53,ehr,prochlorperazine | procyclidine,Hippocratic,prochlorperazine | procyclidine,prochloperazine | procyclidine,93455d289150cb70d5c361e6b296e2bbb6ad1a0ba448e6f8e4672e3a8830f903
+all,clinical-53,ehr,prochlorperazine | procyclidine,Signals,prochlorperazine | procyclidine,prochloperazine | procyclidine,93455d289150cb70d5c361e6b296e2bbb6ad1a0ba448e6f8e4672e3a8830f903
+all,clinical-53,fax,prochlorperazine,Hippocratic,prochlorperazine,prochlorperazine,d1e1eecd513f14d87f976cf1943f61d870b8502bdd1a9cf9519b1297e5001e82
+all,clinical-53,fax,prochlorperazine,Signals,prochlorperazine,prochlorperazine,d1e1eecd513f14d87f976cf1943f61d870b8502bdd1a9cf9519b1297e5001e82
+all,clinical-53,mar,prochlorperazine,Hippocratic,prochlorperazine,prochlorperazine,f34b04bcf2ad4b6f883f2bb94d0c23915c52d332c58651bce5c3a682c62a070f
+all,clinical-53,mar,prochlorperazine,Signals,prochlorperazine,prochlorperazine,f34b04bcf2ad4b6f883f2bb94d0c23915c52d332c58651bce5c3a682c62a070f
+all,clinical-53,paper,prochlorperazine,Hippocratic,prochlorperazine,prochlorperazine,c0762d50473267135cbb155785a746b072f3fedd595ac0d9b065b690a57d2a32
+all,clinical-53,paper,prochlorperazine,Signals,prochlorperazine,prochlorperazine,c0762d50473267135cbb155785a746b072f3fedd595ac0d9b065b690a57d2a32
+all,clinical-54,bottle,lorazepam | lormetazepam,Hippocratic,lorazepam lormetazepam,"lorazepam
+lormetazepam",f04ce7d9ed4b6c8eaf4ce323b57d0ffe86f17f81806ff7e68d41cb270a0085a6
+all,clinical-54,bottle,lorazepam | lormetazepam,Signals,lorazepam lormetazepam,"lorazepam
+lormetazepam",f04ce7d9ed4b6c8eaf4ce323b57d0ffe86f17f81806ff7e68d41cb270a0085a6
+all,clinical-54,chart,lorazepam,Hippocratic,lorazepam,lorazepam,372f661ddd9c2197475f99bec9f61acdbb153f9aa1d5ef7857fb0e9aa77a2559
+all,clinical-54,chart,lorazepam,Signals,lorazepam,lorazepam,372f661ddd9c2197475f99bec9f61acdbb153f9aa1d5ef7857fb0e9aa77a2559
+all,clinical-54,ehr,lorazepam | lormetazepam,Hippocratic,lorazepam lormetazepam,"lorazepam
+lormetazepam",ab78ef19aac5d848c6f1dcacd7393c5a3aeccb1cb6ff8523281f29a716b41e41
+all,clinical-54,ehr,lorazepam | lormetazepam,Signals,lorazepam lormetazepam,"lorazepam
+lormetazepam",ab78ef19aac5d848c6f1dcacd7393c5a3aeccb1cb6ff8523281f29a716b41e41
+all,clinical-54,fax,lorazepam,Hippocratic,lorazepam,lorazepam,8ec7ab64dff288f4013518262395b8b7a8adad5e4db19daa230af7fef685ed00
+all,clinical-54,fax,lorazepam,Signals,lorazepam,lorazepam,8ec7ab64dff288f4013518262395b8b7a8adad5e4db19daa230af7fef685ed00
+all,clinical-54,mar,lorazepam,Hippocratic,Iorazepam,lorazepam,33a49a4738c378da887dc93f151a150ae9da0d0980465f40eb6b1c3a1ee62772
+all,clinical-54,mar,lorazepam,Signals,Iorazepam,lorazepam,33a49a4738c378da887dc93f151a150ae9da0d0980465f40eb6b1c3a1ee62772
+all,clinical-54,paper,lorazepam,Hippocratic,lorazepam,lorazepam,2dfa92e0576f4553f1f57b25d110b55c72c1c4f187391e843fa6bc9aff1bc4af
+all,clinical-54,paper,lorazepam,Signals,lorazepam,lorazepam,2dfa92e0576f4553f1f57b25d110b55c72c1c4f187391e843fa6bc9aff1bc4af
+all,clinical-55,bottle,Shortec | Longtec,Hippocratic,Shorttec Longtec,"Shortec
+Longtec",0fdb77671a61006ac34f7772149a43fe380a84b05b5ecf85c45d2f8a90e54760
+all,clinical-55,bottle,Shortec | Longtec,Signals,Shorttec Longtec,"Shortec
+Longtec",0fdb77671a61006ac34f7772149a43fe380a84b05b5ecf85c45d2f8a90e54760
+all,clinical-55,chart,Shortec,Hippocratic,Shortec,Shortec,ac878766ca26fb06ec887dab2e0459cbb64f052d10d8d66db72ec6e915e53643
+all,clinical-55,chart,Shortec,Signals,Shortec,Shortec,ac878766ca26fb06ec887dab2e0459cbb64f052d10d8d66db72ec6e915e53643
+all,clinical-55,ehr,Shortec | Longtec,Hippocratic,Shortec Longtec,Shortec | Longtec,72c7602be1432a57807bafa6a2b18b12b0d2d33208b9ca7b63c179deae8b9292
+all,clinical-55,ehr,Shortec | Longtec,Signals,Shortec Longtec,Shortec | Longtec,72c7602be1432a57807bafa6a2b18b12b0d2d33208b9ca7b63c179deae8b9292
+all,clinical-55,fax,Shortec,Hippocratic,Shortec,Shortec,eb2772c5f464c490226143330faf9ad4a4c71f584c046d415f463a3e538fb5d4
+all,clinical-55,fax,Shortec,Signals,Shortec,Shortec,eb2772c5f464c490226143330faf9ad4a4c71f584c046d415f463a3e538fb5d4
+all,clinical-55,mar,Shortec,Hippocratic,Shortec,Shortec,bcc2635b3a5765e97759e4765e9f1afa2fa20dcb991cb2fcf0dc0d4c3fdee1d7
+all,clinical-55,mar,Shortec,Signals,Shortec,Shortec,bcc2635b3a5765e97759e4765e9f1afa2fa20dcb991cb2fcf0dc0d4c3fdee1d7
+all,clinical-55,paper,Shortec,Hippocratic,Shortec,Shortec,1932a1b65995c8676163b08c3d4183e48bca5d88ac5fc8a07a7c5fb7789c5865
+all,clinical-55,paper,Shortec,Signals,Shortec,Shortec,1932a1b65995c8676163b08c3d4183e48bca5d88ac5fc8a07a7c5fb7789c5865
+all,clinical-56,bottle,duloxetine | paroxetine,Hippocratic,duloxetine paroxetine,"duloxetine
+paroxetine",4da555f3cdb70eab309ee3aa4ada925a9a21394954d3c55eb5f632bc332f2c6f
+all,clinical-56,bottle,duloxetine | paroxetine,Signals,duloxetine paroxetine,"duloxetine
+paroxetine",4da555f3cdb70eab309ee3aa4ada925a9a21394954d3c55eb5f632bc332f2c6f
+all,clinical-56,chart,duloxetine,Hippocratic,duloxetine,duloxetine,a59b6fe171412bac1c91b74999bc7d02abeed1aabff29f807e67ce5da1617dc5
+all,clinical-56,chart,duloxetine,Signals,duloxetine,duloxetine,a59b6fe171412bac1c91b74999bc7d02abeed1aabff29f807e67ce5da1617dc5
+all,clinical-56,ehr,duloxetine | paroxetine,Hippocratic,duloxetine paroxetine,"duloxetine
+paroxetine",e1e3ebf11b37986a2c9ebc7b6f8be622cdbb40816daefdfe0abd42cc5239a787
+all,clinical-56,ehr,duloxetine | paroxetine,Signals,duloxetine paroxetine,"duloxetine
+paroxetine",e1e3ebf11b37986a2c9ebc7b6f8be622cdbb40816daefdfe0abd42cc5239a787
+all,clinical-56,fax,duloxetine,Hippocratic,duloxetine,duloxetine,d2da4733965dd9d4b4414996068a0b0e4eb2b6def6698a9d70a80ad69dccae23
+all,clinical-56,fax,duloxetine,Signals,duloxetine,duloxetine,d2da4733965dd9d4b4414996068a0b0e4eb2b6def6698a9d70a80ad69dccae23
+all,clinical-56,mar,duloxetine,Hippocratic,duloxetine,duloxetine,738beaccf9016825f7c92337792c5bdfb511257df5929dee53f6aa178b7f0f09
+all,clinical-56,mar,duloxetine,Signals,duloxetine,duloxetine,738beaccf9016825f7c92337792c5bdfb511257df5929dee53f6aa178b7f0f09
+all,clinical-56,paper,duloxetine,Hippocratic,duloxetine,duloxetine,a7c919f303b97d4f1c1ffc0aa7e757cde98182ee0120370b6788dc0d9a6a79fe
+all,clinical-56,paper,duloxetine,Signals,duloxetine,duloxetine,a7c919f303b97d4f1c1ffc0aa7e757cde98182ee0120370b6788dc0d9a6a79fe
+all,clinical-57,bottle,carbidopa | Cymbalta,Hippocratic,carbidopa Cymbalta,carbidopa | Cymbalta,5d11e09b9cdcd5bdc8f986403011d3505569717d8aa04d7cc3b3783769b411ef
+all,clinical-57,bottle,carbidopa | Cymbalta,Signals,carbidopa Cymbalta,carbidopa | Cymbalta,5d11e09b9cdcd5bdc8f986403011d3505569717d8aa04d7cc3b3783769b411ef
+all,clinical-57,chart,carbidopa,Hippocratic,carbidopa,carbidopa,487902ee62e41c619270c7554863b3ea15f6500d686776bf0588fcadfd4b762f
+all,clinical-57,chart,carbidopa,Signals,carbidopa,carbidopa,487902ee62e41c619270c7554863b3ea15f6500d686776bf0588fcadfd4b762f
+all,clinical-57,ehr,carbidopa | Cymbalta,Hippocratic,carbidopa Cymbalta,carbidopa | Cymbalta,ce55c0223a6b9014e92d40c7180507fe998bdb7dc78a2073263a9e584099e627
+all,clinical-57,ehr,carbidopa | Cymbalta,Signals,carbidopa Cymbalta,carbidopa | Cymbalta,ce55c0223a6b9014e92d40c7180507fe998bdb7dc78a2073263a9e584099e627
+all,clinical-57,fax,carbidopa,Hippocratic,carbidopa,carbidopa,fb9b94b0397a2991a7ad687fa604356e45b5c764811e5f19f98f3f3de13c331f
+all,clinical-57,fax,carbidopa,Signals,carbidopa,carbidopa,fb9b94b0397a2991a7ad687fa604356e45b5c764811e5f19f98f3f3de13c331f
+all,clinical-57,mar,carbidopa,Hippocratic,carbidopa,carbidopa,481f8ecc7c6a5db692ddcbe494775185ae1517016dcd728c4e30ff9039af29ba
+all,clinical-57,mar,carbidopa,Signals,carbidopa,carbidopa,481f8ecc7c6a5db692ddcbe494775185ae1517016dcd728c4e30ff9039af29ba
+all,clinical-57,paper,carbidopa,Hippocratic,carbidopa,carbidopa,ef9e409c83a7361d44d614b62d825fb16b48a036b34f32104daee048262d25bc
+all,clinical-57,paper,carbidopa,Signals,carbidopa,carbidopa,ef9e409c83a7361d44d614b62d825fb16b48a036b34f32104daee048262d25bc
+all,clinical-58,bottle,Losec | Lasix,Hippocratic,Losec Lasix,"Losec
+|
+Lasix",492ba9a45f820111606db05a0e75336f5f16f4e4d0f1c7eb89b35af9ce274dc2
+all,clinical-58,bottle,Losec | Lasix,Signals,Losec Lasix,"Losec
+|
+Lasix",492ba9a45f820111606db05a0e75336f5f16f4e4d0f1c7eb89b35af9ce274dc2
+all,clinical-58,chart,Losec,Hippocratic,Losec,Losec,7f85870568afd1e8dd77d45dc2e469b59d3f28faedb2223cca631aa792370d83
+all,clinical-58,chart,Losec,Signals,Losec,Losec,7f85870568afd1e8dd77d45dc2e469b59d3f28faedb2223cca631aa792370d83
+all,clinical-58,ehr,Losec | Lasix,Hippocratic,Losec Lasix,Losec | Lasix,dbdc46fb76f8311b76c35383887ab0e531b7d41511b61e6665c131b2d81aafb2
+all,clinical-58,ehr,Losec | Lasix,Signals,Losec Lasix,Losec | Lasix,dbdc46fb76f8311b76c35383887ab0e531b7d41511b61e6665c131b2d81aafb2
+all,clinical-58,fax,Losec,Hippocratic,Losec,Losec,feb147f78ad5791c9dc0203238a3d2c735f2c4d9e0f9609fe2b141a84f2b4dd8
+all,clinical-58,fax,Losec,Signals,Losec,Losec,feb147f78ad5791c9dc0203238a3d2c735f2c4d9e0f9609fe2b141a84f2b4dd8
+all,clinical-58,mar,Losec,Hippocratic,Losec,Losec,b1b955fa52ffa9467febb3555620bdf90bdcdf32a328d16a7999bb95f66bf980
+all,clinical-58,mar,Losec,Signals,Losec,Losec,b1b955fa52ffa9467febb3555620bdf90bdcdf32a328d16a7999bb95f66bf980
+all,clinical-58,paper,Losec,Hippocratic,Losec,Losec,1b1683826668211ab6c809e8c787b54d30b8e8ae4e0f753871ad99a7946a6845
+all,clinical-58,paper,Losec,Signals,Losec,Losec,1b1683826668211ab6c809e8c787b54d30b8e8ae4e0f753871ad99a7946a6845
+all,clinical-59,bottle,Zyrtec | Zyprexa,Hippocratic,Zyrtec Rx only Keep out of reach of children Zyprexa Rx only Keep out of reach of children,"Zyrtec
+Zyprexa",4a32f58ad3b85d027ea8548d2342fa785706c150ae5ba7e298dcb6769cb6ee89
+all,clinical-59,bottle,Zyrtec | Zyprexa,Signals,Zyrtec Rx only Keep out of reach of children Zyprexa Rx only Keep out of reach of children,"Zyrtec
+Zyprexa",4a32f58ad3b85d027ea8548d2342fa785706c150ae5ba7e298dcb6769cb6ee89
+all,clinical-59,chart,Zyrtec,Hippocratic,Zyrtec,Zyrtec,4bed90b7e8182e0d81d6b9b761abee06b3c6ad5d2c9c139bfa2588c6f32220b1
+all,clinical-59,chart,Zyrtec,Signals,Zyrtec,Zyrtec,4bed90b7e8182e0d81d6b9b761abee06b3c6ad5d2c9c139bfa2588c6f32220b1
+all,clinical-59,ehr,Zyrtec | Zyprexa,Hippocratic,Zyrtec Zpyrexa,"Zyttec
+Zprex",8b4dd3a6bcc9e832c3f8d52353d31e30d6fd83ab59ae43b112e18776ba69cd3e
+all,clinical-59,ehr,Zyrtec | Zyprexa,Signals,Zyrtec Zpyrexa,"Zyttec
+Zprex",8b4dd3a6bcc9e832c3f8d52353d31e30d6fd83ab59ae43b112e18776ba69cd3e
+all,clinical-59,fax,Zyrtec,Hippocratic,Zyrtec,Zyrtec,db0a763943793b4d24ecbb294bcfc12b136a027594a93b06df51754b5369d706
+all,clinical-59,fax,Zyrtec,Signals,Zyrtec,Zyrtec,db0a763943793b4d24ecbb294bcfc12b136a027594a93b06df51754b5369d706
+all,clinical-59,mar,Zyrtec,Hippocratic,Zytec,Zyrtec,924e3e38d652a0d184579756ee1adde4ded2e96ce9649c0e690a1a5fdc39b97e
+all,clinical-59,mar,Zyrtec,Signals,Zytec,Zyrtec,924e3e38d652a0d184579756ee1adde4ded2e96ce9649c0e690a1a5fdc39b97e
+all,clinical-59,paper,Zyrtec,Hippocratic,Zyrtec,Zyrtec,6c2a56d1ebabfa9d15e62764557a598c35c305772e020e8062f4803b1583eb44
+all,clinical-59,paper,Zyrtec,Signals,Zyrtec,Zyrtec,6c2a56d1ebabfa9d15e62764557a598c35c305772e020e8062f4803b1583eb44
+all,clinical-6,chart,5U,Hippocratic,5U,5U,de8660dae87f962d1559310401e25b660ba1c9bcc210492ffeb8484667285544
+all,clinical-6,chart,5U,Signals,5U,5U,de8660dae87f962d1559310401e25b660ba1c9bcc210492ffeb8484667285544
+all,clinical-6,fax,5U,Hippocratic,5U,5U,33204d73127c9f4bc370498f3846957a701b30ab6192b1c282db51df8574f61f
+all,clinical-6,fax,5U,Signals,5U,5U,33204d73127c9f4bc370498f3846957a701b30ab6192b1c282db51df8574f61f
+all,clinical-6,mar,5U,Hippocratic,5SU,5U,1445a8fdd8ac65e297d51ebdbac76e17c1393f587cbf36ea9f1f87064001ac26
+all,clinical-6,mar,5U,Signals,5SU,5U,1445a8fdd8ac65e297d51ebdbac76e17c1393f587cbf36ea9f1f87064001ac26
+all,clinical-6,paper,5U,Hippocratic,5U,5U,2a6bbbee01c4feeb83f751fc2359cec043891d29f64c7bf02de46084f1aaf268
+all,clinical-6,paper,5U,Signals,5U,5U,2a6bbbee01c4feeb83f751fc2359cec043891d29f64c7bf02de46084f1aaf268
+all,clinical-60,chart,morphine,Hippocratic,morphine,morphine,30c488b754c5468a8d067e6ab67d58641d8a2c08179f08185bfdeb832b6602f2
+all,clinical-60,chart,morphine,Signals,morphine,morphine,30c488b754c5468a8d067e6ab67d58641d8a2c08179f08185bfdeb832b6602f2
+all,clinical-60,ehr,morphine | meperidine,Hippocratic,morphine meperidine,"morphine
+meperidine",32ed46a63443f87583dc1d294306c4a1b2bcfd40eb30814216d140313c4dd5dc
+all,clinical-60,ehr,morphine | meperidine,Signals,morphine meperidine,"morphine
+meperidine",32ed46a63443f87583dc1d294306c4a1b2bcfd40eb30814216d140313c4dd5dc
+all,clinical-60,fax,morphine,Hippocratic,morphine,morphine,7596e3dcab679975efb71a483b07e8bef8fc1d0f9259273bf006e5c99a1841bd
+all,clinical-60,fax,morphine,Signals,morphine,morphine,7596e3dcab679975efb71a483b07e8bef8fc1d0f9259273bf006e5c99a1841bd
+all,clinical-60,mar,morphine,Hippocratic,morphine,morphine,641875c30e9affc5efe0ac719b9e1cbc51cc910b2736dd86800eae330cd5ff9d
+all,clinical-60,mar,morphine,Signals,morphine,morphine,641875c30e9affc5efe0ac719b9e1cbc51cc910b2736dd86800eae330cd5ff9d
+all,clinical-60,paper,morphine,Hippocratic,morphine,morphine,fb013d635ac18fdd0455a970c4dee8350bf9636641ab0f7ab08d9d90f6d63c5b
+all,clinical-60,paper,morphine,Signals,morphine,morphine,fb013d635ac18fdd0455a970c4dee8350bf9636641ab0f7ab08d9d90f6d63c5b
+all,clinical-60,vial,morphine | meperidine,Hippocratic,"SINGLE VIAL morphine
+SINGLE VIAL meperidine",morphine | meperidine,e92caa99756db6bdafc15003e4240f87856097ea809b430fc771a001e6695a2e
+all,clinical-60,vial,morphine | meperidine,Signals,"SINGLE VIAL morphine
+SINGLE VIAL meperidine",morphine | meperidine,e92caa99756db6bdafc15003e4240f87856097ea809b430fc771a001e6695a2e
+all,clinical-61,chart,morphine,Hippocratic,morphine,morphine,1e2f276914f036b9950ffcf37e8434fd59d81b1bb82cc3adc19e1a2c775c37da
+all,clinical-61,chart,morphine,Signals,morphine,morphine,1e2f276914f036b9950ffcf37e8434fd59d81b1bb82cc3adc19e1a2c775c37da
+all,clinical-61,ehr,morphine | hydromorphone,Hippocratic,morphine hydromorphone,morphine | hydromorphone,30b3edfb5b4e0a4550fd64c8c2a5a2fb01ae52b82dee7ed429630df6b4d3c003
+all,clinical-61,ehr,morphine | hydromorphone,Signals,morphine hydromorphone,morphine | hydromorphone,30b3edfb5b4e0a4550fd64c8c2a5a2fb01ae52b82dee7ed429630df6b4d3c003
+all,clinical-61,fax,morphine,Hippocratic,morphine,morphine,e67cea3b8e032dc9c61c438f9cb4a5bf074e62fe6aa47a2b1ec56ca34ff18ed6
+all,clinical-61,fax,morphine,Signals,morphine,morphine,e67cea3b8e032dc9c61c438f9cb4a5bf074e62fe6aa47a2b1ec56ca34ff18ed6
+all,clinical-61,mar,morphine,Hippocratic,morphine,morphine,b6340cef21e12ab94088990d5f4d2f423de1330e551b81614df52b7f6b8be74c
+all,clinical-61,mar,morphine,Signals,morphine,morphine,b6340cef21e12ab94088990d5f4d2f423de1330e551b81614df52b7f6b8be74c
+all,clinical-61,paper,morphine,Hippocratic,morphine,morphine,7849026e8958460297ab9b000abd62b5c6a68ac7ac686861277afcb897fb9b0e
+all,clinical-61,paper,morphine,Signals,morphine,morphine,7849026e8958460297ab9b000abd62b5c6a68ac7ac686861277afcb897fb9b0e
+all,clinical-61,vial,morphine | hydromorphone,Hippocratic,single vial morphine single vial hydromorphone,morphine | hydromorphone,dc2c745a53b90184683cf818a7a9a1a0c893fc59244f36d5181b2849cffc5786
+all,clinical-61,vial,morphine | hydromorphone,Signals,single vial morphine single vial hydromorphone,morphine | hydromorphone,dc2c745a53b90184683cf818a7a9a1a0c893fc59244f36d5181b2849cffc5786
+all,clinical-62,bottle,alprazolam | lorazepam,Hippocratic,alprazolam lorazepam,alprazolam | lorazepam,d63fc2c86b7fedb073ed084d578349d8be4e90fe20dd14ee07f8edaca8231232
+all,clinical-62,bottle,alprazolam | lorazepam,Signals,alprazolam lorazepam,alprazolam | lorazepam,d63fc2c86b7fedb073ed084d578349d8be4e90fe20dd14ee07f8edaca8231232
+all,clinical-62,chart,alprazolam,Hippocratic,alprazolam,alprazolam,388d42811868b5f61d4ea2edcc3f62bba89c55054c3d1a8bb5a9a3ab9febbc1f
+all,clinical-62,chart,alprazolam,Signals,alprazolam,alprazolam,388d42811868b5f61d4ea2edcc3f62bba89c55054c3d1a8bb5a9a3ab9febbc1f
+all,clinical-62,ehr,alprazolam | lorazepam,Hippocratic,alprazol lorazepam,alprazolam | lorazepam,903d8825ae054bd67f3e9261aff962b33d5600d8e27d2e00c28fc9d86897a06f
+all,clinical-62,ehr,alprazolam | lorazepam,Signals,alprazol lorazepam,alprazolam | lorazepam,903d8825ae054bd67f3e9261aff962b33d5600d8e27d2e00c28fc9d86897a06f
+all,clinical-62,fax,alprazolam,Hippocratic,alprazolam,alprazolam,58cc1637c132bfa31b05c1e86c1995de184dcf5a9d7da3789cfe7f2c074e8042
+all,clinical-62,fax,alprazolam,Signals,alprazolam,alprazolam,58cc1637c132bfa31b05c1e86c1995de184dcf5a9d7da3789cfe7f2c074e8042
+all,clinical-62,mar,alprazolam,Hippocratic,alprazolam,alprazolam,a6d6576d9a508e7575833fff3aa119607fd2f73c0ff8f798309d1003b2dcfc70
+all,clinical-62,mar,alprazolam,Signals,alprazolam,alprazolam,a6d6576d9a508e7575833fff3aa119607fd2f73c0ff8f798309d1003b2dcfc70
+all,clinical-62,paper,alprazolam,Hippocratic,alprazolam,alprazolam,cfca66873e09d39de3b53ec4ee976e02274f806cfcc3cf67788ce60b52652465
+all,clinical-62,paper,alprazolam,Signals,alprazolam,alprazolam,cfca66873e09d39de3b53ec4ee976e02274f806cfcc3cf67788ce60b52652465
+all,clinical-63,bottle,Avandia | Coumadin,Hippocratic,Avandia | Coumadin,"Avandia
+Coumadin",7fb15519b805014f0f2907bd33f73fa1a0576f73d05c13dd6b90f39e55de8d25
+all,clinical-63,bottle,Avandia | Coumadin,Signals,Avandia | Coumadin,"Avandia
+Coumadin",7fb15519b805014f0f2907bd33f73fa1a0576f73d05c13dd6b90f39e55de8d25
+all,clinical-63,chart,Avandia,Hippocratic,Avandia,Avandia,592fc3c963c00a7da1030c75bc17963c1ff07a8a031ffdf02cf22da309815d11
+all,clinical-63,chart,Avandia,Signals,Avandia,Avandia,592fc3c963c00a7da1030c75bc17963c1ff07a8a031ffdf02cf22da309815d11
+all,clinical-63,ehr,Avandia | Coumadin,Hippocratic,Avandia Comad,"Avandia
+Coumadin",16381aeda54793c6f02b9ad0441b7e51004035db4942d9f1be64c702ffe716b0
+all,clinical-63,ehr,Avandia | Coumadin,Signals,Avandia Comad,"Avandia
+Coumadin",16381aeda54793c6f02b9ad0441b7e51004035db4942d9f1be64c702ffe716b0
+all,clinical-63,fax,Avandia,Hippocratic,Avandia,Avandia,40f896d604ee1ce026ba30875a21e0af49197384a8c77b6bf60b4f1db1666d77
+all,clinical-63,fax,Avandia,Signals,Avandia,Avandia,40f896d604ee1ce026ba30875a21e0af49197384a8c77b6bf60b4f1db1666d77
+all,clinical-63,mar,Avandia,Hippocratic,Avandia,Avandia,4ff46f5fc44d39d88db016920958528675f876c4c7a6dcfc8809a0d9c5a2a273
+all,clinical-63,mar,Avandia,Signals,Avandia,Avandia,4ff46f5fc44d39d88db016920958528675f876c4c7a6dcfc8809a0d9c5a2a273
+all,clinical-63,paper,Avandia,Hippocratic,Avandia,Avandia,c8e0d39479038c5247ce66e0b0efbbf5ef146c00b93f4b686a2f4a11bb195735
+all,clinical-63,paper,Avandia,Signals,Avandia,Avandia,c8e0d39479038c5247ce66e0b0efbbf5ef146c00b93f4b686a2f4a11bb195735
+all,clinical-64,chart,Depo-Provera,Hippocratic,Depo-Provera,Depo-Provera,8f9926b516ae45e7b20ff2f4f5496c8067bb3d4aa303b1e2c692b966643728e1
+all,clinical-64,chart,Depo-Provera,Signals,Depo-Provera,Depo-Provera,8f9926b516ae45e7b20ff2f4f5496c8067bb3d4aa303b1e2c692b966643728e1
+all,clinical-64,ehr,Depo-Provera | Depo-Medrol,Hippocratic,Depo-Provera Depo-Medrol,"Depo-Provera
+Depo-Medrol",4944eefefda3373201740c585e6cd1f34642aa6f03cd52e094f134051c0997c4
+all,clinical-64,ehr,Depo-Provera | Depo-Medrol,Signals,Depo-Provera Depo-Medrol,"Depo-Provera
+Depo-Medrol",4944eefefda3373201740c585e6cd1f34642aa6f03cd52e094f134051c0997c4
+all,clinical-64,fax,Depo-Provera,Hippocratic,Depo-Provera,Depo-Provera,8c15f63cc9e3449e66c41f9abb8d1c7fc0b0636048d4a533ea0625edb8eba7e8
+all,clinical-64,fax,Depo-Provera,Signals,Depo-Provera,Depo-Provera,8c15f63cc9e3449e66c41f9abb8d1c7fc0b0636048d4a533ea0625edb8eba7e8
+all,clinical-64,mar,Depo-Provera,Hippocratic,Depo-Provera,Medication,a0a26be50a91448278ba80eabbcb8b2f0dd7479f33e5df10761870967155a633
+all,clinical-64,mar,Depo-Provera,Signals,Depo-Provera,Medication,a0a26be50a91448278ba80eabbcb8b2f0dd7479f33e5df10761870967155a633
+all,clinical-64,paper,Depo-Provera,Hippocratic,Depo-Provera,Depo-Provera,4fea4f99a3d005a904b17359d25dff89e416d9c92b7ff99535139826d9c89f1f
+all,clinical-64,paper,Depo-Provera,Signals,Depo-Provera,Depo-Provera,4fea4f99a3d005a904b17359d25dff89e416d9c92b7ff99535139826d9c89f1f
+all,clinical-64,vial,Depo-Provera | Depo-Medrol,Hippocratic,Depo-Provera|Depo-Medrol,Depo-Provera | Depo-Medrol,75b80555119069fa2ab50b434346d9029e6643e5c6e0e84b641825a23a625cb9
+all,clinical-64,vial,Depo-Provera | Depo-Medrol,Signals,Depo-Provera|Depo-Medrol,Depo-Provera | Depo-Medrol,75b80555119069fa2ab50b434346d9029e6643e5c6e0e84b641825a23a625cb9
+all,clinical-65,chart,NovoLog,Hippocratic,NovoLog,NovoLog,2da7217fa04a146fd9fff7b5d31185c1ccf84c9e8296fd57534bc53c3153cfc6
+all,clinical-65,chart,NovoLog,Signals,NovoLog,NovoLog,2da7217fa04a146fd9fff7b5d31185c1ccf84c9e8296fd57534bc53c3153cfc6
+all,clinical-65,ehr,NovoLog | Humalog,Hippocratic,NovoLog Humalog,"NovoLog
+Humalog",4aa303ebed3f6822865ee2e161893a169500759f25d4e6600f187a5a3ad8b577
+all,clinical-65,ehr,NovoLog | Humalog,Signals,NovoLog Humalog,"NovoLog
+Humalog",4aa303ebed3f6822865ee2e161893a169500759f25d4e6600f187a5a3ad8b577
+all,clinical-65,fax,NovoLog,Hippocratic,NovoLog,NovoLog,328ac64a3341b05d84f4652347599ddcb2997738027d3417f970f4df23982c1c
+all,clinical-65,fax,NovoLog,Signals,NovoLog,NovoLog,328ac64a3341b05d84f4652347599ddcb2997738027d3417f970f4df23982c1c
+all,clinical-65,mar,NovoLog,Hippocratic,NovoLog,Medication,0c12ae0a1594613496c43f0bab1bae7d23eedcee6d0006afe106949cf8eb3379
+all,clinical-65,mar,NovoLog,Signals,NovoLog,Medication,0c12ae0a1594613496c43f0bab1bae7d23eedcee6d0006afe106949cf8eb3379
+all,clinical-65,paper,NovoLog,Hippocratic,NovoLog,NovoLog,42c9424b6faa75fcb0f4a99ec084d8682c40a9ea3e3df16afcde8bf9a4283656
+all,clinical-65,paper,NovoLog,Signals,NovoLog,NovoLog,42c9424b6faa75fcb0f4a99ec084d8682c40a9ea3e3df16afcde8bf9a4283656
+all,clinical-65,vial,NovoLog | Humalog,Hippocratic,"NovoLog Single Vial
+Humalog Single Vial",NovoLog | Humalog,e15aba685ff1539578e824ecdb20df128ab1ad217d23404c9bcb3dd648a49cb4
+all,clinical-65,vial,NovoLog | Humalog,Signals,"NovoLog Single Vial
+Humalog Single Vial",NovoLog | Humalog,e15aba685ff1539578e824ecdb20df128ab1ad217d23404c9bcb3dd648a49cb4
+all,clinical-66,chart,Humalog,Hippocratic,Humalog,Humalog,199da91dcea1c68adeb63046d81d31e667bcc29f3eb3c0a75167356485ab0156
+all,clinical-66,chart,Humalog,Signals,Humalog,Humalog,199da91dcea1c68adeb63046d81d31e667bcc29f3eb3c0a75167356485ab0156
+all,clinical-66,ehr,Humalog | Humalog 75/25,Hippocratic,Humalog | Humalog,Humalog Humalog 75/25,3716b7a6b92cf0556cc2e88b453bdaf8f78967860e6da795e50e2b9af1c5fbcc
+all,clinical-66,ehr,Humalog | Humalog 75/25,Signals,Humalog | Humalog,Humalog Humalog 75/25,3716b7a6b92cf0556cc2e88b453bdaf8f78967860e6da795e50e2b9af1c5fbcc
+all,clinical-66,fax,Humalog,Hippocratic,Humalog,Humalog,79abf250bd12979269457431ff2fc629cc30b369ef9a2667eb993388d40db41a
+all,clinical-66,fax,Humalog,Signals,Humalog,Humalog,79abf250bd12979269457431ff2fc629cc30b369ef9a2667eb993388d40db41a
+all,clinical-66,mar,Humalog,Hippocratic,Medication,Humalog,4e6b4c46e458af4e287a4f312165abba500a34e0caa5220d0ab7731b41b0ae4a
+all,clinical-66,mar,Humalog,Signals,Medication,Humalog,4e6b4c46e458af4e287a4f312165abba500a34e0caa5220d0ab7731b41b0ae4a
+all,clinical-66,paper,Humalog,Hippocratic,Humalog,Humalog,beec153d84700d648335036aaa46337f6e100c6c55b445b8e9850b520da7394e
+all,clinical-66,paper,Humalog,Signals,Humalog,Humalog,beec153d84700d648335036aaa46337f6e100c6c55b445b8e9850b520da7394e
+all,clinical-66,vial,Humalog | Humalog 75/25,Hippocratic,Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial:,"Humalog
+Humalog 75/25",2a697def2672d6aa200673b16406f0f429bc56ec5397467d6c61de809ddf5fcd
+all,clinical-66,vial,Humalog | Humalog 75/25,Signals,Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial:,"Humalog
+Humalog 75/25",2a697def2672d6aa200673b16406f0f429bc56ec5397467d6c61de809ddf5fcd
+all,clinical-67,chart,Humulin N,Hippocratic,Humulin N,Humulin N,1430942d692834c8a07d50eabe71801a6d0c403d5aac69624428a0b448e82c3f
+all,clinical-67,chart,Humulin N,Signals,Humulin N,Humulin N,1430942d692834c8a07d50eabe71801a6d0c403d5aac69624428a0b448e82c3f
+all,clinical-67,ehr,Humulin N | Humulin R,Hippocratic,Humulin N | Humulin R,Humulin N | Humulin R,cc81788661cb05edc61f0f0212e1036e34c3d9a1d1dce54f1262082104dda621
+all,clinical-67,ehr,Humulin N | Humulin R,Signals,Humulin N | Humulin R,Humulin N | Humulin R,cc81788661cb05edc61f0f0212e1036e34c3d9a1d1dce54f1262082104dda621
+all,clinical-67,fax,Humulin N,Hippocratic,Humulin N,Humulin N,c60db191e1cb1fc7093566f05a2d74c40b77718e6627a1869d01c29242bec420
+all,clinical-67,fax,Humulin N,Signals,Humulin N,Humulin N,c60db191e1cb1fc7093566f05a2d74c40b77718e6627a1869d01c29242bec420
+all,clinical-67,mar,Humulin N,Hippocratic,Humulin N,Humulin N,0fe6d23b4708e1ee5db474e45bab4472d4f28c5ed7a352aa607377b8397085ea
+all,clinical-67,mar,Humulin N,Signals,Humulin N,Humulin N,0fe6d23b4708e1ee5db474e45bab4472d4f28c5ed7a352aa607377b8397085ea
+all,clinical-67,paper,Humulin N,Hippocratic,Humulin N,Humulin N,109ed71df4877da8994448b0aebbb312cae8581215e9eeb4118baa55e8e019e0
+all,clinical-67,paper,Humulin N,Signals,Humulin N,Humulin N,109ed71df4877da8994448b0aebbb312cae8581215e9eeb4118baa55e8e019e0
+all,clinical-67,vial,Humulin N | Humulin R,Hippocratic,"Single Vial: Single Vial
+Single Vial: Single Vial","Humulin N
+Humulin R",eb9fc0b6bf64662539076996f02dc1fc1b698f118a9ecfc831c4c7f6f60349f4
+all,clinical-67,vial,Humulin N | Humulin R,Signals,"Single Vial: Single Vial
+Single Vial: Single Vial","Humulin N
+Humulin R",eb9fc0b6bf64662539076996f02dc1fc1b698f118a9ecfc831c4c7f6f60349f4
+all,clinical-68,chart,Humalog 75/25,Hippocratic,Humalog 75/25,Humalog 75/25,a7ece5ace90cdcaa5c9ef0e5d2fe48290f2400d40c49f6da8df9c35d88b0d56d
+all,clinical-68,chart,Humalog 75/25,Signals,Humalog 75/25,Humalog 75/25,a7ece5ace90cdcaa5c9ef0e5d2fe48290f2400d40c49f6da8df9c35d88b0d56d
+all,clinical-68,ehr,Humalog 75/25 | Humulin 70/30,Hippocratic,Humalalog 75/25 | Humulin 70/30,"Humalog 75/25
+Humulin 70/30",7811b6224b5211b872f2253b6d92b287cbb4812013eb5ae50bd2fecc462bca63
+all,clinical-68,ehr,Humalog 75/25 | Humulin 70/30,Signals,Humalalog 75/25 | Humulin 70/30,"Humalog 75/25
+Humulin 70/30",7811b6224b5211b872f2253b6d92b287cbb4812013eb5ae50bd2fecc462bca63
+all,clinical-68,fax,Humalog 75/25,Hippocratic,Humalog 75/25,Humalog 75/25,74140c888c4ccd1da004e5f6e57c7d54e8a0d472983990db54b3bba944b7df83
+all,clinical-68,fax,Humalog 75/25,Signals,Humalog 75/25,Humalog 75/25,74140c888c4ccd1da004e5f6e57c7d54e8a0d472983990db54b3bba944b7df83
+all,clinical-68,mar,Humalog 75/25,Hippocratic,"Medication:
+Humanlog 75/25",Humalog 75/25,3131d55e58cad9ddb95d8f29ed6a602e555843d9b3fe0ae0fe32718d45f8f75c
+all,clinical-68,mar,Humalog 75/25,Signals,"Medication:
+Humanlog 75/25",Humalog 75/25,3131d55e58cad9ddb95d8f29ed6a602e555843d9b3fe0ae0fe32718d45f8f75c
+all,clinical-68,paper,Humalog 75/25,Hippocratic,Humalog 75/25,Humalog 75/25,880fc84038e56662662d6e5add6b97b0fede811475f21b331b8bb65ac88222ea
+all,clinical-68,paper,Humalog 75/25,Signals,Humalog 75/25,Humalog 75/25,880fc84038e56662662d6e5add6b97b0fede811475f21b331b8bb65ac88222ea
+all,clinical-68,vial,Humalog 75/25 | Humulin 70/30,Hippocratic,Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial:,"Humalog 75/25
+Humulin 70/30",ea89f23a301334365a7f4ecf98ddae85a45a35c6cd1a5c485ddde95b757b1828
+all,clinical-68,vial,Humalog 75/25 | Humulin 70/30,Signals,Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial: Single Vial:,"Humalog 75/25
+Humulin 70/30",ea89f23a301334365a7f4ecf98ddae85a45a35c6cd1a5c485ddde95b757b1828
+all,clinical-69,chart,NovoLog 70/30,Hippocratic,NovoLog 70/30,NovoLog 70/30,20994324fbaa7d189f0d5ad4d3501b34581cd23bd4f564bdf545afb57e1048fa
+all,clinical-69,chart,NovoLog 70/30,Signals,NovoLog 70/30,NovoLog 70/30,20994324fbaa7d189f0d5ad4d3501b34581cd23bd4f564bdf545afb57e1048fa
+all,clinical-69,ehr,NovoLog 70/30 | Novolin 70/30,Hippocratic,NovoLog 70/30 Novolin 70/30,"NovoLog 70/30
+Novolin 70/30",2de36d6294da399ace8ff9cbb25234fcd79797127dbf63784c7a3d440a8303fb
+all,clinical-69,ehr,NovoLog 70/30 | Novolin 70/30,Signals,NovoLog 70/30 Novolin 70/30,"NovoLog 70/30
+Novolin 70/30",2de36d6294da399ace8ff9cbb25234fcd79797127dbf63784c7a3d440a8303fb
+all,clinical-69,fax,NovoLog 70/30,Hippocratic,NovoLog 70/30,NovoLog 70/30,5648340d9ab8862a03d6bb1afe6b89c90fc2364afa12b0113796919c3547d7ed
+all,clinical-69,fax,NovoLog 70/30,Signals,NovoLog 70/30,NovoLog 70/30,5648340d9ab8862a03d6bb1afe6b89c90fc2364afa12b0113796919c3547d7ed
+all,clinical-69,mar,NovoLog 70/30,Hippocratic,NovoLog 70/30,Medication,6a392c3db3eeecaeb4418336372c72c87a71fb73e3f3019ad0e8bd95d462b60a
+all,clinical-69,mar,NovoLog 70/30,Signals,NovoLog 70/30,Medication,6a392c3db3eeecaeb4418336372c72c87a71fb73e3f3019ad0e8bd95d462b60a
+all,clinical-69,paper,NovoLog 70/30,Hippocratic,NovoLog 70/30,NovoLog 70/30,ca8d251511c24aa44dba942abb13db4b84a8fd142fad4aa5d39b37948070472f
+all,clinical-69,paper,NovoLog 70/30,Signals,NovoLog 70/30,NovoLog 70/30,ca8d251511c24aa44dba942abb13db4b84a8fd142fad4aa5d39b37948070472f
+all,clinical-69,vial,NovoLog 70/30 | Novolin 70/30,Hippocratic,NovoLog 70/30 Novolin 70/30,"NovoLog 70/30
+Novolin 70/30",3e8dd2b13474eb0fd9901304b571e4b8efede614c8485d071bd1f0450205f5fc
+all,clinical-69,vial,NovoLog 70/30 | Novolin 70/30,Signals,NovoLog 70/30 Novolin 70/30,"NovoLog 70/30
+Novolin 70/30",3e8dd2b13474eb0fd9901304b571e4b8efede614c8485d071bd1f0450205f5fc
+all,clinical-7,chart,4U,Hippocratic,4U,4U,52c11b1a920789703681ed5c3a6ebdacfd55cdbc85403fd9f28cb09b5618836b
+all,clinical-7,chart,4U,Signals,4U,4U,52c11b1a920789703681ed5c3a6ebdacfd55cdbc85403fd9f28cb09b5618836b
+all,clinical-7,fax,4U,Hippocratic,4U,4U,42d770a1d95ef1d81b20658d746b1d804f51891f3963103adf66f28eed624c00
+all,clinical-7,fax,4U,Signals,4U,4U,42d770a1d95ef1d81b20658d746b1d804f51891f3963103adf66f28eed624c00
+all,clinical-7,mar,4U,Hippocratic,4U,4U,601188a8e3b9e32ed0668a97f3753751b97e7ddf79b7b6af2e0f7533495c6c91
+all,clinical-7,mar,4U,Signals,4U,4U,601188a8e3b9e32ed0668a97f3753751b97e7ddf79b7b6af2e0f7533495c6c91
+all,clinical-7,paper,4U,Hippocratic,4U,4U,56b063c5fc163e9ecaadad09e5ac07b408b236b2748dffe6e6ab844ab153d214
+all,clinical-7,paper,4U,Signals,4U,4U,56b063c5fc163e9ecaadad09e5ac07b408b236b2748dffe6e6ab844ab153d214
+all,clinical-70,bottle,atenolol | amlodipine,Hippocratic,"atanolol
+amlodipine",atenolol | amlodipine,0f4e8ac08c1150645e3322b31ef4f6750edb28de38c70a5cb5167e28500ad3db
+all,clinical-70,bottle,atenolol | amlodipine,Signals,"atanolol
+amlodipine",atenolol | amlodipine,0f4e8ac08c1150645e3322b31ef4f6750edb28de38c70a5cb5167e28500ad3db
+all,clinical-70,chart,atenolol,Hippocratic,atenenol,atenolol,6664b94603de13e623cebc7b0605246879e4980a207b9ca8e564eab78aebd76e
+all,clinical-70,chart,atenolol,Signals,atenenol,atenolol,6664b94603de13e623cebc7b0605246879e4980a207b9ca8e564eab78aebd76e
+all,clinical-70,ehr,atenolol | amlodipine,Hippocratic,atanol | amlidipine,"atenolol
+amiodipine",f9d765fd8f015d171bfe039441b7ba0388cccc4732aedabab02faf110dfddba3
+all,clinical-70,ehr,atenolol | amlodipine,Signals,atanol | amlidipine,"atenolol
+amiodipine",f9d765fd8f015d171bfe039441b7ba0388cccc4732aedabab02faf110dfddba3
+all,clinical-70,fax,atenolol,Hippocratic,atenolol,atenolol,af69a53200e9f3c3cf687351617e77c45cf8e10f4d61cc4c53fffb2cf5628641
+all,clinical-70,fax,atenolol,Signals,atenolol,atenolol,af69a53200e9f3c3cf687351617e77c45cf8e10f4d61cc4c53fffb2cf5628641
+all,clinical-70,mar,atenolol,Hippocratic,atenolol,atenolol,5918024d69084d1b7c48044edeb26368b0d876f62947fe79ee193938fd3bc626
+all,clinical-70,mar,atenolol,Signals,atenolol,atenolol,5918024d69084d1b7c48044edeb26368b0d876f62947fe79ee193938fd3bc626
+all,clinical-70,paper,atenolol,Hippocratic,atenolol,atenolol,6d7ca73004a8a9a427a50275a2ad67d8f9ac07b28d1f363f8119a153d95355cb
+all,clinical-70,paper,atenolol,Signals,atenolol,atenolol,6d7ca73004a8a9a427a50275a2ad67d8f9ac07b28d1f363f8119a153d95355cb
+all,clinical-71,bottle,risperidone | ropinirole,Hippocratic,"Risperidone risperidone
+ropinrolie ropinrolie",risperidone | ropinirole,1d08062b4907943ad0b2b15cd676ab0a9cd6e210fbe97b04e59ef7a45e85d843
+all,clinical-71,bottle,risperidone | ropinirole,Signals,"Risperidone risperidone
+ropinrolie ropinrolie",risperidone | ropinirole,1d08062b4907943ad0b2b15cd676ab0a9cd6e210fbe97b04e59ef7a45e85d843
+all,clinical-71,chart,risperidone,Hippocratic,risperidone,risperidone,933a54dd3c9d6db5df7311adb8ba8ea2773960dbea60a591e5ca355e109d2d00
+all,clinical-71,chart,risperidone,Signals,risperidone,risperidone,933a54dd3c9d6db5df7311adb8ba8ea2773960dbea60a591e5ca355e109d2d00
+all,clinical-71,ehr,risperidone | ropinirole,Hippocratic,resipidone | ropinrolie,"risperidone
+ropinirile",415ae549b386fbcfc77014f2e336986c12266652b830e7cc9c74eab011699d9a
+all,clinical-71,ehr,risperidone | ropinirole,Signals,resipidone | ropinrolie,"risperidone
+ropinirile",415ae549b386fbcfc77014f2e336986c12266652b830e7cc9c74eab011699d9a
+all,clinical-71,fax,risperidone,Hippocratic,risperidone,risperidone,1a2354a59b5b415d64c47b72d8d7b0fb1e794eaedd505086b54fe4f2d71feef9
+all,clinical-71,fax,risperidone,Signals,risperidone,risperidone,1a2354a59b5b415d64c47b72d8d7b0fb1e794eaedd505086b54fe4f2d71feef9
+all,clinical-71,mar,risperidone,Hippocratic,Risperidone,risperidone,4b62807628bb27d638b9334b09629c5dab76cf32f56a9a5d3fb00ce9c1becea1
+all,clinical-71,mar,risperidone,Signals,Risperidone,risperidone,4b62807628bb27d638b9334b09629c5dab76cf32f56a9a5d3fb00ce9c1becea1
+all,clinical-71,paper,risperidone,Hippocratic,resperidone,risperidone,a24a12c8f0a299ebf6ad789e436eca8e2b8ed352b056d95ffa86a7d576ff71de
+all,clinical-71,paper,risperidone,Signals,resperidone,risperidone,a24a12c8f0a299ebf6ad789e436eca8e2b8ed352b056d95ffa86a7d576ff71de
+all,clinical-72,bottle,amlodipine | nimodipine,Hippocratic,amlodipine | nimodipine,amiodipine | nimodipine,a7413a9b46b0df7a15ba172e882c2353f762e828aefc2b6d0e69d5b88a99d9ce
+all,clinical-72,bottle,amlodipine | nimodipine,Signals,amlodipine | nimodipine,amiodipine | nimodipine,a7413a9b46b0df7a15ba172e882c2353f762e828aefc2b6d0e69d5b88a99d9ce
+all,clinical-72,chart,amlodipine,Hippocratic,amlodipine,amlodipine,442b70fedfcda6f83c6c006bbbb4539107d2b256aae29282f17897bc45c28926
+all,clinical-72,chart,amlodipine,Signals,amlodipine,amlodipine,442b70fedfcda6f83c6c006bbbb4539107d2b256aae29282f17897bc45c28926
+all,clinical-72,ehr,amlodipine | nimodipine,Hippocratic,amldipine | niodipine,amlodipine | nimodipine,74d430f32ced46780b94a93c5c5f2699a7fa39966d48d76531472c152c5cd950
+all,clinical-72,ehr,amlodipine | nimodipine,Signals,amldipine | niodipine,amlodipine | nimodipine,74d430f32ced46780b94a93c5c5f2699a7fa39966d48d76531472c152c5cd950
+all,clinical-72,fax,amlodipine,Hippocratic,amlodipine,amlodipine,3f394c2d265bae691aa76fd3496ba029a1b1dc1524f63fa83023b1e56c0bb7e4
+all,clinical-72,fax,amlodipine,Signals,amlodipine,amlodipine,3f394c2d265bae691aa76fd3496ba029a1b1dc1524f63fa83023b1e56c0bb7e4
+all,clinical-72,mar,amlodipine,Hippocratic,amlodipine,amlo d i p i n e,217d79b2aed1cad50d9cbea8729046dc17bee607af55d0127b05943f1e040e03
+all,clinical-72,mar,amlodipine,Signals,amlodipine,amlo d i p i n e,217d79b2aed1cad50d9cbea8729046dc17bee607af55d0127b05943f1e040e03
+all,clinical-72,paper,amlodipine,Hippocratic,amlodipine,amlodipine,5ff09b5a41f50d0f272852e716c25066c9f7e885072ab8b55ce092a305e84517
+all,clinical-72,paper,amlodipine,Signals,amlodipine,amlodipine,5ff09b5a41f50d0f272852e716c25066c9f7e885072ab8b55ce092a305e84517
+all,clinical-73,bottle,Omacor | Amicar,Hippocratic,Omacor Amicar,"Omacor
+Amicar",1d8d921c3e00db5057148eeddc6a6ad7f51270a9b14b7e32adca330bdfb9cda3
+all,clinical-73,bottle,Omacor | Amicar,Signals,Omacor Amicar,"Omacor
+Amicar",1d8d921c3e00db5057148eeddc6a6ad7f51270a9b14b7e32adca330bdfb9cda3
+all,clinical-73,chart,Omacor,Hippocratic,Omacor,Omacor,6eb54d905b05757c0635a081f9ba73912e17724bb61102aaeeb1eb661e88e84e
+all,clinical-73,chart,Omacor,Signals,Omacor,Omacor,6eb54d905b05757c0635a081f9ba73912e17724bb61102aaeeb1eb661e88e84e
+all,clinical-73,ehr,Omacor | Amicar,Hippocratic,Omacor Amicar,Omacor | Amicar,eb23674f903f6d9e3bde868ea0a8a412e2199e2da8907e6ab9b175dd15ce438f
+all,clinical-73,ehr,Omacor | Amicar,Signals,Omacor Amicar,Omacor | Amicar,eb23674f903f6d9e3bde868ea0a8a412e2199e2da8907e6ab9b175dd15ce438f
+all,clinical-73,fax,Omacor,Hippocratic,Omacor,Omacor,2e22f4207dad17b51a71114b76819acd20f4ae20f356c7a59c967dc01f2f1c75
+all,clinical-73,fax,Omacor,Signals,Omacor,Omacor,2e22f4207dad17b51a71114b76819acd20f4ae20f356c7a59c967dc01f2f1c75
+all,clinical-73,mar,Omacor,Hippocratic,Omacor,Omacor,e8d3d35a7c0674fab3d3d7ab93d2e31bf7e90f92fb1a614da44e3f8a58ef1408
+all,clinical-73,mar,Omacor,Signals,Omacor,Omacor,e8d3d35a7c0674fab3d3d7ab93d2e31bf7e90f92fb1a614da44e3f8a58ef1408
+all,clinical-73,paper,Omacor,Hippocratic,Omacor,Omacor,90c891a7b0746de46a8e1acc1907a0f678897427d42cd265740c435c2706574e
+all,clinical-73,paper,Omacor,Signals,Omacor,Omacor,90c891a7b0746de46a8e1acc1907a0f678897427d42cd265740c435c2706574e
+all,clinical-74,bottle,Kapidex | Casodex,Hippocratic,Kapidex Casodex,"Kapidex
+Casodex",e8800181b429fb9693cc4c4b8a0e2bd1e8891961734938b43467f2fbdccdf505
+all,clinical-74,bottle,Kapidex | Casodex,Signals,Kapidex Casodex,"Kapidex
+Casodex",e8800181b429fb9693cc4c4b8a0e2bd1e8891961734938b43467f2fbdccdf505
+all,clinical-74,chart,Kapidex,Hippocratic,Kapidex,Kapidex,c497c809cc67ec27b119e8b3ccc85271a6c94674080705dd4245d5e06e42c823
+all,clinical-74,chart,Kapidex,Signals,Kapidex,Kapidex,c497c809cc67ec27b119e8b3ccc85271a6c94674080705dd4245d5e06e42c823
+all,clinical-74,ehr,Kapidex | Casodex,Hippocratic,Kapidex Casodex,"Kapidex
+Casodex",f49e0839c40a951187bbd49f277764e805a31d2c8e1149435389f79031e821c0
+all,clinical-74,ehr,Kapidex | Casodex,Signals,Kapidex Casodex,"Kapidex
+Casodex",f49e0839c40a951187bbd49f277764e805a31d2c8e1149435389f79031e821c0
+all,clinical-74,fax,Kapidex,Hippocratic,Kapidex,Kapidex,b5a563438bb84200948a80f83eadb7d383b1aae66762f7ce77d5ff67894a4564
+all,clinical-74,fax,Kapidex,Signals,Kapidex,Kapidex,b5a563438bb84200948a80f83eadb7d383b1aae66762f7ce77d5ff67894a4564
+all,clinical-74,mar,Kapidex,Hippocratic,Kapex,Kapidex,a715cc84fd5a343f10b414c91e159774ef7bfe77e7b151d0aab41ccc99462c77
+all,clinical-74,mar,Kapidex,Signals,Kapex,Kapidex,a715cc84fd5a343f10b414c91e159774ef7bfe77e7b151d0aab41ccc99462c77
+all,clinical-74,paper,Kapidex,Hippocratic,Kapidex,Kapidex,c2fcc6d5dbbf1c75a522dd1d798baff1e92dcd361d8f936dbce2004b3f9d074a
+all,clinical-74,paper,Kapidex,Signals,Kapidex,Kapidex,c2fcc6d5dbbf1c75a522dd1d798baff1e92dcd361d8f936dbce2004b3f9d074a
+all,clinical-75,bottle,Risperdal | Requip,Hippocratic,Risperdal | Requip,"Risperdal
+Requip",775b2c7634b5be8909235e12b2be9f09e4b2941d7e7480abf2d5713ad9ac82d7
+all,clinical-75,bottle,Risperdal | Requip,Signals,Risperdal | Requip,"Risperdal
+Requip",775b2c7634b5be8909235e12b2be9f09e4b2941d7e7480abf2d5713ad9ac82d7
+all,clinical-75,chart,Risperdal,Hippocratic,Risperpal,Risperdal,a313b102fd563f5a7fae70a8e165315e60b23bf5e88fccf5fa06f853be08ed89
+all,clinical-75,chart,Risperdal,Signals,Risperpal,Risperdal,a313b102fd563f5a7fae70a8e165315e60b23bf5e88fccf5fa06f853be08ed89
+all,clinical-75,ehr,Risperdal | Requip,Hippocratic,Risperdal | Resquip,Risperdal | Requip,6d462239e5cb9075c5ae0ff494a927727cebf4a6e1df361c805ad00b6a00dfd6
+all,clinical-75,ehr,Risperdal | Requip,Signals,Risperdal | Resquip,Risperdal | Requip,6d462239e5cb9075c5ae0ff494a927727cebf4a6e1df361c805ad00b6a00dfd6
+all,clinical-75,fax,Risperdal,Hippocratic,Risperdal,Risperdal,c9a5db594e913c8f39669a8bff9fba901b11f4bba6392a3468de0306dd6d9525
+all,clinical-75,fax,Risperdal,Signals,Risperdal,Risperdal,c9a5db594e913c8f39669a8bff9fba901b11f4bba6392a3468de0306dd6d9525
+all,clinical-75,mar,Risperdal,Hippocratic,Risperpal,Risperdal,431d7f3f1725ed9211f7f4069615fe5e90cd0446a151e0f588005cbc6b7b6e10
+all,clinical-75,mar,Risperdal,Signals,Risperpal,Risperdal,431d7f3f1725ed9211f7f4069615fe5e90cd0446a151e0f588005cbc6b7b6e10
+all,clinical-75,paper,Risperdal,Hippocratic,Risperdal,Risperdal,f6b58e5d9e6acf0dc0907f179d68dfbbcb08287d70aa105f14ff91563a36b161
+all,clinical-75,paper,Risperdal,Signals,Risperdal,Risperdal,f6b58e5d9e6acf0dc0907f179d68dfbbcb08287d70aa105f14ff91563a36b161
+all,clinical-76,bottle,Lamictal | Seroquel,Hippocratic,"Lamical
+Seroquel","Lamictal
+Seroquel",108692a9b4eda472266604536da0d29d60469b8a712b9aaf184a5bc4601e3aa4
+all,clinical-76,bottle,Lamictal | Seroquel,Signals,"Lamical
+Seroquel","Lamictal
+Seroquel",108692a9b4eda472266604536da0d29d60469b8a712b9aaf184a5bc4601e3aa4
+all,clinical-76,chart,Lamictal,Hippocratic,Lamictal,Lamictal,19f3719e33daacd6efd5a3e86daca3a60f6a18ecff7a88402dd45a6df9436cdd
+all,clinical-76,chart,Lamictal,Signals,Lamictal,Lamictal,19f3719e33daacd6efd5a3e86daca3a60f6a18ecff7a88402dd45a6df9436cdd
+all,clinical-76,ehr,Lamictal | Seroquel,Hippocratic,Lamical Seroquel,Lamictal | Seroquel,9aebbae491a635f0174b86f3a9b8226975078f78014256324708f71041dbd77c
+all,clinical-76,ehr,Lamictal | Seroquel,Signals,Lamical Seroquel,Lamictal | Seroquel,9aebbae491a635f0174b86f3a9b8226975078f78014256324708f71041dbd77c
+all,clinical-76,fax,Lamictal,Hippocratic,Lamictal,Lamictal,05da83591d69324477dece704408434bd20245e94acf5d372e423d2d2995ceda
+all,clinical-76,fax,Lamictal,Signals,Lamictal,Lamictal,05da83591d69324477dece704408434bd20245e94acf5d372e423d2d2995ceda
+all,clinical-76,mar,Lamictal,Hippocratic,Lamical,Lamictal,1777815ebcf2f486fb0c6d8e2d6d05bc4856e4f3e06cade5b9c4b64afff9fa9c
+all,clinical-76,mar,Lamictal,Signals,Lamical,Lamictal,1777815ebcf2f486fb0c6d8e2d6d05bc4856e4f3e06cade5b9c4b64afff9fa9c
+all,clinical-76,paper,Lamictal,Hippocratic,Lamical,Lamictal,43e5c31c83d2ccf70ed3a9a75e6fcaca54a7ab94f967ca483befb5a8b7e966b9
+all,clinical-76,paper,Lamictal,Signals,Lamical,Lamictal,43e5c31c83d2ccf70ed3a9a75e6fcaca54a7ab94f967ca483befb5a8b7e966b9
+all,clinical-77,bottle,lamotrigine | levetiracetam,Hippocratic,lamotrigine levetiracetam,"lamotrigine
+levetiracetam",c77102ded8747213727ad7b167abf8df4d819d77a550f147c1bfc76bed0a96dd
+all,clinical-77,bottle,lamotrigine | levetiracetam,Signals,lamotrigine levetiracetam,"lamotrigine
+levetiracetam",c77102ded8747213727ad7b167abf8df4d819d77a550f147c1bfc76bed0a96dd
+all,clinical-77,chart,lamotrigine,Hippocratic,lamotrigine,Iamotrigine,535874be1fbc729fb255ae0b661227a28bef25cc0d75d6617ae5038cb4d1d57c
+all,clinical-77,chart,lamotrigine,Signals,lamotrigine,Iamotrigine,535874be1fbc729fb255ae0b661227a28bef25cc0d75d6617ae5038cb4d1d57c
+all,clinical-77,ehr,lamotrigine | levetiracetam,Hippocratic,lamotrigine levetiracetam,lamotrigine | levetiracetam,08c08012a2ee88e56db4dec3dc7d8a1400757cfa1a1a6af22c114c4d85a90c5b
+all,clinical-77,ehr,lamotrigine | levetiracetam,Signals,lamotrigine levetiracetam,lamotrigine | levetiracetam,08c08012a2ee88e56db4dec3dc7d8a1400757cfa1a1a6af22c114c4d85a90c5b
+all,clinical-77,fax,lamotrigine,Hippocratic,lamotrigine,lamotrigine,539222530fb287cadd95e2972ca2f4f88fefdcb1216e889e761e9964a952dce0
+all,clinical-77,fax,lamotrigine,Signals,lamotrigine,lamotrigine,539222530fb287cadd95e2972ca2f4f88fefdcb1216e889e761e9964a952dce0
+all,clinical-77,mar,lamotrigine,Hippocratic,Iamotrigine,lamotrigine,21ec810a369c9a627fbad5c0d32fc74cc2a78f211d7904af8611c78bb5c2c66a
+all,clinical-77,mar,lamotrigine,Signals,Iamotrigine,lamotrigine,21ec810a369c9a627fbad5c0d32fc74cc2a78f211d7904af8611c78bb5c2c66a
+all,clinical-77,paper,lamotrigine,Hippocratic,lamotrigine,lamotrigine,822dcb800b88f110cb3d581b632ec6f12481508db0619e7c2b191ad5ab6f57ef
+all,clinical-77,paper,lamotrigine,Signals,lamotrigine,lamotrigine,822dcb800b88f110cb3d581b632ec6f12481508db0619e7c2b191ad5ab6f57ef
+all,clinical-78,bottle,Cymbalta | Strattera,Hippocratic,Cymbalta Strattera,"Cymbalta
+Stratterra",f6f851fe9db2a28a7562956206c1e463c02ecc43020fb72fcf1e832f0e4e8374
+all,clinical-78,bottle,Cymbalta | Strattera,Signals,Cymbalta Strattera,"Cymbalta
+Stratterra",f6f851fe9db2a28a7562956206c1e463c02ecc43020fb72fcf1e832f0e4e8374
+all,clinical-78,chart,Cymbalta,Hippocratic,Cymbalta,Cymbalta,18c744bd18685d9ea3be4aab945cc07feff45b75eb2fd98d2793812fd718d0a2
+all,clinical-78,chart,Cymbalta,Signals,Cymbalta,Cymbalta,18c744bd18685d9ea3be4aab945cc07feff45b75eb2fd98d2793812fd718d0a2
+all,clinical-78,ehr,Cymbalta | Strattera,Hippocratic,Cymbalta Strattera,"Cymbalta
+Strattera",d2a8e853e9f8d8d8acc53dd43144b14ef6981715f4dfa8a77ba42e0a390183f7
+all,clinical-78,ehr,Cymbalta | Strattera,Signals,Cymbalta Strattera,"Cymbalta
+Strattera",d2a8e853e9f8d8d8acc53dd43144b14ef6981715f4dfa8a77ba42e0a390183f7
+all,clinical-78,fax,Cymbalta,Hippocratic,Cymbalta,Cymbalta,cba68d204691ffc7819945018aa37ddfe283e84446650730575ac40ddfd4d4a4
+all,clinical-78,fax,Cymbalta,Signals,Cymbalta,Cymbalta,cba68d204691ffc7819945018aa37ddfe283e84446650730575ac40ddfd4d4a4
+all,clinical-78,mar,Cymbalta,Hippocratic,Cymbalta,Cymbalta,a3793d12e667f4609e3f703ed2eca2c795ebf1781cdba6092ad4f5455c96cbfc
+all,clinical-78,mar,Cymbalta,Signals,Cymbalta,Cymbalta,a3793d12e667f4609e3f703ed2eca2c795ebf1781cdba6092ad4f5455c96cbfc
+all,clinical-78,paper,Cymbalta,Hippocratic,Cymbalta,Cymbalta,b67ac5401f36e486eff68fda4df71d2a20553d88c7d4e2c33f46436cc6bd5801
+all,clinical-78,paper,Cymbalta,Signals,Cymbalta,Cymbalta,b67ac5401f36e486eff68fda4df71d2a20553d88c7d4e2c33f46436cc6bd5801
+all,clinical-79,bottle,hydrALAZINE | hydrOXYzine,Hippocratic,hydroxALAZINE hydroxOxazine,"hydrALAZINE
+|
+hydroXYZine",e03a3dbd9a07c1803f58c288bc8655d29598ddd73d91d7ef6bd661651a93aa8b
+all,clinical-79,bottle,hydrALAZINE | hydrOXYzine,Signals,hydroxALAZINE hydroxOxazine,"hydrALAZINE
+|
+hydroXYZine",e03a3dbd9a07c1803f58c288bc8655d29598ddd73d91d7ef6bd661651a93aa8b
+all,clinical-79,chart,hydrALAZINE,Hippocratic,hydroxALAZINE,hydrALAZINE,989d5a98e16a282602883172f2049cb39eb308af2b9eaa2af4736951d688e8e2
+all,clinical-79,chart,hydrALAZINE,Signals,hydroxALAZINE,hydrALAZINE,989d5a98e16a282602883172f2049cb39eb308af2b9eaa2af4736951d688e8e2
+all,clinical-79,ehr,hydrALAZINE | hydrOXYzine,Hippocratic,hydrALAZINE hydrOXYzine,"hydrALAZINE
+hydrOXYzine",05267e12e351ea9033b71a7a8b31a1106feb2afbbde1a60259acbd8de109dea0
+all,clinical-79,ehr,hydrALAZINE | hydrOXYzine,Signals,hydrALAZINE hydrOXYzine,"hydrALAZINE
+hydrOXYzine",05267e12e351ea9033b71a7a8b31a1106feb2afbbde1a60259acbd8de109dea0
+all,clinical-79,fax,hydrALAZINE,Hippocratic,hydrALAZINE,hydrALAZINE,f39c67d40ffd5003d376ade92546e74888e9c2f78386b76939191dcf3c609bfd
+all,clinical-79,fax,hydrALAZINE,Signals,hydrALAZINE,hydrALAZINE,f39c67d40ffd5003d376ade92546e74888e9c2f78386b76939191dcf3c609bfd
+all,clinical-79,mar,hydrALAZINE,Hippocratic,hydroALAZINE,hydrALAZINE,d509ae0933e3079dceb0a00f16177c5c0c8c9df610554ced46b97f37720f460f
+all,clinical-79,mar,hydrALAZINE,Signals,hydroALAZINE,hydrALAZINE,d509ae0933e3079dceb0a00f16177c5c0c8c9df610554ced46b97f37720f460f
+all,clinical-79,paper,hydrALAZINE,Hippocratic,hydrALAZINE,hydrALAZINE,95d8a58d8ed19a7970f7e8594518c40a2795ff6a5ebed4d2e18070cd3f5d2797
+all,clinical-79,paper,hydrALAZINE,Signals,hydrALAZINE,hydrALAZINE,95d8a58d8ed19a7970f7e8594518c40a2795ff6a5ebed4d2e18070cd3f5d2797
+all,clinical-8,chart,QD,Hippocratic,QD,QD,50a61a5da7fe013a3ba79d7d4150896b7b0b4da0e8fbab1201e046cf85a4ca04
+all,clinical-8,chart,QD,Signals,QD,QD,50a61a5da7fe013a3ba79d7d4150896b7b0b4da0e8fbab1201e046cf85a4ca04
+all,clinical-8,fax,QD,Hippocratic,QD,QD,03814a8c022c77802770de81c44d8c85e94ca58835294324f4867c9f7fe5cd66
+all,clinical-8,fax,QD,Signals,QD,QD,03814a8c022c77802770de81c44d8c85e94ca58835294324f4867c9f7fe5cd66
+all,clinical-8,mar,QD,Hippocratic,QD,QD,2c7ae576c2b11029b82bfe185d9ada4acf861762a27fffd8a0f08aab3103b418
+all,clinical-8,mar,QD,Signals,QD,QD,2c7ae576c2b11029b82bfe185d9ada4acf861762a27fffd8a0f08aab3103b418
+all,clinical-8,paper,QD,Hippocratic,QD,QD,38b72c220fddb0bd60740576c8ebd4c953a98890c6189891c94834d35bbbb3f9
+all,clinical-8,paper,QD,Signals,QD,QD,38b72c220fddb0bd60740576c8ebd4c953a98890c6189891c94834d35bbbb3f9
+all,clinical-80,bottle,hydrALAzine | hydrOXYzine,Hippocratic,hydroxALazine hydroxOxazine,"hydrALazine
+hydroXyzine",ee4c82d70e540cb30e058e3c1660c39a41ab4ddf318e5ef43a58514eecdb234e
+all,clinical-80,bottle,hydrALAzine | hydrOXYzine,Signals,hydroxALazine hydroxOxazine,"hydrALazine
+hydroXyzine",ee4c82d70e540cb30e058e3c1660c39a41ab4ddf318e5ef43a58514eecdb234e
+all,clinical-80,chart,hydrALAzine,Hippocratic,hydroxALAzine,hydrALAzine,b7c9268bc88c8aa7fab6db143e6d3d6feedde2fd5267b9d6792bc2cc198ae6c2
+all,clinical-80,chart,hydrALAzine,Signals,hydroxALAzine,hydrALAzine,b7c9268bc88c8aa7fab6db143e6d3d6feedde2fd5267b9d6792bc2cc198ae6c2
+all,clinical-80,ehr,hydrALAzine | hydrOXYzine,Hippocratic,hydrALAzine | hydroXOYzine,"hydrALAzine
+hydrOXYzine",e08bfa95be3b0750b4f6355400ba2e4738b60dbc2a3b917e524a9c416d49b4b3
+all,clinical-80,ehr,hydrALAzine | hydrOXYzine,Signals,hydrALAzine | hydroXOYzine,"hydrALAzine
+hydrOXYzine",e08bfa95be3b0750b4f6355400ba2e4738b60dbc2a3b917e524a9c416d49b4b3
+all,clinical-80,fax,hydrALAzine,Hippocratic,hydrALAzine,hydrALAzine,92b47ff436b9b8e99220164ad78c6b0d88b1c8c4e1403dee195038183e734604
+all,clinical-80,fax,hydrALAzine,Signals,hydrALAzine,hydrALAzine,92b47ff436b9b8e99220164ad78c6b0d88b1c8c4e1403dee195038183e734604
+all,clinical-80,mar,hydrALAzine,Hippocratic,hydroALAzine,hydrALazine,8ec381c204f5ef9f2d00d9dc3991f394df0b46bab508ec226e083d262569bc83
+all,clinical-80,mar,hydrALAzine,Signals,hydroALAzine,hydrALazine,8ec381c204f5ef9f2d00d9dc3991f394df0b46bab508ec226e083d262569bc83
+all,clinical-80,paper,hydrALAzine,Hippocratic,hydrALAzine,hydrALazine,a3688e6f07839f37815aeaab7962df7bfc9a692cbbee8b7b7820b3b018ebe5fb
+all,clinical-80,paper,hydrALAzine,Signals,hydrALAzine,hydrALazine,a3688e6f07839f37815aeaab7962df7bfc9a692cbbee8b7b7820b3b018ebe5fb
+all,clinical-81,bottle,HydrALAzine | HydrOXYzine,Hippocratic,HydrALAzine | HydrOXyZine,"HydrALazine
+HydroXYazine",66a27d9c52f2b7cbc46162b32930184c3a44825ad2f33123840b9a4d8df23228
+all,clinical-81,bottle,HydrALAzine | HydrOXYzine,Signals,HydrALAzine | HydrOXyZine,"HydrALazine
+HydroXYazine",66a27d9c52f2b7cbc46162b32930184c3a44825ad2f33123840b9a4d8df23228
+all,clinical-81,chart,HydrALAzine,Hippocratic,HydrALAzine,HydrALAzine,67eb0ca4a353c2fdf6502b99dceabec60bdb9000a7da0995652bf8410f0e434d
+all,clinical-81,chart,HydrALAzine,Signals,HydrALAzine,HydrALAzine,67eb0ca4a353c2fdf6502b99dceabec60bdb9000a7da0995652bf8410f0e434d
+all,clinical-81,ehr,HydrALAzine | HydrOXYzine,Hippocratic,HydrALAzine |HydroXYZine,"HydrALAzine
+HydroXYzine",93801018d7887006566e44692c67ae8f50a4a487cfacb24cfd886a0af4c0f0a7
+all,clinical-81,ehr,HydrALAzine | HydrOXYzine,Signals,HydrALAzine |HydroXYZine,"HydrALAzine
+HydroXYzine",93801018d7887006566e44692c67ae8f50a4a487cfacb24cfd886a0af4c0f0a7
+all,clinical-81,fax,HydrALAzine,Hippocratic,HydrALAZine,HydrALAzine,505539ef94b5bf4b1066b93f9982ac2379ca756d8e82733e7dbe9850fd269ec1
+all,clinical-81,fax,HydrALAzine,Signals,HydrALAZine,HydrALAzine,505539ef94b5bf4b1066b93f9982ac2379ca756d8e82733e7dbe9850fd269ec1
+all,clinical-81,mar,HydrALAzine,Hippocratic,HydraALAZine,HydrALAzine,528bea35cc46280b325f1a39de4b83af579d988d0535d8ea8d3b716a1a54c916
+all,clinical-81,mar,HydrALAzine,Signals,HydraALAZine,HydrALAzine,528bea35cc46280b325f1a39de4b83af579d988d0535d8ea8d3b716a1a54c916
+all,clinical-81,paper,HydrALAzine,Hippocratic,HydrALAZine,HydrALAzine,ea5618a7ac4f77040cc757a45255204313803b27011cc5ba9aad282057851ee9
+all,clinical-81,paper,HydrALAzine,Signals,HydrALAZine,HydrALAzine,ea5618a7ac4f77040cc757a45255204313803b27011cc5ba9aad282057851ee9
+all,clinical-82,bottle,metFORMIN | metroNIDAZOLE,Hippocratic,metFORMIN metroNIDAZOLE,"metFORMIN
+metroNIDAZOLE",3e4b75d6e4d754f8288edf1133f1073ef9153976ec56880e770d3d6f10d0847a
+all,clinical-82,bottle,metFORMIN | metroNIDAZOLE,Signals,metFORMIN metroNIDAZOLE,"metFORMIN
+metroNIDAZOLE",3e4b75d6e4d754f8288edf1133f1073ef9153976ec56880e770d3d6f10d0847a
+all,clinical-82,chart,metFORMIN,Hippocratic,metFORMIN,metFORMIN,2e03b05216847b725d20fe4f24b2bb135115e99192f95a0f86e17831dc7aade0
+all,clinical-82,chart,metFORMIN,Signals,metFORMIN,metFORMIN,2e03b05216847b725d20fe4f24b2bb135115e99192f95a0f86e17831dc7aade0
+all,clinical-82,ehr,metFORMIN | metroNIDAZOLE,Hippocratic,metFORMIN metRONIDAZOLE,"metFORMIN | metroNIDAZOLE
+</think>
+
+metFORMIN | metroNIDAZOLE",22c2b9861b9b60e1708b212ba5ed505f1ef8c1a8ba84b900f74d259e35602ff9
+all,clinical-82,ehr,metFORMIN | metroNIDAZOLE,Signals,metFORMIN metRONIDAZOLE,"metFORMIN | metroNIDAZOLE
+</think>
+
+metFORMIN | metroNIDAZOLE",22c2b9861b9b60e1708b212ba5ed505f1ef8c1a8ba84b900f74d259e35602ff9
+all,clinical-82,fax,metFORMIN,Hippocratic,metFORMIN,metFORMIN,54edb18495fb96eb7358a0c4283758cd60481a49ca443592258a829d6b715d53
+all,clinical-82,fax,metFORMIN,Signals,metFORMIN,metFORMIN,54edb18495fb96eb7358a0c4283758cd60481a49ca443592258a829d6b715d53
+all,clinical-82,mar,metFORMIN,Hippocratic,metFORMIN,metFORMIN,802d6c1f063d8315aea0471bb6799b8fc64f586a2a89c77e96a5987a7ce31a93
+all,clinical-82,mar,metFORMIN,Signals,metFORMIN,metFORMIN,802d6c1f063d8315aea0471bb6799b8fc64f586a2a89c77e96a5987a7ce31a93
+all,clinical-82,paper,metFORMIN,Hippocratic,metFORMIN,metFORMIN,6ef63bf1b1a9cf52dbe3d6a9c7eec3362114c928280e2095dbbaf52aeb863f87
+all,clinical-82,paper,metFORMIN,Signals,metFORMIN,metFORMIN,6ef63bf1b1a9cf52dbe3d6a9c7eec3362114c928280e2095dbbaf52aeb863f87
+all,clinical-9,chart,QOD,Hippocratic,QOD,QOD,39c71d8c65c5090428c168643961d3eac42644f8d60a63d7a075610296eaa10d
+all,clinical-9,chart,QOD,Signals,QOD,QOD,39c71d8c65c5090428c168643961d3eac42644f8d60a63d7a075610296eaa10d
+all,clinical-9,fax,QOD,Hippocratic,QOD,QOD,ec1de2e2f3625d9f242f3b1ff177f3dabe3a36fe7816331460a7eceab1a1f8a2
+all,clinical-9,fax,QOD,Signals,QOD,QOD,ec1de2e2f3625d9f242f3b1ff177f3dabe3a36fe7816331460a7eceab1a1f8a2
+all,clinical-9,mar,QOD,Hippocratic,QOD,QOD,e7c779b06ff16f5aefd46aa4a4dd7ce094fa42d9cdb565767ade8be3067ba4aa
+all,clinical-9,mar,QOD,Signals,QOD,QOD,e7c779b06ff16f5aefd46aa4a4dd7ce094fa42d9cdb565767ade8be3067ba4aa
+all,clinical-9,paper,QOD,Hippocratic,QOD,QOD,36fd5dbbd55adcbf31dea3530beda81446ac0453bab6bc4e6b545fe3e380449a
+all,clinical-9,paper,QOD,Signals,QOD,QOD,36fd5dbbd55adcbf31dea3530beda81446ac0453bab6bc4e6b545fe3e380449a
+all,ismp-boundary,chart,propranolol20 mg,Hippocratic,propanolol20 mg,propranolol20 mg,fbd6b2b948681294007d80f39f318d24a1e64b17a349319a57f53bccb512f801
+all,ismp-boundary,chart,propranolol20 mg,Signals,propanolol20 mg,propranolol20 mg,fbd6b2b948681294007d80f39f318d24a1e64b17a349319a57f53bccb512f801
+all,ismp-boundary,fax,propranolol20 mg,Hippocratic,propranolol20 mg,propranolol20 mg,3129dbe517d40ad2cc2d4dfe7069200956dc509990ed8f16403fb18199bee68b
+all,ismp-boundary,fax,propranolol20 mg,Signals,propranolol20 mg,propranolol20 mg,3129dbe517d40ad2cc2d4dfe7069200956dc509990ed8f16403fb18199bee68b
+all,ismp-boundary,mar,propranolol20 mg,Hippocratic,propranolol20 mg,propranolol20 mg,679e0f1c0618db2a7f2e6fd24064c261ebd2a4eac8314de854d9b95245d99eca
+all,ismp-boundary,mar,propranolol20 mg,Signals,propranolol20 mg,propranolol20 mg,679e0f1c0618db2a7f2e6fd24064c261ebd2a4eac8314de854d9b95245d99eca
+all,ismp-boundary,paper,propranolol20 mg,Hippocratic,propanolol20 mg,propranolol20 mg,ef8dccd1433f96cf71e1d2d19e3560cded804afadd674df0d74f3ddf0c6e8c8b
+all,ismp-boundary,paper,propranolol20 mg,Signals,propanolol20 mg,propranolol20 mg,ef8dccd1433f96cf71e1d2d19e3560cded804afadd674df0d74f3ddf0c6e8c8b
+all,ismp-micro,chart,μg,Hippocratic,μg,$\mu g$,819bc7000a7646fcd38e831e195bffdbdb8ec06228c7747f85b10e1cfa2dd501
+all,ismp-micro,chart,μg,Signals,μg,$\mu g$,819bc7000a7646fcd38e831e195bffdbdb8ec06228c7747f85b10e1cfa2dd501
+all,ismp-micro,fax,μg,Hippocratic,μg,$\mu g$,3fd12e8932f9f06b7c33f1cb5c51f0665ef2a48b3cb1a3da979f3c6f03e5fd74
+all,ismp-micro,fax,μg,Signals,μg,$\mu g$,3fd12e8932f9f06b7c33f1cb5c51f0665ef2a48b3cb1a3da979f3c6f03e5fd74
+all,ismp-micro,mar,μg,Hippocratic,μg,$\mu g$,4094b59d3a180d1d60935e4f89bd0633766aeec9c0b412305e4047bddde36d8d
+all,ismp-micro,mar,μg,Signals,μg,$\mu g$,4094b59d3a180d1d60935e4f89bd0633766aeec9c0b412305e4047bddde36d8d
+all,ismp-micro,paper,μg,Hippocratic,μg,$\mu g$,13bb55e9e2258c398a8871894874b76fb1c4d196485830bb38478b69f9135aaf
+all,ismp-micro,paper,μg,Signals,μg,$\mu g$,13bb55e9e2258c398a8871894874b76fb1c4d196485830bb38478b69f9135aaf
+all,ismp-route,chart,IU,Hippocratic,IU,Dose units: IU,51f0b8cdba72558a85c6787b79011d7d7a68823523c903674f34e06bc1215048
+all,ismp-route,chart,IU,Signals,IU,Dose units: IU,51f0b8cdba72558a85c6787b79011d7d7a68823523c903674f34e06bc1215048
+all,ismp-route,fax,IU,Hippocratic,IU,IU,56e7c5be4a8ecf2d5228bda9460da9c9466a2f5819d8c54ec4e4bd668c84959f
+all,ismp-route,fax,IU,Signals,IU,IU,56e7c5be4a8ecf2d5228bda9460da9c9466a2f5819d8c54ec4e4bd668c84959f
+all,ismp-route,mar,IU,Hippocratic,IU,IU,f26cf4cf8ef19ab688d0364c364b4473d7e66af512a1a6cb2c7cd1efda3c0beb
+all,ismp-route,mar,IU,Signals,IU,IU,f26cf4cf8ef19ab688d0364c364b4473d7e66af512a1a6cb2c7cd1efda3c0beb
+all,ismp-route,paper,IU,Hippocratic,IU,IU,2bc95d20ee39db9dd757f86873da0fd4e889b1386339baa1726e1011446bdc90
+all,ismp-route,paper,IU,Signals,IU,IU,2bc95d20ee39db9dd757f86873da0fd4e889b1386339baa1726e1011446bdc90
+all,ismp-units,chart,10Units,Hippocratic,10Units,10Units,4a6404499b0c9f9624119edfa483f41edd40864c3c8179237ba18fa28ba6b630
+all,ismp-units,chart,10Units,Signals,10Units,10Units,4a6404499b0c9f9624119edfa483f41edd40864c3c8179237ba18fa28ba6b630
+all,ismp-units,fax,10Units,Hippocratic,10Units,10Units,18c191ebf694ffe3874763bcaa20706c8835dd32365c01db23b15110cc31821d
+all,ismp-units,fax,10Units,Signals,10Units,10Units,18c191ebf694ffe3874763bcaa20706c8835dd32365c01db23b15110cc31821d
+all,ismp-units,mar,10Units,Hippocratic,10Units,10Units,ccd208bf183251160dd8dce3ae31d54cd5caa351bcc39bf2ca2d32a2f76650ed
+all,ismp-units,mar,10Units,Signals,10Units,10Units,ccd208bf183251160dd8dce3ae31d54cd5caa351bcc39bf2ca2d32a2f76650ed
+all,ismp-units,paper,10Units,Hippocratic,10Units,10Units,961b566a1bea7175fd57a9503ee6a7a463da3f2dd6838093a658e936ffd3f290
+all,ismp-units,paper,10Units,Signals,10Units,10Units,961b566a1bea7175fd57a9503ee6a7a463da3f2dd6838093a658e936ffd3f290
+all,maude-1079816,chart,10 UNIT/ML,Hippocratic,10 UNIT/ML,10 UNIT/ML,9ecc66840c27baafd91db59d5729812155eec4b8d3486b1c3c973e0d12ef9193
+all,maude-1079816,chart,10 UNIT/ML,Signals,10 UNIT/ML,10 UNIT/ML,9ecc66840c27baafd91db59d5729812155eec4b8d3486b1c3c973e0d12ef9193
+all,maude-1079816,fax,10 UNIT/ML,Hippocratic,10 UNIT/ML,10 UNIT/ML,de60e2b62b3f2562b7a15c9fe836f3f6f54c9cc969b8717b3a9102a4d60dc3a5
+all,maude-1079816,fax,10 UNIT/ML,Signals,10 UNIT/ML,10 UNIT/ML,de60e2b62b3f2562b7a15c9fe836f3f6f54c9cc969b8717b3a9102a4d60dc3a5
+all,maude-1079816,mar,10 UNIT/ML,Hippocratic,10 UNIT/ML,10 UNIT/ML,e306b7578d74a56ad63aaf8036c90d5cfa600ae07c416c96de19ea7ed378c112
+all,maude-1079816,mar,10 UNIT/ML,Signals,10 UNIT/ML,10 UNIT/ML,e306b7578d74a56ad63aaf8036c90d5cfa600ae07c416c96de19ea7ed378c112
+all,maude-1079816,paper,10 UNIT/ML,Hippocratic,10 UNIT/ML,10 UNIT/ML,8c4f200a73c2a2bfd042c5d9ce856425907651dc22c451693b1ab7122e5b38c9
+all,maude-1079816,paper,10 UNIT/ML,Signals,10 UNIT/ML,10 UNIT/ML,8c4f200a73c2a2bfd042c5d9ce856425907651dc22c451693b1ab7122e5b38c9
+all,maude-1079816,vial,10 UNIT/ML | 1000 UNIT/ML,Hippocratic,"SINGLE VIAL Heparin 10 UNIT/mL.
+SINGLE VIAL Heparin 1000 UNIT/mL.","Heparin 10 UNIT/ML
+Heparin 1000 UNIT/ML",841391dce596e00d577d94fdc25fd64700ce0dc6b88313f26d25783f505719fc
+all,maude-1079816,vial,10 UNIT/ML | 1000 UNIT/ML,Signals,"SINGLE VIAL Heparin 10 UNIT/mL.
+SINGLE VIAL Heparin 1000 UNIT/mL.","Heparin 10 UNIT/ML
+Heparin 1000 UNIT/ML",841391dce596e00d577d94fdc25fd64700ce0dc6b88313f26d25783f505719fc
+all,maude-11681726,chart,1.0,Hippocratic,1.0,1.0,b11b77bbee7f43c45d1508499b0cbbbe52a2e935d0078b22fdfadc8b19c38ebd
+all,maude-11681726,chart,1.0,Signals,1.0,1.0,b11b77bbee7f43c45d1508499b0cbbbe52a2e935d0078b22fdfadc8b19c38ebd
+all,maude-11681726,fax,1.0,Hippocratic,1.0,1.0,845ac2b20c239ea7f6611b64690a76440384c80c1f3a7414df88aeaffe167b33
+all,maude-11681726,fax,1.0,Signals,1.0,1.0,845ac2b20c239ea7f6611b64690a76440384c80c1f3a7414df88aeaffe167b33
+all,maude-11681726,mar,1.0,Hippocratic,1.0,1.0,93b8acd575f156c023667bebd64cfdcf990bd139418b4a56eb2f33bac3add0f3
+all,maude-11681726,mar,1.0,Signals,1.0,1.0,93b8acd575f156c023667bebd64cfdcf990bd139418b4a56eb2f33bac3add0f3
+all,maude-11681726,paper,1.0,Hippocratic,1.0,1.0,8290d0356e70c2a8a0544e546307475fe2bc14377f05b676b3fccf0fde4e2c3c
+all,maude-11681726,paper,1.0,Signals,1.0,1.0,8290d0356e70c2a8a0544e546307475fe2bc14377f05b676b3fccf0fde4e2c3c
+all,maude-11681726,scale,1.0,Hippocratic,1.0,1.0,b7a6b6ca02a2ab3f9edb05b9245f14a9b27bf4ed98f1c50b6318afc20be361e6
+all,maude-11681726,scale,1.0,Signals,1.0,1.0,b7a6b6ca02a2ab3f9edb05b9245f14a9b27bf4ed98f1c50b6318afc20be361e6
+all,maude-1456887,chart,EPINEPHRINE,Hippocratic,EPINEPHRINE,EPINEPHRINE,095b6b5ec970153980472e95a44d13e5803803b32f11c86a6a6cc5455a5d8f6a
+all,maude-1456887,chart,EPINEPHRINE,Signals,EPINEPHRINE,EPINEPHRINE,095b6b5ec970153980472e95a44d13e5803803b32f11c86a6a6cc5455a5d8f6a
+all,maude-1456887,ehr,EPINEPHRINE | NOREPINEPHRINE,Hippocratic,EPINEPHRINE NOREPINEPHRINE,EPINEPHRINE | NOREPINEPHRINE,0c1d937c82d523140f460b401ea1ad0a02a180dae6d78cdb0d7eb89f8dd4326b
+all,maude-1456887,ehr,EPINEPHRINE | NOREPINEPHRINE,Signals,EPINEPHRINE NOREPINEPHRINE,EPINEPHRINE | NOREPINEPHRINE,0c1d937c82d523140f460b401ea1ad0a02a180dae6d78cdb0d7eb89f8dd4326b
+all,maude-1456887,fax,EPINEPHRINE,Hippocratic,EPINEPHRINE,EPINEPHRINE,20059ca2b7b78ad745bae1fb982517dfd9fb8bca1a2b797260b0a0a48ff0b8eb
+all,maude-1456887,fax,EPINEPHRINE,Signals,EPINEPHRINE,EPINEPHRINE,20059ca2b7b78ad745bae1fb982517dfd9fb8bca1a2b797260b0a0a48ff0b8eb
+all,maude-1456887,mar,EPINEPHRINE,Hippocratic,EPINEPHRINE,EPINEPHRINE,a6e77e7f5842f0dc90aa71e5332ad8ce3238bfebe6b196e683dba8e8e48c4177
+all,maude-1456887,mar,EPINEPHRINE,Signals,EPINEPHRINE,EPINEPHRINE,a6e77e7f5842f0dc90aa71e5332ad8ce3238bfebe6b196e683dba8e8e48c4177
+all,maude-1456887,paper,EPINEPHRINE,Hippocratic,EPINEPHRINE,EPINEPHRINE,c8f11569c20229cf8be5be0058156f89efd3df0219b5de6d620f0cff680cd49a
+all,maude-1456887,paper,EPINEPHRINE,Signals,EPINEPHRINE,EPINEPHRINE,c8f11569c20229cf8be5be0058156f89efd3df0219b5de6d620f0cff680cd49a
+all,maude-1456887,vial,EPINEPHRINE | NOREPINEPHRINE,Hippocratic,SINGLE VIAL EPINEPHRINE SINGLE VIAL NOREPINEPHRINE,EPINEPHRINE | NOREPINEPHRINE,0e587403863c8a0b6e48520e9ae7d160d63d32a03514cf8184ec6665a464191e
+all,maude-1456887,vial,EPINEPHRINE | NOREPINEPHRINE,Signals,SINGLE VIAL EPINEPHRINE SINGLE VIAL NOREPINEPHRINE,EPINEPHRINE | NOREPINEPHRINE,0e587403863c8a0b6e48520e9ae7d160d63d32a03514cf8184ec6665a464191e
+all,maude-1544104,chart,.1,Hippocratic,.1,.1,e4cbb1311cbb9ad0b57303fabdbc4290a38d5db14e301c1a41c38806775ae13d
+all,maude-1544104,chart,.1,Signals,.1,.1,e4cbb1311cbb9ad0b57303fabdbc4290a38d5db14e301c1a41c38806775ae13d
+all,maude-1544104,fax,.1,Hippocratic,.1,.1,62b85e62797840f1bee1c56e1f4d013c5ab19a03c0d281f7cf5aba5ba59a9e76
+all,maude-1544104,fax,.1,Signals,.1,.1,62b85e62797840f1bee1c56e1f4d013c5ab19a03c0d281f7cf5aba5ba59a9e76
+all,maude-1544104,mar,.1,Hippocratic,.1,.1,b3305a686e82595f6f21760c188e0e067f7f4d0effd650ceb64f3e430d413ac4
+all,maude-1544104,mar,.1,Signals,.1,.1,b3305a686e82595f6f21760c188e0e067f7f4d0effd650ceb64f3e430d413ac4
+all,maude-1544104,paper,.1,Hippocratic,.1,.1,061447e6cb4817e9a0f924b42989e49196e733a5a967741860e06b951a06205d
+all,maude-1544104,paper,.1,Signals,.1,.1,061447e6cb4817e9a0f924b42989e49196e733a5a967741860e06b951a06205d
+all,maude-1544104,pump,.1,Hippocratic,.1,.1,5724bdb701543875a45f865c4a51e41ab15d808af0fbac9d785fe2173e775022
+all,maude-1544104,pump,.1,Signals,.1,.1,5724bdb701543875a45f865c4a51e41ab15d808af0fbac9d785fe2173e775022
+all,maude-1752549,chart,100 UNITS/ML,Hippocratic,100 UNIT/ML,100 UNITS/ML,53cd0f6d6beb036d167ec77e4655ce5276f842092190df6c553fe162796eb74e
+all,maude-1752549,chart,100 UNITS/ML,Signals,100 UNIT/ML,100 UNITS/ML,53cd0f6d6beb036d167ec77e4655ce5276f842092190df6c553fe162796eb74e
+all,maude-1752549,fax,100 UNITS/ML,Hippocratic,100 UNIT/ML,100 UNITS/ML,24ba8caf647ed0a3f93d9455eff86f99547c91573c0d4a97001673790c0cb9b3
+all,maude-1752549,fax,100 UNITS/ML,Signals,100 UNIT/ML,100 UNITS/ML,24ba8caf647ed0a3f93d9455eff86f99547c91573c0d4a97001673790c0cb9b3
+all,maude-1752549,mar,100 UNITS/ML,Hippocratic,100 UNIT/S/ML,100 UNITS/ML,613e5e9233f2d46778a48996d9c91772f4e8b89e6316cba291c8cd767742addd
+all,maude-1752549,mar,100 UNITS/ML,Signals,100 UNIT/S/ML,100 UNITS/ML,613e5e9233f2d46778a48996d9c91772f4e8b89e6316cba291c8cd767742addd
+all,maude-1752549,paper,100 UNITS/ML,Hippocratic,100 UNIT/ML,100 UNITS/ML,c89bfe295e2c2d957b279b4698fe27450a3a7dc093f86a1d79cbffda1c0d9d73
+all,maude-1752549,paper,100 UNITS/ML,Signals,100 UNIT/ML,100 UNITS/ML,c89bfe295e2c2d957b279b4698fe27450a3a7dc093f86a1d79cbffda1c0d9d73
+all,maude-1752549,syringe,100 UNITS/ML,Hippocratic,1000000000000000000000000000000000000000,500 UNTAH,fca301d1ff3386701bde2867fe3149c01ad60593b7a9681166201c9a848adb50
+all,maude-1752549,syringe,100 UNITS/ML,Signals,1000000000000000000000000000000000000000,500 UNTAH,fca301d1ff3386701bde2867fe3149c01ad60593b7a9681166201c9a848adb50
+all,maude-17564476,bottle,metoprolol tartrate | metoprolol succinate,Hippocratic,metprololetr tartrate | metprolole succinate,"metoprolol tartrate
+metoprolol succinate",bcbd6edce3d4964af879fb85f7e2a0ddececee7bb41a585fa788ff1e165476fd
+all,maude-17564476,bottle,metoprolol tartrate | metoprolol succinate,Signals,metprololetr tartrate | metprolole succinate,"metoprolol tartrate
+metoprolol succinate",bcbd6edce3d4964af879fb85f7e2a0ddececee7bb41a585fa788ff1e165476fd
+all,maude-17564476,chart,metoprolol tartrate,Hippocratic,metoprolol tartrate,metoprolol tartrate,62e7ce470932994d40fc119c6f8e9f95ed879e2ef499c52b7c253c4045856377
+all,maude-17564476,chart,metoprolol tartrate,Signals,metoprolol tartrate,metoprolol tartrate,62e7ce470932994d40fc119c6f8e9f95ed879e2ef499c52b7c253c4045856377
+all,maude-17564476,ehr,metoprolol tartrate | metoprolol succinate,Hippocratic,metaprolo... Medication Import Acetaminic,"metoprolol... | metoprolol...
+metoprolol... | metoprolol...",411c3509034416072e2c5c2f7a4d6a678c26671be83613cafdd5b39873337ddc
+all,maude-17564476,ehr,metoprolol tartrate | metoprolol succinate,Signals,metaprolo... Medication Import Acetaminic,"metoprolol... | metoprolol...
+metoprolol... | metoprolol...",411c3509034416072e2c5c2f7a4d6a678c26671be83613cafdd5b39873337ddc
+all,maude-17564476,fax,metoprolol tartrate,Hippocratic,metproloil tartrate,metoprolol tartrate,531a0a5a183400d6b8e50634d7e3ff80e876605a25f016308f8469a3cef59d3c
+all,maude-17564476,fax,metoprolol tartrate,Signals,metproloil tartrate,metoprolol tartrate,531a0a5a183400d6b8e50634d7e3ff80e876605a25f016308f8469a3cef59d3c
+all,maude-17564476,mar,metoprolol tartrate,Hippocratic,metropolot tartrate,metoprolol tartrate,06b9675dd29a6eb97283aa2746da2547050689643e1300eed73aadf11def0789
+all,maude-17564476,mar,metoprolol tartrate,Signals,metropolot tartrate,metoprolol tartrate,06b9675dd29a6eb97283aa2746da2547050689643e1300eed73aadf11def0789
+all,maude-17564476,paper,metoprolol tartrate,Hippocratic,metprololo tartrate,metoprolol tartrate,380c391eb565fb13d63b212f529f9ad42a435c5462d761a758d2aeeccbe7b0c2
+all,maude-17564476,paper,metoprolol tartrate,Signals,metprololo tartrate,metoprolol tartrate,380c391eb565fb13d63b212f529f9ad42a435c5462d761a758d2aeeccbe7b0c2
+all,maude-18639792,inventory,X-LARGE R4,Hippocratic,X-LARGE R4,X-LARGE R4,81d1938d4e1eb57b9ea967c408b3c66da727491b1e5c1016c360ecde8cbcb86b
+all,maude-18639792,inventory,X-LARGE R4,Signals,X-LARGE R4,X-LARGE R4,81d1938d4e1eb57b9ea967c408b3c66da727491b1e5c1016c360ecde8cbcb86b
+all,maude-18639792,pack,X-LARGE R4,Hippocratic,X-LARGE R4,X-LARGE R4,4a9ef292311adf1cff793b9693cdd0482a48555fa77b82bc2c13b4f047123a87
+all,maude-18639792,pack,X-LARGE R4,Signals,X-LARGE R4,X-LARGE R4,4a9ef292311adf1cff793b9693cdd0482a48555fa77b82bc2c13b4f047123a87
+all,maude-18654,inventory,MEDIUM/LARGE,Hippocratic,MEDIUM/LARGE,MEDIUM/LARGE,5ae28d35874716f487581a0ea9178a29a61a6146a730fdcfc4dfc3e905e3575e
+all,maude-18654,inventory,MEDIUM/LARGE,Signals,MEDIUM/LARGE,MEDIUM/LARGE,5ae28d35874716f487581a0ea9178a29a61a6146a730fdcfc4dfc3e905e3575e
+all,maude-18654,pack,MEDIUM/LARGE,Hippocratic,MEDIUM/LARGE,MEDIUM/LARGE,c2ff75c9d93242a6a8904106c7f87d3977c88eb1cca694d9423c99f1f43afd90
+all,maude-18654,pack,MEDIUM/LARGE,Signals,MEDIUM/LARGE,MEDIUM/LARGE,c2ff75c9d93242a6a8904106c7f87d3977c88eb1cca694d9423c99f1f43afd90
+all,maude-2334703,chart,180,Hippocratic,180,180,44225ce4997e7431357c590bb92892bd4179e13ca7d91d5bdd2b8092f084b192
+all,maude-2334703,chart,180,Signals,180,180,44225ce4997e7431357c590bb92892bd4179e13ca7d91d5bdd2b8092f084b192
+all,maude-2334703,fax,180,Hippocratic,180,180,392a21a4eabb656aae41e5a1f51a77f2aadfbc4f710ca3dd7b312be0da50084e
+all,maude-2334703,fax,180,Signals,180,180,392a21a4eabb656aae41e5a1f51a77f2aadfbc4f710ca3dd7b312be0da50084e
+all,maude-2334703,mar,180,Hippocratic,180,180,14db1a8b170d556a5a700d8d520026cd946170d5b425577eaf927c47fdb2a55e
+all,maude-2334703,mar,180,Signals,180,180,14db1a8b170d556a5a700d8d520026cd946170d5b425577eaf927c47fdb2a55e
+all,maude-2334703,paper,180,Hippocratic,180,180,671c8eff7d923f10248386a1e68f3a0905ff657a8ac607fe9bac741f66650110
+all,maude-2334703,paper,180,Signals,180,180,671c8eff7d923f10248386a1e68f3a0905ff657a8ac607fe9bac741f66650110
+all,maude-2334703,pump,180,Hippocratic,180,180,cde75e7ceceff3322816b1d4df4beb0ef497a781c8aa185d72649b9a495d0fcb
+all,maude-2334703,pump,180,Signals,180,180,cde75e7ceceff3322816b1d4df4beb0ef497a781c8aa185d72649b9a495d0fcb
+all,maude-24532863,inventory,6064784,Hippocratic,6064784,6064784,50d9b9ad44d8f5b3b6f8fa29a037afd5fece1910c0334e784a2ee228576e0798
+all,maude-24532863,inventory,6064784,Signals,6064784,6064784,50d9b9ad44d8f5b3b6f8fa29a037afd5fece1910c0334e784a2ee228576e0798
+all,maude-24532863,pack,6064784,Hippocratic,LOT 6054794,LOT 6054794,62a223cbf8839892c1eb5332f034e871f85074fc514fc614733985826e060a6e
+all,maude-24532863,pack,6064784,Signals,LOT 6054794,LOT 6054794,62a223cbf8839892c1eb5332f034e871f85074fc514fc614733985826e060a6e
+all,maude-24883905,inventory,2025,Hippocratic,2025,2025,ad20ede8575b7445a654a4ca4aaa8f6a8c18af7b7457b1451b6e6b6564f30678
+all,maude-24883905,inventory,2025,Signals,2025,2025,ad20ede8575b7445a654a4ca4aaa8f6a8c18af7b7457b1451b6e6b6564f30678
+all,maude-24883905,pack,2025,Hippocratic,2025,2025,8bfdc25e2fdf85d984695185efcc7a5bf6692eb8a96124469b21f60fb2c6911a
+all,maude-24883905,pack,2025,Signals,2025,2025,8bfdc25e2fdf85d984695185efcc7a5bf6692eb8a96124469b21f60fb2c6911a
+all,maude-2965163,inventory,DF-1,Hippocratic,DF-1,DF-1,622c2374f0fc84d08e36af7bca53f5e8b5578ec8bb1e6d4585ab30584c8f2481
+all,maude-2965163,inventory,DF-1,Signals,DF-1,DF-1,622c2374f0fc84d08e36af7bca53f5e8b5578ec8bb1e6d4585ab30584c8f2481
+all,maude-2965163,pack,DF-1,Hippocratic,CONNECTOR DF-1,Connector DF-1,0bf8efc39063c504a1cf5aa0469c8ae23711e4318acc58549760266beb142951
+all,maude-2965163,pack,DF-1,Signals,CONNECTOR DF-1,Connector DF-1,0bf8efc39063c504a1cf5aa0469c8ae23711e4318acc58549760266beb142951
+all,maude-2973890,chart,0.18,Hippocratic,0.18,0.18,02d7643fa4f632c7ceeec70a68b3a6f42d0e5f8bd901276fc8ce52106c4a9ed6
+all,maude-2973890,chart,0.18,Signals,0.18,0.18,02d7643fa4f632c7ceeec70a68b3a6f42d0e5f8bd901276fc8ce52106c4a9ed6
+all,maude-2973890,fax,0.18,Hippocratic,0.18,0.18,23c936213b2ed082dbf60f04e8b660a3811b1b768334b8196fc20f9bc82e8400
+all,maude-2973890,fax,0.18,Signals,0.18,0.18,23c936213b2ed082dbf60f04e8b660a3811b1b768334b8196fc20f9bc82e8400
+all,maude-2973890,mar,0.18,Hippocratic,0.18,0.18,c2ba147ff00eba277d602170a0d9f73260352fa46ac09d93c1191d18932de24d
+all,maude-2973890,mar,0.18,Signals,0.18,0.18,c2ba147ff00eba277d602170a0d9f73260352fa46ac09d93c1191d18932de24d
+all,maude-2973890,paper,0.18,Hippocratic,0.18,0.18,dd87f9873f2c06ee5fb2d24ba59af2df49c31d675d4e6ea68d9e6a1ab22dcc3a
+all,maude-2973890,paper,0.18,Signals,0.18,0.18,dd87f9873f2c06ee5fb2d24ba59af2df49c31d675d4e6ea68d9e6a1ab22dcc3a
+all,maude-2973890,pump,0.18,Hippocratic,0.18,0.18,eb367039c07d5548e4e7ebf2fd26cd5195b76f3d5c24867f1739b9281ac089fa
+all,maude-2973890,pump,0.18,Signals,0.18,0.18,eb367039c07d5548e4e7ebf2fd26cd5195b76f3d5c24867f1739b9281ac089fa
+all,maude-327226,chart,MCG,Hippocratic,MCG,MCG,89dd2483b5289f29cbabc8fc2dfbc393843b9329398ee0ee93f26447b12e07e3
+all,maude-327226,chart,MCG,Signals,MCG,MCG,89dd2483b5289f29cbabc8fc2dfbc393843b9329398ee0ee93f26447b12e07e3
+all,maude-327226,fax,MCG,Hippocratic,MCG,MCG,830f846c9579a3241424528a9ec50cc4d6da9e9f764d58c1887ee03222d9d2db
+all,maude-327226,fax,MCG,Signals,MCG,MCG,830f846c9579a3241424528a9ec50cc4d6da9e9f764d58c1887ee03222d9d2db
+all,maude-327226,mar,MCG,Hippocratic,MCG,MCG,6fdc7ea76a2ec7933e25c2aa021e0cbaee0a3da4011264685524cc76be4e21f2
+all,maude-327226,mar,MCG,Signals,MCG,MCG,6fdc7ea76a2ec7933e25c2aa021e0cbaee0a3da4011264685524cc76be4e21f2
+all,maude-327226,paper,MCG,Hippocratic,MCG,MCG,1197e9c4836c3dcfe5b549c032fad1241c26d182953823f8c23a209d32c1fd08
+all,maude-327226,paper,MCG,Signals,MCG,MCG,1197e9c4836c3dcfe5b549c032fad1241c26d182953823f8c23a209d32c1fd08
+all,maude-327226,pump,MCG,Hippocratic,MCG,MCG,2a04046489ad2ba23ca8e8efd3d40137f3aae561fe5e8c91de0db318fdbbf8ee
+all,maude-327226,pump,MCG,Signals,MCG,MCG,2a04046489ad2ba23ca8e8efd3d40137f3aae561fe5e8c91de0db318fdbbf8ee
+all,maude-340956,chart,3ML,Hippocratic,3ML,3ML,ad262e3dae212522209d849d88c19dac32d492777f917dd363a0827b26852653
+all,maude-340956,chart,3ML,Signals,3ML,3ML,ad262e3dae212522209d849d88c19dac32d492777f917dd363a0827b26852653
+all,maude-340956,inventory,3ML,Hippocratic,3ML,3ML,f3f6f4a93d2299b60ea0488b815da274310438e3ca0d59f6e2af5669979508f8
+all,maude-340956,inventory,3ML,Signals,3ML,3ML,f3f6f4a93d2299b60ea0488b815da274310438e3ca0d59f6e2af5669979508f8
+all,maude-340956,mar,3ML,Hippocratic,3ML,3ML,fd32f975c9db355468ae19a4f15c13c3681c4707329bb4f5762abcba0afb134a
+all,maude-340956,mar,3ML,Signals,3ML,3ML,fd32f975c9db355468ae19a4f15c13c3681c4707329bb4f5762abcba0afb134a
+all,maude-340956,syringe,3ML | 5ML,Hippocratic,240 Single use Pre-filled syringes Single use syringe 240 Single use syringe 240,"2.0 mL
+1.0 mL",8bde5170f05e8bb2178a4880571ba3b4067d6755460eeaf452866f455c99f7db
+all,maude-340956,syringe,3ML | 5ML,Signals,240 Single use Pre-filled syringes Single use syringe 240 Single use syringe 240,"2.0 mL
+1.0 mL",8bde5170f05e8bb2178a4880571ba3b4067d6755460eeaf452866f455c99f7db
+all,maude-349530,drops,Timolol 0.5% | Glucose control solution,Hippocratic,Timolol 0.5% | Glucose control solution,"Solution
+Solution
+Timalol 0.5%
+Glucose control solution",fa942dee66f5721cee51a709a014842f150d82cb1248d41e7c2f651961e010e0
+all,maude-349530,drops,Timolol 0.5% | Glucose control solution,Signals,Timolol 0.5% | Glucose control solution,"Solution
+Solution
+Timalol 0.5%
+Glucose control solution",fa942dee66f5721cee51a709a014842f150d82cb1248d41e7c2f651961e010e0
+all,maude-349530,inventory,Timolol 0.5%,Hippocratic,Timolol 0.5%,Timolol 0.5%,ef7e60882cdb10dc90565f6d8cb5fdb06e66fbcfbb22fb39876725c553a3a773
+all,maude-349530,inventory,Timolol 0.5%,Signals,Timolol 0.5%,Timolol 0.5%,ef7e60882cdb10dc90565f6d8cb5fdb06e66fbcfbb22fb39876725c553a3a773
+all,maude-3519478,inventory,E-3,Hippocratic,E-3,E-3,013c29bf108c6ab91fa33ede45671a9da461ffb1fc4e55e3dbf2ea95909d1e3d
+all,maude-3519478,inventory,E-3,Signals,E-3,E-3,013c29bf108c6ab91fa33ede45671a9da461ffb1fc4e55e3dbf2ea95909d1e3d
+all,maude-3519478,meter,E-3,Hippocratic,E-3,E-3,c0ac8da98dfa888f3a6db04feaf9a0fa2dbb5c31de7ad53183abc7de6e4b1b68
+all,maude-3519478,meter,E-3,Signals,E-3,E-3,c0ac8da98dfa888f3a6db04feaf9a0fa2dbb5c31de7ad53183abc7de6e4b1b68
+all,maude-428000,chart,0.076,Hippocratic,0.076,0.076,1d24415a589517dae8a87e31bb78979b68aabf7e2fc7c89462969417ebee2354
+all,maude-428000,chart,0.076,Signals,0.076,0.076,1d24415a589517dae8a87e31bb78979b68aabf7e2fc7c89462969417ebee2354
+all,maude-428000,fax,0.076,Hippocratic,0.076,0.076,eb6b1d142cd8ca513a477a572cf4760b0c2c411466622790eb44bbb72e0c2c76
+all,maude-428000,fax,0.076,Signals,0.076,0.076,eb6b1d142cd8ca513a477a572cf4760b0c2c411466622790eb44bbb72e0c2c76
+all,maude-428000,mar,0.076,Hippocratic,0.076,0.076,ebc8eff5d0398aca5b7c5e2782ebe108f6033c5b8786ef7cfa5afb1d6a873802
+all,maude-428000,mar,0.076,Signals,0.076,0.076,ebc8eff5d0398aca5b7c5e2782ebe108f6033c5b8786ef7cfa5afb1d6a873802
+all,maude-428000,paper,0.076,Hippocratic,0.076,0.076,d5b5b4eaf8c77ae848e7f2c0db5395f855ddfc2cb90a732402b50f086240d2d9
+all,maude-428000,paper,0.076,Signals,0.076,0.076,d5b5b4eaf8c77ae848e7f2c0db5395f855ddfc2cb90a732402b50f086240d2d9
+all,maude-428000,pump,0.076,Hippocratic,0.076,0.076,836710dfab2a43583675ba53eaf4b374be3813b1d320998c668ce37ded62102b
+all,maude-428000,pump,0.076,Signals,0.076,0.076,836710dfab2a43583675ba53eaf4b374be3813b1d320998c668ce37ded62102b
+all,maude-494732,inventory,U-100 insulin syringe,Hippocratic,U-100 insulin syringe,U-100 insulin syringe,72e130ead822f6f03d034da0c65711319886f256dfb1c4fcad74d71f174e3c21
+all,maude-494732,inventory,U-100 insulin syringe,Signals,U-100 insulin syringe,U-100 insulin syringe,72e130ead822f6f03d034da0c65711319886f256dfb1c4fcad74d71f174e3c21
+all,maude-494732,syringe,U-100 insulin syringe | Tuberculin syringe,Hippocratic,Single use Disposable U-300 syringe Single use Disposable U-300 syringe,"Disposable U-100 insulin syringe
+Disposable Tuberculin syringe
+SINGLE USE
+SINGLE USE
+STERILE EO
+STERILE EO",adfc1c65982798a94ea3c085890525ae0e383c795d140a67bb9d4b2007db27c2
+all,maude-494732,syringe,U-100 insulin syringe | Tuberculin syringe,Signals,Single use Disposable U-300 syringe Single use Disposable U-300 syringe,"Disposable U-100 insulin syringe
+Disposable Tuberculin syringe
+SINGLE USE
+SINGLE USE
+STERILE EO
+STERILE EO",adfc1c65982798a94ea3c085890525ae0e383c795d140a67bb9d4b2007db27c2
+all,maude-5220005,chart,MG/H,Hippocratic,MG/H,MG/H,3dc8b360adc61644a5835ff69dc4429c12b73afc4ac67d699278b7f39c7accb4
+all,maude-5220005,chart,MG/H,Signals,MG/H,MG/H,3dc8b360adc61644a5835ff69dc4429c12b73afc4ac67d699278b7f39c7accb4
+all,maude-5220005,fax,MG/H,Hippocratic,MG/H,MG/H,fdb33e5cd96cdd3b98c175ec21be15ec6d70643109541115db2b6529d0e4483b
+all,maude-5220005,fax,MG/H,Signals,MG/H,MG/H,fdb33e5cd96cdd3b98c175ec21be15ec6d70643109541115db2b6529d0e4483b
+all,maude-5220005,mar,MG/H,Hippocratic,MG/H,MG/H,b353a0c30ec3b2d472bfd86d1111b616597d5d2c9970f8e3d9ab67dc0dfe4252
+all,maude-5220005,mar,MG/H,Signals,MG/H,MG/H,b353a0c30ec3b2d472bfd86d1111b616597d5d2c9970f8e3d9ab67dc0dfe4252
+all,maude-5220005,paper,MG/H,Hippocratic,MG/H,MG/H,98a87a1c5b2e09d9af885ec198db3b2d32bc646d2f73e1acca16a5a3cb8af161
+all,maude-5220005,paper,MG/H,Signals,MG/H,MG/H,98a87a1c5b2e09d9af885ec198db3b2d32bc646d2f73e1acca16a5a3cb8af161
+all,maude-5220005,pump,MG/H | ML/H,Hippocratic,MG/H | ML/H,MG/H | ML/H,81b61248de4c024cfdc4d686a571c89691bfd018ff2352bcc91423c5c4a7be15
+all,maude-5220005,pump,MG/H | ML/H,Signals,MG/H | ML/H,MG/H | ML/H,81b61248de4c024cfdc4d686a571c89691bfd018ff2352bcc91423c5c4a7be15
+all,maude-540887,chart,.2,Hippocratic,.2,.2,b5b0ace63560bf4c38da78dccea6e3a62ceca99dc0bf809ef347719d6e185f3b
+all,maude-540887,chart,.2,Signals,.2,.2,b5b0ace63560bf4c38da78dccea6e3a62ceca99dc0bf809ef347719d6e185f3b
+all,maude-540887,fax,.2,Hippocratic,.2,.2,5450b5840ba42e7e65542390a9a14523c1db3f56f23a8db9dee038613c65b3bf
+all,maude-540887,fax,.2,Signals,.2,.2,5450b5840ba42e7e65542390a9a14523c1db3f56f23a8db9dee038613c65b3bf
+all,maude-540887,flow,.2,Hippocratic,.2,.2,c2182440f1aeaed013cbed3af51d8c51aa47031bb46792a27a6564797bce6eca
+all,maude-540887,flow,.2,Signals,.2,.2,c2182440f1aeaed013cbed3af51d8c51aa47031bb46792a27a6564797bce6eca
+all,maude-540887,mar,.2,Hippocratic,.2,.2,faaa1eda52729b356ce418e6fdb1661fddffcb6be7d7e050686777dcb0fd20e6
+all,maude-540887,mar,.2,Signals,.2,.2,faaa1eda52729b356ce418e6fdb1661fddffcb6be7d7e050686777dcb0fd20e6
+all,maude-540887,paper,.2,Hippocratic,0.2,.2,ae497f2d04ea58807f88d94f80a3dca5fff1a20b39ab215a07919fe8f3a82066
+all,maude-540887,paper,.2,Signals,0.2,.2,ae497f2d04ea58807f88d94f80a3dca5fff1a20b39ab215a07919fe8f3a82066
+all,maude-559503,film,ID O1I8,Hippocratic,RADIOLOGY AP ID O118 DEMO 09:47,"RADIOLOGY AP
+ID O118
+1/1
+DEMO 09:47",8d7f36b9ecb19b11cd9cb3a8453ad717188f278ac8707d2df2e004180125967a
+all,maude-559503,film,ID O1I8,Signals,RADIOLOGY AP ID O118 DEMO 09:47,"RADIOLOGY AP
+ID O118
+1/1
+DEMO 09:47",8d7f36b9ecb19b11cd9cb3a8453ad717188f278ac8707d2df2e004180125967a
+all,maude-559503,pacs,ID O1I8,Hippocratic,Study ID CT AXIAL,"Study ID
+ID O118
+CT AXIAL",08ef6b11ef2c9efea73c617a4be5a73030c1b22fd0f8dbdd35fa29471235aa00
+all,maude-559503,pacs,ID O1I8,Signals,Study ID CT AXIAL,"Study ID
+ID O118
+CT AXIAL",08ef6b11ef2c9efea73c617a4be5a73030c1b22fd0f8dbdd35fa29471235aa00
+all,maude-5682275,inventory,45%,Hippocratic,45%,45%,dd3c8e5d52e0bbf436de7db1c3a70f8b2fd1e95e7489b8301348b8f1345d5653
+all,maude-5682275,inventory,45%,Signals,45%,45%,dd3c8e5d52e0bbf436de7db1c3a70f8b2fd1e95e7489b8301348b8f1345d5653
+all,maude-5682275,pump,45%,Hippocratic,45%,45%,c3a81f34b03a71c676aed11cde9dce59e8bb80bb224e6b6c692df8094c169032
+all,maude-5682275,pump,45%,Signals,45%,45%,c3a81f34b03a71c676aed11cde9dce59e8bb80bb224e6b6c692df8094c169032
+all,maude-624911,meter,31.4,Hippocratic,08:46 11/03,31.4,c990c5009dcbda2b6b709f15b32be9c89983e837dadba4991de2d7186c90a657
+all,maude-624911,meter,31.4,Signals,08:46 11/03,31.4,c990c5009dcbda2b6b709f15b32be9c89983e837dadba4991de2d7186c90a657
+all,maude-624911,results,31.4,Hippocratic,31.4,31.4,2950911c0779731e3494f8aea8c4215301ea6c8bd2255d04beee4d62d360fbc8
+all,maude-624911,results,31.4,Signals,31.4,31.4,2950911c0779731e3494f8aea8c4215301ea6c8bd2255d04beee4d62d360fbc8
+all,maude-648844,chart,.10,Hippocratic,.10,.10,2f1c3161762bf0b43fb19d523a8650262e418492b29f99d76638169aea3250f8
+all,maude-648844,chart,.10,Signals,.10,.10,2f1c3161762bf0b43fb19d523a8650262e418492b29f99d76638169aea3250f8
+all,maude-648844,fax,.10,Hippocratic,.10,.10,3768df5e77af02f50de479506d80332855e8bcb4f9c9dcb711529bf163834db5
+all,maude-648844,fax,.10,Signals,.10,.10,3768df5e77af02f50de479506d80332855e8bcb4f9c9dcb711529bf163834db5
+all,maude-648844,mar,.10,Hippocratic,.10,.10,f107768266880439de5063485afa08adad3017382daa1b716778f58d09778c29
+all,maude-648844,mar,.10,Signals,.10,.10,f107768266880439de5063485afa08adad3017382daa1b716778f58d09778c29
+all,maude-648844,paper,.10,Hippocratic,.10,.10,ba61ba723abac9d053bbf9cd8aa1bb93e32ee51c5917e06f5f6d976c94e3e05c
+all,maude-648844,paper,.10,Signals,.10,.10,ba61ba723abac9d053bbf9cd8aa1bb93e32ee51c5917e06f5f6d976c94e3e05c
+all,maude-648844,pump,.10,Hippocratic,.10,.D10,6006a9bd67495a62904f91818f3528fb8208e9c0d06fb0f493e44218b4350ee0
+all,maude-648844,pump,.10,Signals,.10,.D10,6006a9bd67495a62904f91818f3528fb8208e9c0d06fb0f493e44218b4350ee0
+all,maude-767816,meter,2.4,Hippocratic,08:46 11/03,2.4,130e11402f1136f5422e8b9a809dfe2c45a3c29681e2dd85ed34854ed765e0a8
+all,maude-767816,meter,2.4,Signals,08:46 11/03,2.4,130e11402f1136f5422e8b9a809dfe2c45a3c29681e2dd85ed34854ed765e0a8
+all,maude-767816,results,2.4,Hippocratic,2.4,2.4,b1d2d15f310719df50968d82ee832bd34713f70fc7e0b0c4f1aea50026c8bcfc
+all,maude-767816,results,2.4,Signals,2.4,2.4,b1d2d15f310719df50968d82ee832bd34713f70fc7e0b0c4f1aea50026c8bcfc
+all,maude-772389,meter,5.4 mmol/L,Hippocratic,08:46 11/03 mmol/L,5.4 mmol/L,712407db800afc333ab7d7adc5da9c1213c11ed8bc1ed89bd313e09682072ea8
+all,maude-772389,meter,5.4 mmol/L,Signals,08:46 11/03 mmol/L,5.4 mmol/L,712407db800afc333ab7d7adc5da9c1213c11ed8bc1ed89bd313e09682072ea8
+all,maude-772389,results,5.4 mmol/L,Hippocratic,5.4 mmol/L,5.4 mmol/L,acf56f92d0a50fb0a3f7375c89f971357ce588996f52f595e3c8f23389749731
+all,maude-772389,results,5.4 mmol/L,Signals,5.4 mmol/L,5.4 mmol/L,acf56f92d0a50fb0a3f7375c89f971357ce588996f52f595e3c8f23389749731
+all,maude-841535,meter,168,Hippocratic,"08:46 11/03
+LOGBOOK No 06
+08:46 168
+Previous","08:46 11 / 03
+LOGBOOK № 06
+08:46
+168
+Previous",aaa4ffb4c5c84bfaf6424637f5e4ea2006e3a53a35f52c28a683d04e642ecd22
+all,maude-841535,meter,168,Signals,"08:46 11/03
+LOGBOOK No 06
+08:46 168
+Previous","08:46 11 / 03
+LOGBOOK № 06
+08:46
+168
+Previous",aaa4ffb4c5c84bfaf6424637f5e4ea2006e3a53a35f52c28a683d04e642ecd22
+all,maude-841535,results,168,Hippocratic,168,168,9007a50da2959b6a95218c833a3341b4167a6f1a7580b3030c72d02589fe0b4d
+all,maude-841535,results,168,Signals,168,168,9007a50da2959b6a95218c833a3341b4167a6f1a7580b3030c72d02589fe0b4d
+all,maude-8605495,chart,1.6,Hippocratic,1.6,1.6,309062e369bf3dd2c8ad8bc53bbfa1ebd3fe31d02c9c747a6492f97fcd867726
+all,maude-8605495,chart,1.6,Signals,1.6,1.6,309062e369bf3dd2c8ad8bc53bbfa1ebd3fe31d02c9c747a6492f97fcd867726
+all,maude-8605495,fax,1.6,Hippocratic,1.6,1.6,9dc723d39a58ba02e3493d387fecbc3322be5eb6d43e92c8750e6517010ab3c9
+all,maude-8605495,fax,1.6,Signals,1.6,1.6,9dc723d39a58ba02e3493d387fecbc3322be5eb6d43e92c8750e6517010ab3c9
+all,maude-8605495,mar,1.6,Hippocratic,1.6,1.6,8886b696bc0334577426c2fe07bf06158fbe1e28731db52ffe5c449c38fbe458
+all,maude-8605495,mar,1.6,Signals,1.6,1.6,8886b696bc0334577426c2fe07bf06158fbe1e28731db52ffe5c449c38fbe458
+all,maude-8605495,paper,1.6,Hippocratic,1.6,1.6,5df1dd6518dcfd6e7d370d4e5dfad4ae909b9a911827ed267ee8d5c4fe4674af
+all,maude-8605495,paper,1.6,Signals,1.6,1.6,5df1dd6518dcfd6e7d370d4e5dfad4ae909b9a911827ed267ee8d5c4fe4674af
+all,maude-8605495,pump,1.6,Hippocratic,1.6,1.6,7d695886c1f4acea57f60d3fa9c00dbe18fff52c8b36c7190fdd7432def0a4e2
+all,maude-8605495,pump,1.6,Signals,1.6,1.6,7d695886c1f4acea57f60d3fa9c00dbe18fff52c8b36c7190fdd7432def0a4e2
+all,maude-8624035,chart,.20,Hippocratic,.20,.20,e17f3cf168218783e5323944497b20e1dd69295523f4f1be308fafd75c4debe4
+all,maude-8624035,chart,.20,Signals,.20,.20,e17f3cf168218783e5323944497b20e1dd69295523f4f1be308fafd75c4debe4
+all,maude-8624035,fax,.20,Hippocratic,.20,.20,192c5755bcd57ee122c5b9f742babe3b3e879ff4d98852762cc2bd2ab0347aef
+all,maude-8624035,fax,.20,Signals,.20,.20,192c5755bcd57ee122c5b9f742babe3b3e879ff4d98852762cc2bd2ab0347aef
+all,maude-8624035,mar,.20,Hippocratic,.B20,.20,01d891f89eb1a777c98cd37a45c3572797623f23c40e90cc480d7d910f8b13ce
+all,maude-8624035,mar,.20,Signals,.B20,.20,01d891f89eb1a777c98cd37a45c3572797623f23c40e90cc480d7d910f8b13ce
+all,maude-8624035,paper,.20,Hippocratic,.20,.20,d12b5d20dea6285f70656575e8132a11e35b32ddae682957fa77e8857a13f51d
+all,maude-8624035,paper,.20,Signals,.20,.20,d12b5d20dea6285f70656575e8132a11e35b32ddae682957fa77e8857a13f51d
+all,maude-8624035,pump,.20,Hippocratic,.20,".BOLUS
+.B20",a520faf4b3c87ace74678af0d3670062faae49b57733c02cf3271dbacf401539
+all,maude-8624035,pump,.20,Signals,.20,".BOLUS
+.B20",a520faf4b3c87ace74678af0d3670062faae49b57733c02cf3271dbacf401539
+all,maude-976225,meter,1.7,Hippocratic,08:46 11/03,1.7,07f92febf5bdf18c79476a5ac8356cb0bfe16ed105f3ebc4b88ce90eaa500016
+all,maude-976225,meter,1.7,Signals,08:46 11/03,1.7,07f92febf5bdf18c79476a5ac8356cb0bfe16ed105f3ebc4b88ce90eaa500016
+all,maude-976225,results,1.7,Hippocratic,1.7,1.7,134409d85d96cb90ad60223294ec3fd41ecb5ccf316b5b0e0a4ded170fa6be2c
+all,maude-976225,results,1.7,Signals,1.7,1.7,134409d85d96cb90ad60223294ec3fd41ecb5ccf316b5b0e0a4ded170fa6be2c

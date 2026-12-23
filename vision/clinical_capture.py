@@ -60,23 +60,31 @@ async batch=>{
   document.body.replaceChildren()
   for(const row of batch){
     const host=document.createElement('div')
+    if(row.slot!=null)host.style.gridArea=(1+Math.floor(row.slot/4))+' / '+(1+row.slot%4)
     host.record={c:casesById.get(row.id),p:row.p}
     host.innerHTML='<div class="frame" data-place="'+row.p+'" style="--face:'+row.font+'"></div>'
     document.body.append(host)
     mount(host)
   }
   await document.fonts.ready
+  const clipped=[]
   for(const host of document.querySelectorAll('.frame')){
     position(host)
     const root=host.shadowRoot
     if(!root.querySelector('[data-focus]'))throw Error('Missing target')
+    let overflow=false
     const scene=host.getBoundingClientRect()
     for(const target of root.querySelectorAll('[data-focus],[data-option]')){
       const r=target.getBoundingClientRect()
+      for(let el=target;el;el=el.parentElement){
+        if(['hidden','clip'].includes(getComputedStyle(el).overflowX)&&el.scrollWidth>el.clientWidth+1)overflow=true
+      }
       if(r.left<scene.left-1||r.right>scene.right+1||r.top<scene.top-1||r.bottom>scene.bottom+1)
         throw Error('Target outside crop: '+host.parentNode.record.c.id+' '+host.dataset.place+' '+target.textContent)
     }
+    clipped.push(overflow)
   }
+  return clipped
 }
 """
 
@@ -84,7 +92,8 @@ async batch=>{
 def save_batch(png, batch):
     sheet=Image.open(io.BytesIO(png)).convert('RGB')
     for i, row in enumerate(batch):
-        x,y=i%N*W,i//N*H
+        slot=row.get('slot',i)
+        x,y=slot%N*W,slot//N*H
         crop=sheet.crop((x,y,x+W,y+H))
         buf=io.BytesIO()
         crop.save(buf,format='WEBP',quality=84,method=3)
@@ -99,7 +108,7 @@ async def worker(browser, cases, batches, output):
     page=await browser.new_page(viewport={'width':N*W,'height':N*H})
     await page.goto((SITE/'faces.css').resolve().as_uri())
     await page.set_content(f"""<!doctype html><style>{(SITE/'faces.css').read_text()}
-        body{{margin:0;display:grid;grid-template-columns:repeat({N},{W}px)}}
+        body{{margin:0;display:grid;grid-template-columns:repeat({N},{W}px);grid-auto-rows:{H}px}}
         .frame{{position:relative;overflow:hidden;width:{W}px;height:{H}px;contain:strict}}
         </style><body></body>""")
     for name in ['records','products','devices','workstation','pack']:
@@ -110,7 +119,9 @@ async def worker(browser, cases, batches, output):
     await page.evaluate(SETUP,{'cases':cases,
                                'fonts':FONTS+['Candidate'],'css':Path('scenes/pack.css').read_text()})
     for batch in batches:
-        await page.evaluate(SHOW,batch)
+        clipped=await page.evaluate(SHOW,batch)
+        for row,flag in zip(batch,clipped,strict=True):
+            if flag:row['clipped']=True
         png=await page.screenshot()
         await asyncio.to_thread(save_batch,png,batch)
         for row in batch:

@@ -1,0 +1,6 @@
+Hippocratic Clinical 0.300
+
+Experimental Latin clinical text. Install both TTFs or serve the WOFF2 files with clinical.css.
+Use the family name Hippocratic Clinical. Layout widths can change. Check truncation before use.
+For evaluation only. Machine transcription is not evidence of human legibility or clinical safety.
+Derived from Liberation Sans. Retain OFL.txt when redistributing.

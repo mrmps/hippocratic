@@ -11,6 +11,8 @@
 <main>
 <h1>Clinical writing, side by side</h1>
 <p id="intro">Compare the same writing in matched settings. Hippocratic + ID uses Hippocratic ID for identifiers and Hippocratic elsewhere.</p>
+<p id="clinical" hidden><a href="signals.html">Compare trend arrows ↑ ↓</a> · <a href="?scope=source&amp;left=Hippocratic&amp;right=Clinical">Compare Hippocratic Clinical</a> against Hippocratic 0.102. <a href="Clinical.zip" download>Download font kit ↓</a> · <a href="clinical-results.csv" download>Clinical readings ↓</a> · <a href="clinical-fresh.csv" download>Fresh cases ↓</a></p>
+<p id="splitPanel" hidden><select id="split" aria-label="Clinical evaluation set"><option value="">All clinical cases</option><option value="held">Held out</option><option value="search">Used for design</option></select> Held out from design selection · 142 placements · 7 wins and 8 regressions vs Hippocratic 0.102 across both models.</p>
 <div id="score" hidden>
   <div class="scoreline">
     <div><strong id="against"></strong><small id="total"></small></div>
@@ -23,7 +25,7 @@
     </div>
     <select id="model" aria-label="Model for totals and filters"><option value="">Both models</option><option value="small">Qwen3.5 0.8B</option><option value="large">Qwen3.5 2B</option></select>
   </div>
-  <div class="line"><span>Each placement counts once per model, including repeats. A win fixes a Liberation Sans error. A regression introduces one. Rows can include both. Exact matches include spacing and case.</span></div>
+  <div class="line"><span>Each placement counts once per model, including repeats. A win fixes an error in <span id="reference">Liberation Sans</span>. A regression introduces one. Rows can include both. Exact matches include spacing and case.</span></div>
 </div>
 <details id="ids"><summary>Inspect the original ID spacing experiment</summary>
   <div class="line"><h2>Can you pick out the I between 1 and 8?</h2><a href="trial.html">Try a blind reading test →</a></div>
@@ -35,7 +37,7 @@
 <input id="search" type="search" aria-label="Search writing" placeholder="Search text or report ID">
 <select id="kind" aria-label="Writing category"><option value="">All writing</option></select>
 <select id="place" aria-label="Setting"><option value="">All settings</option></select>
-<select id="order" aria-label="Row order"><option value="tour">First settings first</option><option value="case">Group by writing</option><option value="place">Group by setting</option></select>
+<select id="order" aria-label="Row order"><option value="tour">First settings first</option><option value="changes">Changed reads first</option><option value="case">Group by writing</option><option value="place">Group by setting</option></select>
 
 </div>
 <div class="status"><span id="matches" role="status">Loading writing…</span><span>Simulated settings · Never use for care</span></div>

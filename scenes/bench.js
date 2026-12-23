@@ -1,17 +1,20 @@
 const Bench = (() => {
-  const readings=new Map(), assets=new Map()
+  const readings=new Map(), assets=new Map(), held=new Set()
   const address=(...parts)=>parts.join('~')
   async function fetchAsset(path){
     const response=await fetch(path)
     if(!response.ok)throw Error('Could not load '+path)
     return response
   }
+  const manifest=document.currentScript.dataset.manifest||'bench.json'
   const ready=(async()=>{
-    const {rows,images}=await (await fetchAsset('bench.json')).json()
+    const {rows,images,held:ids=[]}=await (await fetchAsset(manifest)).json()
+    for(const id of ids)held.add(id)
     for(const [id,p,font,side,index,expected,small,large] of rows){
       const [key,file,start,length,patch]=images[index]
       readings.set(address(id,p,font,side),{key,file,start,length,patch,p,expected,small,large})
     }
+    return rows
   })()
   function asset(path){
     if(!assets.has(path))assets.set(path,fetchAsset(path).then(async r=>
@@ -52,5 +55,5 @@ const Bench = (() => {
     const change=delta===0?'Tied':Math.abs(delta)+(delta>0?' more':' fewer')+' exact '+(Math.abs(delta)===1?'read':'reads')
     return pairs.toLocaleString('en-US')+' comparisons · '+change
   }
-  return {ready,transcription,initialFilter,summary,get:(...parts)=>readings.get(address(...parts))??null,paint}
+  return {ready,held,transcription,initialFilter,summary,get:(...parts)=>readings.get(address(...parts))??null,paint}
 })()

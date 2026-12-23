@@ -62,6 +62,14 @@ function updateFonts(){
     document.body.style.setProperty('--font'+i,el.value==='Auto'?'Hippocratic':el.value)
     document.body.style.setProperty('--idfont'+i,el.value==='Auto'?'Candidate':el.value)
   })
+  if(tested){
+    const clinical=frames.some(el=>el.value==='Clinical')
+    $('splitPanel').hidden=!clinical
+    if(!clinical)$('split').value=''
+    $('intro').textContent='Live type appears above the image each Qwen3.5 model saw. '+(clinical?
+      'Clinical changes the lowercase l, dots on i, letter spacing and arrows. Bold and numbers stay unchanged.':
+      'Hippocratic + ID uses Hippocratic ID for identifiers and Hippocratic elsewhere.')
+  }
   const limited=frames.some(el=>el.value==='Atkinson')
   $('fallback').hidden=!limited
 }
@@ -98,25 +106,34 @@ function classify(reading,base,model){
   if(typeof base?.[model]==='string'&&base.expected===reading.expected&&ok!==(base[model]===base.expected))return ok?'win':'loss'
   return ok?'correct':'error'
 }
+function baseline(){
+  if($('right').value==='Clinical')return $('left').value
+  if($('left').value==='Clinical')return $('right').value
+  return 'Base'
+}
 function summarize(records){
   const totals={win:0,loss:0,error:0,correct:0}
-  const font=$('right').value==='Base'?$('left').value:$('right').value
+  const reference=baseline()
+  const font=$('right').value===reference?$('left').value:$('right').value
   const selected=records.filter(r=>{
     let match=!filter
+    r.changes=0
     for(const side of r.sides){
-      const reading=result(r,font,side),base=result(r,'Base',side)
+      const reading=result(r,font,side),base=result(r,reference,side)
       for(const model of Object.keys(models)){
         if($('model').value&&$('model').value!==model)continue
         if(typeof base?.[model]!=='string'||reading?.expected!==base.expected)continue
         const state=classify(reading,base,model)
         if(state==='missing')continue
         totals[state]++
+        if(state==='win'||state==='loss')r.changes++
         if(state===filter)match=true
       }
     }
     return match
   })
-  $('against').textContent=fonts[font]+' vs Liberation Sans'
+  $('against').textContent=fonts[font]+' vs '+fonts[reference]
+  $('reference').textContent=fonts[reference]
   $('total').textContent=Bench.summary(totals)
   for(const button of $('outcomes').children){
     const key=button.dataset.result
@@ -126,7 +143,7 @@ function summarize(records){
   return selected
 }
 function readingHTML(record,font,side){
-  const reading=result(record,font,side),base=result(record,'Base',side)
+  const reading=result(record,font,side),base=result(record,baseline(),side)
   if(!reading)return '<div>Reading unavailable</div>'
   const labels={win:'Win',loss:'Loss',error:'Wrong',correct:'Exact',missing:'Missing'}
   const predictions=Object.entries(models).map(([model,name])=>{
@@ -161,12 +178,14 @@ function compare(){
   for(const tr of mounted)release(tr)
   const q=$('search').value.toLowerCase().trim()
   let data=all.filter(inScope).filter(({c,p})=>
+    (!$('split').value||Bench.held.has(c.id)===($('split').value==='held'))&&
     (!$('kind').value||c.kind===$('kind').value)&&(!$('place').value||p===$('place').value)&&
     [c.id,c.text,c.mistakenFor,c.field,c.kind,c.summary,settings[p]].join(' ').toLowerCase().includes(q))
   if(tested)data=summarize(data)
   const rank=({c,p})=>c.id==='maude-559503'?0:c.focus?.where.includes(p)?1:c.evidence==='Model error'?2:c.synthetic?4:3
   if($('order').value==='tour')data.sort((a,b)=>rank(a)-rank(b))
   if($('order').value==='tour')data.sort((a,b)=>Number(b.primary)-Number(a.primary))
+  if($('order').value==='changes')data.sort((a,b)=>b.changes-a.changes)
   if($('order').value==='place')data.sort((a,b)=>settings[a.p].localeCompare(settings[b.p]))
   const count=(n,label)=>n+' '+label+(n===1?'':'s')
   $('matches').textContent=[count(new Set(data.map(r=>r.c.id)).size,'writing case'),
@@ -238,29 +257,56 @@ async function init(){
     try{
       await Bench.ready
       filter=Bench.initialFilter()
-      if(new URLSearchParams(location.search).get('scope')==='source')$('scope').value='source'
+      const params=new URLSearchParams(location.search)
+      if(params.get('scope')==='source')$('scope').value='source'
+      const hasClinical=all.every(r=>r.c.synthetic||result(r,'Clinical','a'))
+      if(hasClinical&&await Promise.all([400,700].map(w=>document.fonts.load(w+' 20px Clinical'))).catch(()=>false)){
+        fonts.Clinical='Hippocratic Clinical'
+        $('clinical').hidden=false
+        for(const el of frames){
+          el.add(new Option(fonts.Clinical,'Clinical'))
+          const requested=params.get(el.id)
+          if(Object.hasOwn(fonts,requested))el.value=requested
+        }
+      }
       tested=true
       document.body.classList.add('tested')
       $('score').hidden=false
-      $('intro').textContent='Live type appears above the image each Qwen3.5 model saw. Hippocratic + ID uses Hippocratic ID for identifiers and Hippocratic elsewhere.'
     }catch(e){
       $('intro').textContent='Model results could not load. Showing live renderings only.'
       console.error(e)
     }
   }
-  for(const el of frames)el.onchange=()=>{updateFonts();if(tested)compare()}
+  function syncScope(){
+    if(frames.some(el=>el.value==='Clinical')&&$('scope').value!=='source'){
+      $('scope').value='source'
+      options()
+    }
+  }
+  syncScope()
+  if(frames.some(el=>el.value==='Clinical'))$('order').value='changes'
+  for(const el of frames)el.onchange=()=>{syncScope();updateFonts();if(tested)compare()}
   for(const button of $('outcomes').children)button.onclick=()=>{filter=button.dataset.result;compare()}
   $('model').onchange=compare
   const [id]=location.hash.slice(1).split('~')
   options()
-  $('scope').onchange=()=>{options();compare()}
-  $('kind').onchange=$('place').onchange=$('order').onchange=compare
+  $('scope').onchange=()=>{
+    if($('scope').value!=='source'){
+      for(const el of frames)if(el.value==='Clinical')el.value=el.id==='right'?'Auto':'Base'
+      if($('left').value===$('right').value){$('left').value='Base';$('right').value='Auto'}
+      updateFonts()
+    }
+    options()
+    compare()
+  }
+  $('split').onchange=$('kind').onchange=$('place').onchange=$('order').onchange=compare
   $('search').oninput=compare
-  $('reset').onclick=()=>{filter=$('model').value=$('search').value=$('kind').value=$('place').value='';$('scope').value='all';options();compare()}
+  $('reset').onclick=()=>{filter=$('split').value=$('model').value=$('search').value=$('kind').value=$('place').value='';$('scope').value='all';syncScope();options();compare()}
   await Promise.all([...Object.keys(fonts).slice(1),"Candidate"].flatMap(font=>[400,700].map(w=>document.fonts.load(w+' 20px '+font,'123I.μ'))))
   await document.fonts.load('24px IDTrial','I0')
   showIDs()
   updateFonts()
+  if(!$('splitPanel').hidden&&new URLSearchParams(location.search).get('split')==='held')$('split').value='held'
   compare()
   if(id)($(location.hash.slice(1))||$(id))?.scrollIntoView()
 }

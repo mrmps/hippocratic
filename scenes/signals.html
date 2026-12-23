@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic Signals · Trend arrows</title>
+<link rel="stylesheet" href="faces.css">
+<link rel="stylesheet" href="compare.css">
+<style>
+@font-face{font-family:Signals;src:url(Signals-Regular.woff2)}
+body{max-width:1250px}
+.sample{font-family:var(--face);font-size:29px}
+.test{margin:auto}
+thead th:first-child{width:19%}
+tr[hidden]{display:none}
+button{font-variant-numeric:tabular-nums}
+#plot{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+#plot div{flex:1;min-width:155px;border-radius:10px;background:#e6eee9;padding:12px 16px}
+#plot strong{display:block;font-size:23px}
+#plot span{font-size:13px}
+#plot i{display:block;height:5px;border-radius:4px;margin-top:9px;background:#cbd9d1}
+#plot b{display:block;height:100%;background:#19614d;border-radius:4px}
+@media(max-width:850px){thead th:first-child{display:none}thead th{font-size:13px;padding:10px 3px}tbody th{padding:0 5px}tbody th small{display:inline}.sample{font-size:22px}td{padding:0 3px}#plot div{padding:8px;min-width:130px}}
+</style>
+<body class="tested">
+<header><a class="brand" href="./"><b>H</b> Hippocratic</a><a href="./?scope=source&amp;left=Hippocratic&amp;right=Clinical">Clinical comparison</a><a href="signals-results.csv" download>Readings ↓</a><a href="Signals.zip" download>Download Signals ↓</a></header>
+<main>
+<h1>Can you see the direction?</h1>
+<p>Hippocratic Signals widens ↑ and ↓. All letters, digits and punctuation keep their original shapes and spacing.</p>
+<div id="plot"></div>
+<p>Both Qwen3.5 models read 32 new values in four simulated settings. Exact matches require the arrow and the full number. Each model counts separately.</p>
+<div class="scoreline" id="score">
+  <select aria-label="Test set" id="set"><option value="test">128 new placements</option><option value="source">4 original placements</option></select>
+  <div id="outcomes"><button data-result="">All rows</button><button data-result="win">Wins</button><button data-result="loss">Regressions</button><button data-result="error">Both wrong</button></div>
+</div>
+<div class="status"><span id="status" role="status">Loading…</span><span>Experimental · Never use for care</span></div>
+<table aria-label="Matched readings"><thead><tr><th>Setting</th><th>Hippocratic 0.102</th><th>Hippocratic Signals</th></tr></thead><tbody></tbody></table>
+<footer>On the four original placements of ↑80, Signals fixed six readings and lost none. All 579 other clinical images matched the previous font pixel for pixel. Arrow width increases from 0.50 to 0.67 em. Check line fit. Transcription by related models cannot establish human safety or readability.</footer>
+</main>
+<script src="bench.js" data-manifest="indicators.json"></script>
+<script>
+const $=id=>document.getElementById(id)
+const fonts=['Hippocratic','Signals']
+const labels={chart:'Chart',mar:'Medication record',paper:'Paper',fax:'Fax'}
+const near=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries){
+    if(!target.isConnected)continue
+    for(const host of target.querySelectorAll('.shot')){
+      if(!isIntersecting){host.replaceChildren();continue}
+      const c=document.createElement('canvas')
+      c.width=320;c.height=160
+      host.replaceChildren(c)
+      Bench.paint(c,host.reading).catch(()=>{if(c.isConnected)host.textContent='Image unavailable'})
+    }
+  }
+},{rootMargin:'900px'})
+let filter=''
+Bench.ready.then(rows=>{
+  function render(){
+    const all=rows.filter(([id,,f])=>f===fonts[0]&&id.startsWith('trend-')===($('set').value==='test'))
+    const states={win:0,loss:0,correct:0,error:0}
+    const fragment=document.createDocumentFragment()
+    let matches=0
+    near.disconnect()
+    for(const [id,p,,,idx,text] of all){
+      const tr=document.createElement('tr')
+      const results=fonts.map(f=>Bench.get(id,p,f,'a'))
+      tr.id=id+'~'+p
+      const outcomes=['small','large'].map(k=>{
+        const [a,b]=results.map(r=>r[k]===text)
+        const key=b?(a?'correct':'win'):(a?'loss':'error')
+        states[key]++
+        return key
+      })
+      if(filter&&!outcomes.includes(filter))continue
+      matches++
+      tr.innerHTML='<th scope="row">'+labels[p]+' <small>Expected <code>'+text+'</code></small></th>'
+      results.forEach((r,i)=>{
+        const td=tr.insertCell()
+        td.style.setProperty('--face',fonts[i])
+        const reads=['small','large'].map((k,m)=>{
+          const state=i?outcomes[m]:r[k]===text?'correct':'error'
+          const label={win:'Win',loss:'Loss',correct:'Exact',error:'Wrong'}[state]
+          return '<div class="readout" data-result="'+state+'"><small>'+(m?'2B':'0.8B')+'</small><code>'+Bench.transcription(r[k],text)+'</code><strong>'+label+'</strong></div>'
+        }).join('')
+        td.innerHTML='<div class="test"><div class="sample">'+text+'</div><div class="shot" role="img" aria-label="'+fonts[i]+' '+text+'"></div>'+reads+'</div>'
+        td.querySelector('.shot').reading=r
+      })
+      fragment.append(tr)
+      near.observe(tr)
+    }
+    document.querySelector('tbody').replaceChildren(fragment)
+    $('plot').innerHTML=[states.correct+states.loss,states.correct+states.win].map((n,i)=>{
+      const pct=(100*n/(2*all.length)).toFixed(1)
+      return '<div><span>'+(i?'Signals':'Hippocratic 0.102')+'</span><strong>'+pct+'%</strong><span>'+n+' of '+2*all.length+' exact</span><i><b style="width:'+pct+'%"></b></i></div>'
+    }).join('')
+    for(const btn of $('outcomes').children){
+      const key=btn.dataset.result
+      btn.ariaPressed=String(key===filter)
+      if(key)btn.textContent={win:'Wins',loss:'Regressions',error:'Both wrong'}[key]+' '+states[key]
+    }
+    $('status').textContent=matches+' rows · '+Bench.summary(states)
+  }
+  for(const btn of $('outcomes').children)btn.onclick=()=>{filter=btn.dataset.result;render()}
+  $('set').onchange=()=>{filter='';render()}
+  render()
+}).catch(e=>{$('status').textContent='Unable to load readings';console.error(e)})
+</script>
+</body></html>

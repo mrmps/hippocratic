@@ -10,7 +10,7 @@ from PIL import Image
 from mlx_vlm import batch_generate
 from run import MODEL, REV, apply_chat_template, load, snapshot_download
 
-ROOT=Path('dist/benchmark')
+ROOT=Path('dist/climb' if '--climb' in sys.argv else 'dist/benchmark')
 SIZE=16
 
 
@@ -22,6 +22,7 @@ def main():
         done={(r['key'],r['prompt']) for r in map(json.loads,path.open())}
     with path.open('a') as out:
         for folder,ext in [('id','.png'),('clinical','.webp')]:
+            if folder=='id' and '--climb' in sys.argv:continue
             groups=defaultdict(dict)
             for row in map(json.loads,(ROOT/folder/'manifest.jsonl').open()):
                 if (row['key'],row['prompt']) not in done:
