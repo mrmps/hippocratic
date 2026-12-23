@@ -12,3 +12,14 @@
   font-weight: 700;
   font-display: swap;
 }
+
+/* Apply to an auto-height text block inside the cell, with room for the row to grow. */
+.hippocratic-label {
+  font-family: Hippocratic, Arial, sans-serif;
+  min-inline-size: 0;
+  block-size: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  hyphens: none;
+  text-overflow: clip;
+}

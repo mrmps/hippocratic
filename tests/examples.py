@@ -24,6 +24,7 @@ with sync_playwright() as pw:
                  document.body.scrollWidth<=innerWidth &&
                  [...document.querySelectorAll('td,th,.label')].every(e=>e.scrollWidth<=e.clientWidth+1)
             }""")
+        page.locator("summary").click()
         page.locator("#cutoff").press("End")
         assert page.locator("output").text_content() == "240"
         page.reload()

@@ -50,6 +50,14 @@ for style in ["Regular", "Bold"]:
             if old["glyf"][k].getCoordinates(old["glyf"])
             != f["glyf"][k].getCoordinates(f["glyf"])
         }
+        point = f["glyf"]["period"]
+        width, height = point.xMax - point.xMin, point.yMax - point.yMin
+        advance = f["hmtx"]["period"][0]
+        # Keep dots compact, centered and close to square even in future sweeps.
+        assert 0.95 <= height / width <= 1.13
+        assert height <= 0.26 * f["glyf"]["I"].yMax
+        assert abs(point.xMin + point.xMax - advance) <= 2
+        assert point.yMin == 0 and width <= 0.57 * advance
         assert changed == {"I", "period"}, changed
     a, b = [hb.Font(hb.Face(path.read_bytes())) for path in [source, output]]
     for text, kern in itertools.product(probes, [False, True]):

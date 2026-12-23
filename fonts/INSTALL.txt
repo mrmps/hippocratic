@@ -1,4 +1,4 @@
-Hippocratic 0.101 • evaluation build • regular and bold
+Hippocratic 0.102 • evaluation build • regular and bold
 
 Desktop
 Install both TTF files under the family Hippocratic on a test workstation.
@@ -21,3 +21,10 @@ are not included. To roll back, remove the class and the stylesheet link.
 Based on Liberation Sans 2.1.5 by Google and Red Hat. Modified capital I and
 period. Distribute the included OFL.txt with the font. No clinical validation,
 medical advice, vendor endorsement or assurance of error prevention.
+
+Optional wrapping
+Place a div with class="hippocratic-label" inside a narrow table cell.
+The parent row must be able to grow vertically. Verify complete product
+names at the smallest width and largest zoom. Prefer widening the column
+when wrapping breaks a word. Fixed-height and virtualized rows need separate
+layout work. Never rely on the font alone to recover hidden text.

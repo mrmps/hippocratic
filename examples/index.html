@@ -25,7 +25,7 @@ h2 span{font-size:14px;font-weight:500;color:#56615f}
 article+article h2,article+article h2 span{color:var(--green)}
 section{font:var(--size)/1.4 Baseline,Arial,sans-serif;color:#131c1d;overflow-wrap:anywhere}
 article+article section{font-family:Hippocratic,Arial,sans-serif}
-.detail{font-size:clamp(36px,5vw,70px);text-align:center;background:#f3f5f4;padding:.35em 0;margin:20px 0;border-radius:10px}
+.detail{font-size:clamp(32px,3.8vw,48px);text-align:center;background:#f3f5f4;padding:.35em 0;margin:20px 0;border-radius:10px}
 h3{font-size:1em;margin:1.5em 0 .5em}
 table{width:100%;border-collapse:collapse;table-layout:fixed}
 th,td{text-align:left;padding:.42em .5em;vertical-align:top;font-weight:400}
@@ -42,6 +42,11 @@ a{color:var(--green);text-underline-offset:.2em}
 nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:14px 0 24px;font-size:15px}
 aside{margin:32px 0}
 aside p{font-size:15px}
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin:16px 0 28px}
+.rows>div{background:white;border-radius:14px;padding:18px}
+.pair{font:14px/1.45 Hippocratic,Arial,sans-serif;display:flex;gap:32px;white-space:nowrap;margin-top:12px}
+.pair>div{width:72px;overflow:hidden;background:#f3f5f4}
+summary{cursor:pointer;color:var(--green);font-weight:600}
 canvas{width:min(100%,360px);image-rendering:pixelated;display:block;margin-top:12px}
 #stress{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
 #stress div{background:white;padding:14px 20px;border-radius:12px;min-width:0}
@@ -109,8 +114,8 @@ canvas{width:min(100%,360px);image-rendering:pixelated;display:block;margin-top:
     </tbody></table>
     <h3>Specimen label</h3>
     <div class="label">
-      <strong>TEST ONLY · IL101</strong>
-      Plasma · 1.5 mL<br>
+      <strong>Test specimen IL101</strong>
+      Plasma, 1.5 mL<br>
       Collected 11 Apr 2026 at 11:10
     </div>
   </section>
@@ -120,14 +125,20 @@ canvas{width:min(100%,360px);image-rendering:pixelated;display:block;margin-top:
   <article><h2>Hippocratic <span>After</span></h2></article>
 </main>
 <aside>
-<h2>When the decimal disappears</h2>
+<h2>When both names start the same way</h2>
+<p>In a narrow column, the end of a name can disappear. Both examples use Hippocratic at 14 px. The second lets the row grow to show the full name. <a href="https://api.fda.gov/device/event.json?search=mdr_report_key:17564476">Device report</a></p>
+<div class="rows">
+<div><strong>Fixed line</strong><div class="pair"><div>metoprolol tartrate</div><div>metoprolol succinate</div></div></div>
+<div><strong>Wrapped label</strong><div class="pair"><div class="hippocratic-label">metoprolol tartrate</div><div class="hippocratic-label">metoprolol succinate</div></div></div>
+</div>
+<details><summary>Simulate a faint decimal</summary>
 <p>A <a href="https://ismpcanada.ca/wp-content/uploads/ISMPCSB2014-9_NewStrengthHYDROmorph-1.pdf">medication safety bulletin</a> describes a faint decimal on a fax. Try the same degradation on both fonts below. The result depends on your browser. This simulation doesn’t reproduce the original fax.</p>
 <div id="stress"><div>Liberation Sans<canvas width="92" height="24" aria-label="4.5 mg in Liberation Sans"></canvas></div>
 <div>Hippocratic<canvas width="92" height="24" aria-label="4.5 mg in Hippocratic"></canvas></div></div>
 <p><label>Ink threshold <input id="cutoff" type="range" min="25" max="240" value="80"><output></output></label></p>
 <p>Higher thresholds erase faint pixels. Both samples start with the same text, 4.5 mg, rendered at 15.5 px and magnified for inspection.</p>
-</aside>
-<footer><p>Research preview 0.101. Synthetic charts and reconstructed examples for design evaluation only. The text, including capitalization, is identical in both samples. This comparison measures no clinical outcomes.</p></footer>
+</details></aside>
+<footer><p>Research preview 0.102. Synthetic charts and reconstructed examples for design evaluation only. The text, including capitalization, is identical in both samples. This comparison measures no clinical outcomes.</p></footer>
 <script>
 const size = document.querySelector('#size')
 function resize() {

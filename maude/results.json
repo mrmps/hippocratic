@@ -22,11 +22,11 @@
   "styles": {
     "Regular": [
       "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
-      "e13ad05f5c6ad45997864a981491a46218a3fd0ced3f502405e6fdce3794a86e"
+      "eb69923af4ca7e4e9ecfb00882beffd8370f647354c0f84370fa22276863395f"
     ],
     "Bold": [
       "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
-      "683c5ec6baed212b7f5622abf4b83085ee7df940e20efb897c6bffa59fbd337a"
+      "717512f0a892b70376a4c1633ecf0fc9a0ea47479078f5d6814928701bcd6d38"
     ]
   },
   "cases": [
@@ -43,8 +43,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 14,
+          "rescued": 14,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -90,19 +90,16 @@
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -130,6 +127,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -151,8 +149,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 13,
+          "rescued": 15,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -192,25 +190,21 @@
             7,
             8,
             14,
-            15,
             16,
             17,
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -238,6 +232,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -259,8 +254,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 14,
+          "rescued": 14,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -306,19 +301,16 @@
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -346,6 +338,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -367,8 +360,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 14,
+          "rescued": 14,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -414,19 +407,16 @@
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -454,6 +444,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -671,8 +662,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 13,
+          "rescued": 15,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -712,25 +703,21 @@
             7,
             8,
             14,
-            15,
             16,
             17,
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -758,6 +745,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -963,8 +951,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 13,
+          "rescued": 15,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1004,25 +992,21 @@
             7,
             8,
             14,
-            15,
             16,
             17,
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 14,
-          "after": 9,
-          "rescued": 5,
+          "after": 10,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -1049,6 +1033,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35
@@ -2011,8 +1996,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 14,
+          "rescued": 14,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -2058,19 +2043,16 @@
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -2098,6 +2080,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -2120,8 +2103,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 14,
+          "rescued": 14,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -2167,19 +2150,16 @@
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -2207,6 +2187,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -2229,8 +2210,8 @@
         "Regular": {
           "total": 63,
           "before": 28,
-          "after": 17,
-          "rescued": 11,
+          "after": 13,
+          "rescued": 15,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -2270,25 +2251,21 @@
             7,
             8,
             14,
-            15,
             16,
             17,
             23,
             25,
             26,
-            32,
             34,
             35,
-            43,
-            44,
-            53
+            44
           ]
         },
         "Bold": {
           "total": 63,
           "before": 15,
-          "after": 10,
-          "rescued": 5,
+          "after": 11,
+          "rescued": 4,
           "regressed": 0,
           "advanceChanged": false,
           "minPixels": 0,
@@ -2316,6 +2293,7 @@
             14,
             16,
             17,
+            23,
             25,
             26,
             35,
@@ -7304,8 +7282,8 @@
   "totals": {
     "total": 13482,
     "before": 1635,
-    "after": 1487,
-    "rescued": 148,
+    "after": 1465,
+    "rescued": 170,
     "regressed": 0,
     "advanceChanged": 0
   }

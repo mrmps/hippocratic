@@ -29,7 +29,7 @@ async ({samples, sizes, widths}) => {
   const dialog = document.querySelector('dialog')
   const faces = ['Control', 'Hippocratic']
   const result = {comparisons:0, overflow:[0,0], newOverflow:0,
-                  layoutChanges:0, failures:[], modal:[]}
+                  layoutChanges:0, failures:[], modal:[], narrowLabels:[]}
   const record = obj => { if(result.failures.length < 12) result.failures.push(obj) }
   function measure(el) {
     const cell = el.firstChild, wrap = el.lastChild
@@ -86,6 +86,27 @@ async ({samples, sizes, widths}) => {
     dialog.style.height='auto'
     const pass=detected && !clipped()
     result.modal.push({face,points:size,fixedHeightClipDetected:detected,pass})
+  }
+  for (const weight of [400,700]) for (const px of [10,11,12,14,16,20,24]) {
+    for (const ending of ['tartrate', 'succinate']) {
+      const box=document.createElement('div')
+      box.style.cssText='width:72px;overflow:hidden;white-space:nowrap'
+      const line=document.createElement('div')
+      line.style.cssText='font-family:Hippocratic;font-weight:'+weight+';font-size:'+px+'px'
+      line.textContent='metoprolol '+ending
+      box.append(line)
+      root.append(box)
+      const clipped=box.scrollWidth>box.clientWidth
+      line.className='hippocratic-label'
+      const bounds=box.getBoundingClientRect()
+      const range=document.createRange()
+      range.selectNodeContents(line)
+      const rects=Array.from(range.getClientRects())
+      const visible=rects.length>1 && rects.every(r=>r.left>=bounds.left-1 &&
+        r.right<=bounds.right+1 && r.top>=bounds.top-1 && r.bottom<=bounds.bottom+1)
+      result.narrowLabels.push({weight,px,ending,clipped,visible})
+      box.remove()
+    }
   }
   return result
 }
@@ -159,6 +180,10 @@ def run():
                 not result["layoutChanges"]
                 and not result["newOverflow"]
                 and all(row["pass"] for row in result["modal"])
+                and len(result["narrowLabels"]) == 28
+                and all(
+                    row["clipped"] and row["visible"] for row in result["narrowLabels"]
+                )
             )
             report["engines"][name] = result
             print(
