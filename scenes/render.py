@@ -3,6 +3,7 @@ import asyncio
 import json
 import shutil
 import subprocess
+import sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -18,16 +19,20 @@ site = Path('dist/room')
 images = Path('dist/clinical-scenes')
 for folder in [site, images]:
     folder.mkdir(parents=True, exist_ok=True)
-for name in ['index.html','read.html','trial.html','trial.js','cases.ts','compare.css','compare.js','workstation.js','room.css','room.js','devices.js','records.js','pack.js','pack.css','products.js']:
+for name in ['index.html','id.html','read.html','trial.html','trial.js','cases.ts','compare.css','compare.js','workstation.js','room.css','room.js','devices.js','records.js','pack.js','pack.css','products.js']:
     shutil.copyfile(Path('scenes') / name, site / name)
 for style in ['Regular','Bold']:
     font = TTFont(f'upstream/LiberationSans-{style}.ttf')
     font.flavor = 'woff2'
     font.save(site / (style.lower()+'.woff2'))
 subprocess.run(['bun','scenes/build.ts'],check=True)
-subprocess.run(['python3','vision/stage.py'],check=True)
+subprocess.run([sys.executable,'vision/stage.py'],check=True)
 licenses = [Path('upstream/LICENSE').read_text()]
 faces = build_identifier(site)
+subprocess.run([sys.executable,'vision/package_id.py'],check=True)
+subprocess.run([sys.executable,'vision/score_id.py'],check=True)
+for style, weight in [('Regular',400),('Bold',700)]:
+    faces.append(f'@font-face{{font-family:Candidate;font-weight:{weight};src:url(HippocraticID-{style}.woff2)}}')
 for family, slug in [('Base',None),('Hippocratic',None),('Inter','inter'),('Atkinson','atkinson-hyperlegible-next')]:
     if slug:
         directory = Path('compare/node_modules/@fontsource') / slug

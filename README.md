@@ -6,6 +6,16 @@ A clinical typeface experiment for software that already fits its text tightly. 
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
+## Hippocratic ID 0.200
+
+[Try an imaging label](https://hollow-walrus-e2aq.here.now/id.html) · [Download TTF, WOFF2, CSS and OFL](https://hollow-walrus-e2aq.here.now/HippocraticID.zip) · [Review measurements](https://hollow-walrus-e2aq.here.now/id-results.html)
+
+This opt-in face supports uppercase A–Z, digits, space and hyphen. It changes the capital I, digit 1 and zero. Use only for matching identifier fields and preserve the original text. The ID prefix and the identifier may take extra space. Check fit with real field widths before adopting. [Installation notes](fonts/id/INSTALL.txt)
+
+On 48 fresh six-character codes at two settings, Qwen3.5 2B transcribed 94/96 correctly with the candidate, 92/96 with the first trial and 72/96 with Hippocratic. The 0.8B model scored 70/96, 63/96 and 58/96 respectively. Both remaining 2B errors substituted zero for O. These are synthetic tests, with repeated codes across conditions. Performance differed at smaller sizes. The [32-item human exercise](https://hollow-walrus-e2aq.here.now/trial.html) includes the new candidate. It records time through submission, including typing. Human benefit and appearance preferences remain unverified.
+
+After building the room, regenerate the recorded design search in the model environment with `python vision/search.py` for discovery, then repeat with `--test Flag`, `--test Aligned --aligned` and `--confirm`. Run each command with and without `--2b`. The three stages use separate strings. The spacing-adjusted revision reuses the smaller-size evaluation. Run `python vision/spacing.py` for integer-origin 50% mask gap checks, then rebuild the room to package and score. The scanner flags neighboring ink on any shared scanline, which is a design warning rather than a measured reading error. Run `python vision/check_id.py http://127.0.0.1:8000` with the actual preview port to verify the download and capture the specimen in Chromium, Firefox and WebKit.
+
 ## Compare clinical writing
 
 The [scrolling table](https://hollow-walrus-e2aq.here.now/) expands 117 writing pairs into 583 rows across 18 settings. Each font column uses the same crop and text. The default shortlist has nine cases in 11 placements selected for a specific visual mechanism. It does not estimate error probability. Choose **All placements** for the full table. Its first 117 rows show one setting per pair. Choose **Group by writing** to keep all settings for a pair together. Try the [dropper bottles](https://hollow-walrus-e2aq.here.now/#maude-349530), [truncated names](https://hollow-walrus-e2aq.here.now/#maude-17564476) or [radiology viewer](https://hollow-walrus-e2aq.here.now/#maude-559503~pacs).

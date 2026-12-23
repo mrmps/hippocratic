@@ -1,0 +1,21 @@
+Hippocratic ID 0.200 | Evaluation build
+SIL Open Font License 1.1 | See OFL.txt
+
+Use for uppercase identifiers made of A–Z, 0–9, spaces and hyphens.
+The face is proportional with equal-width digits. It is not a general
+text font. Do not change case, substitute characters or normalize IDs.
+
+Web
+Keep id.css beside both WOFF2 files. Link the stylesheet and apply
+class="hippocratic-id" only to the element containing the identifier.
+Check the longest actual value at browser zoom and after font loading.
+Start at 18 px or larger for screen evaluations and inspect the actual
+rendering. Some adjacent strokes touch at smaller sizes in our raster check.
+Allow room for a wider I. Never clip a code to make it fit.
+
+Desktop
+Install both TTF files. Select Hippocratic ID in the application and
+check a printed or exported sample for fallback and clipping.
+
+This experimental design has machine transcription results only.
+It has not been validated for clinical use.

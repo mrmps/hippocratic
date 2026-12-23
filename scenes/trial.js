@@ -1,9 +1,9 @@
 const $=id=>document.getElementById(id)
 const conditions=[
   ['Liberation Sans','Base','normal'],
-  ['Hippocratic tight','Hippocratic','-1.6px'],
+  ['Hippocratic ID','Candidate','normal'],
   ['Hippocratic','Hippocratic','normal'],
-  ['ID prototype','IDTrial','normal']
+  ['First ID trial','IDTrial','normal']
 ]
 function shuffle(items){
   for(let i=items.length-1;i>0;i--){
@@ -53,10 +53,11 @@ function finish(){
   $('count').textContent='Your results'
   for(const [style] of conditions){
     const group=responses.filter(r=>r.style===style)
+    const times=group.map(r=>r.elapsedMs).sort((a,b)=>a-b)
     const swaps=pair=>group.reduce((n,r)=>n+[...r.text].filter((x,i)=>
       x!==r.answer[i]&&pair.includes(x)&&pair.includes(r.answer[i])).length,0)
     document.querySelector('tbody').insertAdjacentHTML('beforeend',
-      `<tr><th>${style}</th><td>${group.filter(r=>r.answer===r.text).length}/8</td><td>${swaps('I1')}</td><td>${swaps('O0')}</td><td>${swaps('08')}</td></tr>`)
+      `<tr><th>${style}</th><td>${group.filter(r=>r.answer===r.text).length}/8</td><td>${swaps('I1')}</td><td>${swaps('O0')}</td><td>${swaps('08')}</td><td>${((times[3]+times[4])/2000).toFixed(2)}s</td></tr>`)
   }
 }
 form.onsubmit=e=>{

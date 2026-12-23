@@ -26,15 +26,15 @@ h1{font-size:38px}
 <a href="./">← Comparison table</a>
 <h1 style="margin-top:28px">Read the identifier</h1>
 <p>Each simulated film label appears for one second. Type the four characters after ID, then press Enter. Guess if unsure. Letter case is ignored.</p>
-<p id="count">32 fictional IDs · Four interleaved styles · No names or data sent</p>
+<p id="count">32 fictional IDs · Four interleaved styles · Responses stay on this device</p>
 <button id="start" disabled>Begin</button>
 <div id="run" hidden>
 <div id="stage"><div id="label">RADIOLOGY &nbsp; AP<br><span id="code"></span> &nbsp; 1/1<br>DEMO &nbsp; 09:47</div></div>
 <form><input id="answer" aria-label="Four characters" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="4" pattern="[a-zA-Z0-9]{4}" required> <button>Next →</button></form>
 </div>
 <div id="done" hidden>
-<table id="results"><thead><tr><th>Style</th><th>Correct</th><th>I ↔ 1</th><th>O ↔ 0</th><th>0 ↔ 8</th></tr></thead><tbody></tbody></table>
-<p>Counts show substitutions in either direction. Each style had eight attempts. A single run cannot establish a clinical advantage. Compare the normal spacing rows to isolate the font change.</p>
+<table id="results"><thead><tr><th>Style</th><th>Correct</th><th>I ↔ 1</th><th>O ↔ 0</th><th>0 ↔ 8</th><th>Time</th></tr></thead><tbody></tbody></table>
+<p>Counts show substitutions in either direction. Each style had eight attempts. A single run cannot establish a clinical advantage. Time is the median from first display through typing and submission, including the one-second exposure.</p>
 <button id="download">Download responses ↓</button>
 </div>
 </main>

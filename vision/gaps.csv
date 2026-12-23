@@ -1,0 +1,91 @@
+design,style,px,pairs_with_no_blank_pixel_on_at_least_one_scanline
+Trial,Regular,10,D0 M0 W0 -0
+Trial,Regular,11,00 04 90
+Trial,Regular,12,F0 O0 Q0
+Trial,Regular,13,1A 1Z
+Trial,Regular,14,
+Trial,Regular,15,04 1A 1Z
+Trial,Regular,16,
+Trial,Regular,17,04 1A
+Trial,Regular,18,
+Trial,Regular,19,
+Trial,Regular,20,
+Trial,Regular,21,
+Trial,Regular,22,
+Trial,Regular,23,
+Trial,Regular,24,
+Trial,Bold,10,B0 D0 F0 H0 M0 N0 R0 U0 W0 -0
+Trial,Bold,11,P0 S0 W0 0O 00 04 06 08 0- 1A 1X 1Z 12 50 60 90
+Trial,Bold,12,F0 G0 O0 Q0 -0
+Trial,Bold,13,04 06 08 1A 1X 1Z 12
+Trial,Bold,14,
+Trial,Bold,15,04 1X 1Z
+Trial,Bold,16,
+Trial,Bold,17,04 1X 1Z
+Trial,Bold,18,1X
+Trial,Bold,19,
+Trial,Bold,20,1X
+Trial,Bold,21,
+Trial,Bold,22,
+Trial,Bold,23,
+Trial,Bold,24,
+Flag,Regular,10,D0 M0 W0 -0
+Flag,Regular,11,IA IZ 00 04 90
+Flag,Regular,12,F0 O0 Q0
+Flag,Regular,13,1A 1Z
+Flag,Regular,14,
+Flag,Regular,15,04 1A 1Z
+Flag,Regular,16,
+Flag,Regular,17,04 1A
+Flag,Regular,18,
+Flag,Regular,19,
+Flag,Regular,20,
+Flag,Regular,21,
+Flag,Regular,22,
+Flag,Regular,23,
+Flag,Regular,24,
+Flag,Bold,10,B0 D0 F0 H0 M0 N0 R0 U0 W0 -0
+Flag,Bold,11,IA IX IZ I2 P0 S0 W0 0O 00 04 06 08 0- 1A 1X 1Z 12 50 60 90
+Flag,Bold,12,F0 G0 O0 Q0 -0
+Flag,Bold,13,IA IW IX IZ I2 04 06 08 1A 1X 1Z 12
+Flag,Bold,14,
+Flag,Bold,15,04 1X 1Z
+Flag,Bold,16,
+Flag,Bold,17,04 1X 1Z
+Flag,Bold,18,
+Flag,Bold,19,
+Flag,Bold,20,
+Flag,Bold,21,
+Flag,Bold,22,
+Flag,Bold,23,
+Flag,Bold,24,
+Aligned,Regular,10,D0 M0 W0 -0
+Aligned,Regular,11,00 04 90
+Aligned,Regular,12,F0 O0 Q0
+Aligned,Regular,13,1A 1Z
+Aligned,Regular,14,
+Aligned,Regular,15,04 1A 1Z
+Aligned,Regular,16,
+Aligned,Regular,17,04 1A
+Aligned,Regular,18,
+Aligned,Regular,19,
+Aligned,Regular,20,
+Aligned,Regular,21,
+Aligned,Regular,22,
+Aligned,Regular,23,
+Aligned,Regular,24,
+Aligned,Bold,10,B0 D0 F0 H0 M0 N0 R0 U0 W0 -0
+Aligned,Bold,11,P0 S0 W0 0O 00 04 06 08 0- 1A 1X 1Z 12 50 60 90
+Aligned,Bold,12,F0 G0 O0 Q0 -0
+Aligned,Bold,13,04 06 08 1A 1X 1Z 12
+Aligned,Bold,14,
+Aligned,Bold,15,04 1X 1Z
+Aligned,Bold,16,
+Aligned,Bold,17,04 1X 1Z
+Aligned,Bold,18,
+Aligned,Bold,19,
+Aligned,Bold,20,
+Aligned,Bold,21,
+Aligned,Bold,22,
+Aligned,Bold,23,
+Aligned,Bold,24,

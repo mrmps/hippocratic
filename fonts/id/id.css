@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "Hippocratic ID";
+  src: url("./HippocraticID-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hippocratic ID";
+  src: url("./HippocraticID-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+.hippocratic-id {
+  font-family: "Hippocratic ID", "Liberation Sans", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-synthesis: none;
+  letter-spacing: normal;
+}

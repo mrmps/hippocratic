@@ -63,7 +63,7 @@ function updateFonts(){
 }
 function showIDs(){
   const specimen=all.find(({p})=>p==='film').c
-  const variants=[['Current I · Tight spacing','Hippocratic','-1.6px'],['Current I · Normal spacing','Hippocratic','normal'],['ID prototype · Normal spacing','IDTrial','normal']]
+  const variants=[['Current I · Tight spacing','Hippocratic','-1.6px'],['Current I · Normal spacing','Hippocratic','normal'],['First ID trial · Normal spacing','IDTrial','normal']]
   for(const [title,face,spacing] of variants){
     const panel=document.createElement('div')
     panel.innerHTML=`<h3>${title}</h3><div class="film"></div><div class="codes" style="font-family:${face};letter-spacing:${spacing}">O1I8   0118   01I8</div>`
