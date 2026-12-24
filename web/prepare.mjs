@@ -99,3 +99,19 @@ for (let i = 0; i < images.length; i += 32) {
   await Promise.all(images.slice(i, i + 32).map((_, j) => extract(i + j)))
 }
 console.log((verify ? 'Verified ' : 'Prepared ') + images.length + ' clinical and identifier images')
+
+const cropPath = join(root, 'vision/table/crops.json.gz')
+if (existsSync(cropPath)) {
+  const raw = gunzipSync(readFileSync(cropPath))
+  const crops = JSON.parse(raw)
+  const lines = ['case,setting,font,expected,Qwen3.5-0.8B,Qwen3.5-2B,scored,scene_rgb_sha256,boxes_xywh,prompt']
+  for (const [key, outputs] of Object.entries(crops.rows)) {
+    const [id, place, font] = key.split('~')
+    const expected = base.get([id, place, 'a'].join('~'))[5]
+    lines.push([id, place, font, expected, ...outputs, !crops.excluded.includes(key),
+      crops.hashes[key], JSON.stringify(crops.boxes[key]), crops.prompt]
+      .map(value => '"' + String(value).replaceAll('"', '""') + '"').join(','))
+  }
+  writeFileSync(join(target, 'crops.json'), raw)
+  writeFileSync(join(target, 'crops.csv'), lines.join('\r\n') + '\r\n')
+}

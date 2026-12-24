@@ -1,4 +1,5 @@
 """Exercise the local Next review against the staged model outputs and images."""
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -34,12 +35,15 @@ with sync_playwright() as pw:
         page.wait_for_selector('tbody tr:first-child .scene i')
         assert '117 cases · 583 rows' in page.get_by_role('status').inner_text()
         assert '.10' in page.locator('.truth').first.inner_text()
-        assert page.locator('tbody tr:first-child .reading code').first.inner_text() == '10'
-        assert page.locator('tbody tr:first-child td:nth-child(3) .reading code').first.inner_text() == '.10'
+        assert page.locator('tbody tr:first-child .reading code').all_text_contents() == ['.10']*8
         assert page.locator('tbody tr:first-child .fontName').all_text_contents() == [
             'Arial', 'Hippocratic Refined', 'Hippocratic Clinical', 'Verdana']
         check_width(page)
         page.screenshot(path=out/f'next-{width}.png')
+        page.get_by_role('button', name='One-character splits').click()
+        page.wait_for_selector('tbody tr:first-child .reading mark')
+        assert page.locator('tbody tr:first-child td:nth-child(3) .reading [data-variant=destructive], tbody tr:first-child td:nth-child(3) .reading [data-variant=success]').count()
+        page.screenshot(path=out/f'character-{width}.png')
         choose(page, 'Reference font', 'Tahoma')
         choose(page, 'Comparison 1', 'Inter')
         assert page.locator('.fontName').first.inner_text() == 'Tahoma'
@@ -56,6 +60,19 @@ with sync_playwright() as pw:
         page.wait_for_selector('tbody tr:first-child .truth:has-text(".10")')
         page.locator('tbody tr').last.scroll_into_view_if_needed()
         page.wait_for_selector('tbody tr:nth-child(37)')
+        page.goto(url+'?q=31.4')
+        meter = page.locator('[id="maude-624911~meter~a"]')
+        meter.wait_for()
+        assert meter.locator('.reading code').all_text_contents()==['31.4']*8
+        meter.screenshot(path=out/f'meter-crop-{width}.png')
+        page.get_by_role('link',name='View original readings').click()
+        page.get_by_text('Full scene · original run').wait_for()
+        assert meter.locator('.reading code').all_text_contents()==['08:46 11/03','31.4']*4
+        meter.screenshot(path=out/f'meter-scene-{width}.png')
+        page.goto(url+'?q=metoprolol')
+        clipped=page.locator('[id="maude-17564476~ehr~a"]')
+        clipped.wait_for()
+        assert clipped.get_by_text('Unscored',exact=True).count()==8
         page.goto(url+'id.html')
         page.wait_for_selector('tbody tr:first-child .scene i')
         check_width(page)
@@ -67,6 +84,9 @@ with sync_playwright() as pw:
         report['clinical_fonts'] = page.get_by_role('table', name='All fonts').locator('tbody tr').count()
         assert report['clinical_fonts'] == 15
         page.screenshot(path=out/f'stats-{width}.png')
+        assert page.get_by_role('table',name='Input comparison').locator('tbody tr').count()==2
+        assert ' / 1164' in page.get_by_role('table',name='All fonts').inner_text()
+        page.get_by_role('link',name='Original design search and aesthetic review').click()
         page.get_by_role('link',name='See the three held-out fixes vs Clinical').click()
         page.wait_for_selector('tbody tr:first-child .scene i')
         assert page.locator('tbody tr').count()==3
@@ -79,6 +99,14 @@ with sync_playwright() as pw:
     assert report['server_rendered_rows'] > 0
     browser.close()
 assert not errors, errors
+with (public/'crops.csv').open(newline='') as file:
+    crops=list(csv.DictReader(file))
+assert len({(r['case'],r['setting'],r['font']) for r in crops})==len(crops)==583*15
+meter=[r for r in crops if r['case']=='maude-624911' and r['setting']=='meter']
+assert len(meter)==15 and all(r['Qwen3.5-0.8B']==r['Qwen3.5-2B']=='31.4' for r in meter)
+report['meter_correct']=len(meter)*2
+report['scored_crop_readings']=2*sum(r['scored']=='true' for r in crops)
+assert report['scored_crop_readings']==582*15*2
 seen = set()
 for dataset in ['bench','peers','refined']:
     path = public/(dataset+'.json')

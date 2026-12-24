@@ -10,6 +10,7 @@ export function available(rows,ids) {
   return order.filter(f=>rows.some(r=>r.reads[f]))
 }
 export function outcome(row,reference,candidate,i) {
+  if(row.excluded)return null
   const a=row.reads[reference]?.outputs[i], b=row.reads[candidate]?.outputs[i]
   if(a==null||b==null)return null
   return b===row.text?(a===row.text?'exact':'win'):(a===row.text?'loss':'miss')
@@ -44,4 +45,21 @@ export function measure(rows,face,reference) {
   stats.rate=stats.total?stats.hit/stats.total:0
   stats.macro=cases.size?[...cases.values()].reduce((sum,[hits,n])=>sum+hits/n,0)/cases.size:0
   return stats
+}
+
+// One non-space insertion, deletion or substitution. Keep case and punctuation.
+function singleEdit(a,b) {
+  if(a.length<b.length)return singleEdit(b,a)
+  if(a===b||a.length-b.length>1)return false
+  let i=0
+  while(a[i]===b[i])i++
+  const same=a.length===b.length
+  return !/\s/.test(a[i])&&(!same||!/\s/.test(b[i]))&&a.slice(i+1)===b.slice(same?i+1:i)
+}
+
+export function oneCharacterSplit(row,reference,candidate,i) {
+  const state=outcome(row,reference,candidate,i)
+  if(state!=='win'&&state!=='loss')return false
+  const miss=row.reads[state==='win'?reference:candidate].outputs[i]
+  return singleEdit(row.text,miss)
 }

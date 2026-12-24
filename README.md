@@ -2,15 +2,19 @@
 
 Run the [local Next.js comparison](http://127.0.0.1:3417/) with `cd web && npm ci && npm run dev`. It uses the frozen model images and readings. Next.js renders clinical cases first. The [results](http://127.0.0.1:3417/?view=stats) and [synthetic identifiers](http://127.0.0.1:3417/?view=ids) share its Arene components. On a fresh checkout, install the Python requirements, Playwright Chromium, Bun and `npm ci --prefix compare` from the repository root first. The first run prepares missing scene assets. No production build or model inference is required.
 
+The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the text inside each orange box. Both Qwen models read the same pixels, scaled proportionally to fit 248 × 60 on a 256 × 64 canvas. The models receive no answer choices. Each label in a pair is transcribed separately, then both must match exactly. The truncated metoprolol order remains visible and unscored for all fonts. [One-character splits](http://127.0.0.1:3417/?review=character) show where one font read correctly and the other differed by one non-space character on the same model. [Download the crops CSV](http://127.0.0.1:3417/crops.csv).
+
+The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
+
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.
 
 [Download the original font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
 
-## Hippocratic Refined 0.310
+## Hippocratic Refined 0.310 · original full-scene trial
 
-[Download the experimental kit](fonts/refined/HippocraticRefined.zip) · [All readings](http://127.0.0.1:3417/bench.csv) · [Held-out fixes](http://127.0.0.1:3417/?review=held-wins) · [Regressions vs Arial](http://127.0.0.1:3417/?review=loss)
+[Download the experimental kit](fonts/refined/HippocraticRefined.zip) · [All readings](http://127.0.0.1:3417/bench.csv) · [Held-out fixes](http://127.0.0.1:3417/?review=held-wins) · [Regressions vs Arial](http://127.0.0.1:3417/?review=loss&input=scene)
 
 Among 15 fonts, Refined had 878 exact transcriptions of 1,166, compared with 851 for Arial. The two related models read 117 source-linked examples across 583 simulated placements. The design search excluded the four arrow placements. Each case contributes equally to reward, which subtracts half a percentage point per missing visual score point and two per newly clipped placement. The blinded model score must reach 7 of 10. Juniper was the highest-scoring variant of ten. It fixed three held-out reads relative to Clinical and lost none, all gains in medication administration. Inter led on the held-out split with 215 exact reads to Refined’s 213. This comparison does not establish human performance or which fonts a particular hospital uses.
 

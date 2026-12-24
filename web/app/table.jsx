@@ -10,12 +10,12 @@ import {Table,TableHeader,TableHead,TableBody,TableRow,TableCell} from '../gener
 import {Progress} from '../generated/base/progress'
 import {Text} from '../generated/base/text'
 
-import {available,names,outcome,separatorOnly} from './metrics'
+import {available,names,outcome,separatorOnly,oneCharacterSplit} from './metrics'
 
 function options(rows,field,label) {
   return [{value:'',label},...[...new Set(rows.map(r=>r[field]))].sort().map(value=>({label:value,value}))]
 }
-const variants = {Win:'success',Exact:'secondary',Loss:'destructive',Wrong:'warning',Missing:'outline'}
+const variants = {Unscored:'outline',Win:'success',Exact:'secondary',Loss:'destructive',Wrong:'warning',Missing:'outline'}
 
 function Choice({label,value,items,onChange}) {
   return <div className="choice">
@@ -40,13 +40,16 @@ function difference(value,truth) {
   return <>{value.slice(0,start)}<mark>{value.slice(start,end)}</mark>{value.slice(end)}</>
 }
 
-function Scene({read,label}) {
+function Scene({read,label,cropped}) {
   return <>
     <div className="scene">
       <img loading="lazy" src={read.src} width="320" height="160" alt={label}/>
-      {read.boxes.map(([x,y,w,h],i)=><i key={i} style={{left:(x-4)/3.2+'%',top:(y-2)/1.6+'%',width:(w+8)/3.2+'%',height:(h+4)/1.6+'%'}}/>)}
+      {read.boxes.map(([x,y,w,h],i)=><i key={i} style={{left:(cropped?x:x-4)/3.2+'%',top:(cropped?y:y-2)/1.6+'%',width:(cropped?w:w+8)/3.2+'%',height:(cropped?h:h+4)/1.6+'%'}}/>)}
     </div>
     <div className="details">{read.boxes.map(([x,y,w,h],i)=>{
+      if(cropped)return <svg key={i} aria-hidden="true" style={{maxWidth:86*w/h,marginInline:'auto'}} viewBox={[x,y,w,h].join(' ')}>
+        <image href={read.src} width="320" height="160"/>
+      </svg>
       const width=Math.min(320,Math.max(88,w+16,h*3.6))
       return <svg key={i} aria-hidden="true" viewBox={[x+w/2-width/2,y+h/2-width/7,width,width/3.5].join(' ')}>
         <image href={read.src} width="320" height="160"/>
@@ -55,7 +58,7 @@ function Scene({read,label}) {
   </>
 }
 
-const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids}) {
+const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids,cropped}) {
   const paired=row.text.includes(' | ')
   return <TableRow id={row.key}>
     <TableHead>
@@ -67,6 +70,7 @@ const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids}) {
       </div>
       <div className="evidence">
         {ids && /[O0I1l]/.test(row.intended) && <small>{[...row.intended].map(c=>({O:'letter O','0':'zero',I:'capital I','1':'one',l:'lowercase L'})[c]||c).join(' · ')}</small>}
+        {row.excluded&&<p><b>Excluded from scores.</b> The screen truncates both names in every font.</p>}
         {row.summary && <p>{row.summary}</p>}
         {row.source?<Link href={row.source} external>{row.evidence}</Link>:row.evidence}
         {!ids && row.place!==row.originalSetting && <small>Simulated in another setting</small>}
@@ -78,11 +82,11 @@ const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids}) {
       return <TableCell key={f}>
         <div className="fontName">{names[f]}</div>
         <div className="sample" style={{fontFamily:f+',Base'}}>{row.text.split(' | ').map((str,i)=><div key={i}>{str}</div>)}</div>
-        {read?<><Scene read={read} label={names[f]+' · '+row.place+' · '+row.text}/>
+        {read?<><Scene cropped={cropped} read={read} label={names[f]+' · '+row.place+' · '+row.text}/>
           {read.outputs.map((value,j)=>{
             const state=f===candidate?outcome(row,reference,candidate,j):null
-            const verdict=value==null?'Missing':state==='win'?'Win':state==='loss'?'Loss':value===row.text?'Exact':'Wrong'
-            const format=separatorOnly(row.text,value)
+            const verdict=row.excluded?'Unscored':value==null?'Missing':state==='win'?'Win':state==='loss'?'Loss':value===row.text?'Exact':'Wrong'
+            const format=!cropped&&separatorOnly(row.text,value)
             return <div className="reading" data-confusion={value===row.alternate && row.text===row.intended} key={j}><small>{j?'2B':'0.8B'}</small><code>{format?value:difference(value,row.text)}</code><Badge variant={format?'outline':variants[verdict]}>{format&&verdict==='Wrong'?'Format':verdict}</Badge>
               {format&&<small className="separator">Both labels correct. Expected “ | ” between them.</small>}</div>
           })}</>:<small>Reading unavailable</small>}
@@ -91,7 +95,7 @@ const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids}) {
   </TableRow>
 })
 
-export default function Comparison({rows,ids,review}) {
+export default function Comparison({rows,ids,review,cropped,queryText}) {
   const choices=available(rows,ids)
   const heldWins=!ids&&review==='held-wins'
   const [fonts,setFonts]=useState(()=>heldWins?['Clinical','Refined','Arial','Inter']:choices.slice(0,4))
@@ -107,22 +111,25 @@ export default function Comparison({rows,ids,review}) {
   }
   const [place,setPlace]=useState('')
   const [kind,setKind]=useState('')
-  const [query,setQuery]=useState('')
+  const [query,setQuery]=useState(queryText)
   const search=useDeferredValue(query.trim().toLowerCase())
-  const [filter,setFilter]=useState(heldWins?'win':review==='loss'&&!ids?'loss':review==='alternate'&&!ids?'alternate':'all')
+  const [filter,setFilter]=useState(heldWins?'win':cropped&&review==='character'?'character':!ids&&['loss','alternate','win'].includes(review)?review:'all')
   const [limit,setLimit]=useState(36)
   const more=useRef(null)
   const [split,setSplit]=useState(heldWins?'held':'all')
   const active=rows.filter(r=>(split==='all'||(split==='held')===r.held)&&(!place||r.place===place)&&(!kind||r.kind===kind)&&
     (!search||[r.intended,r.alternate,r.summary,r.id,r.kind,r.place].join(' ').toLowerCase().includes(search)))
   const totals=fonts.map(f=>active.reduce(([hit,count],r)=>{
+    if(r.excluded)return [hit,count]
     const values=r.reads[f]?.outputs.filter(x=>typeof x==='string')||[]
     return [hit+values.filter(x=>x===r.text).length,count+values.length]
   },[0,0]))
-  const counts={all:active.length,win:0,loss:0,miss:0,alternate:0}
+  const results=cropped?{...labels,character:'One-character splits'}:labels
+  const counts={all:active.length,win:0,loss:0,miss:0,alternate:0,character:0}
   const shown=active.filter(row=>{
     const states=new Set([0,1].map(i=>outcome(row,reference,candidate,i)))
-    if(row.text===row.intended&&fonts.some(f=>row.reads[f]?.outputs.includes(row.alternate)))states.add('alternate')
+    if(cropped&&[0,1].some(i=>oneCharacterSplit(row,reference,candidate,i)))states.add('character')
+    if(!row.excluded&&row.text===row.intended&&fonts.some(f=>row.reads[f]?.outputs.includes(row.alternate)))states.add('alternate')
     for(const s of states)if(s&&s!=='exact')counts[s]++
     return filter==='all'||states.has(filter)
   })
@@ -149,7 +156,7 @@ export default function Comparison({rows,ids,review}) {
       value={font} items={choices.map(value=>({value,label:names[value]}))} onChange={v=>changeColumn(index,v)}/>)}</div>
     <div className="filters">
       <ButtonGroup aria-label="Model result">
-        {Object.entries(labels).map(([f,label])=>
+        {Object.entries(results).map(([f,label])=>
           <Button key={f} variant={f===filter?'default':'outline'} aria-pressed={f===filter} onClick={()=>setFilter(f)}>
             {label} <span>{counts[f]}</span>
           </Button>)}
@@ -157,7 +164,7 @@ export default function Comparison({rows,ids,review}) {
       <Text size="sm" tone="muted" role="status">{new Set(shown.map(r=>r.id)).size} cases · {shown.length} rows · {names[candidate]} vs {names[reference]}</Text>
       {(place||query||kind||split!=='all'||filter!=='all')&&<Button variant="ghost" size="sm" onClick={clear}>Clear filters</Button>}
     </div>
-    <p>Each orange box marks the detail enlarged below. A win fixes a reference error. A loss introduces one. “Read as alternate” finds exact mix-ups in any visible font. Scores count both models before filtering by result.</p>
+    <p>Wins and regressions compare the first two fonts. {cropped&&'A one-character split means the same model got one font right and missed a single non-space character in the other. '}Scores include both models before result filters.{active.some(r=>r.excluded)&&' One truncated row is unscored.'}</p>
     <Table aria-label="Clinical text by font" containerProps={{className:'comparison'+(ids?' identifiers':'')}}>
       <TableHeader><TableRow><TableHead>Clinical setting<small>Target and potential confusion</small></TableHead>
         {fonts.map((f,i)=>{
@@ -169,7 +176,7 @@ export default function Comparison({rows,ids,review}) {
           </TableHead>
         })}
       </TableRow></TableHeader>
-      <TableBody>{shown.slice(0,limit).map(row=><CaseRow key={row.key} {...{row,fonts,reference,candidate,ids}}/>)}</TableBody>
+      <TableBody>{shown.slice(0,limit).map(row=><CaseRow key={row.key} {...{row,fonts,reference,candidate,ids,cropped}}/>)}</TableBody>
     </Table>
     <div ref={more}/>
     {limit<shown.length&&<noscript>Enable JavaScript for filtering and continuous scrolling. The full data is available in All readings.</noscript>}

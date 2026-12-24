@@ -84,7 +84,7 @@ mark{background:#ffdecc;color:#892f00}
   .choice [data-slot=select-trigger]{font-size:13px}
   .filters [data-slot=button-group]{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6px}
   .filters button{border-radius:7px}
-  .filters button:last-child{grid-column:1/-1}
+  .filters button:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media(max-width:360px){
   .comparison tbody tr{grid-template-columns:100%}
@@ -109,3 +109,6 @@ main h2{margin-top:26px}
 .stats table th:first-child,.stats table td:first-child{position:sticky;left:0;z-index:1;background:var(--surface);max-width:42vw;white-space:normal}
 .stats table th:first-child{min-width:135px}
 .stats table [data-active=true] th:first-child,.stats thead th:first-child{background:var(--muted)}
+
+.protocol{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px}
+.protocol a{white-space:nowrap}
