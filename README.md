@@ -34,6 +34,54 @@ Three more cases illustrate different limits of a font change.
 
 We screened incident reports, regulator decisions, journal articles, Japanese safety bulletins and cached FDA device narratives. Search results and duplicate accounts do not count as cases. The collection has no population denominator. The renderings illustrate the reported field in a simulated setting. Japanese examples use a system font. Unsupported characters can fall back individually, including Greek μ in the bundled Inter subset. None of these additions changed the frozen trials.
 
+## Can the models reproduce a reported error?
+
+**Two of 21 comparable reported pairs reproduced under severe synthetic blur.** On four standard views (10–16 px), both Qwen readers transcribed all 84 fields per face correctly. We added 8 px and 7 px after seeing that ceiling. These results describe the reconstructed fields only. The models share a family, and a match cannot establish why a person made the mistake.
+
+[![Glucose meter reconstruction and isolated reads showing 1.8 mistaken for 18](docs/meter.png)](https://mrmps.github.io/hippocratic-research/readings/#alert)
+
+| Exact reads at 7–8 px | Compact | Contour S3 | Inter | Arial |
+|---|---:|---:|---:|---:|
+| All 21 fields · Qwen 0.8B | 30/42 | 31/42 | 29/42 | 28/42 |
+| All 21 fields · Qwen 2B | 33/42 | 34/42 | 33/42 | 35/42 |
+| Nine held-out fields · Qwen 0.8B | 14/18 | 13/18 | 13/18 | 10/18 |
+| Nine held-out fields · Qwen 2B | 14/18 | 14/18 | 14/18 | 14/18 |
+
+[Inspect every reading](https://mrmps.github.io/hippocratic-research/readings/) · [Raw output](public/reads.json) · [Repeat runs](public/repeats.json) · [Candidate selection](public/selection.json)
+
+**Keep Compact as the research release.** We held nine fields from separate incidents out of glyph selection. Contour S3 gained one exact reading over Compact on those fields and lost two. On the 7 px view, Qwen 0.8B recovered `6 mg/hr` but changed `60mg` to `80mg` and changed the case of the unit in `50 MG/HR`. These are small exploratory comparisons. No clinician study or aesthetic preference test was performed.
+
+### Which errors came back?
+
+For each case and size where a model returned the full documented alternative, we generated 12 more crops per face with fresh noise and subpixel offsets. Counts below are **exact reproductions of the reported error**, so lower is better. Other wrong strings still count against transcription accuracy.
+
+| Field and reading | Reader | Compact | Contour S3 | Inter | Arial |
+|---|---|---:|---:|---:|---:|
+| [Pump .1 as 1](https://api.fda.gov/device/event.json?search=mdr_report_key:1544104) · 8 px | 0.8B | 0 | 0 | 2 | 7 |
+| Same field | 2B | 0 | 0 | 0 | 0 |
+| [Meter 1.8 as 18](https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf) · 7 px | 0.8B | 4 | 4 | 11 | 1 |
+| Same field | 2B | 1 | 0 | 0 | 0 |
+| [Fax 0.6 mg as 0.8 mg](https://www.pharmacytimes.com/view/be-wary-of-the-wrong-dosing-unit-being-used-in-directions) · 7 px, format uncertain | 0.8B | 0 | 1 | 4 | 5 |
+| Same field | 2B | 0 | 0 | 2 | 3 |
+
+The fax is outside the primary panel. The meter result illustrates the difference between avoiding one substitution and reading correctly. On the 12 repeats with Qwen 0.8B, Arial got 10 exact, Contour 2, and Compact and Inter 1 each. Neither the original pop-up nor the fax defects were recreated.
+
+### How the search worked
+
+The machine input is one isolated field per image, without a prompt containing its answer. Each of 117 fields was tested at six sizes with both readers. Of these, 46 shared a comparison across all four faces, including 25 with weaker evidence. The other 71 used a single Hiragino Sans rendering because of script coverage. They are excluded from all head-to-head scores. Exact scoring preserves case, punctuation and internal spaces. Blank, unrelated and malformed output count as misses. Image hashes allow identical inputs to share a prediction. The illustrated scenes and the isolated crops have different layouts.
+
+Two parallel searches evaluated 625 and 645 parameter vectors including controls, some with identical outlines. We varied digit counters, strokes, the decimal point, letter shapes and related features at fixed advances. The 86,760 Tesseract reads screened designs on 12 development fields. The search penalized large deformations and rechecked finalists at other offsets. Fourteen finalists went to both Qwen models. Selection minimized four points per standard error, one per stress error and three extra per reproduced substitution. Ties favored lower worst-reader loss, then smaller squared parameter changes. [Contour S3](public/contour/) is experimental. It does not replace the released font.
+
+To replay with the same local MLX environment described below, macOS Hiragino Sans W3/W6 and the pinned Compact assets, run from the repository root. Preserve the case order for the random seeds. The initial and stress searches use separate process pools. Run the last step after both finish.
+
+```sh
+export OMP_THREAD_LIMIT=1
+python benchmark/climb.py
+python benchmark/climb.py --stress
+TRIAL=compact python benchmark/incident.py
+python benchmark/audit.py
+```
+
 ## Physician reports
 
 A GP read **84% as 94%** on a typed request for care. The [coroner response, concern 2](https://www.judiciary.uk/wp-content/uploads/2025/11/2025-0554-Response-from-Marine-Lake-Medical-Practice.pdf) gives both values. We reconstructed the field below. The typeface and original layout are unknown.

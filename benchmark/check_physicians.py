@@ -44,6 +44,42 @@ with sync_playwright() as pw:
             assert p.locator(".target").count() == expected
             print(engine.name, width, expected, "renderings")
             if collection == "readings":
+                data = json.loads(Path("public/reads.json").read_text())
+                for j in range(6):
+                    p.get_by_label("Rendering size").select_option(str(j))
+                    expected_reads = []
+                    for r in rows:
+                        view = data[r["id"]]["views"][j]
+                        for font in (
+                            "hippocratic",
+                            "inter",
+                            "arial",
+                            "candidate",
+                            "fallback",
+                        ):
+                            if font in view:
+                                expected_reads.append(
+                                    [
+                                        view[font]["image"],
+                                        view[font]["small"] or "∅",
+                                        view[font]["large"] or "∅",
+                                    ]
+                                )
+                    actual = p.locator(".extraction").evaluate_all(
+                        """ns=>ns.map(n=>[n.querySelector('img').src.split('/').pop(),...Array.from(n.querySelectorAll('code'),c=>c.textContent)])"""
+                    )
+                    assert actual == expected_reads, j
+                    assert p.evaluate("document.body.scrollWidth<=innerWidth")
+                p.locator("#alert").scroll_into_view_if_needed()
+                p.locator("#alert img").evaluate_all(
+                    "imgs=>Promise.all(imgs.map(i=>i.decode()))"
+                )
+                p.locator("#alert").screenshot(
+                    path=out / f"{engine.name}-{width}-meter.png"
+                )
+                p.get_by_label("Machine result").select_option("regression")
+                assert p.locator("#mass").count() == 1
+                p.get_by_text("Reset", exact=True).click()
                 assert p.locator(".contrast").evaluate_all(
                     "ns=>ns.map(n=>Array.from(n.querySelectorAll('strong'),s=>s.textContent))"
                 ) == [[r["text"], r["misread"]] for r in rows]

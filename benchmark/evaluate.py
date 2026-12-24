@@ -68,11 +68,11 @@ def face(name, w):
     return ImageFont.truetype(io.BytesIO(b.getvalue()), 64), set(f.getBestCmap())
 
 
-def render(job):
+def render(job, *, views=VIEWS, get_face=face, inputs=P / "inputs", ocr=True):
     i, c, name = job
     rows = []
-    for j, (size, blur, w) in enumerate(VIEWS):
-        ft, chars = face(name, w)
+    for j, (size, blur, w) in enumerate(views):
+        ft, chars = get_face(name, w)
         s = c["text"]
         assert all(ord(x) in chars for x in s), (s, name)
         width = round(ft.getlength(s)) + 112
@@ -100,28 +100,26 @@ def render(job):
         key = hashlib.sha256(image.tobytes() + str(image.size).encode()).hexdigest()[
             :24
         ]
-        image.save(P / "inputs" / f"{key}.png")
-        rows.append([key, infer([ink], numeric=False)[0]])
+        image.save(inputs / f"{key}.png")
+        rows.append([key, infer([ink], numeric=False)[0] if ocr else None])
     return rows
 
 
 def vlm(which, names, view=1):
+    keys = [r[view][0] for n in names for r in read(CACHE / (n + ".json"))]
+    transcribe(which, keys, CACHE, P / "inputs")
+
+
+def transcribe(which, keys, cache, inputs):
+    path = cache / (which + ".jsonl")
+    path.touch()
+    done = dict(map(json.loads, path.read_text().splitlines()))
+    keys = list(dict.fromkeys(k for k in keys if k not in done))
+    if not keys:
+        return
     from huggingface_hub import snapshot_download
     from mlx_vlm import apply_chat_template, batch_generate, load
 
-    path = CACHE / (which + ".jsonl")
-    path.touch()
-    done = dict(map(json.loads, path.read_text().splitlines()))
-    keys = list(
-        dict.fromkeys(
-            r[view][0]
-            for n in names
-            for r in read(CACHE / (n + ".json"))
-            if r[view][0] not in done
-        )
-    )
-    if not keys:
-        return
     model_id, rev = MODELS[which]
     model, processor = load(
         snapshot_download(
@@ -140,7 +138,7 @@ def vlm(which, names, view=1):
             batch = keys[start : start + 96]
             imgs = []
             for key in batch:
-                im = Image.open(P / "inputs" / f"{key}.png").convert("RGB")
+                im = Image.open(inputs / f"{key}.png").convert("RGB")
                 scale = min(248 / im.width, 60 / im.height)
                 im = im.resize(
                     (round(im.width * scale), round(im.height * scale)),

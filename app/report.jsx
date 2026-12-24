@@ -3,7 +3,7 @@ const faces = [
   ["inter", "Inter"],
   ["arial", "Arial"],
 ];
-function Scene({ row: r, face }) {
+function Scene({ row: r, face, extraction }) {
   const [css, name] = face;
   return (
     <figure>
@@ -28,10 +28,11 @@ function Scene({ row: r, face }) {
           </div>
         </div>
       </div>
+      {extraction?.(css)}
     </figure>
   );
 }
-export default function Report({ row: r }) {
+export default function Report({ row: r, results }) {
   const fallback = r.systemFont;
   return (
     <section id={r.id} className="report">
@@ -47,6 +48,7 @@ export default function Report({ row: r }) {
           {r.incident && (
             <p>{r.previous ? "Earlier collection" : "New to collection"}</p>
           )}
+          {results && <small>{results.panel}</small>}
         </div>
         <div className="explanation">
           {r.text && (
@@ -77,11 +79,17 @@ export default function Report({ row: r }) {
         <div className={"renders" + (fallback ? " single" : "")}>
           {(fallback ? [["fallback", "Japanese system font"]] : faces).map(
             (face) => (
-              <Scene key={face[0]} face={face} row={r} />
+              <Scene
+                key={face[0]}
+                face={face}
+                row={r}
+                extraction={results?.extraction}
+              />
             ),
           )}
         </div>
       )}
+      {results?.comparisons}
     </section>
   );
 }
