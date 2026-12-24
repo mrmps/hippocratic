@@ -1,0 +1,242 @@
+[
+  {
+    "text": "1.42",
+    "group": "meter",
+    "alternative": "142"
+  },
+  {
+    "text": "1.65",
+    "group": "meter",
+    "alternative": "165"
+  },
+  {
+    "text": "1.79",
+    "group": "meter",
+    "alternative": "179"
+  },
+  {
+    "text": "1.96",
+    "group": "meter",
+    "alternative": "196"
+  },
+  {
+    "text": "21.2",
+    "group": "meter",
+    "alternative": "212"
+  },
+  {
+    "text": "21.9",
+    "group": "meter",
+    "alternative": "219"
+  },
+  {
+    "text": "2.37",
+    "group": "meter",
+    "alternative": "237"
+  },
+  {
+    "text": "4.67",
+    "group": "meter",
+    "alternative": "467"
+  },
+  {
+    "text": "14.3",
+    "group": "meter",
+    "alternative": "143"
+  },
+  {
+    "text": "17.3",
+    "group": "meter",
+    "alternative": "173"
+  },
+  {
+    "text": "19.4",
+    "group": "meter",
+    "alternative": "194"
+  },
+  {
+    "text": "22.8",
+    "group": "meter",
+    "alternative": "228"
+  },
+  {
+    "text": ".167",
+    "group": "leading",
+    "alternative": "167"
+  },
+  {
+    "text": ".187",
+    "group": "leading",
+    "alternative": "187"
+  },
+  {
+    "text": ".201",
+    "group": "leading",
+    "alternative": "201"
+  },
+  {
+    "text": ".223",
+    "group": "leading",
+    "alternative": "223"
+  },
+  {
+    "text": ".248",
+    "group": "leading",
+    "alternative": "248"
+  },
+  {
+    "text": ".268",
+    "group": "leading",
+    "alternative": "268"
+  },
+  {
+    "text": ".328",
+    "group": "leading",
+    "alternative": "328"
+  },
+  {
+    "text": ".365",
+    "group": "leading",
+    "alternative": "365"
+  },
+  {
+    "text": ".425",
+    "group": "leading",
+    "alternative": "425"
+  },
+  {
+    "text": ".545",
+    "group": "leading",
+    "alternative": "545"
+  },
+  {
+    "text": ".645",
+    "group": "leading",
+    "alternative": "645"
+  },
+  {
+    "text": ".775",
+    "group": "leading",
+    "alternative": "775"
+  },
+  {
+    "text": "1.53 mg",
+    "group": "unit",
+    "alternative": "153 mg"
+  },
+  {
+    "text": "1.69 mL",
+    "group": "unit",
+    "alternative": "169 mL"
+  },
+  {
+    "text": "1.99 mg/dL",
+    "group": "unit",
+    "alternative": "199 mg/dL"
+  },
+  {
+    "text": "1.98 mmol/L",
+    "group": "unit",
+    "alternative": "198 mmol/L"
+  },
+  {
+    "text": "21.6 kg",
+    "group": "unit",
+    "alternative": "216 kg"
+  },
+  {
+    "text": "31.8 mL/h",
+    "group": "unit",
+    "alternative": "318 mL/h"
+  },
+  {
+    "text": "0.215 mg",
+    "group": "unit",
+    "alternative": "0215 mg"
+  },
+  {
+    "text": "2.65 mg",
+    "group": "unit",
+    "alternative": "265 mg"
+  },
+  {
+    "text": "6.35 mL",
+    "group": "unit",
+    "alternative": "635 mL"
+  },
+  {
+    "text": "16.6 kg",
+    "group": "unit",
+    "alternative": "166 kg"
+  },
+  {
+    "text": "38.2 °C",
+    "group": "unit",
+    "alternative": "382 °C"
+  },
+  {
+    "text": "96.7%",
+    "group": "unit",
+    "alternative": "967%"
+  },
+  {
+    "text": "160",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "170",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "190",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "205",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "224",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "239",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "253",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "264",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "575 mg",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "700 mg",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "950 mL",
+    "group": "control",
+    "alternative": null
+  },
+  {
+    "text": "240 lb",
+    "group": "control",
+    "alternative": null
+  }
+]

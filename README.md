@@ -2,13 +2,72 @@
 
 **Can changing the shape of a letter help a reader catch a clinical detail at a glance?** Hippocratic is an open typeface experiment built on Inter. Try two designs, inspect every machine reading and trace the cases back to their sources.
 
-[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Clinical cases](https://mrmps.github.io/hippocratic-research/readings/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
+[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Decimal study](https://mrmps.github.io/hippocratic-research/decimals/) · [Clinical cases](https://mrmps.github.io/hippocratic-research/readings/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
 
 ![A reconstructed CT coordinate with capital I beside the number 185 in Compact, Inter and Arial](docs/biopsy.png)
 
 An interventional radiology fellow reported reading a CT direction marker as the digit **1**. A biopsy site was almost marked 10 cm away. In this illustration, `I85` reconstructs the coordinate from the account. The [FDA report](https://api.fda.gov/device/event.json?search=mdr_report_key:5292436) describes the confusion, without identifying the typeface. The image above is a new rendering.
 
 > **Research preview.** The reported gains are in machine transcription. We have no evidence yet that clinicians read faster, make fewer errors or achieve better patient outcomes with these fonts. Do not use these examples as clinical instructions.
+
+## Why Arial read 1.8 more often
+
+[Inspect the decimal study](https://mrmps.github.io/hippocratic-research/decimals/) · [Crops](public/decimal/) · [Model outputs and search rankings](public/decimals.json)
+
+The [meter report](https://mrmps.github.io/hippocratic-research/readings/#alert) describes an obstructed display. Our stress test isolates a different question. Does a tiny, blurred decimal stay distinct from the preceding digit?
+
+At 64 pixels per em, the blank gap from the right edge of the 1 to the period was 17 pixels in Arial and 10 in Compact. Compact already had the larger period. We moved only the 1 by seven source pixels (0.77 pixels at 7px), keeping the period and 8 in place. Each comparison used the same 48 offsets, noise samples and canvas dimensions. Exact reads of `1.8` changed in both directions.
+
+| 7px crop | Qwen3.5 0.8B | Qwen3.5 2B |
+|---|---:|---:|
+| Compact | 6/48 | 28/48 |
+| Compact with wider gap | 33/48 | 45/48 |
+| Arial | 38/48 | 38/48 |
+| Arial with narrower gap | 24/48 | 18/48 |
+
+Spacing explains part of Arial’s advantage under these conditions. The raw data separates this fixed-canvas test (`fixed`) from changing the advance alone (`gap`), which also changed the raster width. The altered Arial specimens are experimental images only.
+
+### What changed in the font
+
+![1.8 in Decimal, Pair, Inset, Compact, Inter and Arial at 80px in Chromium](docs/decimal.png)
+
+**Decimal** adds a foot to the 1 and widens the advances of the 1 and period. Across [48 withheld synthetic fields](benchmark/decimal_holdout.json) at 12, 8 and 7px, it scored 126/144 and 130/144 on the two readers. Against Compact it gained 20 exact transcriptions and lost seven. Both models lost `158` at 7px. Unit capitalization and missing spaces counted as errors.
+
+**Pair** uses that footed alternate only before a period. It also affects sentence endings. The fresh panels use regular weight only. The OpenType feature `calt` must be active. Our BASIC rasterizer applies the substitution explicitly using an internal temporary glyph mapping. It reuses Compact outputs where the glyph sequence is unchanged. The unchanged 36 fields on each contextual design’s fresh panel therefore equal Compact by construction. Application kerning, hinting and shaping can differ.
+
+On the [second panel](benchmark/decimal_confirmation.json), Pair got 257/288 exact, Compact 256, Inter 237 and Arial 225. Pair gained five and lost four versus Compact, including `1.95 kg` transcribed as `1.85 kg`. On the 21 prior fields Pair gained one exact read with zero losses versus Compact. That result did not carry over to fresh fields.
+
+**Inset** moves the stem toward the tip of the flag by 112 units on a 2048-unit em without changing the advance. It uses the same contextual trigger as Pair. Both models scored seven stem positions on 18 development crops each, including errors from the second panel. The lowest combined error count with two extra points per dot deletion determined the design for the [third panel](benchmark/decimal_validation.json).
+
+Inset scored 264/288, one below Compact. It changed `1.79` to `1.29` and `21.9` to `25.9` on individual 7px views. On just the 12 affected strings, Inset got 64/72 versus Compact 65, Inter 65 and Arial 62. On Pair’s affected strings, Pair got 62/72 versus Compact 61, Inter 63 and Arial 59.
+
+| Synthetic panel | Design | Compact | Inter | Arial | Gains / losses vs Compact |
+|---|---:|---:|---:|---:|---:|
+| First, Decimal | 256 | 243 | 228 | 205 | 20 / 7 |
+| Second, Pair | 257 | 256 | 237 | 225 | 5 / 4 |
+| Third, Inset | 264 | 265 | 250 | 213 | 1 / 2 |
+
+Each row uses a different set of 48 strings, with 288 reads per font. Compare within rows. Every font got every 12px field correct. On the same 32 new renderings of `1.8` at 7px, Pair got 54/64 exact, Decimal 52, Arial and Inset 43, Inter 32 and Compact 18. **Keep Compact as the research release.** All three experimental designs lost some previously correct readings.
+
+We count exact text after trimming outer whitespace. Each of the last two sets deliberately includes 12 strings containing `1.`. No set estimates frequency in practice. Repeats use 32 new offsets each for three familiar strings. The 21 earlier incident fields include development examples. The larger and smaller readers share a model family. These are correlated measurements and isolated machine transcriptions.
+
+### Reproduce the decimal study
+
+Use the Apple Silicon setup below with Pillow BASIC (no RAQM). The proxy search used 12 parallel workers, 793 parameter vectors and 30 Tesseract readings per vector. The proxy penalizes each error, adds one for empty output and three for losing the dot, then adds 0.15 times the sum of squared parameter changes. The first Qwen round compared 25 designs including controls. The second compared ten, counting a 12px error as five points, a stress error as one and adding two each for a missing dot and for a new miss relative to Compact. Ties favor lower worst-reader loss and then smaller parameter changes. A hash check and a saved selection guard the first holdout. Pair was designed after reviewing those errors, so only the second set was new for Pair.
+
+```sh
+export TRIAL=compact HF_HUB_OFFLINE=1 OMP_THREAD_LIMIT=1
+python benchmark/decimal_geometry.py
+python benchmark/decimal_ablation.py
+python benchmark/decimal_fixed.py
+python benchmark/decimal_search.py search
+python benchmark/decimal_search.py refine
+python benchmark/decimal_final.py
+python benchmark/decimal_confirm.py
+python benchmark/decimal_inset.py
+# With npm run dev running in another terminal
+python benchmark/check_decimals.py http://127.0.0.1:3421
+```
 
 ## What clinicians read
 
@@ -202,6 +261,6 @@ done
 
 [Compact 0.501 archive](public/compact/HippocraticResearch.zip) · [Original 0.500 archive](public/HippocraticResearch.zip) · [SIL OFL 1.1](public/OFL.txt)
 
-Each archive includes static regular and bold TTF and WOFF2 fonts for Latin text. Install the TTF files for desktop evaluation or self-host WOFF2 for web experiments. Check glyph coverage, clipping, fallback and print output before relying on a layout. Keep the included SIL Open Font License with redistributed fonts. Project code uses the [MIT license](LICENSE). Arene theme terms are in [app/arene/LICENSE](app/arene/LICENSE).
+Each archive includes static regular and bold TTF and WOFF2 fonts for Latin text. Install the TTF files for desktop evaluation or self-host WOFF2 for web experiments. Check glyph coverage, clipping, fallback and print output before relying on a layout. Keep the included SIL Open Font License with redistributed fonts. Project code uses the [MIT license](LICENSE). Arene component and theme terms are in [app/arene/LICENSE](app/arene/LICENSE).
 
 For reproducible reports include the trial, browser, operating system, size and a fictional example. Never submit patient data or screenshots of patient records.

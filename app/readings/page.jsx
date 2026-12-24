@@ -3,6 +3,9 @@ import { useState } from "react";
 import Report from "../report";
 import rows from "../../public/readings.json";
 import "../physicians/reports.css";
+import { Button } from "../generated/base/button";
+import { Input } from "../generated/base/input";
+import { Choice } from "../choice";
 import { conditions, resultsFor, showResult, Summary } from "./results";
 import "./results.css";
 const root = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/";
@@ -72,6 +75,9 @@ export default function Readings() {
           Hippocratic
         </a>
         <nav>
+          <a className="decimal-link" href={root + "decimals/"}>
+            Decimal study
+          </a>
           <a href={root + "physicians/"}>Physician reports</a>
           <a href={root + "library/"}>Library</a>
           <a href={root + "readings.json"} download>
@@ -79,14 +85,93 @@ export default function Readings() {
           </a>
         </nav>
       </header>
-      <h1>What clinicians read</h1>
+      <h1>Clinical reading results</h1>
       <p className="deck">
         Both models read all 21 comparable reported fields correctly in every
         font at 10–16px. Under heavier blur at 7–8px, two documented errors
-        appeared. The experimental candidate also introduced a new error,
-        reading 60mg as 80mg.
+        appeared. The Contour S3 candidate also introduced a new error, reading
+        60mg as 80mg.
       </p>
-      <p className="caveat">
+      <Summary
+        rows={rows}
+        index={index}
+        split={split}
+        onSplit={setSplit}
+        inspect={inspect}
+      />
+      <div className="toolsMD">
+        <Choice
+          label="Rendering size"
+          value={String(index)}
+          onChange={(v) => setIndex(Number(v))}
+          options={conditions.map((label, i) => [String(i), label])}
+        />
+        <Choice
+          label="Machine result"
+          value={filter}
+          onChange={setFilter}
+          options={[
+            ["", "All outcomes"],
+            ["alternative", "Alternative matched"],
+            ["wins", "Compact wins"],
+            ["losses", "Compact losses"],
+            ["regression", "Contour worse than Compact"],
+            ["gain", "Contour better than Compact"],
+            ["tested", "Compared fonts"],
+            ["development", "Development"],
+            ["held-out", "Held out"],
+            ["context", "Other evidence"],
+            ["fallback", "Single font only"],
+          ]}
+        />
+        <Choice
+          label="Profession"
+          value={role}
+          onChange={setRole}
+          options={[
+            ["", "All professions"],
+            ...[...new Set(rows.map((r) => r.team))].sort().map((t) => [t, t]),
+          ]}
+        />
+        <Choice
+          label="Evidence"
+          value={type}
+          onChange={setType}
+          options={[["", "All evidence"], ...sections.map(([t]) => [t, t])]}
+        />
+        <div className="filter-choice">
+          <span>Search</span>
+          <Input
+            type="search"
+            aria-label="Search readings"
+            placeholder="Drug, value, source"
+            value={q}
+            onChange={(e) => search(e.target.value)}
+          />
+        </div>
+        <label>
+          <input
+            type="checkbox"
+            checked={fresh}
+            onChange={(e) => setFresh(e.target.checked)}
+          />
+          New only
+        </label>
+        <Button
+          variant="outline"
+          onClick={() => {
+            clearList();
+            setSplit("");
+            setIndex(5);
+          }}
+        >
+          Reset
+        </Button>
+        <b aria-live="polite">
+          {matches.length} of {rows.length}
+        </b>
+      </div>
+      <p className="caveat methods">
         The 117 cases include 28 reported pairs, 11 interpretations and 78 cases
         with uncertain formats. Orange boxes mark fields in simulated settings.
         Models read the isolated images below each scene, enlarged here for
@@ -106,90 +191,6 @@ export default function Readings() {
           Glyph search
         </a>
       </p>
-      <Summary
-        rows={rows}
-        index={index}
-        split={split}
-        onSplit={setSplit}
-        inspect={inspect}
-      />
-      <div className="toolsMD">
-        <select
-          aria-label="Rendering size"
-          value={index}
-          onChange={(e) => setIndex(Number(e.target.value))}
-        >
-          {conditions.map((label, i) => (
-            <option key={label} value={i}>
-              {label}
-            </option>
-          ))}
-        </select>
-        <select
-          aria-label="Machine result"
-          value={filter}
-          onChange={(e) => setFilter(e.target.value)}
-        >
-          <option value="">All outcomes</option>
-          <option value="alternative">Alternative matched</option>
-          <option value="wins">Compact wins</option>
-          <option value="losses">Compact losses</option>
-          <option value="regression">Candidate worse than Compact</option>
-          <option value="gain">Candidate better than Compact</option>
-          <option value="tested">Compared fonts</option>
-          <option value="development">Development</option>
-          <option value="held-out">Held out</option>
-          <option value="context">Other evidence</option>
-          <option value="fallback">Single font only</option>
-        </select>
-        <input
-          type="search"
-          aria-label="Search readings"
-          placeholder="Search a drug, value or source"
-          value={q}
-          onChange={(e) => search(e.target.value)}
-        />
-        <select
-          aria-label="Profession"
-          value={role}
-          onChange={(e) => setRole(e.target.value)}
-        >
-          <option value="">All professions</option>
-          {[...new Set(rows.map((r) => r.team))].sort().map((t) => (
-            <option key={t}>{t}</option>
-          ))}
-        </select>
-        <select
-          aria-label="Evidence"
-          value={type}
-          onChange={(e) => setType(e.target.value)}
-        >
-          <option value="">All evidence</option>
-          {sections.map(([t]) => (
-            <option key={t}>{t}</option>
-          ))}
-        </select>
-        <label>
-          <input
-            type="checkbox"
-            checked={fresh}
-            onChange={(e) => setFresh(e.target.checked)}
-          />
-          New only
-        </label>
-        <button
-          onClick={() => {
-            clearList();
-            setSplit("");
-            setIndex(5);
-          }}
-        >
-          Reset
-        </button>
-        <b aria-live="polite">
-          {matches.length} of {rows.length}
-        </b>
-      </div>
       {sections.map(([key, title, note]) => {
         const group = matches.filter((r) => r.category === key);
         return (

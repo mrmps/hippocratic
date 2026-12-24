@@ -1,5 +1,6 @@
 import "./arene/theme.css";
 import "./style.css";
+import "./generated/arene.css";
 
 export const metadata = {
   title: "Hippocratic · Clinical typography research",

@@ -11,7 +11,12 @@ function Scene({ row: r, face, extraction }) {
       <div className={"scene " + r.scene}>
         <div className="paper">
           <div className="legend">{r.caption}</div>
-          <div className={"target " + css} lang={r.systemFont ? "ja" : "en"}>
+          <div
+            className={"target " + css}
+            lang={
+              css === "fallback" && /[一-龯ぁ-ヿ]/.test(r.text) ? "ja" : "en"
+            }
+          >
             {r.id === "line-break" ? (
               <>
                 <span>0.1m</span>
@@ -33,7 +38,7 @@ function Scene({ row: r, face, extraction }) {
   );
 }
 export default function Report({ row: r, results }) {
-  const fallback = r.systemFont;
+  const fallback = results ? results.single : r.systemFont;
   return (
     <section id={r.id} className="report">
       <div className="detail">
@@ -48,13 +53,13 @@ export default function Report({ row: r, results }) {
           {r.incident && (
             <p>{r.previous ? "Earlier collection" : "New to collection"}</p>
           )}
-          {results && <small>{results.panel}</small>}
+          {results && <p className="panel-note">{results.panel}</p>}
         </div>
         <div className="explanation">
           {r.text && (
             <div className="contrast">
               <div>
-                <small>Field</small>
+                <small>{results ? "Ground truth" : "Field"}</small>
                 <strong>{r.text}</strong>
               </div>
               {r.misread && (
@@ -77,19 +82,19 @@ export default function Report({ row: r, results }) {
       </div>
       {r.text && (
         <div className={"renders" + (fallback ? " single" : "")}>
-          {(fallback ? [["fallback", "Japanese system font"]] : faces).map(
-            (face) => (
-              <Scene
-                key={face[0]}
-                face={face}
-                row={r}
-                extraction={results?.extraction}
-              />
-            ),
-          )}
+          {(
+            results?.faces ??
+            (fallback ? [["fallback", "Japanese system font"]] : faces)
+          ).map((face) => (
+            <Scene
+              key={face[0]}
+              face={face}
+              row={r}
+              extraction={results?.extraction}
+            />
+          ))}
         </div>
       )}
-      {results?.comparisons}
     </section>
   );
 }

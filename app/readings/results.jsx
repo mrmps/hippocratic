@@ -1,11 +1,21 @@
 import repeats from "../../public/repeats.json";
 import reads from "../../public/reads.json";
-
+import { Badge } from "../generated/base/badge";
+import { Button } from "../generated/base/button";
+import {
+  Table,
+  TableHeader,
+  TableHead,
+  TableRow,
+  TableCell,
+  TableBody,
+} from "../generated/base/table";
+import { Choice } from "../choice";
 const root = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/";
 const models = { small: "Qwen 0.8B", large: "Qwen 2B" };
 const fonts = {
   hippocratic: "Compact",
-  candidate: "Candidate",
+  candidate: "Contour S3",
   inter: "Inter",
   arial: "Arial",
 };
@@ -61,10 +71,10 @@ function Record({ rows, index, font, reader, baseline }) {
   const wins = scores.filter((s) => s === 1).length,
     losses = scores.filter((s) => s === -1).length;
   return (
-    <td>
-      <span className="exact">{wins} W</span> ·{" "}
-      <span className="miss">{losses} L</span>
-    </td>
+    <TableCell>
+      <span className="exact">{wins} won</span> ·{" "}
+      <span className="miss">{losses} lost</span>
+    </TableCell>
   );
 }
 
@@ -78,9 +88,14 @@ export function Summary({ rows, index, split, onSplit, inspect }) {
     conditions.flatMap((label, i) =>
       showResult(row, i, "alternative")
         ? [
-            <button key={row.id + i} onClick={() => inspect(row.id, i)}>
+            <Button
+              size="sm"
+              variant="outline"
+              key={row.id + i}
+              onClick={() => inspect(row.id, i)}
+            >
               {row.text} read as {row.misread} · {label}
-            </button>,
+            </Button>,
           ]
         : [],
     ),
@@ -91,87 +106,95 @@ export function Summary({ rows, index, split, onSplit, inspect }) {
         <h2>
           Machine readings <span>{conditions[index]}</span>
         </h2>
-        <select
-          aria-label="Score panel"
+        <Choice
+          label="Score panel"
           value={split}
-          onChange={(e) => onSplit(e.target.value)}
-        >
-          <option value="">All reported pairs</option>
-          {Object.entries(groups).map(([value, label]) => (
-            <option key={value} value={value}>
-              {label}
-            </option>
-          ))}
-        </select>
+          onChange={onSplit}
+          options={[["", "All reported pairs"], ...Object.entries(groups)]}
+        />
       </div>
-      <div className="scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>Reader</th>
-              <th>Typeface</th>
-              <th>Exact</th>
-              <th>{split === "context" ? "Comparison" : "Reported error"}</th>
-              <th>Other misses</th>
-              <th>vs Inter</th>
-              <th>vs Arial</th>
-            </tr>
-          </thead>
-          <tbody>
-            {Object.entries(models).map(([m, label]) =>
-              Object.entries(fonts).map(([font, name], i) => {
-                const hits = panel.filter(
-                  (r) => reads[r.id].views[index][font][m] === r.text,
-                ).length;
-                const alt = panel.filter(
-                  (r) => reads[r.id].views[index][font][m] === r.misread,
-                ).length;
-                return (
-                  <tr key={m + font}>
-                    {i === 0 && <th rowSpan={4}>{label}</th>}
-                    <th scope="row">{name}</th>
-                    <td>
-                      {hits}/{panel.length}{" "}
-                      <small>
-                        {panel.length
-                          ? Math.round((hits * 100) / panel.length) + "%"
-                          : "—"}
-                      </small>
-                    </td>
-                    <td>{alt}</td>
-                    <td>{panel.length - hits - alt}</td>
-                    {font === "candidate" || font === "hippocratic" ? (
-                      ["inter", "arial"].map((b) => (
-                        <Record
-                          key={b}
-                          rows={panel}
-                          font={font}
-                          reader={m}
-                          baseline={b}
-                          index={index}
-                        />
-                      ))
-                    ) : (
-                      <td colSpan={2}>
-                        <small>Baseline</small>
-                      </td>
-                    )}
-                  </tr>
-                );
-              }),
-            )}
-          </tbody>
-        </table>
-      </div>
+      <Table
+        aria-label="Transcription results"
+        containerProps={{ className: "score-table" }}
+      >
+        <TableHeader>
+          <TableRow>
+            {[
+              "Reader",
+              "Typeface",
+              "Exact reads",
+              split === "context" ? "Comparison" : "Reported error",
+              "Other misses",
+              "vs Inter",
+              "vs Arial",
+            ].map((t) => (
+              <TableHead key={t}>{t}</TableHead>
+            ))}
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {Object.entries(models).map(([m, label]) =>
+            Object.entries(fonts).map(([font, name], i) => {
+              const hits = panel.filter(
+                (r) => reads[r.id].views[index][font][m] === r.text,
+              ).length;
+              const alt = panel.filter(
+                (r) => reads[r.id].views[index][font][m] === r.misread,
+              ).length;
+              const ratio = Math.round((hits * 100) / panel.length);
+              return (
+                <TableRow key={m + font}>
+                  {i === 0 && (
+                    <TableHead rowSpan={4} scope="rowgroup">
+                      {label}
+                    </TableHead>
+                  )}
+                  <TableHead scope="row">{name}</TableHead>
+                  <TableCell>
+                    <div className="result-count">
+                      <b>
+                        {hits}/{panel.length}
+                      </b>
+                      <meter
+                        value={hits}
+                        max={panel.length}
+                        aria-label="Accuracy"
+                      />
+                      <span>{ratio}%</span>
+                    </div>
+                  </TableCell>
+                  <TableCell>
+                    {alt ? <Badge variant="destructive">{alt}</Badge> : 0}
+                  </TableCell>
+                  <TableCell>{panel.length - hits - alt}</TableCell>
+                  {i < 2 ? (
+                    ["inter", "arial"].map((b) => (
+                      <Record
+                        key={b}
+                        rows={panel}
+                        font={font}
+                        reader={m}
+                        baseline={b}
+                        index={index}
+                      />
+                    ))
+                  ) : (
+                    <TableCell colSpan={2}>Baseline</TableCell>
+                  )}
+                </TableRow>
+              );
+            }),
+          )}
+        </TableBody>
+      </Table>
       <p className="caveat">
-        Each win (W) means only the tested face was exact. Each loss (L) means
-        only the baseline was exact. A{" "}
+        Each win means only the tested face was exact. Each loss means only the
+        baseline was exact. A{" "}
         {split === "context" ? "comparison match" : "reported error"} requires
         the entire alternative string. Other misses include blanks and unrelated
         model output. Scores cover the selected panel before list filters.
-        Compact is the released design. Candidate is Contour S3, an experimental
-        glyph design. The nine held-out fields were excluded from glyph
-        selection.
+        Compact is the released design. Contour S3 is an experimental glyph
+        design. The nine held-out fields were excluded from glyph selection.
       </p>
       <div className="examples reproduced">
         <b>
@@ -192,6 +215,7 @@ function Extraction({ row, view, font }) {
   );
   return (
     <div className="extraction">
+      <div className="crop-label">Model input · {view.label}</div>
       <img
         src={root + "reads/" + field.image}
         alt={
@@ -208,8 +232,8 @@ function Extraction({ row, view, font }) {
         return (
           <div className="reading" key={reader}>
             <span>{label}</span>
-            <code>{value || "∅"}</code>
-            <small className={hit ? "exact" : alt ? "reported" : "miss"}>
+
+            <Badge variant={hit ? "success" : alt ? "destructive" : "warning"}>
               {hit
                 ? "Exact"
                 : alt
@@ -223,15 +247,31 @@ function Extraction({ row, view, font }) {
                       ? "Unrelated"
                       : "Other miss"
                     : "Blank"}
-            </small>
+            </Badge>
+            <code>{value || "∅"}</code>
+            {(font === "candidate" || font === "hippocratic") && (
+              <div className="verdict">
+                {["inter", "arial"].map((b) => {
+                  const d = paired(row, view, font, reader, b);
+                  return (
+                    <span
+                      key={b}
+                      className={d > 0 ? "exact" : d < 0 ? "miss" : ""}
+                    >
+                      {d > 0 ? "Win" : d < 0 ? "Loss" : "Tie"} vs {fonts[b]}
+                    </span>
+                  );
+                })}
+              </div>
+            )}
             {!!samples.length && (
               <span className="replicates">
-                12 fresh crops ·{" "}
+                Repeat crops ·{" "}
                 {
                   samples.filter((s) => s.fields[font][reader] === row.text)
                     .length
-                }{" "}
-                exact ·{" "}
+                }
+                /{samples.length} exact ·{" "}
                 {
                   samples.filter((s) => s.fields[font][reader] === row.misread)
                     .length
@@ -248,68 +288,29 @@ function Extraction({ row, view, font }) {
   );
 }
 
-function Verdict({ row, view, font }) {
-  return (
-    <div className="verdict">
-      {["inter", "arial"].map((base) => (
-        <div key={base}>
-          <b>vs {fonts[base]}</b>
-          {Object.entries(models).map(([m, label]) => {
-            const diff = paired(row, view, font, m, base);
-            return (
-              <span
-                key={m}
-                className={diff > 0 ? "exact" : diff < 0 ? "miss" : ""}
-              >
-                {label.slice(5)} {diff > 0 ? "win" : diff < 0 ? "loss" : "tie"}
-              </span>
-            );
-          })}
-        </div>
-      ))}
-    </div>
-  );
-}
-
 export function resultsFor(row, index) {
-  const data = reads[row.id];
-  const view = data.views[index];
-  if (!view) return { panel: "No diagnostic at this size" };
-  if (view.fallback)
-    return {
-      panel: "Single font only · " + view.label,
-      comparisons: (
-        <div className="single-reading">
-          <small>{fallbackName} · excluded from font comparisons</small>
-          <Extraction row={row} view={view} font="fallback" />
-        </div>
-      ),
-    };
+  const data = reads[row.id],
+    view = data.views[index];
   return {
-    panel: groups[data.split] + " · " + view.label,
+    single: !!view.fallback,
+    panel:
+      (view.fallback ? "Single font · unscored" : groups[data.split]) +
+      " · " +
+      view.label,
+    faces: view.fallback
+      ? [["fallback", fallbackName]]
+      : [
+          ["compact", "Hippocratic Compact"],
+          ["candidate", "Contour S3"],
+          ["inter", "Inter"],
+          ["arial", "Arial"],
+        ],
     extraction: (css) => (
       <Extraction
         row={row}
         view={view}
         font={css === "compact" ? "hippocratic" : css}
       />
-    ),
-    comparisons: (
-      <div className="comparison-strip">
-        <div>
-          <h3>Compact</h3>
-          <Verdict row={row} view={view} font="hippocratic" />
-        </div>
-        <div>
-          <h3>Experimental candidate</h3>
-          <Verdict row={row} view={view} font="candidate" />
-        </div>
-        <div>
-          <small>Contour S3 · candidate</small>
-          <div className="candidate-sample">{row.text}</div>
-          <Extraction row={row} view={view} font="candidate" />
-        </div>
-      </div>
     ),
   };
 }

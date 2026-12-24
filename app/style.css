@@ -63,8 +63,8 @@ section a {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-button,
-input:not([type="range"]),
+button:where(:not([data-slot])),
+input:not([type="range"]):where(:not([data-slot])),
 select,
 .download {
   background: white;
@@ -121,7 +121,7 @@ h1 {
 label {
   font-weight: 500;
 }
-input:not([type="range"]) {
+input:not([type="range"]):where(:not([data-slot])) {
   width: 205px;
 }
 input[type="range"] {
@@ -136,8 +136,8 @@ output {
   gap: 5px;
   flex-wrap: wrap;
 }
-button[aria-pressed="true"],
-button:hover {
+button:where(:not([data-slot]))[aria-pressed="true"],
+button:where(:not([data-slot])):hover {
   color: var(--accent);
   background: #e0f1e8;
   border-color: #91c6b7;
@@ -361,7 +361,7 @@ code {
   .controls {
     padding: 12px;
   }
-  input:not([type="range"]) {
+  input:not([type="range"]):where(:not([data-slot])) {
     min-width: 0;
     flex: 1;
     width: 100%;
