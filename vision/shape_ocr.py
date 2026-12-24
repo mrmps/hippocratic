@@ -12,7 +12,7 @@ _lock = Lock()
 
 
 @cache
-def _reader():
+def _reader(numeric=True):
     lib = ct.CDLL(find_library("tesseract") or "/opt/homebrew/lib/libtesseract.dylib")
     ptr, integer, string = ct.c_void_p, ct.c_int, ct.c_char_p
 
@@ -36,15 +36,18 @@ def _reader():
     if not api or init(api, None, b"eng"):
         delete(api)
         raise RuntimeError("Unable to initialize Tesseract with English data")
-    if not configure(api, b"tessedit_char_whitelist", "0123456789.<>+-−".encode()):
+    if numeric and not configure(
+        api, b"tessedit_char_whitelist", "0123456789.<>+-−".encode()
+    ):
         delete(api)
         raise RuntimeError("Unable to configure Tesseract whitelist")
     segment(api, 7)  # PSM_SINGLE_LINE
     atexit.register(delete, api)
 
     def recognize(crop):
+        im_height, im_width = crop.shape
         im = ImageOps.invert(Image.fromarray(crop)).resize(
-            (264, 60), Image.Resampling.BICUBIC
+            (round(im_width * 60 / im_height), 60), Image.Resampling.BICUBIC
         )
         image(api, im.tobytes(), im.width, im.height, 1, im.width)
         text = read(api)
@@ -58,6 +61,6 @@ def _reader():
     return recognize
 
 
-def infer(batch):
+def infer(batch, numeric=True):
     with _lock:
-        return list(map(_reader(), batch))
+        return list(map(_reader(numeric), batch))

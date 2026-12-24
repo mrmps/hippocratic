@@ -14,6 +14,23 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Exact clinical misreadings
+
+[Review all pairs](http://127.0.0.1:3417/confusions.html) · [Offline report](artifacts/confusions/index.html) · [Source records](vision/confusions.json) · [Outputs](artifacts/confusions/results.json)
+
+Fifty-four unique pairs include reported incidents, reconstructions, guidance and product mix-ups. Eight handwritten examples are separate. No reader saw answer options. Of the five pairs where a reader supplied the specified alternative, three repeated at multiple sizes on the same font and reader. The CT coordinate I85 is reconstructed from a reported I versus 1 confusion. Model-only discoveries are exploratory and cannot be used as independent validation. Device defects, original screen geometry and handwriting are not simulated.
+
+To regenerate with the environments described below, run these commands from the repository root with the Next server running for the final check.
+
+```sh
+OMP_THREAD_LIMIT=1 .venv/bin/python vision/confusions.py
+dist/vision-env/bin/python vision/confusions.py --vlm
+dist/vision-env/bin/python vision/confusions.py --vlm --2b
+.venv/bin/python vision/confusion_report.py
+node web/prepare.mjs
+.venv/bin/python vision/check_confusions.py
+```
+
 ## Digit outlines
 
 [Inspect G02](http://127.0.0.1:3417/g02.html) · [Earlier G01](http://127.0.0.1:3417/g01.html) · [Experimental WOFF2 files and OFL](artifacts/shape2/G02.zip) · [Paired estimates](artifacts/shape2/stats.json) · [All readings](artifacts/shape2/reads.json)

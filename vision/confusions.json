@@ -1,0 +1,542 @@
+[
+  {
+    "role": "Two nurses",
+    "setting": "Pump concentration",
+    "text": ".1",
+    "misread": "1",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1544104",
+    "note": "Two nurses reportedly missed the point on a concentration display without a leading zero.",
+    "basis": "Reported",
+    "seed": 9800
+  },
+  {
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "text": "1.7",
+    "misread": "17",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:976225",
+    "note": "A family member attributed the misreading to a small decimal point.",
+    "basis": "Reported",
+    "seed": 9850
+  },
+  {
+    "role": "Reader unspecified",
+    "setting": "Infusion rate",
+    "text": "180",
+    "misread": "18",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2334703",
+    "note": "Reported as a missed trailing zero. The underlying visual cause was not established.",
+    "basis": "Reported",
+    "seed": 9900
+  },
+  {
+    "role": "Eye surgeon and circulating nurse",
+    "setting": "Lens carton",
+    "text": "−4.0 MA60MA",
+    "misread": "+4.0 MA60MA",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2128516",
+    "note": "Both readers checked the box and missed the small negative marker. A negative lens was implanted and exchanged. The positive target and sign placement are reconstructed.",
+    "basis": "Reconstruction",
+    "seed": 9950
+  },
+  {
+    "role": "Physician(s)",
+    "setting": "Troponin result",
+    "text": "<75.000 PG/ML",
+    "misread": "75000 PG/ML",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:3758643",
+    "note": "The report gives both readings. A comparison sign and decimal disappeared. The reporting medium and typeface are unknown. The account also describes a lab processing problem.",
+    "basis": "Reported",
+    "seed": 10000
+  },
+  {
+    "role": "Ophthalmic surgeon",
+    "setting": "IOLMaster printout",
+    "text": "-2.00 D",
+    "misread": "0.00 D",
+    "source": "https://crstoday.com/articles/2011-aug/my-most-difficult-case-incorrect-iol-power",
+    "note": "The surgeon recalled reading a different refractive target on a printout and suspected defocus at a longer viewing distance.",
+    "basis": "Reported",
+    "seed": 10050
+  },
+  {
+    "role": "Surgical assistant",
+    "setting": "Lens power verification",
+    "text": "26.5 D",
+    "misread": "21.5 D",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2258113/",
+    "note": "Lens power was misread during verification. The exact surface and visual cause are unknown.",
+    "basis": "Reported",
+    "seed": 10100
+  },
+  {
+    "role": "Multiple observers",
+    "setting": "Lens box",
+    "text": "26 D",
+    "misread": "20 D",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2258113/",
+    "note": "The box label was damaged. The simulation shows intact print, so it cannot reproduce that defect.",
+    "basis": "Reported",
+    "seed": 10150
+  },
+  {
+    "role": "Unknown",
+    "setting": "Blood gas machine",
+    "text": "HHb 50",
+    "misread": "Hb 50",
+    "source": "https://www.shotuk.org/wp-content/uploads/2025/04/10b.-Avoidable-Transfusions.pdf",
+    "note": "A gas machine result was mistaken for a different field. Label and number are joined for this reconstruction.",
+    "basis": "Reconstruction",
+    "seed": 10200
+  },
+  {
+    "role": "Handoff reader unspecified",
+    "setting": "Connector label",
+    "text": "DF-1",
+    "misread": "DF4",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2965163",
+    "note": "The report attributes the confusion to small print and reflections. The person who read the label is unclear.",
+    "basis": "Reported",
+    "seed": 10250
+  },
+  {
+    "role": "Pharmacy technician",
+    "setting": "Prescription",
+    "text": "Trazodone HCl 50",
+    "misread": "Trazodone HC 150",
+    "source": "https://www.ismp.org/sites/default/files/attachments/2018-04/LTC201712.pdf",
+    "note": "The technician interpreted the strength as 150 mg. These fragments reconstruct the L and digit boundary.",
+    "basis": "Reconstruction",
+    "seed": 10300
+  },
+  {
+    "role": "Practitioner unspecified",
+    "setting": "Meter display",
+    "text": "LO",
+    "misread": "10",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf",
+    "note": "An unspecified practitioner read a low indicator as a number. There was another error in the same episode.",
+    "basis": "Reported",
+    "seed": 10350
+  },
+  {
+    "role": "Junior doctor",
+    "setting": "Phenytoin vial",
+    "text": "250 mg",
+    "misread": "25 mg",
+    "source": "https://discovery.ucl.ac.uk/10105420/1/The_incidence%2C_severity_and_ca.pdf",
+    "note": "A doctor reportedly misread a vial. The 25 mg value is inferred from counting and the intended total, not a quoted transcription.",
+    "basis": "Inferred",
+    "seed": 10400
+  },
+  {
+    "text": "E-3",
+    "misread": "{-}",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:3519478",
+    "role": "Reader unspecified",
+    "setting": "Glucose meter",
+    "note": "A reader described seeing a dash between brackets until the manual clarified the code. On the meter, E and 3 appeared to mirror each other.",
+    "basis": "Reported",
+    "seed": 10450
+  },
+  {
+    "text": "X-LARGE R4",
+    "misread": "XL-NECK R4",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18639792",
+    "role": "Surgeon",
+    "setting": "Device packaging",
+    "note": "A surgeon reportedly interpreted the size marking on an implant label as a different neck specification. Both strings come from the report.",
+    "basis": "Reported",
+    "seed": 10500
+  },
+  {
+    "text": "2025",
+    "misread": "2026",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:24883905",
+    "role": "Reader unspecified",
+    "setting": "Device packaging",
+    "note": "The expiry year on a product label reportedly looked like 2026 instead of 2025. The hospital returned the unused product.",
+    "basis": "Reported",
+    "seed": 10550
+  },
+  {
+    "text": "1.0",
+    "misread": "10",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:11681726",
+    "role": "Veterinary setting",
+    "setting": "Syringe scale",
+    "note": "A veterinary report includes an account of a syringe scale marking read as ten. The reader missed the point separating the digits.",
+    "basis": "Reported",
+    "seed": 10600
+  },
+  {
+    "text": "6064784",
+    "misread": "6061781",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:24532863",
+    "role": "Reader unspecified",
+    "setting": "Device packaging",
+    "note": "A white line reportedly crossed a package lot number. The comparison isolates the original and perceived digits without simulating the print defect.",
+    "basis": "Reported",
+    "seed": 10650
+  },
+  {
+    "text": "IU",
+    "misread": "IV",
+    "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+    "role": "Reader unspecified",
+    "setting": "Paper order",
+    "note": "ISMP documents the abbreviation for international units being read as an intravenous route. The guideline recommends spelling out units.",
+    "basis": "Guidance",
+    "seed": 10700
+  },
+  {
+    "text": "µg",
+    "misread": "mg",
+    "source": "https://www.ismp.org/system/files/resources/2019-03/Electronic-Guidelines-2019.pdf",
+    "role": "Reader unspecified",
+    "setting": "Medication chart",
+    "note": "ISMP describes confusion between Greek mu and lowercase m in abbreviations. It recommends mcg.",
+    "basis": "Guidance",
+    "seed": 10750
+  },
+  {
+    "text": "4.5 mg",
+    "misread": "45 mg",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2014-9_NewStrengthHYDROmorph-1.pdf",
+    "role": "Reader unspecified",
+    "setting": "Faxed order",
+    "note": "Faxed strength with a faint decimal.",
+    "basis": "Reconstruction",
+    "seed": 10800
+  },
+  {
+    "text": ".5 mg",
+    "misread": "5 mg",
+    "source": "https://psnet.ahrq.gov/issue/please-dont-sleep-through-wake-call",
+    "role": "Reader unspecified",
+    "setting": "Paper order",
+    "note": "No zero before the decimal in an infant’s order.",
+    "basis": "Reconstruction",
+    "seed": 10850
+  },
+  {
+    "text": "1.0 mg",
+    "misread": "10 mg",
+    "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+    "role": "Reader unspecified",
+    "setting": "Paper order",
+    "note": "A trailing zero made the order vulnerable to tenfold misreading.",
+    "basis": "Reconstruction",
+    "seed": 10900
+  },
+  {
+    "text": "32.400MG",
+    "misread": "400MG",
+    "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+    "role": "Reader unspecified",
+    "setting": "Medication chart",
+    "note": "The reader focused on the digits after the point.",
+    "basis": "Reconstruction",
+    "seed": 10950
+  },
+  {
+    "text": "Propranolol20mg",
+    "misread": "Propranolol 120 mg",
+    "source": "https://ismpcanada.ca/bulletin/improve-medication-information/",
+    "role": "Reader unspecified",
+    "setting": "Paper order",
+    "note": "A final lowercase L was adjacent to a dose.",
+    "basis": "Reconstruction",
+    "seed": 11000
+  },
+  {
+    "text": "5U",
+    "misread": "50",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Reader unspecified",
+    "setting": "Medication chart",
+    "note": "U read as a zero in an insulin record.",
+    "basis": "Reconstruction",
+    "seed": 11050
+  },
+  {
+    "text": "4u",
+    "misread": "44",
+    "source": "https://www.medscape.com/viewarticle/494669",
+    "role": "Physician",
+    "setting": "Insulin medication history",
+    "note": "A physician read a nurse’s unit abbreviation as a digit, turning 4 units into 44. The account confirms the character pair and the doses. It does not establish typeset spacing or a font.",
+    "basis": "Reconstruction",
+    "seed": 11100
+  },
+  {
+    "text": "QD",
+    "misread": "QID",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Reader unspecified",
+    "setting": "Paper order",
+    "note": "Frequency abbreviation misread before administration.",
+    "basis": "Reconstruction",
+    "seed": 11150
+  },
+  {
+    "text": "QOD",
+    "misread": "QD",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Reader unspecified",
+    "setting": "Medication chart",
+    "note": "Alternate days confused with daily administration.",
+    "basis": "Reconstruction",
+    "seed": 11200
+  },
+  {
+    "text": "INR < 2.5",
+    "misread": "INR > 2.5",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Reader unspecified",
+    "setting": "Paper order",
+    "note": "Opposite comparison operators in an INR instruction.",
+    "basis": "Reconstruction",
+    "seed": 11250
+  },
+  {
+    "text": "SBP<180",
+    "misread": "SBP>180",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Reader unspecified",
+    "setting": "Medication chart",
+    "note": "Opposite comparison operators beside a pressure threshold.",
+    "basis": "Reconstruction",
+    "seed": 11300
+  },
+  {
+    "text": "prednisolone",
+    "misread": "prednisone",
+    "source": "https://ismpcanada.ca/bulletin/prednisone-prednisolone-therapy/",
+    "role": "Reader unspecified",
+    "setting": "Pharmacy bottles",
+    "note": "Wrong steroid and wrong strength.",
+    "basis": "Product mix-up",
+    "seed": 11350
+  },
+  {
+    "text": "clobazam",
+    "misread": "clonazepam",
+    "source": "https://www.england.nhs.uk/wp-content/uploads/2021/02/ps-review-and-response-report-april-sept-2016.pdf",
+    "role": "Reader unspecified",
+    "setting": "Pharmacy bottles",
+    "note": "Parent identified a discrepancy in a child’s prescription.",
+    "basis": "Product mix-up",
+    "seed": 11400
+  },
+  {
+    "text": "lorazepam",
+    "misread": "lormetazepam",
+    "source": "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/MedWatch_-September-2024.pdf",
+    "role": "Reader unspecified",
+    "setting": "Electronic order entry",
+    "note": "Similar names during prescribing.",
+    "basis": "Product mix-up",
+    "seed": 11450
+  },
+  {
+    "text": "Humulin N",
+    "misread": "Humulin R",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "role": "Reader unspecified",
+    "setting": "Injection vials",
+    "note": "Insulin product mix-ups reported to Pennsylvania.",
+    "basis": "Product mix-up",
+    "seed": 11500
+  },
+  {
+    "text": "NovoLog 70/30",
+    "misread": "Novolin 70/30",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200412_07.aspx",
+    "role": "Reader unspecified",
+    "setting": "Injection vials",
+    "note": "Insulin product mix-ups reported to Pennsylvania.",
+    "basis": "Product mix-up",
+    "seed": 11550
+  },
+  {
+    "text": "I85",
+    "misread": "185",
+    "role": "Interventional radiology fellow",
+    "setting": "CT biopsy monitor",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:5292436",
+    "note": "The fellow reportedly read the inferior marker I as 1 and saw 185, almost marking a biopsy site 10 cm off. I85 reconstructs the coordinate from the reported reading. The source confirms the character confusion.",
+    "basis": "Reconstruction",
+    "seed": 11600
+  },
+  {
+    "text": "78CC/HR",
+    "misread": "18CC/HR",
+    "role": "Registered nurse",
+    "setting": "Heparin infusion controller",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:16484",
+    "note": "The nurse viewed the lower controller below waist height and reportedly read the 7 as 1.",
+    "basis": "Reported",
+    "seed": 11650
+  },
+  {
+    "text": "19.1",
+    "misread": "191",
+    "role": "Laboratory operator",
+    "setting": "PSA result",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2664783",
+    "note": "The operator reportedly read 19.1 as 191 and diluted the sample tenfold. A repeat undiluted test returned 19.1.",
+    "basis": "Reported",
+    "seed": 11700
+  },
+  {
+    "text": "85CM",
+    "misread": "95CM",
+    "role": "Device user",
+    "setting": "Balloon guide catheter label",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:23204697",
+    "note": "A follow-up confirmed the package correctly stated 85 cm. The user reportedly read 95 cm.",
+    "basis": "Reported",
+    "seed": 11750
+  },
+  {
+    "text": "2000 MCG/ML",
+    "misread": "200 MCG/ML",
+    "role": "Reader unspecified",
+    "setting": "Intrathecal pump programming",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:258363",
+    "note": "The report describes a missed zero in the concentration used to program a bolus. It does not identify the reading surface.",
+    "basis": "Reported",
+    "seed": 11800
+  },
+  {
+    "text": "18MM/54FR",
+    "misread": "18 FR",
+    "role": "Reader unspecified",
+    "setting": "Catheter label",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:100390",
+    "note": "The second catheter listed millimeters first. The previous catheter listed French size first. The reader reportedly took 18 as the French size.",
+    "basis": "Reported",
+    "seed": 11850
+  },
+  {
+    "text": "15",
+    "misread": "13",
+    "role": "Clinical staff",
+    "setting": "Endotracheal tube depth",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:25096774",
+    "note": "The markings had reportedly worn off. Staff saw 13 and a comparison measurement established 15.",
+    "basis": "Reported",
+    "seed": 11900
+  },
+  {
+    "text": "MYCVRE43",
+    "misread": "MYCVRB43",
+    "role": "Customer",
+    "setting": "Carton lot number",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:16662994",
+    "note": "The investigation attributed the E read as B to illegible printing.",
+    "basis": "Reported",
+    "seed": 12000
+  },
+  {
+    "text": "ZD6156S",
+    "misread": "ZD61565",
+    "role": "Customer",
+    "setting": "Test strip lot number",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:23588527",
+    "note": "The customer confirmed the lot and had reportedly read the final S as 5.",
+    "basis": "Reported",
+    "seed": 12050
+  },
+  {
+    "text": "54",
+    "misread": "94",
+    "role": "Patient",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2299733",
+    "note": "The patient reported a contrast problem and said she read 54 as 94.",
+    "basis": "Reported",
+    "seed": 12100
+  },
+  {
+    "text": "24.4",
+    "misread": "4.4",
+    "role": "Patient",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:11618656",
+    "note": "The patient reported thick black lines obscuring the display and missed the leading 2.",
+    "basis": "Reported",
+    "seed": 12150
+  },
+  {
+    "text": "404",
+    "misread": "40",
+    "role": "Customer",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2747735",
+    "note": "The user reported reading 404 as 40 on a meter with unfamiliar units.",
+    "basis": "Reported",
+    "seed": 12200
+  },
+  {
+    "text": "91",
+    "misread": "9",
+    "role": "Customer",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18268085",
+    "note": "After reviewing meter memory the user confirmed reading 91 as 9.",
+    "basis": "Reported",
+    "seed": 12250
+  },
+  {
+    "text": "161",
+    "misread": "16",
+    "role": "Customer",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:17215836",
+    "note": "A follow-up attributed the reported 16 to a misreading of 161.",
+    "basis": "Reported",
+    "seed": 12300
+  },
+  {
+    "text": "14.4 MMOL/L",
+    "misread": "144 MG/DL",
+    "role": "Patient",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:940743",
+    "note": "The patient reportedly interpreted a reading in different units and dropped the decimal point.",
+    "basis": "Reported",
+    "seed": 12350
+  },
+  {
+    "text": "58 MG/DL",
+    "misread": "5.8 MMOL/L",
+    "role": "Patient",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:613879",
+    "note": "The patient interpreted a meter reading in the expected units and inserted a decimal point.",
+    "basis": "Reported",
+    "seed": 12400
+  },
+  {
+    "text": "180 MG/DL",
+    "misread": "18.0 MMOL/L",
+    "role": "Patient",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:613879",
+    "note": "The same patient interpreted a second reading in the expected units and inserted a decimal point.",
+    "basis": "Reported",
+    "seed": 12450
+  },
+  {
+    "text": "29",
+    "misread": "19",
+    "basis": "Reported",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985682/",
+    "setting": "Intraocular lens power",
+    "role": "Reader unspecified",
+    "note": "A lens power of 29 was read as 19. The reader’s role and original typography are unknown.",
+    "seed": 12500
+  }
+]

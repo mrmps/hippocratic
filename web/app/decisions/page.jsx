@@ -12,6 +12,7 @@ export default async function Page(){
   return <main className="decisions">
     <nav><strong>Hippocratic</strong>
       <Link href="/decisions" aria-current="page">Two possible readings</Link>
+      <Link variant="muted" href="/confusions.html">Exact misreadings</Link>
       <Link variant="muted" href="/g02.html">Digit trial G02</Link>
       <Link variant="muted" href="/g01.html">G01</Link>
       <Link variant="muted" href="/misreads">Reported misreadings</Link>

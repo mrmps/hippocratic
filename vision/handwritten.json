@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Amaryl 2 mg",
+    "misread": "Amaryl 12 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Nurse",
+    "setting": "Handwritten medication order",
+    "note": "The final l was read as a leading 1. The nurse queried the dispensed dose."
+  },
+  {
+    "text": "lisinopril 2.5 mg",
+    "misread": "lisinopril 12.5 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Nurse",
+    "setting": "Handwritten medication order",
+    "note": "The final l became a leading 1 during transcription."
+  },
+  {
+    "text": "sildenafil 25 mg",
+    "misread": "sildenafil 125 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Unspecified",
+    "setting": "Handwritten medication order",
+    "note": "Figure 1C documents the dose misreading."
+  },
+  {
+    "text": "LODINE",
+    "misread": "IODINE",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Pharmacist",
+    "setting": "Handwritten allergy entry",
+    "note": "The physician confirmed the intended allergy after two pharmacists disagreed."
+  },
+  {
+    "text": "5 units",
+    "misread": "54 units",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Three practitioners",
+    "setting": "Handwritten medication order",
+    "note": "The initial u of units looked like a 4 in the NovoLog order."
+  },
+  {
+    "text": "HCTZ50",
+    "misread": "hydrocortisone 250 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Unspecified",
+    "setting": "Handwritten medication order",
+    "note": "The Z was read as a 2, changing both drug and dose."
+  },
+  {
+    "text": "Ø",
+    "misread": "4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Two nurses",
+    "setting": "Handwritten basal rate on an analgesia order",
+    "note": "The null symbol was read as a morphine infusion rate of 4 mg per hour."
+  },
+  {
+    "text": "Soriatane 25 mg",
+    "misread": "Loxitane 25 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614409/",
+    "role": "Unspecified",
+    "setting": "Handwritten medication order",
+    "note": "The cursive S and ri resembled L and xi."
+  }
+]
