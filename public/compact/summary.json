@@ -1,0 +1,706 @@
+{
+  "Exploratory 10px": {
+    "Synthetic": {
+      "n": 240,
+      "fields": 120,
+      "correct": {
+        "inter": 235,
+        "arial": 235,
+        "hippocratic": 236
+      },
+      "swaps": {
+        "inter": 4,
+        "arial": 3,
+        "hippocratic": 1
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 3,
+      "losses": 2,
+      "gain_pp": 0.417,
+      "ci95_pp": [
+        -1.667,
+        2.917
+      ]
+    },
+    "Reconstruction": {
+      "n": 80,
+      "fields": 40,
+      "correct": {
+        "inter": 77,
+        "arial": 74,
+        "hippocratic": 77
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Synthetic": {
+    "Tesseract": {
+      "n": 480,
+      "fields": 120,
+      "correct": {
+        "inter": 392,
+        "arial": 381,
+        "hippocratic": 408
+      },
+      "swaps": {
+        "inter": 31,
+        "arial": 29,
+        "hippocratic": 30
+      },
+      "blanks": {
+        "inter": 1,
+        "arial": 8,
+        "hippocratic": 1
+      },
+      "wins": 24,
+      "losses": 8,
+      "gain_pp": 3.333,
+      "ci95_pp": [
+        0.625,
+        6.458
+      ]
+    },
+    "Qwen family": {
+      "n": 240,
+      "fields": 120,
+      "correct": {
+        "inter": 235,
+        "arial": 236,
+        "hippocratic": 239
+      },
+      "swaps": {
+        "inter": 4,
+        "arial": 3,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 4,
+      "losses": 0,
+      "gain_pp": 1.667,
+      "ci95_pp": [
+        0.0,
+        3.75
+      ]
+    },
+    "Qwen 0.8B": {
+      "n": 120,
+      "fields": 120,
+      "correct": {
+        "inter": 116,
+        "arial": 117,
+        "hippocratic": 119
+      },
+      "swaps": {
+        "inter": 3,
+        "arial": 2,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 3,
+      "losses": 0,
+      "gain_pp": 2.5,
+      "ci95_pp": [
+        0.0,
+        5.833
+      ]
+    },
+    "Qwen 2B": {
+      "n": 120,
+      "fields": 120,
+      "correct": {
+        "inter": 119,
+        "arial": 119,
+        "hippocratic": 120
+      },
+      "swaps": {
+        "inter": 1,
+        "arial": 1,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 1,
+      "losses": 0,
+      "gain_pp": 0.833,
+      "ci95_pp": [
+        0.0,
+        2.5
+      ]
+    }
+  },
+  "Reconstruction": {
+    "Tesseract": {
+      "n": 160,
+      "fields": 40,
+      "correct": {
+        "inter": 127,
+        "arial": 123,
+        "hippocratic": 131
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 3,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 8,
+        "arial": 12,
+        "hippocratic": 6
+      },
+      "wins": 9,
+      "losses": 5,
+      "gain_pp": 2.5,
+      "ci95_pp": [
+        -3.125,
+        8.125
+      ]
+    },
+    "Qwen family": {
+      "n": 80,
+      "fields": 40,
+      "correct": {
+        "inter": 79,
+        "arial": 79,
+        "hippocratic": 79
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 0.8B": {
+      "n": 40,
+      "fields": 40,
+      "correct": {
+        "inter": 40,
+        "arial": 40,
+        "hippocratic": 40
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 2B": {
+      "n": 40,
+      "fields": 40,
+      "correct": {
+        "inter": 39,
+        "arial": 39,
+        "hippocratic": 39
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "dose": {
+    "Tesseract": {
+      "n": 120,
+      "fields": 30,
+      "correct": {
+        "inter": 104,
+        "arial": 96,
+        "hippocratic": 107
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 2,
+        "hippocratic": 0
+      },
+      "wins": 4,
+      "losses": 1,
+      "gain_pp": 2.5,
+      "ci95_pp": [
+        -0.833,
+        7.5
+      ]
+    },
+    "Qwen family": {
+      "n": 60,
+      "fields": 30,
+      "correct": {
+        "inter": 60,
+        "arial": 60,
+        "hippocratic": 60
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 0.8B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 30,
+        "arial": 30,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 2B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 30,
+        "arial": 30,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "lab": {
+    "Tesseract": {
+      "n": 120,
+      "fields": 30,
+      "correct": {
+        "inter": 102,
+        "arial": 97,
+        "hippocratic": 107
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 8,
+      "losses": 3,
+      "gain_pp": 4.167,
+      "ci95_pp": [
+        -1.667,
+        12.5
+      ]
+    },
+    "Qwen family": {
+      "n": 60,
+      "fields": 30,
+      "correct": {
+        "inter": 59,
+        "arial": 59,
+        "hippocratic": 59
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 0.8B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 29,
+        "arial": 29,
+        "hippocratic": 29
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 2B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 30,
+        "arial": 30,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "medication": {
+    "Tesseract": {
+      "n": 120,
+      "fields": 30,
+      "correct": {
+        "inter": 112,
+        "arial": 110,
+        "hippocratic": 114
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 2,
+        "hippocratic": 1
+      },
+      "wins": 2,
+      "losses": 0,
+      "gain_pp": 1.667,
+      "ci95_pp": [
+        0.0,
+        4.167
+      ]
+    },
+    "Qwen family": {
+      "n": 60,
+      "fields": 30,
+      "correct": {
+        "inter": 60,
+        "arial": 60,
+        "hippocratic": 60
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 0.8B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 30,
+        "arial": 30,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen 2B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 30,
+        "arial": 30,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "identifier": {
+    "Tesseract": {
+      "n": 120,
+      "fields": 30,
+      "correct": {
+        "inter": 74,
+        "arial": 78,
+        "hippocratic": 80
+      },
+      "swaps": {
+        "inter": 31,
+        "arial": 29,
+        "hippocratic": 30
+      },
+      "blanks": {
+        "inter": 1,
+        "arial": 4,
+        "hippocratic": 0
+      },
+      "wins": 10,
+      "losses": 4,
+      "gain_pp": 5.0,
+      "ci95_pp": [
+        -2.5,
+        14.167
+      ]
+    },
+    "Qwen family": {
+      "n": 60,
+      "fields": 30,
+      "correct": {
+        "inter": 56,
+        "arial": 57,
+        "hippocratic": 60
+      },
+      "swaps": {
+        "inter": 4,
+        "arial": 3,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 4,
+      "losses": 0,
+      "gain_pp": 6.667,
+      "ci95_pp": [
+        0.0,
+        15.0
+      ]
+    },
+    "Qwen 0.8B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 27,
+        "arial": 28,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 3,
+        "arial": 2,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 3,
+      "losses": 0,
+      "gain_pp": 10.0,
+      "ci95_pp": [
+        0.0,
+        23.333
+      ]
+    },
+    "Qwen 2B": {
+      "n": 30,
+      "fields": 30,
+      "correct": {
+        "inter": 29,
+        "arial": 29,
+        "hippocratic": 30
+      },
+      "swaps": {
+        "inter": 1,
+        "arial": 1,
+        "hippocratic": 0
+      },
+      "blanks": {
+        "inter": 0,
+        "arial": 0,
+        "hippocratic": 0
+      },
+      "wins": 1,
+      "losses": 0,
+      "gain_pp": 3.333,
+      "ci95_pp": [
+        0.0,
+        10.0
+      ]
+    }
+  },
+  "threshold_met": false,
+  "checksums": {
+    "HippocraticResearch.zip": "5afe066db24d0eb51dc89ce582ebe454698e45a73af912314812bee3c4099754",
+    "Inter-400.woff2": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "Inter-700.woff2": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+    "Research-400.woff2": "fd051507f3f6c1de3f6a23f10f118fe4fc9c1114e631e54ed6882ce7603ad4ad",
+    "Research-700.woff2": "9f3df1540378a100c1dd763c19ca488295690d566fddb89b33c8748070e7f4dd",
+    "fit.json": "c05ef6398bdd75c3a58a58f4572d9ef214b30f33f952b0906705ba6aa6ab29e4",
+    "panel.json": "beb67ae5ba2c6f8aa796986684e5f88794fb10f483cb32795a68f154cfbece81",
+    "reconstructions.json": "dfea869ddad39394987a910688ec9f3b96f880b49e1134b225cb96eb635c357e",
+    "results.json": "5251b37187f3cc4dfe61f25998ff787e86fd64e229051fcde19ff8ee780e46ce",
+    "specimen.png": "017a3216d4cd07d08ba3a5867c3194f7203c0c980d22b840a603376d95694762"
+  }
+}
