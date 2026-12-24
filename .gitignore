@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.DS_Store
+.cache/
+__pycache__/
+AGENTS.md
+.ruff_cache/

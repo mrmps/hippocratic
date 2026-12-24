@@ -1,0 +1,722 @@
+[
+  {
+    "text": "0.35 mg IV",
+    "category": "dose",
+    "alternative": "035 mg IV",
+    "source": null
+  },
+  {
+    "text": "1.25 mg PO",
+    "category": "dose",
+    "alternative": "125 mg PO",
+    "source": null
+  },
+  {
+    "text": "2.75 mL oral",
+    "category": "dose",
+    "alternative": "275 mL oral",
+    "source": null
+  },
+  {
+    "text": "0.14 mL IM",
+    "category": "dose",
+    "alternative": "014 mL IM",
+    "source": null
+  },
+  {
+    "text": "3.6 mg/kg",
+    "category": "dose",
+    "alternative": "36 mg/kg",
+    "source": null
+  },
+  {
+    "text": "1.8 mcg/kg",
+    "category": "dose",
+    "alternative": "18 mcg/kg",
+    "source": null
+  },
+  {
+    "text": "0.26 mg/kg",
+    "category": "dose",
+    "alternative": "026 mg/kg",
+    "source": null
+  },
+  {
+    "text": "0.85 units/h",
+    "category": "dose",
+    "alternative": "085 units/h",
+    "source": null
+  },
+  {
+    "text": "6.4 mL/h",
+    "category": "dose",
+    "alternative": "64 mL/h",
+    "source": null
+  },
+  {
+    "text": "11.3 mL/h",
+    "category": "dose",
+    "alternative": "113 mL/h",
+    "source": null
+  },
+  {
+    "text": "18.2 mL/h",
+    "category": "dose",
+    "alternative": "182 mL/h",
+    "source": null
+  },
+  {
+    "text": "0.06 mg/min",
+    "category": "dose",
+    "alternative": "006 mg/min",
+    "source": null
+  },
+  {
+    "text": "2.3 mcg/min",
+    "category": "dose",
+    "alternative": "23 mcg/min",
+    "source": null
+  },
+  {
+    "text": "4.6 mg/h",
+    "category": "dose",
+    "alternative": "46 mg/h",
+    "source": null
+  },
+  {
+    "text": "0.19 mg/mL",
+    "category": "dose",
+    "alternative": "019 mg/mL",
+    "source": null
+  },
+  {
+    "text": "0.45 mg IV",
+    "category": "dose",
+    "alternative": "045 mg IV",
+    "source": null
+  },
+  {
+    "text": "3.75 mg PO",
+    "category": "dose",
+    "alternative": "375 mg PO",
+    "source": null
+  },
+  {
+    "text": "7.5 mg nightly",
+    "category": "dose",
+    "alternative": "75 mg nightly",
+    "source": null
+  },
+  {
+    "text": "1.2 mL IM",
+    "category": "dose",
+    "alternative": "12 mL IM",
+    "source": null
+  },
+  {
+    "text": "5.25 mL oral",
+    "category": "dose",
+    "alternative": "525 mL oral",
+    "source": null
+  },
+  {
+    "text": "12 units SC",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "18 units IV",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "15 mg daily",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "10 mg IV push",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "11 mL flush",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "16 mg oral",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "25 mg twice daily",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "50 mcg IV",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "125 mg IV",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "320 units/mL",
+    "category": "dose",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "INR 1.86",
+    "category": "lab",
+    "alternative": "INR 186",
+    "source": null
+  },
+  {
+    "text": "K 3.1 mmol/L",
+    "category": "lab",
+    "alternative": "K 31 mmol/L",
+    "source": null
+  },
+  {
+    "text": "Na 138 mmol/L",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Cl 101 mmol/L",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Ca 8.6 mg/dL",
+    "category": "lab",
+    "alternative": "Ca 86 mg/dL",
+    "source": null
+  },
+  {
+    "text": "Mg 1.7 mg/dL",
+    "category": "lab",
+    "alternative": "Mg 17 mg/dL",
+    "source": null
+  },
+  {
+    "text": "Glucose 116 mg/dL",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Hgb 11.8 g/dL",
+    "category": "lab",
+    "alternative": "Hgb 118 g/dL",
+    "source": null
+  },
+  {
+    "text": "Hct 31.6%",
+    "category": "lab",
+    "alternative": "Hct 316%",
+    "source": null
+  },
+  {
+    "text": "WBC 8.4 K/uL",
+    "category": "lab",
+    "alternative": "WBC 84 K/uL",
+    "source": null
+  },
+  {
+    "text": "Plt 181 K/uL",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "ANC 1.32 K/uL",
+    "category": "lab",
+    "alternative": "ANC 132 K/uL",
+    "source": null
+  },
+  {
+    "text": "Cr 1.16 mg/dL",
+    "category": "lab",
+    "alternative": "Cr 116 mg/dL",
+    "source": null
+  },
+  {
+    "text": "BUN 18 mg/dL",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "AST 31 U/L",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "ALT 58 U/L",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "ALP 114 U/L",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Bili 1.4 mg/dL",
+    "category": "lab",
+    "alternative": "Bili 14 mg/dL",
+    "source": null
+  },
+  {
+    "text": "Albumin 3.8 g/dL",
+    "category": "lab",
+    "alternative": "Albumin 38 g/dL",
+    "source": null
+  },
+  {
+    "text": "TSH 0.81 mIU/L",
+    "category": "lab",
+    "alternative": "TSH 081 mIU/L",
+    "source": null
+  },
+  {
+    "text": "A1c 8.1%",
+    "category": "lab",
+    "alternative": "A1c 81%",
+    "source": null
+  },
+  {
+    "text": "LDL 108 mg/dL",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "HDL 51 mg/dL",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "CRP 6.8 mg/L",
+    "category": "lab",
+    "alternative": "CRP 68 mg/L",
+    "source": null
+  },
+  {
+    "text": "Lactate 2.1 mmol/L",
+    "category": "lab",
+    "alternative": "Lactate 21 mmol/L",
+    "source": null
+  },
+  {
+    "text": "pH 7.31",
+    "category": "lab",
+    "alternative": "pH 731",
+    "source": null
+  },
+  {
+    "text": "pCO2 41 mmHg",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "pO2 86 mmHg",
+    "category": "lab",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "aPTT 31.7 s",
+    "category": "lab",
+    "alternative": "aPTT 317 s",
+    "source": null
+  },
+  {
+    "text": "PT 13.1 s",
+    "category": "lab",
+    "alternative": "PT 131 s",
+    "source": null
+  },
+  {
+    "text": "CT I126",
+    "category": "identifier",
+    "alternative": "CT 1126",
+    "source": null
+  },
+  {
+    "text": "CT 147",
+    "category": "identifier",
+    "alternative": "CT I47",
+    "source": null
+  },
+  {
+    "text": "AX I19.5",
+    "category": "identifier",
+    "alternative": "AX 119.5",
+    "source": null
+  },
+  {
+    "text": "AX 138.5",
+    "category": "identifier",
+    "alternative": "AX 13B.5",
+    "source": null
+  },
+  {
+    "text": "MR I108",
+    "category": "identifier",
+    "alternative": "MR 1108",
+    "source": null
+  },
+  {
+    "text": "MR 181",
+    "category": "identifier",
+    "alternative": "MR 1B1",
+    "source": null
+  },
+  {
+    "text": "Slice 116",
+    "category": "identifier",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Slice 151",
+    "category": "identifier",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Series 11",
+    "category": "identifier",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Series 18",
+    "category": "identifier",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Block B18",
+    "category": "identifier",
+    "alternative": "Block 818",
+    "source": null
+  },
+  {
+    "text": "Block B81",
+    "category": "identifier",
+    "alternative": "Block 881",
+    "source": null
+  },
+  {
+    "text": "Slide A11",
+    "category": "identifier",
+    "alternative": "Slide AI1",
+    "source": null
+  },
+  {
+    "text": "Slide A17",
+    "category": "identifier",
+    "alternative": "Slide AI7",
+    "source": null
+  },
+  {
+    "text": "Slide C16",
+    "category": "identifier",
+    "alternative": "Slide CI6",
+    "source": null
+  },
+  {
+    "text": "Specimen I12",
+    "category": "identifier",
+    "alternative": "Specimen 112",
+    "source": null
+  },
+  {
+    "text": "Specimen 127",
+    "category": "identifier",
+    "alternative": "Specimen I27",
+    "source": null
+  },
+  {
+    "text": "Lot 5L112",
+    "category": "identifier",
+    "alternative": "Lot 5LI12",
+    "source": null
+  },
+  {
+    "text": "Lot S2817",
+    "category": "identifier",
+    "alternative": "Lot S2B17",
+    "source": null
+  },
+  {
+    "text": "Lot B8610",
+    "category": "identifier",
+    "alternative": "Lot 88610",
+    "source": null
+  },
+  {
+    "text": "Lot 8B616",
+    "category": "identifier",
+    "alternative": "Lot 88616",
+    "source": null
+  },
+  {
+    "text": "REF 8I104",
+    "category": "identifier",
+    "alternative": "REF 81104",
+    "source": null
+  },
+  {
+    "text": "REF 91104",
+    "category": "identifier",
+    "alternative": "REF 9I104",
+    "source": null
+  },
+  {
+    "text": "Tube O718",
+    "category": "identifier",
+    "alternative": "Tube 0718",
+    "source": null
+  },
+  {
+    "text": "Tube 0719",
+    "category": "identifier",
+    "alternative": "Tube 07I9",
+    "source": null
+  },
+  {
+    "text": "Tray 18B",
+    "category": "identifier",
+    "alternative": "Tray 188",
+    "source": null
+  },
+  {
+    "text": "Tray 81B",
+    "category": "identifier",
+    "alternative": "Tray 818",
+    "source": null
+  },
+  {
+    "text": "Bed 608",
+    "category": "identifier",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Room 511",
+    "category": "identifier",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Bin A015",
+    "category": "identifier",
+    "alternative": "Bin A0I5",
+    "source": null
+  },
+  {
+    "text": "hydroxyzine 25 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "hydralazine 50 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "lisinopril 20 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "propranolol 40 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "minoxidil 2.5 mg",
+    "category": "medication",
+    "alternative": "minoxidil 25 mg",
+    "source": null
+  },
+  {
+    "text": "midodrine 5 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "metronidazole 250 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "metformin 850 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "cetirizine 10 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "fluoxetine 20 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "paroxetine 30 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "metolazone 5 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "methotrexate 10 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "valganciclovir 450 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "valacyclovir 500 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "sertraline 100 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "rosuvastatin 10 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "pravastatin 40 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "ezetimibe 10 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "fenofibrate 145 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Brilinta 90 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Vesicare 5 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Topamax 25 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Lanoxin 125 mcg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Xanax 0.25 mg",
+    "category": "medication",
+    "alternative": "Xanax 025 mg",
+    "source": null
+  },
+  {
+    "text": "Prilosec 40 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Prozac 10 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Zestril 5 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Plavix 75 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "text": "Paxil 20 mg",
+    "category": "medication",
+    "alternative": null,
+    "source": null
+  }
+]
