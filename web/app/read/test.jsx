@@ -6,6 +6,7 @@ import {ButtonGroup} from '../../generated/base/button-group'
 import {Input} from '../../generated/base/input'
 import {Link} from '../../generated/base/link'
 import {Progress} from '../../generated/base/progress'
+import {flash} from './flash.mjs'
 import {cue, makeDeck} from './protocol'
 import Marker from './marker'
 import Results from './results'
@@ -47,47 +48,10 @@ function Trial({trial, number, total, ms, onAnswer, onExit}) {
 
   useEffect(()=>{
     if(step!=='cue')return
-    const img=image.current, frame=stage.current
-    const width=frame.getBoundingClientRect().width
-    let id, cueTime, start, done=false
-    function finish(end,reason) {
-      if(done)return
-      done=true
-      img.style.visibility='hidden'
-      cancelAnimationFrame(id)
-      const exposureMs=start==null?0:Math.round((end-start)*10)/10
-      if(!reason && Math.abs(exposureMs-ms)>40)reason='Timing drift'
-      timing.current={width,exposureMs,interrupted:Boolean(reason),reason,end:performance.now()}
-      setStep(reason?'interrupted':'answer')
-    }
-    function interrupt(){finish(performance.now(),'Window changed')}
-    function tick(now) {
-      if(document.hidden)return interrupt()
-      if(cueTime==null)cueTime=now
-      if(start==null && now-cueTime>=600){
-        const r=frame.getBoundingClientRect()
-        if(r.width!==width||r.top<0||r.bottom>window.innerHeight)return interrupt()
-        img.style.visibility='visible'
-        start=now
-      } else if(start!=null && now-start>=ms-1){
-        finish(now)
-        return
-      }
-      id=requestAnimationFrame(tick)
-    }
-    document.addEventListener('visibilitychange',interrupt)
-    window.addEventListener('blur',interrupt)
-    window.addEventListener('resize',interrupt)
-    window.addEventListener('scroll',interrupt)
-    id=requestAnimationFrame(tick)
-    return ()=>{
-      cancelAnimationFrame(id)
-      img.style.visibility='hidden'
-      document.removeEventListener('visibilitychange',interrupt)
-      window.removeEventListener('blur',interrupt)
-      window.removeEventListener('resize',interrupt)
-      window.removeEventListener('scroll',interrupt)
-    }
+    return flash(image.current,stage.current,ms,captured=>{
+      timing.current=captured
+      setStep(captured.interrupted?'interrupted':'answer')
+    })
   },[step,ms])
 
   function submit(value) {
@@ -187,6 +151,7 @@ export default function ReadingTest({pool,example}) {
       <p>{count*2} flashes · Each scene appears twice, once in each font. The order is randomized. Take as long as you need to type.</p>
       <Button onClick={begin}>Start test</Button>
       <p className={styles.note}>Simulated scenes based on clinical reports. Keep the window size fixed. The last 20 completed tests stay in this browser. Only type text from the images.</p>
+      <p className={styles.note}><Link href="/Hippocratic-reader-panel.zip" download>Download the offline reader study</Link> · Eight files for independent readers. Each target appears once per person.</p>
       {history.length>0&&<div className={styles.history}>
         <h2>Previous tests</h2>
         {history.map(s=><button key={s.id} onClick={()=>{setRun(s);window.scrollTo(0,0)}}>

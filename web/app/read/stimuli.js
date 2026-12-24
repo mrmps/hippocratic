@@ -1,4 +1,3 @@
-import 'server-only'
 import {readFile} from 'node:fs/promises'
 
 async function load(name) {
@@ -41,5 +40,6 @@ export async function stimuli() {
       })
     }
   }
-  return pairs
+  const example = pairs.find(pair => pair.text === '31.4' && pair.place === 'Glucose meter')
+  return {example,pool:pairs.filter(p => p.id !== example.id && p.text !== example.text)}
 }

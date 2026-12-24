@@ -55,6 +55,7 @@ if (novaReady) {
   copyFileSync(join(root, 'vision/nova-results.json'), join(target, 'nova-results.json'))
   const lab = join(root, 'artifacts/interlab')
   mkdirSync(join(target, 'interlab'), { recursive: true })
+  copyFileSync(join(lab, 'Hippocratic-reader-panel.zip'),join(target, 'Hippocratic-reader-panel.zip'))
   const python = join(root, '.venv/bin/python')
   execFileSync(existsSync(python) ? python : 'python3', ['-m', 'zipfile', '-e',
     join(lab, 'Hippocratic-100-strings.zip'), join(target, 'confirmation')])

@@ -23,7 +23,7 @@ function pairAnswers(answers){
   }
   return [...groups.values()].map(pair=>{
     const {Inter,Nova}=pair
-    const excluded=!Inter||!Nova||Inter.interrupted||Nova.interrupted
+    const excluded=!Inter||!Nova||Inter.interrupted||Nova.interrupted||Inter.src===Nova.src
     const result=excluded?'excluded':Nova.hit?(Inter.hit?'exact':'win'):(Inter.hit?'loss':'miss')
     return {...pair,result}
   })
@@ -136,7 +136,7 @@ export default function Results({session,history,onNew}){
         {combined?'This test only':'Combine matching tests'}
       </Button>}
     {combined&&<p>{group.tests} saved tests at {group.width} px with the same font version and duration. Omitted {group.repeated} pairs with text or cases seen in earlier tests, even at other durations. Only combine tests from the same reader and display.</p>}
-    <p>{scored.length} of {pairs.length} pairs scored · {session.ms} ms requested per trial · {pairs.length-scored.length} pairs excluded for an interruption or missing trial. Skips count as misses.</p>
+    <p>{scored.length} of {pairs.length} pairs scored · {session.ms} ms requested per trial · {pairs.length-scored.length} pairs excluded for interruptions, missing trials or identical images. Skips count as misses.</p>
     <div className={styles.summary}>
       {['Inter','Nova'].map(font=>{
         const hits=scored.filter(pair=>pair[font].hit).length
@@ -171,6 +171,7 @@ export default function Results({session,history,onNew}){
       <div className={styles.target}>
         <Badge variant={tones[result]}>{labels[result]}</Badge>
         <strong>{first.place}</strong>
+        {Inter&&Nova&&Inter.src===Nova.src&&<small>Both images are identical.</small>}
         {combined&&<small>{new Date(finishedAt).toLocaleString()}</small>}
         <small>{first.kind} · Target</small>
         <code>{first.text}</code>

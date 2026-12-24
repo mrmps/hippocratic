@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>Reading test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#191919;font:16px/1.5 system-ui,sans-serif}
+main{max-width:552px;margin:5vh auto;padding:0 16px}h1{letter-spacing:-.04em;font-size:32px;line-height:1.2}
+button,input{font:inherit;padding:10px 14px;border:1px solid #ccc;border-radius:8px;background:white;color:#191919;width:100%}
+button{cursor:pointer;font-weight:550}button:disabled{opacity:.55}button.primary{background:#191919;color:white;border-color:#191919}
+small{display:block;color:#575757;margin:16px 0}label{display:block;margin:16px 0 8px}input{font:20px/1.3 monospace;text-align:center}
+#run{text-align:center}#run h1{font-size:22px;letter-spacing:-.02em;margin:22px auto 16px}
+#frame{position:relative;aspect-ratio:2;overflow:hidden;border-radius:10px;background:#eee;box-shadow:0 0 0 1px #ddd}
+#scene{display:block;width:100%;height:100%;visibility:hidden;user-select:none;-webkit-touch-callout:none}
+#marker{position:absolute;outline:2px solid #f96520;box-shadow:0 0 0 3px #ffffffbe;border-radius:4px}
+#mask{position:absolute;inset:0;background:repeating-conic-gradient(#777 0 25%,#aaa 0 50%) 0 0/8px 8px;opacity:0;animation:mask 180ms steps(1)}
+@keyframes mask{from{opacity:.8}to{opacity:0}}
+#progress{display:flex;justify-content:space-between;font-size:14px;color:#555}
+.actions{display:flex;gap:10px;margin-top:12px}
+</style>
+<main>
+<div id="intro">
+<h1>Blind reading test</h1>
+<p>You’ll see 24 simulated clinical scenes. Each flashes once for 350 milliseconds. Read only the text inside the orange box.</p>
+<p>Type exactly what you saw, including capitals, punctuation and spaces. Take as long as you need to type. If you couldn’t read it, choose “I missed it.”</p>
+<small>Use a steady window size. Participation is voluntary. No information is uploaded. Only enter text from the images. Your download contains your responses, a random session ID, timing and display settings. Only share it with your study coordinator.</small>
+<button class="primary" id="start">Start test</button>
+</div>
+<div hidden id="run">
+<div id="progress"><span id="number"></span><span>350 ms</span></div>
+<h1 id="place"></h1>
+<div id="frame"><img id="scene" alt="Clinical scene" draggable="false"><span id="marker"></span><div hidden id="mask"></div></div>
+<p id="status" role="status"></p>
+<button class="primary" id="show" hidden>Show image</button>
+<button id="next" hidden>Continue</button>
+<form hidden id="response" autocomplete="off">
+<label for="answer">What did you see?</label>
+<input id="answer" maxlength="100" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off">
+<div class="actions"><button id="skip" type="button">I missed it</button><button class="primary" id="submit" disabled>Submit</button></div>
+</form>
+</div>
+<div id="done" hidden>
+<h1>All 24 readings recorded</h1>
+<p>Download your responses before closing this window. You can review the file before sharing it. This page doesn’t save or send a copy.</p>
+<button id="save" class="primary">Download responses</button>
+</div>
+<noscript>Open this file in a browser with JavaScript enabled.</noscript>
+</main>
+<script>
+/* FLASH */
+const forms=/* FORMS */
+const $=id=>document.getElementById(id)
+const form=Object.keys(forms)[0]
+const trials=forms[form]
+const answers=[]
+const width=()=>$('frame').getBoundingClientRect().width
+let session,capture
+if(!Array.isArray(trials)){
+  $('start').disabled=true
+  $('start').textContent='Open your assigned reader file'
+}
+$('start').onclick=()=>{
+  $('intro').hidden=true
+  $('run').hidden=false
+  session={version:'nova-panel-1',form,id:crypto.randomUUID(),ms:350,width:width(),dpr:devicePixelRatio,answers}
+  prepare()
+}
+async function prepare(){
+  window.scrollTo(0,0)
+  capture=null
+  $('response').hidden=$('mask').hidden=$('next').hidden=true
+  $('answer').value=''
+  $('submit').disabled=true
+  if(answers.length===trials.length){
+    $('run').hidden=true
+    $('done').hidden=false
+    return
+  }
+  const t=trials[answers.length]
+  $('number').textContent='Reading '+(answers.length+1)+' of '+trials.length
+  $('place').textContent=t.place
+  $('status').textContent='Preparing image…'
+  $('scene').src=t.src
+  const [x,y,w,h]=t.box
+  Object.assign($('marker').style,{left:x/3.2+'%',top:y/1.6+'%',width:w/3.2+'%',height:h/1.6+'%'})
+  try{await $('scene').decode()}catch{
+    $('status').textContent='Image unavailable. Stop this session and let the coordinator know.'
+    return
+  }
+  $('marker').hidden=$('show').hidden=false
+  $('status').textContent='Focus on the orange box. Press Space or tap below.'
+}
+$('show').onclick=()=>{
+  if($('show').hidden)return
+  if(width()!==session.width||devicePixelRatio!==session.dpr){
+    $('status').textContent='Restore your starting window size and zoom to continue.'
+    return
+  }
+  $('show').hidden=true
+  $('status').textContent='Keep looking at the box.'
+  const stop=flash($('scene'),$('frame'),session.ms,({interrupted,exposureMs})=>{
+    stop()
+    capture={interrupted,exposureMs:interrupted?0:exposureMs}
+    $('marker').hidden=true
+    $('status').textContent=interrupted?'Display interrupted. This reading will be excluded.':''
+    $('next').hidden=!interrupted
+    $('response').hidden=$('mask').hidden=interrupted
+    if(!interrupted)$('answer').focus()
+  })
+}
+function record(typed){
+  if(!capture)return
+  answers.push({key:trials[answers.length].key,typed,...capture})
+  prepare()
+}
+$('answer').oninput=()=>{$('submit').disabled=!$('answer').value.trim()}
+$('response').onsubmit=e=>{e.preventDefault();if($('answer').value.trim())record($('answer').value)}
+$('skip').onclick=$('next').onclick=()=>record('')
+window.onkeydown=e=>{
+  if(!e.repeat&&e.code==='Space'&&e.target===document.body&&!$('show').hidden){
+    e.preventDefault()
+    $('show').click()
+  }
+}
+$('save').onclick=()=>{
+  const link=document.createElement('a')
+  link.download='readings-'+session.id+'.json'
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(session,null,2)],{type:'application/json'}))
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+</script>
+</html>

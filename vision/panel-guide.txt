@@ -1,0 +1,24 @@
+Hippocratic Nova 0.400 and Inter
+Coordinator guide for the offline first-reading comparison
+
+Purpose
+Compare exact transcription of short simulated clinical fields after a single brief look. The images use the same frozen benchmark as the comparison site. This is a usability pilot. It cannot establish safety, general reading speed or a reduction in clinical errors.
+
+Setup
+1. Keep the manifest and scorer with the coordinator. Give each volunteer exactly one Reader HTML file. It includes all images, needs no server and makes no network requests. Open it directly in a current browser with JavaScript enabled. Do not use a mail preview.
+2. Use a matched pair of volunteers for each block. For example, randomly assign Reader-1A.html to one person and Reader-1B.html to the other. Repeat with 2A/2B, 3A/3B and 4A/4B. Eight volunteers cover the 96 targets once per font. This is coverage, not a sample-size recommendation. For more observations repeat complete blocks with new readers.
+3. Use the same device, browser, zoom, lighting and viewing distance for both sides when possible. Prefer a desktop with a physical keyboard and disable automatic corrections. Keep the whole test visible. Ask volunteers to participate only once, before viewing examples or the answer key. Do not reveal which font is being evaluated. Stop at any time by closing the file.
+4. The orange box appears before each scene. Press Space or Show image. After the 350 ms flash, enter only what was inside the box and press Enter. Use I missed it for unreadable items. Ignore adjacent text. Only enter simulated text. Never enter identifying information or actual patient information.
+5. At the end, download the response file and review it before returning it through an approved channel. It contains the typed answers, form and target keys, display information, exposure times and a random ID. It contains no name field. The app does not send results anywhere. Follow local participation, data handling and retention requirements.
+
+Scoring
+Save only the returned JSON files in a separate folder named responses, beside this guide. From the extracted kit directory with Python 3.10 or later, run
+
+python3 panel_results.py manifest.json responses/*.json --out report.html
+
+If your shell does not expand wildcards, list the paths of individual response files instead. No additional packages are needed. Open report.html locally. Keep the raw exports private. Exclude scripted practice sessions from real analysis.
+
+Interpretation
+Each form uses 12 Nova and 12 Inter scenes. The other reader sees the same targets in the same order with fonts swapped. The order is fixed after random assignment. A reader sees each target once. One pair per block has identical pixels and is reported as a control. The other 23 comparisons per reader pair contribute to the font totals. Different people may read at different levels. Compare many independent reader pairs and examine both losses and wins. Multiple readings by the same people are related observations.
+
+Only complementary forms with matching image width and device pixel ratio are paired. An interrupted flash or timing deviation greater than 40 ms excludes that comparison. Browser frame timing is an estimate of screen exposure. Skips count as misses. Scoring ignores outer whitespace and preserves internal spacing, punctuation and case. The software cannot verify identity, genuine participation, identical hardware or prior exposure. Clinical validation requires separate evaluation in the intended workflows.

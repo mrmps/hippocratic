@@ -22,6 +22,16 @@ Both readings are excluded if the display changes during a flash, the scene widt
 
 With the server running, run `.venv/bin/python vision/check_read.py` to check desktop and mobile in isolated browsers. The screenshots, timing report and scripted answers under `dist/read-check` are synthetic QA data.
 
+### Offline reader panel
+
+[Coordinator kit](artifacts/interlab/Hippocratic-reader-panel.zip) · [Instructions](vision/panel-guide.txt)
+
+The pilot uses four randomly ordered blocks of 24 distinct targets. Each volunteer opens just one self-contained Reader HTML file. A different volunteer sees the complementary version at the same 350 ms duration. This avoids recall from showing one volunteer the same case twice. The two readers see opposite fonts at each position. Each block has one identical-image control, scored separately. The single-reader site omits identical-image comparisons.
+
+The kit includes a local Python scorer. It separates unmatched files, display settings, controls and interrupted readings. Use one export per independent reader. All results are descriptive. No participant responses are included or automatically collected.
+
+After preparing the site assets, rebuild with `.venv/bin/python vision/package_panel.py` using Node 24. The randomized assignment is frozen in `vision/panel-order.json`. Verify the files with `.venv/bin/python vision/check_panel.py`. Its scripted inputs and output report under `dist/panel-check` are synthetic.
+
 ## Hippocratic Nova 0.400
 
 [Experimental font kit](fonts/nova/HippocraticNova.zip) · [Inter comparison](http://127.0.0.1:3417/?review=held) · [Held-out wins](http://127.0.0.1:3417/?review=held-win) · [Held-out regressions](http://127.0.0.1:3417/?review=held-loss) · [Scores](vision/nova-results.json) · [All search readings](artifacts/interlab/search.csv.gz)
