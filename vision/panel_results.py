@@ -176,10 +176,10 @@ def report(forms, groups):
                         scored=1,
                         nova_exact=n,
                         inter_exact=i,
-                        wins=n > i,
-                        losses=i > n,
+                        wins=int(n > i),
+                        losses=int(i > n),
                         both_correct=n and i,
-                        both_missed=not (n or i),
+                        both_missed=int(not (n or i)),
                     )
                 stats.update(observation)
                 if t["key"] in same:
@@ -252,6 +252,15 @@ Skips count as misses. We ignore outer whitespace. If either flash was interrupt
 These descriptive results do not establish clinical benefit or safety.</p>"""
     if not total["scored"]:
         body += "<p><strong>No matched readings to score.</strong></p>"
+    else:
+        body += (
+            "<h2>Exact readings across matched pairs</h2><p>"
+            + " · ".join(
+                f"{label} {total[key]} / {total['scored']} ({total[key] / total['scored']:.1%})"
+                for label, key in (("Inter", "inter_exact"), ("Nova", "nova_exact"))
+            )
+            + "</p>"
+        )
     body += "<h2>Groups</h2>" + table(
         "groups",
         [
