@@ -1,0 +1,44 @@
+{
+  "rows": 583,
+  "faces": [
+    "HippocraticResearch-Regular",
+    "HippocraticResearch-Regular",
+    "HippocraticResearch-Bold",
+    "HippocraticResearch-Bold"
+  ],
+  "issues": [
+    [
+      "maude-1456887",
+      "ehr",
+      true,
+      [
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-18654",
+      "pack",
+      true,
+      [
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-559503",
+      "film",
+      true,
+      [
+        "outsideBox"
+      ]
+    ]
+  ]
+}

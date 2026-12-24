@@ -1,5 +1,11 @@
 # Hippocratic
 
+[Research preview and benchmark](research-site/README.md) · [Compact 0.501](fonts/compact/HippocraticResearch.zip) · [Research 0.500](fonts/research/HippocraticResearch.zip)
+
+Run `cd research-site && npm ci && npm run dev` for the standalone preview. The development searches use `OMP_THREAD_LIMIT=1 .venv/bin/python vision/research_design.py`, then `.venv/bin/python vision/research_fit.py` and `OMP_THREAD_LIMIT=1 .venv/bin/python vision/research_compact.py` with the existing study assets. The public directory contains frozen copies of the evaluation builds. Neither trial replaces Nova.
+
+## Earlier evaluation kit
+
 [Download Nova 0.400 RC1 with 142 offline comparisons](fonts/nova/HippocraticNova-0.400-rc1.zip) · [Fonts only](fonts/nova/HippocraticNova.zip) · [Font license](fonts/nova/OFL.txt)
 
 Extract the full archive and open `index.html`. The evaluation kit includes installation, fallback and rollback guidance, full scenes, exact model inputs, transcriptions, sources and file checksums. Nova scored **269/284** against **270/284** for Inter on held-out machine readings. Clinical benefit and human superiority remain unproven.
