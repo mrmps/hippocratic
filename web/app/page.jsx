@@ -81,6 +81,7 @@ export default async function Page({searchParams}) {
   const rows=await loadCases(ids,cropped,stats)
   return <main>
     <nav><strong>Hippocratic</strong>
+      <Link variant="muted" href="/read">Reading test</Link>
       <Link aria-current={!ids&&!stats?'page':undefined} variant={ids||stats?'muted':'default'} href={cropped||ids?"/":"/?input=scene"}>Clinical cases</Link>
       <Link aria-current={ids?'page':undefined} variant={ids?'default':'muted'} href="/?view=ids">Identifier tests</Link>
       <Link aria-current={stats?'page':undefined} variant={stats?'default':'muted'} href={"/?view=stats"+mode}>Full results</Link>

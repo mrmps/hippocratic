@@ -6,6 +6,14 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Blind reading test
+
+Open [the timed test](http://127.0.0.1:3417/read). Focus on the orange box, press Space or select Show image, then type the boxed text and press Enter. Capitalization, punctuation and internal spaces count. The default is 12 simulated clinical scenes at 350 ms each, shown once per font. Half start with Nova. The second block shuffles the repeats with at least half a block between presentations. New sessions favor previously unseen text.
+
+Both readings are excluded if the display changes during a flash, the scene width changes between readings or the measured duration differs by more than 40 ms. A skip counts as a miss. Compare first presentations separately to check for recall. Results describe one reader and session. The last 20 completed sessions stay in browser storage. Download JSON for offline analysis.
+
+With the server running, run `.venv/bin/python vision/check_read.py` to check desktop and mobile in isolated browsers. The screenshots, timing report and scripted answers under `dist/read-check` are synthetic QA data.
+
 ## Hippocratic Nova 0.400
 
 [Experimental font kit](fonts/nova/HippocraticNova.zip) · [Inter comparison](http://127.0.0.1:3417/?review=held) · [Held-out wins](http://127.0.0.1:3417/?review=held-win) · [Held-out regressions](http://127.0.0.1:3417/?review=held-loss) · [Scores](vision/nova-results.json) · [All search readings](artifacts/interlab/search.csv.gz)
