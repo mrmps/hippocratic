@@ -39,6 +39,10 @@ for (const [trial, folder] of [['g01','shape'], ['g02','shape2']]) {
   if (existsSync(review)) copyFileSync(review, join(target, trial + '.html'))
 }
 
+for (const [name, folder] of [['g03','transfer'], ['g04','transfer4']]) {
+  copyFileSync(join(root, 'artifacts', folder, 'index.html'), join(target, name + '.html'))
+}
+
 const confusions = join(root, 'artifacts/confusions/index.html')
 if (existsSync(confusions)) copyFileSync(confusions, join(target, 'confusions.html'))
 

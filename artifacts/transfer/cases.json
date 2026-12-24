@@ -1,0 +1,374 @@
+[
+  {
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1357884",
+    "text": "50.1 ML/HR",
+    "misread": "501 ML/HR",
+    "setting": "Nutrition bag label",
+    "role": "Reader unspecified",
+    "note": "The pharmacy reported a missed point on a printed rate label. The report states both values. Unit case normalized.",
+    "kind": "Label"
+  },
+  {
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:17930629",
+    "text": "X4364",
+    "misread": "X4636",
+    "setting": "Returned package",
+    "role": "Reader unspecified",
+    "note": "A follow-up corrected the lot number after a label misread. This is a traceability error, not a patient reading.",
+    "kind": "Label"
+  },
+  {
+    "text": "28",
+    "misread": "82",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:682192",
+    "role": "Family member",
+    "setting": "Glucose meter",
+    "note": "A family member read 82. Meter memory showed 28 for the same test.",
+    "kind": "Meter"
+  },
+  {
+    "text": "HI",
+    "misread": "41",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:10276489",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "A carrying case partly covered the display. The user read the high glucose alert as 41.",
+    "kind": "Meter"
+  },
+  {
+    "text": "121",
+    "misread": "221",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1821904",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "The patient reported reading the first digit as 2 on a meter with a display problem.",
+    "kind": "Meter"
+  },
+  {
+    "text": "16.4",
+    "misread": "164",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:556450",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Suspected unit mix-up. The patient interpreted 16.4 as 164 mg/dL.",
+    "kind": "Meter"
+  },
+  {
+    "text": "VFEND",
+    "misread": "Venofer",
+    "source": "https://pharmacytimes.com/publications/issue/2016/september2016/mix-ups-among-v-drugs",
+    "role": "Pharmacy technician",
+    "setting": "Printed IV label",
+    "note": "Mix-Ups Among V Drugs. The technician recognized shared letters on a newly printed label and read the wrong brand.",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "0.6 mg",
+    "misread": "0.8 mg",
+    "source": "https://www.pharmacytimes.com/view/be-wary-of-the-wrong-dosing-unit-being-used-in-directions",
+    "role": "Pharmacy staff",
+    "setting": "Faxed prescription",
+    "note": "Somatropin case, figure. Fax noise obscured the 6 in the dose field.",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "12/6",
+    "misread": "12/8",
+    "source": "https://www.pharmacytimes.com/view/be-wary-of-the-wrong-dosing-unit-being-used-in-directions",
+    "role": "Pharmacy staff",
+    "setting": "Faxed start date",
+    "note": "Somatropin case, figure. The same fax distorted the final digit of the start date, which staff entered incorrectly.",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "Dilaudid IR",
+    "misread": "Dilaudid IV",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2018-05-DoNotUseList.pdf",
+    "role": "Reader unspecified",
+    "setting": "Medication order",
+    "note": "A formulation suffix was read as an intravenous route. The report does not specify the medium.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "QID & PRN",
+    "misread": "QID PRN",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2018-05-DoNotUseList.pdf",
+    "role": "Practitioner",
+    "setting": "Dosing instructions",
+    "note": "The practitioner missed the ampersand. The report does not specify the medium.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "Sinequan",
+    "misread": "Singulair",
+    "source": "https://www.pharmacytimes.com/view/2005-08-9751",
+    "role": "Pharmacy staff",
+    "setting": "Prescription",
+    "note": "The pharmacy reported several such readings. The prescription format was unspecified.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": ".09 mg",
+    "misread": "0.9 mg",
+    "source": "https://www.medscape.com/viewarticle/407005_3",
+    "role": "Reader unspecified",
+    "setting": "Digoxin dose",
+    "note": "A mortality review reports a tenfold digoxin misreading. The medium was unspecified.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "800 mg",
+    "misread": "300 mg",
+    "source": "https://www.pharmacytimes.com/view/2004-07-8054",
+    "role": "Pharmacist",
+    "setting": "Faxed Neurontin order",
+    "note": "A cropped left edge made the 8 resemble a 3.",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "40 mg",
+    "misread": "10 mg",
+    "source": "https://www.pharmacytimes.com/view/2004-07-8054",
+    "role": "Pharmacist",
+    "setting": "Faxed Monopril order",
+    "note": "A streak ran through the 4.",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "20/12.5 mg",
+    "misread": "20/25 mg",
+    "source": "https://www.pharmacytimes.com/view/2004-07-8054",
+    "role": "Pharmacist",
+    "setting": "Faxed combination drug order",
+    "note": "A gap erased a 1 and the pharmacist took the decimal for a stray mark.",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "INCRUSE ELLIPTA",
+    "misread": "Increase Ellipta",
+    "source": "https://www.ismp.org/sites/default/files/attachments/2018-04/LTC201704.pdf",
+    "role": "Pharmacist",
+    "setting": "Discharge order",
+    "note": "The pharmacist read the brand as an instruction. The original format was unspecified.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "Narcan",
+    "misread": "Norcuron",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199218/",
+    "role": "Pharmacist",
+    "setting": "Transcribed order",
+    "note": "A pharmacist misread a correctly transcribed verbal order. The medium was unspecified.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "8 units",
+    "misread": "80 units",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200506_30.aspx",
+    "role": "Pharmacist",
+    "setting": "Parenteral nutrition order",
+    "note": "The pharmacist misread the insulin dose. The report gives the quantities without reproducing the original abbreviation.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "0.25 mg",
+    "misread": "0.75 mg",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2011-03-MedicationIncidentsInvolvingDigoxin.pdf",
+    "role": "Pharmacist and technician",
+    "setting": "Digoxin prescription",
+    "note": "ISMP Canada digoxin case. Both readers mistook 2 for 7.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "1 month",
+    "misread": "1 year",
+    "source": "https://www.shotuk.org/wp-content/uploads/2025/09/10.-Summary-of-Events-originating-in-the-Hospital-Transfusion-Laboratory-2012.pdf",
+    "role": "Laboratory staff",
+    "setting": "Neonatal blood request",
+    "note": "SHOT 2012, chapter 10. Staff misread the age. Units are normalized here.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "PT",
+    "misread": "PTT",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/200909_93.pdf",
+    "role": "Nurse",
+    "setting": "Heparin monitoring",
+    "note": "Pennsylvania Patient Safety Advisory, September 2009. The nurse used the PT result to titrate heparin.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "MgSo4 2g",
+    "misread": "MSO4 2 mg",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Clerk and nurse",
+    "setting": "Magnesium order",
+    "note": "Pennsylvania advisory, magnesium sulfate case. Both readers interpreted the order as morphine.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": ".2-.4 mg",
+    "misread": "2-4 mg",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Nurse",
+    "setting": "Hydromorphone dose",
+    "note": "Pennsylvania advisory, Dilaudid case. The nurse noticed the error after the first dose.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "20 units",
+    "misread": "200 units",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/201003_home.pdf",
+    "role": "Pharmacist",
+    "setting": "Insulin order",
+    "note": "Pennsylvania advisory, March 2010, Lantus case. The pharmacist entered ten times the dose.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "4 IU",
+    "misread": "41 units",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf",
+    "role": "Order reader",
+    "setting": "Insulin order",
+    "note": "ISMP Canada, reference 4. The reader interpreted IU as 1.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "25 mg od",
+    "misread": "25 mg TID",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2010-01-CancerChemotherapyAgents.pdf",
+    "role": "Dispenser",
+    "setting": "Cancer therapy order",
+    "note": "ISMP Canada cancer chemotherapy report. The misread frequency persisted for about four months.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "Zetia",
+    "misread": "Bextra",
+    "source": "https://www.pharmacytimes.com/view/2005-08-9751",
+    "role": "Order reader",
+    "setting": "Medication order",
+    "note": "Mix-ups Involving Zetia. The report describes a separate order interpreted as Bextra.",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "clomiphene",
+    "misread": "clomipramine",
+    "medium": "unspecified",
+    "role": "Pharmacist",
+    "setting": "Fertility prescription",
+    "note": "The pharmacist reported reading the wrong drug name while processing the prescription.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2024/22hdc01295/",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "4.5mg",
+    "misread": "4.5ml",
+    "medium": "unspecified",
+    "role": "Trainee pharmacy technician",
+    "setting": "Steroid prescription",
+    "note": "The technician described confusing the units while entering the dose for a label.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2024/23hdc01508/",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "10mg/10ml",
+    "misread": "10mg/ml",
+    "medium": "unspecified",
+    "role": "Pharmacy staff",
+    "setting": "Baclofen prescription",
+    "note": "The reader reported misreading the concentration before preparing the mixture.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2016/15hdc00183/",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "Rolin",
+    "misread": "Ropin",
+    "medium": "unspecified",
+    "role": "Pharmacist",
+    "setting": "Final prescription check",
+    "note": "The pharmacist said the brand name was misread during verification.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2021/20hdc00036/",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "levomepromazine",
+    "misread": "levetiracetam",
+    "medium": "label",
+    "role": "Nurse",
+    "setting": "Medication box",
+    "note": "A nurse read the name on the box as the anticonvulsant she expected.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2023/21hdc01173/",
+    "kind": "Printed or faxed"
+  },
+  {
+    "text": "Monday",
+    "misread": "morning",
+    "source": "https://www.cjhp-online.ca/index.php/cjhp/article/download/67/64/262",
+    "role": "Patient",
+    "setting": "Prescription bottle",
+    "note": "A patient misread the day of the week on a methotrexate bottle as a time of day. The article recounts an earlier report.",
+    "medium": "unspecified",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "30\"",
+    "misread": "30 cc",
+    "setting": "Pediatric prescription",
+    "note": "Ohio board newsletter, November 2004. The pharmacist read the double mark as a volume unit. The prescriber intended a time interval.",
+    "source": "https://www.pharmacy.ohio.gov/documents/pubs/newsletter/2004%20(archived)/state%20board%20newsletter%20(nov%202004).htm",
+    "medium": "unspecified",
+    "role": "Pharmacist",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "Haldol .5 mg",
+    "misread": "Haldol 5 mg",
+    "setting": "Prescription dose",
+    "note": "Ohio board newsletter, August 2005. The pharmacy dispensed a tenfold dose after a missed decimal point.",
+    "source": "https://www.pharmacy.ohio.gov/documents/pubs/newsletter/2005%20(archived)/state%20board%20newsletter%20(aug%202005).htm",
+    "medium": "unspecified",
+    "role": "Pharmacy staff",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "Risperdal .5 mg",
+    "misread": "Risperdal 5 mg",
+    "setting": "Prescription dose",
+    "note": "Ohio board newsletter, August 2005. The report attributes repeated tenfold doses to an overlooked point.",
+    "source": "https://www.pharmacy.ohio.gov/documents/pubs/newsletter/2005%20(archived)/state%20board%20newsletter%20(aug%202005).htm",
+    "medium": "unspecified",
+    "role": "Prescription reader",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "3 mg in 10 ml",
+    "misread": "30 mg in 10 ml",
+    "medium": "unspecified",
+    "role": "Nurse and junior doctor",
+    "setting": "Epidural prescription",
+    "note": "NHS chapter 3, case 5 describes both readers making the same tenfold diamorphine error.",
+    "source": "https://www.nicpld.org/courses/fp/learning/assets/DHBuildingSaferNHSPatients.pdf",
+    "kind": "Medium unclear"
+  },
+  {
+    "text": "6 IU",
+    "misread": "61 U",
+    "medium": "label",
+    "role": "Reader unspecified",
+    "setting": "Insulin label and medication record",
+    "note": "NHS chapter 3, case 6 reports this misreading in two nursing homes. The abbreviation appeared on both the label and administration record.",
+    "source": "https://www.nicpld.org/courses/fp/learning/assets/DHBuildingSaferNHSPatients.pdf",
+    "kind": "Label"
+  },
+  {
+    "text": "ISMN",
+    "misread": "Istin",
+    "medium": "unspecified",
+    "role": "General practitioner",
+    "setting": "Discharge referral letter",
+    "note": "NHS chapter 3, case 8 describes an abbreviation mistaken for a drug brand.",
+    "source": "https://www.nicpld.org/courses/fp/learning/assets/DHBuildingSaferNHSPatients.pdf",
+    "kind": "Medium unclear"
+  }
+]

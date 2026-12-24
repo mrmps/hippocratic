@@ -14,6 +14,35 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Glyph transfer trials
+
+[Clinical comparisons](http://127.0.0.1:3417/g03.html) · [Meter digits](http://127.0.0.1:3417/g04.html) · [Specimen](artifacts/transfer/specimen.png)
+
+Two three-round searches tested 410 distinct designs for I, 1 and the decimal point. G03 used five previously reproduced pairs. On [40 additional reconstructed fields](artifacts/transfer/cases.json), G03 and Inter tied on Tesseract (134/160), Qwen 0.8B (40/40) and Qwen 2B (39/40). Neither font reproduced the specific reported substitutions. G03 improved exact reads on synthetic CT markers, especially in isolation. The original medium is unclear for 26 of the 40 fields.
+
+G04 added two substitutions reproduced with Arial on the first panel. Its separate test reuses 17 meter fields from the [101 reference comparisons](artifacts/transfer/reference.json), which also include handwriting and research examples. On the digits alone Tesseract scored G04 65/68, Inter 63/68 and G02 66/68. Both Qwen sizes read all 17 correctly in every font. These are repeat views of reconstructed text, not independent incidents or clinician outcomes. Both trials retained the known clipping issue in the maude-17564476 EHR scene. Neither replaces the release font.
+
+To replay with the local MLX cache, fonts, OCR dependencies and Next server ready, run from the repository root. Each trial saves its search, selection, model outputs, stats and review under `artifacts/transfer` or `artifacts/transfer4`.
+
+```sh
+export OMP_THREAD_LIMIT=1
+for trial in G03 G04; do
+  export TRANSFER_TRIAL="$trial"
+  .venv/bin/python vision/transfer.py
+  set -- cases synthetic context
+  if [ "$trial" = G04 ]; then set -- meter; fi
+  for panel do
+    .venv/bin/python vision/transfer_run.py "$panel"
+    dist/vision-env/bin/python vision/transfer_run.py "$panel" --vlm
+    dist/vision-env/bin/python vision/transfer_run.py "$panel" --vlm --2b
+  done
+  .venv/bin/python vision/transfer_fit.py
+  .venv/bin/python vision/transfer_report.py
+done
+node web/prepare.mjs
+.venv/bin/python vision/check_transfer.py
+```
+
 ## Exact clinical misreadings
 
 [Review all pairs](http://127.0.0.1:3417/confusions.html) · [Offline report](artifacts/confusions/index.html) · [Source records](vision/confusions.json) · [Outputs](artifacts/confusions/results.json)

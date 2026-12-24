@@ -1,0 +1,322 @@
+[
+  {
+    "text": "I77",
+    "misread": "177",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I13",
+    "misread": "113",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I58",
+    "misread": "158",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I66",
+    "misread": "166",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I47",
+    "misread": "147",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I15",
+    "misread": "115",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I67",
+    "misread": "167",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I27",
+    "misread": "127",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I75",
+    "misread": "175",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I31",
+    "misread": "131",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I39",
+    "misread": "139",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I42",
+    "misread": "142",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I72",
+    "misread": "172",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I21",
+    "misread": "121",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I37",
+    "misread": "137",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I86",
+    "misread": "186",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I51",
+    "misread": "151",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I68",
+    "misread": "168",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I71",
+    "misread": "171",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I28",
+    "misread": "128",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I63",
+    "misread": "163",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I12",
+    "misread": "112",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I98",
+    "misread": "198",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I90",
+    "misread": "190",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I11",
+    "misread": "111",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I82",
+    "misread": "182",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I22",
+    "misread": "122",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I88",
+    "misread": "188",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I83",
+    "misread": "183",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I24",
+    "misread": "124",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I40",
+    "misread": "140",
+    "kind": "CT marker"
+  },
+  {
+    "text": "I46",
+    "misread": "146",
+    "kind": "CT marker"
+  },
+  {
+    "text": "8.9",
+    "misread": "89",
+    "kind": "Decimal"
+  },
+  {
+    "text": "28.4",
+    "misread": "284",
+    "kind": "Decimal"
+  },
+  {
+    "text": "2.7",
+    "misread": "27",
+    "kind": "Decimal"
+  },
+  {
+    "text": "19.2",
+    "misread": "192",
+    "kind": "Decimal"
+  },
+  {
+    "text": "29.7",
+    "misread": "297",
+    "kind": "Decimal"
+  },
+  {
+    "text": "19.9",
+    "misread": "199",
+    "kind": "Decimal"
+  },
+  {
+    "text": "22.1",
+    "misread": "221",
+    "kind": "Decimal"
+  },
+  {
+    "text": "2.4",
+    "misread": "24",
+    "kind": "Decimal"
+  },
+  {
+    "text": "27.9",
+    "misread": "279",
+    "kind": "Decimal"
+  },
+  {
+    "text": "16.9",
+    "misread": "169",
+    "kind": "Decimal"
+  },
+  {
+    "text": "8.1",
+    "misread": "81",
+    "kind": "Decimal"
+  },
+  {
+    "text": "9.3",
+    "misread": "93",
+    "kind": "Decimal"
+  },
+  {
+    "text": "10.6",
+    "misread": "106",
+    "kind": "Decimal"
+  },
+  {
+    "text": "22.9",
+    "misread": "229",
+    "kind": "Decimal"
+  },
+  {
+    "text": "4.5",
+    "misread": "45",
+    "kind": "Decimal"
+  },
+  {
+    "text": "12.9",
+    "misread": "129",
+    "kind": "Decimal"
+  },
+  {
+    "text": "6.5",
+    "misread": "65",
+    "kind": "Decimal"
+  },
+  {
+    "text": "23.5",
+    "misread": "235",
+    "kind": "Decimal"
+  },
+  {
+    "text": "24.7",
+    "misread": "247",
+    "kind": "Decimal"
+  },
+  {
+    "text": "5.5",
+    "misread": "55",
+    "kind": "Decimal"
+  },
+  {
+    "text": "3.4",
+    "misread": "34",
+    "kind": "Decimal"
+  },
+  {
+    "text": "20.8",
+    "misread": "208",
+    "kind": "Decimal"
+  },
+  {
+    "text": "15.5",
+    "misread": "155",
+    "kind": "Decimal"
+  },
+  {
+    "text": "15.7",
+    "misread": "157",
+    "kind": "Decimal"
+  },
+  {
+    "text": "8.2",
+    "misread": "82",
+    "kind": "Decimal"
+  },
+  {
+    "text": "13.5",
+    "misread": "135",
+    "kind": "Decimal"
+  },
+  {
+    "text": "16.5",
+    "misread": "165",
+    "kind": "Decimal"
+  },
+  {
+    "text": "5.9",
+    "misread": "59",
+    "kind": "Decimal"
+  },
+  {
+    "text": "26.2",
+    "misread": "262",
+    "kind": "Decimal"
+  },
+  {
+    "text": "27.7",
+    "misread": "277",
+    "kind": "Decimal"
+  },
+  {
+    "text": "21.6",
+    "misread": "216",
+    "kind": "Decimal"
+  },
+  {
+    "text": "19.5",
+    "misread": "195",
+    "kind": "Decimal"
+  }
+]

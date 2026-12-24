@@ -46,9 +46,9 @@ def audit(job):
             dest.write_bytes(buf.getvalue())
 
 
-def trial_fonts(name, params, folder):
+def trial_fonts(name, params, folder, builder=design):
     for weight in [400, 700]:
-        f = design(params, weight)
+        f = builder(params, weight)
         for record in f["name"].names:
             style = "Regular" if weight == 400 else "Bold"
             family = "Hippocratic Trial " + name

@@ -1,0 +1,929 @@
+[
+  {
+    "text": "31.4",
+    "misread": "314",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:624911",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient saw the point but thought it appeared by mistake.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "30.0",
+    "misread": "300",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:420654",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient saw the decimal point but did not know what it meant.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "10.1 MMOL/L",
+    "misread": "101 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:662777",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient noticed the decimal point but interpreted the reading in the usual units.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "15.7 MMOL/L",
+    "misread": "157 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:645059",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient recalled seeing 15.7 and taking it to mean 157. Support confirmed the meter setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "16.1 MMOL/L",
+    "misread": "161 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:538052",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient reported several readings in which the decimal point was dropped.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "18.2 MMOL/L",
+    "misread": "182 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:513197",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted the result as 182 before troubleshooting revealed the unit setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "5.4 MMOL/L",
+    "misread": "54 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:772389",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user reported changing their diet after reading 5.4 as 54.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "28.5 MMOL/L",
+    "misread": "285 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:582510",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient assumed the displayed result was 285 in the expected units.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "10.6 MMOL/L",
+    "misread": "106 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:634628",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient omitted the decimal point on a morning reading and again before lunch.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "81 MG/DL",
+    "misread": "8.1 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:544614",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient thought heat had caused a decimal point to disappear.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "300 MG/DL",
+    "misread": "30 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:829020",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user read 300 as 30 after the meter changed units.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "3.0 MMOL/L",
+    "misread": "30 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:669981",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. A relative reported that 3.0 was read as 30 after a battery change.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "18.1 MMOL/L",
+    "misread": "181 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:762492",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted a fasting reading as 181. Support confirmed the meter setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "13.4 MMOL/L",
+    "misread": "134 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:524044",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The reading was taken as 134 during a comparison at a doctor's office.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "17.2 MMOL/L",
+    "misread": "172 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1020934",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient dropped the decimal point on two readings that day.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "185 MG/DL",
+    "misread": "18.5 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:596869",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted the noon reading as 18.5. A nurse later confirmed the meter setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "197 MG/DL",
+    "misread": "19.7 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:390295",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient expected a decimal point and read the bedtime result as 19.7.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "320 MG/DL",
+    "misread": "32.0 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:765056",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient expected a decimal point and took a repeat reading of 320 to mean 32.0.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "58 MG/DL",
+    "misread": "58 MMOL/L",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:831216",
+    "note": "Unit interpretation only. The digits stayed the same. The report spells the mistaken unit as MMOI/L, normalized here to mmol/L.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "11.5 MMOL/L",
+    "misread": "115 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:620176",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. Meter memory included 11.5, which the patient took to mean 115.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "44 MG/DL",
+    "misread": "44 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:612325",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The digits stayed the same. A support representative confirmed the meter setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "141 MG/DL",
+    "misread": "14.1 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:902848",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user reported a high result. Troubleshooting identified the unit setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "386 MG/DL",
+    "misread": "38.6 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:552314",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user expected a different unit and supplied a decimal point.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "21 MG/DL",
+    "misread": "21.0 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:648969",
+    "role": "Nurse",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. A nurse took the result to mean 21.0 in the expected unit.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "229 MG/DL",
+    "misread": "22.9 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:8844724",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted the result in a different unit after buying a new meter.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "18.7",
+    "misread": "1.87 GRAMS",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:591123",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The report describes the user's interpretation in grams without specifying a denominator.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "14.6 MMOL/L",
+    "misread": "146 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:563674",
+    "role": "Family member",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient's spouse did not notice the decimal point and reported 146.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "7.9 MMOL/L",
+    "misread": "79 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:643652",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient reported seeing the decimal point but taking the result as 79.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "250",
+    "misread": "052",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1613834",
+    "role": "Nurse",
+    "setting": "Glucose meter",
+    "note": "During an emergency, a nurse reportedly read the hospital meter upside down.",
+    "kind": "Orientation"
+  },
+  {
+    "text": "11.6",
+    "misread": "116",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:683949",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user took 11.6 to mean 116 mg/dL before support helped change the setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "5.5 MMOL/L",
+    "misread": "55 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:609456",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted 5.5 as 55. Support confirmed the meter setting.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "2.2 MMOL/L",
+    "misread": "22 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:399738",
+    "role": "Family member",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. A family member took the reading as 22 before the meter setting was changed.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "21.0 MMOL/L",
+    "misread": "210 MG/DL",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:3473435",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted the result in the units used on a previous meter.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "402 MG/DL",
+    "misread": "40.2 MMOL/L",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:910515",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient recorded 40.2 in a logbook after the meter displayed 402.",
+    "kind": "Unit interpretation"
+  },
+  {
+    "text": "100 units/ml 15 units",
+    "misread": "100 units",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/201003_home.pdf",
+    "role": "Nurse",
+    "setting": "Printed medication list",
+    "note": "Pennsylvania Patient Safety Advisory, March 2010, Lantus reconciliation case. The nurse took the concentration for the dose.",
+    "kind": "Field interpretation"
+  },
+  {
+    "text": "45%",
+    "misread": "45 g/L",
+    "source": "https://www.shotuk.org/wp-content/uploads/2024/10/11.-Avoidable-Delayed-and-Under-or-Overtransfusion-ADU-Full-Chapter-1.pdf",
+    "role": "Doctor",
+    "setting": "Point-of-care result",
+    "note": "SHOT 2017, case 11d.4. The doctor reported a percentage as haemoglobin. Units are normalized here.",
+    "kind": "Field interpretation"
+  },
+  {
+    "text": "+20",
+    "misread": "12.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3178144/",
+    "role": "Three theatre staff",
+    "setting": "Handwritten lens power",
+    "note": "Results, handwritten transcription errors. Three staff read the same intraocular lens power incorrectly.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "20x10⁹/L",
+    "misread": "70x10⁹/L",
+    "source": "https://www.shotuk.org/wp-content/uploads/2025/07/12.-Avoidable-Transfusions-2024.pdf",
+    "role": "Resident doctor",
+    "setting": "Handwritten platelet threshold",
+    "note": "SHOT 2024, case 12.1. The doctor misread the threshold in the consultant’s plan.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "4.0 mg/kg",
+    "misread": "40 mg/kg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2826900/",
+    "role": "Physician",
+    "setting": "Handwritten dose note",
+    "note": "Cyclophosphamide near miss. The physician overlooked the point in his own note.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "vancomycin",
+    "misread": "vecuronium",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2799135/",
+    "role": "Pharmacist",
+    "setting": "Faxed handwritten order",
+    "note": "Neuromuscular blocker report, vancomycin case. The pharmacist entered the wrong name from a fax.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "VICODIN RS",
+    "misread": "VICODIN ES",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Documents/200412_17.pdf",
+    "role": "Pharmacist and technician",
+    "setting": "Handwritten suffix",
+    "note": "Pennsylvania Patient Safety Advisory, December 2004, reference 6. The prescriber confirmed RS meant regular strength.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "↑",
+    "misread": "1",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200503_19.aspx",
+    "role": "Pharmacy staff",
+    "setting": "Handwritten order",
+    "note": "Diovan case. Pharmacy staff took the increase arrow for a digit.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "&8U",
+    "misread": "28 units",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf",
+    "role": "Dispenser",
+    "setting": "Handwritten insulin order",
+    "note": "ISMP Canada, reference 5. The evening dose picked up an extra digit from the ampersand.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "7u",
+    "misread": "70",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/201003_home.pdf",
+    "role": "Physician",
+    "setting": "Transfer order",
+    "note": "Pennsylvania Patient Safety Advisory, March 2010. The physician read a tightly spaced u as zero.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "15 mg",
+    "misread": "150 mg",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4521682",
+    "role": "Nursing staff",
+    "setting": "Handwritten rivaroxaban order",
+    "note": "Case report. Nurses administered twice-daily doses at ten times the prescribed amount.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Tegretol 300 mg",
+    "misread": "Tegretol 1300 mg",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/Pages/200609_19.aspx",
+    "role": "Reader unspecified",
+    "setting": "Handwritten transfer order",
+    "note": "The last letter was too close to the dose.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "ZYRTEC",
+    "misread": "ZYPREXA",
+    "source": "https://psnet.ahrq.gov/web-mm/2-week-itch",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "A pharmacist dispensed olanzapine in place of cetirizine.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "FORADIL",
+    "misread": "TORADOL",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/200412_07.pdf",
+    "role": "Reader unspecified",
+    "setting": "Handwritten order",
+    "note": "A bronchodilator name was mistaken for an analgesic.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "6u",
+    "misread": "60",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2006-04Abbr.pdf",
+    "role": "Reader unspecified",
+    "setting": "Written insulin order",
+    "note": "The unit abbreviation was taken for a zero.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "TAC",
+    "misread": "TAZ",
+    "source": "https://www.pharmacytimes.com/view/ambiguous-and-dangerous-abbreviations-",
+    "role": "Pharmacy technician",
+    "setting": "Handwritten cream order",
+    "note": "The crossbar on the A and the following C resembled a Z.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Cardura",
+    "misread": "Coumadin",
+    "source": "https://www.pharmacytimes.com/view/2007-11-8277",
+    "role": "Reader unspecified",
+    "setting": "Faxed handwritten order",
+    "note": "A long-term care pharmacy dispensed warfarin.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Avandia",
+    "misread": "Coumadin",
+    "source": "https://www.pharmacytimes.com/view/2007-11-8277",
+    "role": "Reader unspecified",
+    "setting": "Handwritten prescription",
+    "note": "A community pharmacy dispensed warfarin instead of rosiglitazone.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "clonazePAM",
+    "misread": "LORazepam",
+    "source": "https://www.ismp.org/sites/default/files/attachments/2018-04/LTC201510.pdf",
+    "role": "Pharmacy staff",
+    "setting": "Handwritten order",
+    "note": "A nurse intercepted the substitution at a long-term care facility.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "lamotrigine 100 mg",
+    "misread": "levothyroxine 100 mcg",
+    "source": "https://www.pharmacytimes.com/view/2008-10-8735",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "The pharmacist misread both the name and unit.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Lodine",
+    "misread": "codeine",
+    "source": "https://www.pharmacytimes.com/view/2008-10-8735",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "The pharmacist called to clarify an incomplete prescription and learned the intended drug.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Rythmol 150 mg",
+    "misread": "Synthroid 150 mcg",
+    "source": "https://www.pharmacytimes.com/view/5-interesting-medication-case-reports---part-5",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "The pharmacist attributed the substitution to unclear handwriting on the copy.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "metolazone",
+    "misread": "methotrexate",
+    "source": "https://www.pharmacytimes.com/view/high-alert-medications-involved-in-wrong--drug-errors",
+    "role": "Pharmacy technician",
+    "setting": "Written prescription",
+    "note": "The technician read a diuretic name as methotrexate. A second pharmacist caught the error.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Amoxil",
+    "misread": "Daonil",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295/",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "A review cites a court case concerning illegibility and dispensing of an antidiabetic drug.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "dudodil",
+    "misread": "daonil",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295/",
+    "role": "Reader unspecified",
+    "setting": "Written prescription",
+    "note": "A review recounts an incident in India. The spelling follows the published report.",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Duphalac",
+    "misread": "Duphaston",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 18 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Duphaston",
+    "misread": "Duphalac",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 7 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Duphaston",
+    "misread": "Domperidone",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 4 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Duphaston",
+    "misread": "Dostinex",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 4 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Duphaston",
+    "misread": "Doliprane",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 1 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Duphaston",
+    "misread": "Dulcolax",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 1 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Duphaston",
+    "misread": "Dexamethasone",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 1 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Folic acid",
+    "misread": "Glovit-cal",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 13 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Folic acid",
+    "misread": "Glibenclamide",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 5 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Folic acid",
+    "misread": "Paracetamol",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 2 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Utrogestan",
+    "misread": "Clarithromycin",
+    "source": "https://www.easpublisher.com/media/features_articles/EASJPP_73_73-82_FT_ipN6iwo.pdf",
+    "role": "Community pharmacist",
+    "setting": "Simulated patient",
+    "note": "Table 5. Pharmacists dispensed this alternative in 9 simulated encounters with handwritten prescriptions.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Prexum",
+    "misread": "Diazepam",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295",
+    "role": "Pharmacy staff",
+    "setting": "Prescription reading study",
+    "note": "Section 4.2, prescription 1. Staff interpreted a handwritten prescription in a study questionnaire.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Prexum",
+    "misread": "Lorazepam",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295",
+    "role": "Pharmacy staff",
+    "setting": "Prescription reading study",
+    "note": "Section 4.2, prescription 1. Staff interpreted a handwritten prescription in a study questionnaire.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "4 mg",
+    "misread": "4 g",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295",
+    "role": "Pharmacy staff",
+    "setting": "Prescription reading study",
+    "note": "Section 4.2, prescription 1. Staff interpreted a handwritten prescription in a study questionnaire.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "30",
+    "misread": "20",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295",
+    "role": "Pharmacy staff",
+    "setting": "Prescription reading study",
+    "note": "Section 4.2, prescription 1. Staff interpreted a handwritten prescription in a study questionnaire.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Prednisone",
+    "misread": "Ridaq",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9609295",
+    "role": "Pharmacy staff",
+    "setting": "Prescription reading study",
+    "note": "Section 4.2, prescription 2. Staff interpreted a handwritten prescription in a study questionnaire.",
+    "kind": "Reading study"
+  },
+  {
+    "text": "DEFIB FAULT 95",
+    "misread": "95 joules",
+    "role": "Clinician",
+    "setting": "Defibrillator display",
+    "note": "The clinician took an error code for the delivered shock energy. Bench testing reproduced the message without energy delivery.",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:8232710",
+    "kind": "Device interpretation"
+  },
+  {
+    "text": "11 %Q",
+    "misread": "1.1 INR",
+    "role": "Patient",
+    "setting": "Coagulation meter",
+    "note": "Meter memory confirmed the result. The patient added a decimal point and reported a different unit.",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:17346642",
+    "kind": "Device interpretation"
+  },
+  {
+    "text": "LABETALOL",
+    "misread": "Largactil",
+    "medium": "handwritten",
+    "role": "Pharmacy staff",
+    "setting": "Handwritten prescription",
+    "note": "Three staff members misread a handwritten drug name. The report notes the B resembled an R.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2007/06hdc12613-decision/",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "tramadol",
+    "misread": "Trandate",
+    "medium": "handwritten",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "The pharmacist described mistaking the pain medication for the blood pressure medication.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2005/04hdc11276/",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Sinemet 25/100",
+    "misread": "Sinemet 200/50",
+    "medium": "handwritten",
+    "role": "Pharmacist",
+    "setting": "Handwritten prescription",
+    "note": "The pharmacist misread the strength when generating the label.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2017/16hdc01764/",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "10mg",
+    "misread": "40mg",
+    "medium": "handwritten",
+    "role": "Doctor",
+    "setting": "Amended paper chart",
+    "note": "The doctor read an overwritten citalopram dose while preparing a discharge summary.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2017/16hdc00072/",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "NovoRapid FlexPen",
+    "misread": "NovoMix FlexPen",
+    "medium": "unspecified",
+    "role": "Pharmacy technician",
+    "setting": "Insulin prescription",
+    "note": "The technician recalled reading only Novo and Flex before selecting the product.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2017/16hdc01665/",
+    "kind": "Interpretation"
+  },
+  {
+    "text": "8.5mg",
+    "misread": "85mg",
+    "medium": "handwritten",
+    "role": "Two nurses",
+    "setting": "Codeine prescription",
+    "note": "Both nurses read 85 mg. The report describes an unclear decimal and a later amendment.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2015/13hdc00213/",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "1mg",
+    "misread": "2mg",
+    "medium": "unspecified",
+    "role": "Caregiver",
+    "setting": "Warfarin dose sheet",
+    "note": "The caregiver recalled seeing the weekday dose while checking a weekend dose.",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2019/16hdc01162/",
+    "kind": "Interpretation"
+  },
+  {
+    "text": "oxycodone 10 mg",
+    "misread": "OxyContin 10 mg",
+    "medium": "handwritten",
+    "role": "Pharmacy staff",
+    "setting": "Handwritten prescription",
+    "note": "A community pharmacy misinterpreted and dispensed the extended-release product.",
+    "source": "https://www.pharmacytimes.com/view/2007-06-6581",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "morphine 2 mg",
+    "misread": "morphine 8 mg",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2013-01_Intravenous_Phenytoin.pdf",
+    "role": "Order reader",
+    "setting": "Morphine prescription",
+    "note": "The prescriber wrote 2 over an existing 1. The overwritten digit was read as 8.",
+    "medium": "handwritten",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "WRF",
+    "misread": "Wed, Thurs, Fri",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2017-01-HospitalDischargePrescriptions.pdf",
+    "role": "Community pharmacist",
+    "setting": "Computer-generated discharge prescription",
+    "note": "Abbreviation interpretation. The hospital used WRF to indicate its daily warfarin administration time. A pharmacist took it to mean three days of the week.",
+    "medium": "printed",
+    "kind": "Interpretation"
+  },
+  {
+    "text": ".3ml",
+    "misread": "3ml",
+    "setting": "Infant prescription",
+    "note": "Irish PSI Zantac inquiry. The handwritten dose lacked a leading zero. The pharmacist overlooked the point and labelled the bottle for ten times the dose.",
+    "source": "https://www.psi.ie/practice-supports/practice-updates-and-learnings/learning-inquiries",
+    "medium": "handwritten",
+    "role": "Pharmacist",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "30mls",
+    "misread": "90mls",
+    "setting": "Methadone prescription",
+    "note": "Irish PSI methadone inquiry. The pharmacist dispensed the three-day total as the first supervised dose.",
+    "source": "https://www.psi.ie/practice-supports/practice-updates-and-learnings/learning-inquiries",
+    "medium": "unspecified",
+    "role": "Pharmacist",
+    "kind": "Interpretation"
+  },
+  {
+    "text": "Isordil",
+    "misread": "Plendil",
+    "setting": "Handwritten prescription",
+    "note": "North Carolina Medical Board account of a civil malpractice case. The pharmacist misread the drug name and retained the prescribed daily dose.",
+    "source": "https://www.ncmedboard.org/images/uploads/publications_uploads/no300.pdf",
+    "medium": "handwritten",
+    "role": "Pharmacist",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "750 mg",
+    "misread": "250 mg",
+    "medium": "handwritten",
+    "role": "Doctors, nurses and pharmacists",
+    "setting": "Reading study",
+    "note": "In Bloemfontein, 67% of 15 readers misread a cefuroxime dose on a real prescription. This was a reading task.",
+    "source": "https://www.tandfonline.com/doi/full/10.1080/20786190.2016.1254932",
+    "kind": "Reading study"
+  },
+  {
+    "text": "4 mg",
+    "misread": "40 mg",
+    "medium": "handwritten",
+    "role": "Doctors, nurses and pharmacists",
+    "setting": "Reading study",
+    "note": "In Bloemfontein, 20% of 15 readers misread an injectable lorazepam dose on a real prescription. This was a reading task.",
+    "source": "https://www.tandfonline.com/doi/full/10.1080/20786190.2016.1254932",
+    "kind": "Reading study"
+  },
+  {
+    "text": "Vantin",
+    "misread": "Motrin",
+    "medium": "handwritten",
+    "role": "Pharmacists",
+    "setting": "Written prescription",
+    "note": "Dispensing pharmacists and reviewing Ohio pharmacy board members made the same reading error.",
+    "source": "https://www.psqh.com/analysis/human-performance-limitations-in-medicine-a-cognitive-focus-part-2/",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "thyroxine 25 micrograms",
+    "misread": "methotrexate 2.5 mg",
+    "medium": "handwritten",
+    "role": "Reader unspecified",
+    "setting": "Discharge prescription",
+    "note": "NHS chapter 3, case 4 reports that an illegible prescription was read and dispensed as methotrexate.",
+    "source": "https://www.nicpld.org/courses/fp/learning/assets/DHBuildingSaferNHSPatients.pdf",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "just right side",
+    "misread": "bilateral",
+    "role": "Radiology staff",
+    "setting": "Handwritten rib order",
+    "note": "Pennsylvania advisory, June 2011. After imaging both sides, the technologist noticed the order specified only the right side.",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/201106_63.pdf",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "lumbar spine",
+    "misread": "cervical spine",
+    "role": "Radiology staff",
+    "setting": "Handwritten X-ray order",
+    "note": "Pennsylvania advisory, June 2011. Emergency staff clarified which spinal region the unclear order specified after the image was taken.",
+    "source": "https://patientsafety.pa.gov/ADVISORIES/documents/201106_63.pdf",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "Desyrel 50 mg",
+    "misread": "Seroquel 50 mg",
+    "role": "Pharmacy staff",
+    "setting": "Prescription name",
+    "note": "The ISMP figure documents a mistaken prescription. The patient questioned the cost before paying. The article discusses poor handwriting.",
+    "source": "https://www.pharmacytimes.com/view/brand-name-confusion",
+    "kind": "Handwriting"
+  },
+  {
+    "text": "sid",
+    "misread": "qid",
+    "role": "Pharmacy staff",
+    "setting": "Veterinary prescription",
+    "note": "A cat owner checked with the veterinarian after the pharmacy interpreted once daily as four times daily. The prescription medium was unspecified.",
+    "source": "https://www.pharmacytimes.com/view/2007-08-6685",
+    "kind": "Interpretation"
+  },
+  {
+    "text": "QOWEEK",
+    "misread": "every week",
+    "role": "Prescription reader",
+    "setting": "Electronic prescription",
+    "note": "The reader interpreted an electronic abbreviation for every other week as every week.",
+    "source": "https://www.pharmacytimes.com/view/2007-08-6685",
+    "kind": "Interpretation"
+  },
+  {
+    "text": "Opana 10 mg IR",
+    "misread": "Opana ER",
+    "role": "Pharmacy staff",
+    "setting": "Formulation suffix",
+    "note": "The pharmacy interpreted an unofficial immediate-release suffix as extended release. The medium was unspecified.",
+    "source": "https://www.pharmacytimes.com/view/2008-12-8475",
+    "kind": "Interpretation"
+  },
+  {
+    "text": "antibody screen: negative",
+    "misread": "D-negative",
+    "source": "https://www.shotuk.org/wp-content/uploads/2018/09/Chapter-15-Errors-Related-to-Information-Technology-IT.pdf",
+    "role": "Midwife",
+    "setting": "Antenatal blood results",
+    "note": "SHOT 2018, case 7.12. The midwife interpreted the negative antibody screen as a blood group result. The source quotes both phrases but does not specify the display medium.",
+    "medium": "unspecified",
+    "kind": "Field interpretation"
+  }
+]

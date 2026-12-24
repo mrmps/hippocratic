@@ -1,0 +1,189 @@
+[
+  {
+    "text": "31.4",
+    "misread": "314",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:624911",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient saw the point but thought it appeared by mistake.",
+    "kind": "Meter field",
+    "original": "31.4",
+    "interpretation": "314"
+  },
+  {
+    "text": "30.0",
+    "misread": "300",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:420654",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient saw the decimal point but did not know what it meant.",
+    "kind": "Meter field",
+    "original": "30.0",
+    "interpretation": "300"
+  },
+  {
+    "text": "10.1",
+    "misread": "101",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:662777",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient noticed the decimal point but interpreted the reading in the usual units.",
+    "kind": "Meter field",
+    "original": "10.1 MMOL/L",
+    "interpretation": "101 MG/DL"
+  },
+  {
+    "text": "28.5",
+    "misread": "285",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:582510",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient assumed the displayed result was 285 in the expected units.",
+    "kind": "Meter field",
+    "original": "28.5 MMOL/L",
+    "interpretation": "285 MG/DL"
+  },
+  {
+    "text": "3.0",
+    "misread": "30",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:669981",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. A relative reported that 3.0 was read as 30 after a battery change.",
+    "kind": "Meter field",
+    "original": "3.0 MMOL/L",
+    "interpretation": "30 MG/DL"
+  },
+  {
+    "text": "18.1",
+    "misread": "181",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:762492",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient interpreted a fasting reading as 181. Support confirmed the meter setting.",
+    "kind": "Meter field",
+    "original": "18.1 MMOL/L",
+    "interpretation": "181 MG/DL"
+  },
+  {
+    "text": "13.4",
+    "misread": "134",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:524044",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The reading was taken as 134 during a comparison at a doctor's office.",
+    "kind": "Meter field",
+    "original": "13.4 MMOL/L",
+    "interpretation": "134 MG/DL"
+  },
+  {
+    "text": "197",
+    "misread": "19.7",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:390295",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient expected a decimal point and read the bedtime result as 19.7.",
+    "kind": "Meter field",
+    "original": "197 MG/DL",
+    "interpretation": "19.7 MMOL/L"
+  },
+  {
+    "text": "320",
+    "misread": "32.0",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:765056",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient expected a decimal point and took a repeat reading of 320 to mean 32.0.",
+    "kind": "Meter field",
+    "original": "320 MG/DL",
+    "interpretation": "32.0 MMOL/L"
+  },
+  {
+    "text": "141",
+    "misread": "14.1",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:902848",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user reported a high result. Troubleshooting identified the unit setting.",
+    "kind": "Meter field",
+    "original": "141 MG/DL",
+    "interpretation": "14.1 MMOL/L"
+  },
+  {
+    "text": "386",
+    "misread": "38.6",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:552314",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user expected a different unit and supplied a decimal point.",
+    "kind": "Meter field",
+    "original": "386 MG/DL",
+    "interpretation": "38.6 MMOL/L"
+  },
+  {
+    "text": "21",
+    "misread": "21.0",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:648969",
+    "role": "Nurse",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. A nurse took the result to mean 21.0 in the expected unit.",
+    "kind": "Meter field",
+    "original": "21 MG/DL",
+    "interpretation": "21.0 MMOL/L"
+  },
+  {
+    "text": "18.7",
+    "misread": "1.87",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:591123",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The report describes the user's interpretation in grams without specifying a denominator.",
+    "kind": "Meter field",
+    "original": "18.7",
+    "interpretation": "1.87 GRAMS"
+  },
+  {
+    "text": "7.9",
+    "misread": "79",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:643652",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient reported seeing the decimal point but taking the result as 79.",
+    "kind": "Meter field",
+    "original": "7.9 MMOL/L",
+    "interpretation": "79 MG/DL"
+  },
+  {
+    "text": "11.6",
+    "misread": "116",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:683949",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The user took 11.6 to mean 116 mg/dL before support helped change the setting.",
+    "kind": "Meter field",
+    "original": "11.6",
+    "interpretation": "116"
+  },
+  {
+    "text": "2.2",
+    "misread": "22",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:399738",
+    "role": "Family member",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. A family member took the reading as 22 before the meter setting was changed.",
+    "kind": "Meter field",
+    "original": "2.2 MMOL/L",
+    "interpretation": "22 MG/DL"
+  },
+  {
+    "text": "402",
+    "misread": "40.2",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:910515",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "note": "Unit interpretation. The patient recorded 40.2 in a logbook after the meter displayed 402.",
+    "kind": "Meter field",
+    "original": "402 MG/DL",
+    "interpretation": "40.2 MMOL/L"
+  }
+]

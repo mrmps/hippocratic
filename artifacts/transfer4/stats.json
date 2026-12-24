@@ -1,0 +1,175 @@
+{
+  "cases": {
+    "2b": {
+      "Inter": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "G04": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "G02": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "Arial": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "08b": {
+      "Inter": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "G04": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "G02": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "Arial": {
+        "n": 17,
+        "counts": {
+          "correct": 17
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "ocr": {
+      "Inter": {
+        "n": 68,
+        "counts": {
+          "correct": 63,
+          "blank": 1,
+          "other": 3,
+          "swap": 1
+        },
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "G04": {
+        "n": 68,
+        "counts": {
+          "correct": 65,
+          "blank": 2,
+          "other": 1
+        },
+        "wins": 4,
+        "losses": 2,
+        "gain_pp": 2.94,
+        "interval_pp": [
+          -2.94,
+          8.82
+        ]
+      },
+      "G02": {
+        "n": 68,
+        "counts": {
+          "correct": 66,
+          "blank": 2
+        },
+        "wins": 5,
+        "losses": 2,
+        "gain_pp": 4.41,
+        "interval_pp": [
+          -1.47,
+          10.29
+        ]
+      },
+      "Arial": {
+        "n": 68,
+        "counts": {
+          "correct": 59,
+          "other": 2,
+          "blank": 5,
+          "swap": 2
+        },
+        "wins": 3,
+        "losses": 7,
+        "gain_pp": -5.88,
+        "interval_pp": [
+          -14.71,
+          2.94
+        ]
+      }
+    }
+  }
+}
