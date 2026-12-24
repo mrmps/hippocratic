@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hippocratic Nova · Evaluation kit</title>
+<link rel="stylesheet" href="fonts/nova.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:910px;padding:clamp(18px,5vw,52px);font:16px/1.52 system-ui;color:#152d30}
+h1,h2{letter-spacing:-.04em;line-height:1.13;margin:0}
+h1{font-size:clamp(35px,7vw,62px)}
+h2{font-size:25px;margin:30px 0 10px}
+p{margin:10px 0 16px;max-width:75ch}
+a{color:#006153;text-underline-offset:3px}
+section{background:#eaf5f1;padding:20px;border-radius:12px;font-size:clamp(20px,4vw,33px);line-height:1.45}
+section small{display:block;font:14px system-ui;color:#3c5b57;margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:clamp(13px,2vw,16px);font-variant-numeric:tabular-nums}
+th,td{padding:10px 4px;text-align:right;border-bottom:1px solid #dce7e3}
+th:first-child{text-align:left}
+pre{padding:12px;background:#f2f5f4;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+@media print{body{font-size:12px;padding:0}table,pre,section small{font-size:12px}section{font-size:22px}h1{font-size:35px}h2{font-size:19px;margin:14px 0 6px}p{margin:6px 0}th,td{padding:4px} @page{margin:16mm}}
+</style>
+<h1 class="hippocratic-nova">Hippocratic Nova</h1>
+<p>0.400 · Release candidate 1 · Regular and bold · Based on Inter</p>
+<section class="hippocratic-nova">
+<small>Sample text for layout testing only</small>
+I l 1 &nbsp; O 0 &nbsp; 0.15 mg &nbsp; 4.5 mL<br>
+<b>100 UNITS/ML &nbsp; μg &nbsp; SpO₂</b>
+</section>
+<h2>What changed</h2>
+<p>Nova adds bars to capital I, a curved foot to lowercase l, a wider O and a larger decimal point. Lowercase letters are taller and narrow letters have more space. The design is available for evaluation. We have no evidence yet that it reduces human reading errors.</p>
+<h2>How often did the models read the text exactly?</h2>
+<table><thead><tr><th>Benchmark</th><th>Inter</th><th>Nova</th></tr></thead>
+<tbody><tr><th>Held-out clinical writing</th><td>270/284</td><td>269/284</td></tr>
+<tr><th>Same scenes, tighter crops</th><td>263/284</td><td>265/284</td></tr>
+<tr><th>Additional drug names</th><td>938/962</td><td>939/962</td></tr>
+<tr><th>Design search</th><td>735/772</td><td>748/772</td></tr></tbody></table>
+<p>Two Qwen3.5 models read isolated fields in 142 simulated scenes from 28 held-out cases. Nova won three readings and lost four. Both fonts got every reading right on 23 of 28 cases. Changing crop margins reversed the ranking. A synthetic drug-name check tied at 939 each after removing empty model tags around “tobramycin.” The design search used 34 candidates and should be interpreted separately.</p>
+<p><strong><a href="evidence/index.html">Review the 142 scenes</a></strong> · <a href="evidence/readings.csv">Raw readings</a> · <a href="evidence/medications.csv">Drug names</a> · <a href="evidence/nova-results.json">Search and scores</a></p>
+<h2>Try it in a staging environment</h2>
+<p>Install both TTFs for desktop testing. On the web, keep the CSS and four WOFF2 files together. Apply the class only to the text being evaluated.</p>
+<pre>&lt;link rel="stylesheet" href="fonts/nova.css"&gt;
+&lt;span class="hippocratic-nova"&gt;Sample text&lt;/span&gt;</pre>
+<p>Check line breaks at actual display sizes. Median regular text width grew 1.43% at 14 px, but “IV” grew 12.23%. Test long names, narrow columns, zoom, printing, PDF text extraction and font loading failure. Symbols such as ≤, ≥ and ₂ use system fallbacks. Only upright Latin and limited Greek support are provided.</p>
+<p>Keep the previous font available for rollback. Before patient-facing use, evaluate the actual interface with representative readers and review misreads and clipping with the local safety team.</p>
+<p><a href="fonts/Install.txt">Installation</a> · <a href="fonts/OFL.txt">Font license and attribution</a> · <a href="SHA256SUMS">File checksums</a></p>
+</html>

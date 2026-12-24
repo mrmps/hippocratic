@@ -50,6 +50,7 @@ const novaFiles = ['Nova-400.woff2', 'Nova-700.woff2', 'HippocraticNova.zip']
 const novaReady = novaFiles.every(file => existsSync(join(root, 'fonts/nova', file))) &&
   ['table/nova.json.gz', 'table/nova.bin', 'nova-results.json'].every(file => existsSync(join(root, 'vision', file)))
 if (novaReady) {
+  copyFileSync(join(root,'fonts/nova/HippocraticNova-0.400-rc1.zip'),join(target,'HippocraticNova-0.400-rc1.zip'))
   for (const file of novaFiles) copyFileSync(join(root, 'fonts/nova', file), join(target, file))
   copyFileSync(join(root, 'vision/nova-results.json'), join(target, 'nova-results.json'))
   const lab = join(root, 'artifacts/interlab')

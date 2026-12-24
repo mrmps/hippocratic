@@ -1,5 +1,13 @@
 # Hippocratic
 
+[Download Nova 0.400 RC1 with 142 offline comparisons](fonts/nova/HippocraticNova-0.400-rc1.zip) · [Fonts only](fonts/nova/HippocraticNova.zip) · [Font license](fonts/nova/OFL.txt)
+
+Extract the full archive and open `index.html`. The evaluation kit includes installation, fallback and rollback guidance, full scenes, exact model inputs, transcriptions, sources and file checksums. Nova scored **269/284** against **270/284** for Inter on held-out machine readings. Clinical benefit and human superiority remain unproven.
+
+To reproduce the kit after preparing the comparison assets, run `.venv/bin/python vision/release.py`. Verify with `.venv/bin/python vision/check_kit.py` and `.venv/bin/python vision/check_release.py` after installing Playwright Chromium, Firefox and WebKit. The latter checks the unpacked offline guide in all three engines and tests a Chromium PDF export.
+
+## Local comparison
+
 Run the [local Next.js comparison](http://127.0.0.1:3417/) with `cd web && npm ci && npm run dev`. It uses the frozen model images and readings. Next.js renders clinical cases first. The [results](http://127.0.0.1:3417/?view=stats) and [synthetic identifiers](http://127.0.0.1:3417/?view=ids) share its Arene components. On a fresh checkout, install the Python requirements, Playwright Chromium, Bun and `npm ci --prefix compare` from the repository root first. The first run prepares missing scene assets. No production build or model inference is required.
 
 The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the text inside each orange box. Both Qwen models read the same pixels, scaled proportionally to fit 248 × 60 on a 256 × 64 canvas. The models receive no answer choices. Each label in a pair is transcribed separately, then both must match exactly. The truncated metoprolol order remains visible and unscored for all fonts. [One-character splits](http://127.0.0.1:3417/?review=character) show where one font read correctly and the other differed by one non-space character on the same model. [Download the crops CSV](http://127.0.0.1:3417/crops.csv).
@@ -30,7 +38,7 @@ The selected cut, V32, has a barred capital I, a curved foot on lowercase l, a 6
 | Held out with tighter crops | 263/284 | 265/284 | 6 | 4 |
 | Additional medication names | 938/962 | 939/962 | 10 | 9 |
 
-Nova missed the four-net-fix target. The held-out deficit came from a single syringe reading of `100 UNITS/ML`. Removing the two-pixel top and bottom margins changed 15 verdicts. The independent medication check used the existing 107-name challenge without its arrows, with the same locked font. These results give no reliable evidence of better human legibility. [Inspect flagged cases](http://127.0.0.1:3417/?review=audit) · [Output audit](artifacts/interlab/audit.json) · [Geometry](artifacts/interlab/geometry.json) · [Sensitivity](artifacts/interlab/padding.csv) · [Medication check](artifacts/interlab/medications.csv)
+Nova missed the four-net-fix target. The held-out deficit came from a single syringe reading of `100 UNITS/ML`. Removing the two-pixel top and bottom margins changed 15 verdicts. The supplemental check used 107 synthetic medication-name examples with the locked font. Empty model tags preceded an otherwise correct Inter reading of `tobramycin` in the fax scene. Removing empty tags ties the two fonts at 939/962. Both fonts were perfect on 23 of 28 held-out cases. The split controls exact case-folded rendered text, not drug families or every spacing variant. These results give no reliable evidence of better human legibility. [Inspect flagged cases](http://127.0.0.1:3417/?review=audit) · [Output audit](artifacts/interlab/audit.json) · [Geometry](artifacts/interlab/geometry.json) · [Sensitivity](artifacts/interlab/padding.csv) · [Medication check](artifacts/interlab/medications.csv)
 
 ![Inter and Hippocratic Nova in the same clinical samples](artifacts/interlab/specimen.png)
 

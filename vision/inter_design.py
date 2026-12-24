@@ -232,12 +232,16 @@ def package(name, dest=Path("fonts/nova")):
         styles.append(
             f"@font-face {{ font-family: '{family}'; src: url('./{greek_key}') format('woff2'); font-weight: {weight}; font-style: normal; font-display: swap; unicode-range: U+0370-03FF; }}"
         )
+    styles.append(
+        ".hippocratic-nova { font-family: 'Hippocratic Nova', system-ui, 'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols 2', sans-serif; }"
+    )
     contents["nova.css"] = ("\n".join(styles) + "\n").encode()
     contents["Install.txt"] = (
         f"{family} 0.400 • {name} • Experimental\n\n"
         "Desktop — install both TTF files. Select Hippocratic Nova in your application.\n"
-        "Web — serve nova.css alongside all four WOFF2 files and use the Hippocratic Nova family.\n"
+        "Web — serve nova.css alongside all four WOFF2 files and apply class='hippocratic-nova'.\n"
         "Latin subset and Greek mu included. The web stylesheet also loads the original Inter Greek subset for Greek text. Provide fallback fonts for other scripts.\n"
+        "The CSS class uses system fonts for missing symbols such as ≤, ≥ and ₂. Check these on target devices, printouts and PDF exports. For desktop use, configure fallback in the host application. Only upright regular and bold are provided.\n"
         "Based on Inter 4.001 by The Inter Project Authors. Keep OFL.txt with redistributed files.\n"
         "Check line breaks and clipping before use. Model transcription results do not establish clinical safety.\n"
     ).encode()

@@ -60,6 +60,7 @@ async function NovaResults({held,rows}) {
   entries.push(['Both models',inter.total,inter.hit,nova.hit,delta(nova.hit-inter.hit)])
   return <>
     <Heading>Hippocratic Nova vs Inter on held-out text</Heading>
+    <p><Link href="/HippocraticNova-0.400-rc1.zip" download>Download Nova 0.400 RC1 with all 142 held-out scenes</Link> · Includes fonts, installation notes, sources and model inputs. Human legibility remains untested.</p>
     <p><Link href="/?review=held">{held.length} placements</Link> across {new Set(held.map(row=>row.id)).size} cases. Both models read the isolated text. Each exact reading counts once.</p>
     <Grid label="Held-out readings" columns={['Model','Readings','Inter exact','Nova exact','Net']} entries={entries}/>
     <p><Link href="/?review=held-win">{nova.win} held-out wins</Link> · <Link href="/?review=held-loss">{nova.loss} held-out losses</Link> · <Link href="/nova-results.json">Design search results (JSON)</Link></p>
@@ -82,6 +83,7 @@ async function AuditResults() {
     <Grid label="Robustness checks" columns={['Evaluation','Readings per font','Inter exact','Nova exact','Wins','Losses','Net']} entries={[
       summary('Original holdout',report.results.held),summary('Same holdout, tighter crops',padding.scores),
       summary(external.drugNames+' additional drug names',external.overall)]}/>
+    <p>The extra drug names are a synthetic check. Empty model tags preceded a correct Inter reading of “tobramycin” on a fax. Ignoring empty tags gives both fonts 939 of 962 exact readings.</p>
     <p>Removing two pixels of vertical padding on each edge changed {padding.changedVerdicts.Inter} Inter and {padding.changedVerdicts.Nova} Nova verdicts. In the <Link href="/?q=100%20UNITS%2FML">syringe example</Link>, both models missed the value in both fonts under tighter cropping. These checks used the locked finalist and do not replace the original score.</p>
     <p>Strict scoring counts {fields['equivalent math notation']} equivalent math expressions, {fields['whitespace only']} spacing differences and {fields['generation artifact']} malformed responses as misses across the 16 fonts. These can reflect output formatting. Repeated misses can reflect the model itself.</p>
     <p><Link href="/interlab/audit.csv.gz" download>All audited outputs</Link> · <Link href="/interlab/geometry.json">Crop checks</Link> · <Link href="/interlab/padding.csv" download>Padding comparison</Link> · <Link href="/interlab/medications.csv" download>Drug-name readings</Link></p>
