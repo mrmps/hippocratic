@@ -1,12 +1,24 @@
 # Hippocratic
 
-Run the [local Next.js comparison](http://127.0.0.1:3417/) with `cd web && npm ci && npm run dev`. It uses the frozen model images and readings. Next.js renders the arrow table on request and serves the clinical and ID tables alongside it. On a fresh checkout, install the Python requirements, Playwright Chromium, Bun and `npm ci --prefix compare` from the repository root first. The first run prepares missing scene assets. No production build or model inference is required.
+Run the [local Next.js comparison](http://127.0.0.1:3417/) with `cd web && npm ci && npm run dev`. It uses the frozen model images and readings. Next.js renders clinical cases first. The [results](http://127.0.0.1:3417/?view=stats) and [synthetic identifiers](http://127.0.0.1:3417/?view=ids) share its Arene components. On a fresh checkout, install the Python requirements, Playwright Chromium, Bun and `npm ci --prefix compare` from the repository root first. The first run prepares missing scene assets. No production build or model inference is required.
 
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.
 
-[Clinical writing table](https://hollow-walrus-e2aq.here.now/) · [Compare medical text](https://pastel-pulsar-kq2h.here.now/) · [Pixel tests](https://pastel-pulsar-kq2h.here.now/comparison/index.html) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
+[Download the original font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
 
 ![Same synthetic medication list, results and specimen label in two typefaces](artifacts/demo-1280.png)
+
+## Hippocratic Refined 0.310
+
+[Download the experimental kit](fonts/refined/HippocraticRefined.zip) · [All readings](http://127.0.0.1:3417/bench.csv) · [Held-out fixes](http://127.0.0.1:3417/?review=held-wins) · [Regressions vs Arial](http://127.0.0.1:3417/?review=loss)
+
+Among 15 fonts, Refined had 878 exact transcriptions of 1,166, compared with 851 for Arial. The two related models read 117 source-linked examples across 583 simulated placements. The design search excluded the four arrow placements. Each case contributes equally to reward, which subtracts half a percentage point per missing visual score point and two per newly clipped placement. The blinded model score must reach 7 of 10. Juniper was the highest-scoring variant of ten. It fixed three held-out reads relative to Clinical and lost none, all gains in medication administration. Inter led on the held-out split with 215 exact reads to Refined’s 213. This comparison does not establish human performance or which fonts a particular hospital uses.
+
+[Masked judge scores](vision/aesthetic-judge.json) · [Search and validation](vision/refine-results.json) · [Training outputs](artifacts/refine/search.csv.gz). To reproduce the comparisons, see [peer captures](vision/peers.py) and [refinement](vision/refine.py). Run `.venv/bin/python vision/check_next.py` with the server running to check the table and verify image hashes. The additional platform font files are local to the capture machine. Live type requires those fonts to be installed. The images are frozen.
+
+The Next.js app includes selected [Arene source components](https://github.com/arc1hq/arene/tree/3072375b760e97ebf78fe93a399e13d8d332f9cb/packages/ui) under [MIT](web/arene/LICENSE). The dev script compiles their StyleX rules before starting Next.js with Turbopack.
+
+Older experiments below include archived site links and earlier benchmark counts. Use the local Next.js table above for current comparisons.
 
 ## Experimental clinical fonts 0.300
 

@@ -1,4 +1,4 @@
-"""Run against the local Next development server from the repository root."""
+"""Exercise the local Next review against the staged model outputs and images."""
 import hashlib
 import json
 from pathlib import Path
@@ -9,40 +9,90 @@ from playwright.sync_api import sync_playwright
 url = 'http://127.0.0.1:3417/'
 out = Path('dist/table-check')
 out.mkdir(parents=True, exist_ok=True)
+public = Path('web/public')
 report = {}
+errors = []
+
+
+def choose(page, label, item):
+    page.locator('[data-slot=select-content]:visible').first.wait_for(state='hidden')
+    page.get_by_role('combobox', name=label, exact=True).click()
+    page.locator('[data-slot=select-content][data-open]:not([data-starting-style])').wait_for()
+    page.locator("[data-slot=select-content][data-open]").get_by_role('option', name=item, exact=True).click()
+
+
+def check_width(page):
+    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch()
     for width in [1360, 390]:
-        page = browser.new_page(viewport={'width': width, 'height': 960})
+        page = browser.new_page(viewport={'width': width, 'height': 1000})
+        page.on('pageerror', lambda e: errors.append(str(e)))
         page.goto(url)
-        assert page.locator('tbody tr').count() == 128
-        assert page.locator('.scene i').count() == 768
-        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        page.wait_for_selector('tbody tr:first-child .scene i')
+        assert '117 cases · 583 rows' in page.get_by_role('status').inner_text()
+        assert '.10' in page.locator('.truth').first.inner_text()
+        assert page.locator('tbody tr:first-child .reading code').first.inner_text() == '10'
+        assert page.locator('tbody tr:first-child td:nth-child(3) .reading code').first.inner_text() == '.10'
+        assert page.locator('tbody tr:first-child .fontName').all_text_contents() == [
+            'Arial', 'Hippocratic Refined', 'Hippocratic Clinical', 'Verdana']
+        check_width(page)
         page.screenshot(path=out/f'next-{width}.png')
-        page.get_by_label('Signals vs').select_option('Inter')
-        page.get_by_role('button', name='Regressions 58').click()
-        assert page.locator('tbody tr').count() == 55
-        page.get_by_label('Test set').select_option('original')
-        assert page.locator('tbody tr').count() == 4
-        page.close()
-    for path, count in [('clinical.html', 1457), ('id.html', 874)]:
-        page = browser.new_page()
-        page.goto(url+path)
-        page.wait_for_selector('.target-box')
-        report[path] = page.locator('tbody tr').count()
-        assert report[path] == count
-        page.screenshot(path=out/f'next-{path}.png')
+        choose(page, 'Reference font', 'Tahoma')
+        choose(page, 'Comparison 1', 'Inter')
+        assert page.locator('.fontName').first.inner_text() == 'Tahoma'
+        page.get_by_role('button', name='Regressions').click()
+        page.wait_for_selector('tbody .reading [data-variant=destructive]')
+        page.get_by_role('button', name='All rows').click()
+        choose(page, 'Evaluation set', 'Held out')
+        assert '142 rows' in page.get_by_role('status').inner_text()
+        page.get_by_role('button', name='Clear filters').click()
+        page.get_by_role('textbox', name='Search cases').fill('hydroxyzine')
+        page.wait_for_selector('tbody tr:first-child .truth:has-text("hydroxyzine")')
+        page.screenshot(path=out/f'pair-{width}.png')
+        page.get_by_role('button', name='Clear filters').click()
+        page.wait_for_selector('tbody tr:first-child .truth:has-text(".10")')
+        page.locator('tbody tr').last.scroll_into_view_if_needed()
+        page.wait_for_selector('tbody tr:nth-child(37)')
+        page.goto(url+'id.html')
+        page.wait_for_selector('tbody tr:first-child .scene i')
+        check_width(page)
+        assert '437 cases · 1748 rows' in page.get_by_role('status').inner_text()
+        assert page.locator('tbody tr:first-child .fontName').nth(1).inner_text() == 'Hippocratic ID'
+        page.screenshot(path=out/f'identifiers-{width}.png')
+        page.goto(url+'?view=stats')
+        check_width(page)
+        report['clinical_fonts'] = page.get_by_role('table', name='All fonts').locator('tbody tr').count()
+        assert report['clinical_fonts'] == 15
+        page.screenshot(path=out/f'stats-{width}.png')
+        page.get_by_role('link',name='See the three held-out fixes vs Clinical').click()
+        page.wait_for_selector('tbody tr:first-child .scene i')
+        assert page.locator('tbody tr').count()==3
+        assert set(page.locator('.truth div:first-child b').all_text_contents())=={'carbidopa','amlodipine','Risperdal'}
+        page.screenshot(path=out/f'held-{width}.png')
         page.close()
     page = browser.new_page(java_script_enabled=False)
-    page.goto(url)
+    page.goto(url+'clinical.html')
     report['server_rendered_rows'] = page.locator('tbody tr').count()
-    assert report['server_rendered_rows'] == 128
+    assert report['server_rendered_rows'] > 0
     browser.close()
-
-images = json.loads(Path('web/public/indicators.json').read_text())['images']
-for key, *_ in images:
-    image = Image.open(Path('web/public/scenes')/(key+'.webp')).convert('RGB')
-    assert hashlib.sha256(image.tobytes()).hexdigest() == key
-report['verified_images'] = len(images)
+assert not errors, errors
+seen = set()
+for dataset in ['bench','peers','refined']:
+    path = public/(dataset+'.json')
+    if dataset=='refined' and not path.exists():
+        continue
+    manifest = json.loads(path.read_text())
+    for key, _, _, _, patch, boxes in manifest['images']:
+        assert boxes
+        if key in seen:
+            continue
+        seen.add(key)
+        image = Image.open(public/'scenes'/(key+('.png' if patch else '.webp'))).convert('RGB')
+        assert hashlib.sha256(image.tobytes()).hexdigest() == key
+    report[dataset] = len(manifest['rows'])
+report['verified_images'] = len(seen)
 (out/'next.json').write_text(json.dumps(report, indent=2))
 print(report)

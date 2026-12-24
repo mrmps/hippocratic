@@ -1,0 +1,364 @@
+{
+  "candidates": [
+    {
+      "name": "Clinical",
+      "blind": "J",
+      "aesthetic": 8.46,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.08523,
+        "exact": 651,
+        "wins": 0,
+        "losses": 0,
+        "newClips": 0,
+        "reward": 74.31523
+      },
+      "held": {
+        "cases": 28,
+        "placements": 142,
+        "accuracy": 75.17857,
+        "exact": 210,
+        "wins": 0,
+        "losses": 0,
+        "newClips": 0,
+        "reward": 74.40857
+      },
+      "all": {
+        "cases": 116,
+        "placements": 579,
+        "accuracy": 75.10776,
+        "exact": 861,
+        "wins": 0,
+        "losses": 0,
+        "newClips": 0,
+        "reward": 74.33776
+      }
+    },
+    {
+      "name": "Hippocratic",
+      "blind": "I",
+      "aesthetic": 8.16,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 74.1572,
+        "exact": 640,
+        "wins": 16,
+        "losses": 27,
+        "newClips": 0,
+        "reward": 73.2372
+      },
+      "held": {
+        "cases": 28,
+        "placements": 142,
+        "accuracy": 75.77381,
+        "exact": 211,
+        "wins": 8,
+        "losses": 7,
+        "newClips": 0,
+        "reward": 74.85381
+      },
+      "all": {
+        "cases": 116,
+        "placements": 579,
+        "accuracy": 74.54741,
+        "exact": 851,
+        "wins": 24,
+        "losses": 34,
+        "newClips": 0,
+        "reward": 73.62741
+      }
+    },
+    {
+      "name": "Aspen",
+      "blind": "K",
+      "aesthetic": 8.59,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.08523,
+        "exact": 651,
+        "wins": 10,
+        "losses": 10,
+        "newClips": 0,
+        "reward": 74.38023
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Beech",
+      "blind": "C",
+      "aesthetic": 8.51,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 74.56439,
+        "exact": 646,
+        "wins": 9,
+        "losses": 14,
+        "newClips": 0,
+        "reward": 73.81939
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Fir",
+      "blind": "D",
+      "aesthetic": 8.29,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 74.86742,
+        "exact": 648,
+        "wins": 12,
+        "losses": 15,
+        "newClips": 0,
+        "reward": 74.01242
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Rowan",
+      "blind": "E",
+      "aesthetic": 8.52,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 74.89583,
+        "exact": 649,
+        "wins": 10,
+        "losses": 12,
+        "newClips": 0,
+        "reward": 74.15583
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Maple",
+      "blind": "H",
+      "aesthetic": 8.31,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 74.82008,
+        "exact": 648,
+        "wins": 6,
+        "losses": 9,
+        "newClips": 0,
+        "reward": 73.97508
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Hazel",
+      "blind": "G",
+      "aesthetic": 8.38,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.51136,
+        "exact": 655,
+        "wins": 15,
+        "losses": 11,
+        "newClips": 0,
+        "reward": 74.70136
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Larch",
+      "blind": "A",
+      "aesthetic": 8.31,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.5303,
+        "exact": 655,
+        "wins": 17,
+        "losses": 13,
+        "newClips": 0,
+        "reward": 74.6853
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Woodland",
+      "blind": "F",
+      "aesthetic": 8.59,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.08523,
+        "exact": 650,
+        "wins": 16,
+        "losses": 17,
+        "newClips": 0,
+        "reward": 74.38023
+      },
+      "held": null,
+      "all": null
+    },
+    {
+      "name": "Juniper",
+      "blind": "L",
+      "aesthetic": 8.5,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.74811,
+        "exact": 657,
+        "wins": 15,
+        "losses": 9,
+        "newClips": 0,
+        "reward": 74.99811
+      },
+      "held": {
+        "cases": 28,
+        "placements": 142,
+        "accuracy": 76.07143,
+        "exact": 213,
+        "wins": 3,
+        "losses": 0,
+        "newClips": 0,
+        "reward": 75.32143
+      },
+      "all": {
+        "cases": 116,
+        "placements": 579,
+        "accuracy": 75.82615,
+        "exact": 870,
+        "wins": 18,
+        "losses": 9,
+        "newClips": 0,
+        "reward": 75.07615
+      }
+    },
+    {
+      "name": "Pear",
+      "blind": "B",
+      "aesthetic": 8.51,
+      "search": {
+        "cases": 88,
+        "placements": 437,
+        "accuracy": 75.34091,
+        "exact": 653,
+        "wins": 15,
+        "losses": 13,
+        "newClips": 0,
+        "reward": 74.59591
+      },
+      "held": null,
+      "all": null
+    }
+  ],
+  "winner": "Juniper",
+  "parameters": {
+    "Aspen": [
+      -52,
+      -15,
+      118,
+      28,
+      402,
+      12,
+      0
+    ],
+    "Beech": [
+      -26,
+      -10,
+      138,
+      36,
+      430,
+      -10,
+      0
+    ],
+    "Fir": [
+      32,
+      -4,
+      122,
+      18,
+      412,
+      20,
+      0
+    ],
+    "Rowan": [
+      -40,
+      -8,
+      152,
+      16,
+      395,
+      16,
+      0
+    ],
+    "Maple": [
+      12,
+      10,
+      116,
+      26,
+      384,
+      0,
+      0
+    ],
+    "Hazel": [
+      -62,
+      -20,
+      132,
+      32,
+      446,
+      6,
+      2
+    ],
+    "Larch": [
+      -18,
+      -6,
+      152,
+      40,
+      425,
+      16,
+      3
+    ],
+    "Woodland": [
+      -40,
+      -8,
+      120,
+      30,
+      440,
+      4,
+      4
+    ],
+    "Juniper": [
+      0,
+      4,
+      108,
+      16,
+      385,
+      0,
+      3
+    ],
+    "Pear": [
+      -20,
+      -16,
+      136,
+      34,
+      400,
+      -8,
+      1
+    ]
+  },
+  "axes": [
+    "i/j advance delta",
+    "i dot half-width delta",
+    "l turn length",
+    "l lift",
+    "l shoulder",
+    "r/f/t advance delta",
+    "x-height increase (%)"
+  ]
+}

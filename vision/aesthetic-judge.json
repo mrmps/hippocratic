@@ -1,0 +1,176 @@
+{
+  "judge": "OpenAI GPT-6 multimodal review in Codex",
+  "method": "Single masked review of matched image specimens. The judge receives randomized specimen labels without candidate names, design settings, or recognition scores.",
+  "scope": "Subjective visual preference. A model review cannot establish human legibility, medical safety, or the absence of clipping outside the sample. The specimens show prose and labels on white. Fit assesses these samples only. No inference about individual devices or label widths is warranted.",
+  "scale": "Each rating ranges from 0 to 10. A score of 5 means noticeable interference, 7 is acceptable, 9 is consistently strong and 10 is exceptional. Near-ties should be treated as uncertain.",
+  "rubric": [
+    {
+      "criterion": "Form coherence",
+      "weight": 0.25,
+      "question": "Do shapes, terminals, dots and stroke weights belong together without awkward distractions?"
+    },
+    {
+      "criterion": "Rhythm",
+      "weight": 0.25,
+      "question": "Do letters, digits, units and punctuation sit naturally without collisions or false spaces?"
+    },
+    {
+      "criterion": "Small-size recognition",
+      "weight": 0.25,
+      "question": "Are critical marks and similar glyphs easy to distinguish at the displayed size?"
+    },
+    {
+      "criterion": "Hierarchy",
+      "weight": 0.15,
+      "question": "Does a value or name remain easy to find and read as a whole without one mark dominating?"
+    },
+    {
+      "criterion": "Fit",
+      "weight": 0.1,
+      "question": "Does text fit its available space without crowding or unwanted wrapping?"
+    }
+  ],
+  "aggregation": "Weighted mean in rubric order rounded to two decimal places.",
+  "minimum": 7,
+  "scores": {
+    "A": 8.31,
+    "B": 8.51,
+    "C": 8.51,
+    "D": 8.29,
+    "E": 8.52,
+    "F": 8.59,
+    "G": 8.38,
+    "H": 8.31,
+    "I": 8.16,
+    "J": 8.46,
+    "K": 8.59,
+    "L": 8.5
+  },
+  "reviews": {
+    "A": {
+      "ratings": [
+        8.2,
+        8.1,
+        8.4,
+        8.5,
+        8.6
+      ],
+      "note": "The turned foot separates l from I. The doubled l in refill is conspicuously open, with an emphatic square i dot."
+    },
+    "B": {
+      "ratings": [
+        8.5,
+        8.5,
+        8.4,
+        8.6,
+        8.7
+      ],
+      "note": "The narrow strokes in lisinopril keep an even cadence. The foot gives a modest distinguishing cue and the dose remains clear."
+    },
+    "C": {
+      "ratings": [
+        8.5,
+        8.5,
+        8.4,
+        8.6,
+        8.7
+      ],
+      "note": "Visually close to B. The curved feet in refill are distinct without breaking the word. Small identifiers remain dense."
+    },
+    "D": {
+      "ratings": [
+        8.1,
+        8.1,
+        8.4,
+        8.5,
+        8.6
+      ],
+      "note": "Prominent tittles and the separated verticals of refill draw attention away from the surrounding letters. Clear body copy."
+    },
+    "E": {
+      "ratings": [
+        8.5,
+        8.5,
+        8.4,
+        8.6,
+        8.8
+      ],
+      "note": "Compact, regular penicillin pair. Distinct hooks and ample word space before the dose at the larger size."
+    },
+    "F": {
+      "ratings": [
+        8.6,
+        8.6,
+        8.5,
+        8.6,
+        8.8
+      ],
+      "note": "Balanced gap before 5 mg. Refill holds together and the subtle l terminal is visible at moderate sizes."
+    },
+    "G": {
+      "ratings": [
+        8.3,
+        8.4,
+        8.2,
+        8.5,
+        8.8
+      ],
+      "note": "A little more compact in the small header. The short gap after I and the cluster in lisinopril take more attention."
+    },
+    "H": {
+      "ratings": [
+        8.2,
+        8.1,
+        8.4,
+        8.5,
+        8.6
+      ],
+      "note": "The l pair and large i dot are easy to locate, though the spacing between repeated narrow letters is conspicuous."
+    },
+    "I": {
+      "ratings": [
+        8.4,
+        8.3,
+        7.3,
+        8.4,
+        9.0
+      ],
+      "note": "Compact and economical. The straight l and small dots make the run of stems in refill and the identifier harder to segment."
+    },
+    "J": {
+      "ratings": [
+        8.4,
+        8.3,
+        8.5,
+        8.6,
+        8.7
+      ],
+      "note": "Distinctive l without a heavy terminal. A slightly open rhythm in small penicillin. The larger dose is well separated."
+    },
+    "K": {
+      "ratings": [
+        8.6,
+        8.6,
+        8.5,
+        8.6,
+        8.8
+      ],
+      "note": "Even spacing on the small line of drug names. Lighter dots and curved terminals keep refill easy to parse."
+    },
+    "L": {
+      "ratings": [
+        8.4,
+        8.4,
+        8.5,
+        8.6,
+        8.8
+      ],
+      "note": "Steady text color in the chart lines and a clear dose boundary. The dot in the enlarged stem sequence stands out slightly."
+    }
+  },
+  "specimens": {
+    "blind-1.png": "5c3add5cc137a8b5f61eaf322bf9f8db4254801b4ee7ce5746e344bcf049cff7",
+    "blind-2.png": "481face6c5d4c57e0b8e985231513cd4503602fb24902989b6ddee6659c5e1ee",
+    "blind-3.png": "d9f11db5512bde594237afa95a9acb53d969ad173ec23ce34ece3134c64e940f"
+  }
+}

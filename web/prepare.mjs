@@ -1,5 +1,7 @@
-import { gunzipSync } from 'node:zlib'
+import sharp from 'sharp'
+import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
+import { gunzipSync } from 'node:zlib'
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -8,42 +10,92 @@ const web = fileURLToPath(new URL('.', import.meta.url))
 const root = resolve(web, '..')
 const room = join(root, 'dist/room')
 const target = join(web, 'public')
-const theme = join(web, 'arene.css')
+const scenes = join(target, 'scenes')
+const verify = process.argv.includes('--verify')
 
-if (!['index.html', 'bench.json', 'writing.json', 'faces.css', 'sheet.jpg'].every(file => existsSync(join(room, file)))) {
+if (!['bench.json', 'writing.json', 'faces.css'].every(file => existsSync(join(room, file)))) {
   const python = join(root, '.venv/bin/python')
   execFileSync(existsSync(python) ? python : 'python3', ['scenes/render.py'], { cwd: root, stdio: 'inherit' })
 }
 
-mkdirSync(target, { recursive: true })
-if (existsSync(theme)) copyFileSync(theme, join(target, 'arene.css'))
-
-for (const entry of readdirSync(room, { withFileTypes: true })) {
-  const name = entry.name
-  if (!entry.isFile() || name.startsWith('.') || ['signals.html', 'indicators.bin', 'indicators.json'].includes(name)) continue
-  const input = join(room, name)
-  const output = join(target, name === 'index.html' ? 'clinical.html' : name)
-  if (!name.endsWith('.html')) {
-    copyFileSync(input, output)
-    continue
+mkdirSync(scenes, { recursive: true })
+for (const name of readdirSync(room)) {
+  if (name === 'bench.csv') continue
+  if (/\.(woff2|zip|csv)$|LICENSE\.txt$/.test(name) || ['writing.json', 'bench.json'].includes(name)) {
+    copyFileSync(join(room, name), join(target, name))
   }
-
-  let html = readFileSync(input, 'utf8')
-    .replaceAll('href="./"', 'href="/clinical.html"')
-    .replaceAll('href="?scope=', 'href="/clinical.html?scope=')
-    .replaceAll('href="signals.html"', 'href="/"')
-  if (existsSync(theme) && (name === 'index.html' || name === 'id.html')) {
-    html = html.replace('<body', '<link rel="stylesheet" href="/arene.css">\n<body')
-  }
-  writeFileSync(output, html)
 }
 
-const manifest = gunzipSync(readFileSync(join(root, 'vision/table/indicators.json.gz')))
-const { images } = JSON.parse(manifest)
-const bundle = readFileSync(join(root, 'vision/table/indicators.bin'))
-writeFileSync(join(target, 'indicators.json'), manifest)
-mkdirSync(join(target, 'scenes'), { recursive: true })
-for (const [key, , start, length] of images) {
-  if (!/^[a-f0-9]{64}$/.test(key) || start + length > bundle.length) throw Error('Invalid image index')
-  writeFileSync(join(target, 'scenes', key + '.webp'), bundle.subarray(start, start + length))
+const roboto = join(root, 'compare/node_modules/@fontsource/roboto')
+for (const subset of ['latin', 'greek']) {
+  for (const weight of [400, 700]) {
+    const name = `roboto-${subset}-${weight}-normal.woff2`
+    copyFileSync(join(roboto, 'files', name), join(target, name))
+  }
 }
+copyFileSync(join(roboto, 'LICENSE'), join(target, 'roboto-LICENSE.txt'))
+for (const name of ['blind-1.png','blind-2.png','blind-3.png','search.csv.gz']) {
+  copyFileSync(join(root,'artifacts/refine',name),join(target,name))
+}
+copyFileSync(join(root,'fonts/refined/HippocraticRefined.zip'),join(target,'HippocraticRefined.zip'))
+const refined = join(root, 'fonts/refined/Refined-Regular.woff2')
+if (existsSync(refined)) copyFileSync(refined, join(target, 'Refined-Regular.woff2'))
+
+const { images, rows, prompts } = JSON.parse(readFileSync(join(room, 'bench.json'), 'utf8'))
+const places = new Map(rows.map(([, place, , , index]) => [index, place]))
+const base = new Map(rows.filter(r => r[2] === 'Base').map(r => [[r[0], r[1], r[3]].join('~'), r]))
+const bundles = new Map()
+const csv = []
+for (const name of ['peers', 'refined']) {
+  const source = join(root, 'vision/table', name)
+  if (!existsSync(source + '.json.gz')) continue
+  const raw = gunzipSync(readFileSync(source + '.json.gz'))
+  const extra = JSON.parse(raw)
+  bundles.set(name + '.bin', readFileSync(source + '.bin'))
+  for (const [id, place, font, side, idx, text, small, large, prompt] of extra.rows) {
+    const ref = base.get([id, place, side].join('~'))
+    if (!ref || ref[5] !== text) throw Error('Target mismatch ' + id)
+    const outcomes = [small, large].map((read, i) => {
+      const matched = ref[6 + i] === text
+      return read === text ? (matched ? 'both correct' : 'win') : (matched ? 'loss' : 'both wrong')
+    })
+    const instruction = typeof prompt === 'string' ? prompt : (extra.prompts || prompts)[prompt]
+    if (instruction !== prompts[ref[8]]) throw Error('Prompt mismatch ' + id)
+    csv.push([id, place, font, side, text, small, large, ...outcomes, extra.images[idx][0], instruction]
+      .map(value => '"' + value.replaceAll('"', '""') + '"').join(',') + '\r\n')
+  }
+  images.push(...extra.images)
+  writeFileSync(join(target, name + '.json'), raw)
+}
+writeFileSync(join(target, 'bench.csv'), readFileSync(join(room, 'bench.csv'), 'utf8') + csv.join(''))
+const backgrounds = new Map(['film', 'pacs', 'inventory'].map(place =>
+  [place, readFileSync(join(room, 'bench-' + place + '.png'))]
+))
+
+async function matches(image, key) {
+  const pixels = await sharp(image).removeAlpha().raw().toBuffer().catch(() => null)
+  return pixels && createHash('sha256').update(pixels).digest('hex') === key
+}
+
+async function extract(index) {
+  const [key, file, start, length, patch] = images[index]
+  if (!bundles.has(file) && !/^bench-(clinical|cut|id)-\d+\.bin$/.test(file)) throw Error('Unexpected bundle ' + file)
+  if (!/^[a-f0-9]{64}$/.test(key)) throw Error('Invalid image key')
+  const output = join(scenes, key + (patch ? '.png' : '.webp'))
+  if (existsSync(output) && (!verify || await matches(output, key))) return
+  if (!bundles.has(file)) bundles.set(file, readFileSync(join(room, file)))
+  const bundle = bundles.get(file)
+  if (start + length > bundle.length) throw Error('Invalid image index')
+  let image = bundle.subarray(start, start + length)
+  if (patch) {
+    const [left, top] = patch
+    image = await sharp(backgrounds.get(places.get(index))).composite([{ input: image, left, top }]).png().toBuffer()
+  }
+  if (!await matches(image, key)) throw Error('Image mismatch ' + key)
+  writeFileSync(output, image)
+}
+
+for (let i = 0; i < images.length; i += 32) {
+  await Promise.all(images.slice(i, i + 32).map((_, j) => extract(i + j)))
+}
+console.log((verify ? 'Verified ' : 'Prepared ') + images.length + ' clinical and identifier images')

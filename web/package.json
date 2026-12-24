@@ -2,14 +2,23 @@
   "name": "hippocratic-comparison",
   "private": true,
   "scripts": {
-    "dev": "node prepare.mjs && next dev --hostname 127.0.0.1 --port 3417"
+    "dev": "node compile-arene.mjs && node prepare.mjs && next dev --hostname 127.0.0.1 --port 3417"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
     "@fontsource/geist-mono": "^5.3.1",
     "@fontsource/geist-sans": "^5.3.1",
+    "@phosphor-icons/react": "^2.1.10",
+    "@stylexjs/stylex": "^0.19.0",
+    "clsx": "^2.1.1",
     "next": "^16.5.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@babel/preset-typescript": "^7.29.17",
+    "@stylexjs/babel-plugin": "^0.19.0"
   }
 }
