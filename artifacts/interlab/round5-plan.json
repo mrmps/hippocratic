@@ -1,0 +1,208 @@
+{
+  "finalist": "V35",
+  "candidates": [
+    {
+      "name": "V35",
+      "visual": 8.8,
+      "eligible": true,
+      "reward": 96.01458,
+      "cases": 80,
+      "readings": 772,
+      "exact": 748,
+      "inter": 735,
+      "perModel": [
+        373,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.61458,
+      "wins": 18,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V32",
+      "visual": 8.8,
+      "eligible": true,
+      "reward": 95.91042,
+      "cases": 80,
+      "readings": 772,
+      "exact": 748,
+      "inter": 735,
+      "perModel": [
+        373,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.51042,
+      "wins": 18,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V37",
+      "visual": 8.8,
+      "eligible": true,
+      "reward": 95.49375,
+      "cases": 80,
+      "readings": 772,
+      "exact": 743,
+      "inter": 735,
+      "perModel": [
+        369,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.09375,
+      "wins": 14,
+      "losses": 6,
+      "newClips": 0
+    },
+    {
+      "name": "V42",
+      "visual": 8.9,
+      "eligible": true,
+      "reward": 95.46042,
+      "cases": 80,
+      "readings": 772,
+      "exact": 744,
+      "inter": 735,
+      "perModel": [
+        368,
+        376
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.01042,
+      "wins": 17,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V38",
+      "visual": 8.8,
+      "eligible": true,
+      "reward": 95.28542,
+      "cases": 80,
+      "readings": 772,
+      "exact": 743,
+      "inter": 735,
+      "perModel": [
+        368,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.88542,
+      "wins": 16,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V40",
+      "visual": 9.0,
+      "eligible": true,
+      "reward": 94.28125,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        360,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.78125,
+      "wins": 16,
+      "losses": 17,
+      "newClips": 0
+    },
+    {
+      "name": "V36",
+      "visual": 8.7,
+      "eligible": false,
+      "reward": 95.65208,
+      "cases": 80,
+      "readings": 772,
+      "exact": 744,
+      "inter": 735,
+      "perModel": [
+        370,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.30208,
+      "wins": 16,
+      "losses": 7,
+      "newClips": 0
+    },
+    {
+      "name": "V39",
+      "visual": 8.7,
+      "eligible": false,
+      "reward": 95.15208,
+      "cases": 80,
+      "readings": 772,
+      "exact": 741,
+      "inter": 735,
+      "perModel": [
+        366,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.80208,
+      "wins": 14,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V41",
+      "visual": 8.5,
+      "eligible": false,
+      "reward": 95.03125,
+      "cases": 80,
+      "readings": 772,
+      "exact": 743,
+      "inter": 735,
+      "perModel": [
+        370,
+        373
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.78125,
+      "wins": 16,
+      "losses": 8,
+      "newClips": 0
+    }
+  ],
+  "sha256": "5af15d30a690dd1376ac4040558ae852f424c062b366ef6a21614c5a1023cee8",
+  "minimumExact": 792,
+  "minimumNetGain": 12,
+  "minimumLowerBound": 0,
+  "criteria": "Require >=99% exact, >=1.5 percentage points gain, positive lower case bootstrap bound and no new clips."
+}
