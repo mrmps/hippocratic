@@ -26,6 +26,14 @@ for (const name of readdirSync(room)) {
   }
 }
 
+const proof = join(root,'artifacts/misreads/proof.zip')
+if (existsSync(proof)) {
+  const folder = join(target,'misreads')
+  mkdirSync(folder,{recursive:true})
+  execFileSync('unzip',['-qo',proof,'-d',folder])
+  copyFileSync(proof,join(folder,'proof.zip'))
+}
+
 const roboto = join(root, 'compare/node_modules/@fontsource/roboto')
 for (const subset of ['latin', 'greek']) {
   for (const weight of [400, 700]) {

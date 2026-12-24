@@ -1,0 +1,330 @@
+[
+  {
+    "id": "pump",
+    "group": "Mechanism",
+    "role": "Attending physician",
+    "setting": "Syringe pump",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2973890",
+    "note": "An ICU physician reportedly misread a pump after the fractional digits became smaller. No values, scale factor or original font were provided. Every pair and the 65% scale here are simulations."
+  },
+  {
+    "id": "concentration",
+    "group": "Development",
+    "role": "Two nurses",
+    "setting": "Pump concentration",
+    "text": ".1",
+    "misread": "1",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1544104",
+    "note": "Two nurses reportedly missed the point on a concentration display without a leading zero."
+  },
+  {
+    "id": "glucose",
+    "group": "Development",
+    "role": "Meter user",
+    "setting": "Glucose meter",
+    "text": "1.7",
+    "misread": "17",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:976225",
+    "note": "A family member attributed the misreading to a small decimal point."
+  },
+  {
+    "id": "programming",
+    "group": "Transfer",
+    "role": "Health professional, role unspecified",
+    "setting": "Pump programming",
+    "text": ".10",
+    "misread": "10",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:648844",
+    "note": "The report gives intended and programmed amounts. It does not establish the displayed string or physician status."
+  },
+  {
+    "id": "trailing",
+    "group": "Transfer",
+    "role": "Reader unspecified",
+    "setting": "Infusion rate",
+    "text": "180",
+    "misread": "18",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2334703",
+    "note": "Reported as a missed trailing zero. The underlying visual cause was not established."
+  },
+  {
+    "id": "lens",
+    "group": "Physician",
+    "role": "Eye surgeon and circulating nurse",
+    "setting": "Lens carton",
+    "text": "−4.0 MA60MA",
+    "misread": "+4.0 MA60MA",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2128516",
+    "note": "Both readers checked the box and missed the small negative marker. A negative lens was implanted and exchanged. The positive target and sign placement are reconstructed."
+  },
+  {
+    "id": "troponin",
+    "group": "Physician",
+    "role": "Physician(s)",
+    "setting": "Troponin result",
+    "text": "<75.000 PG/ML",
+    "misread": "75000 PG/ML",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:3758643",
+    "note": "The report gives both readings. A comparison sign and decimal disappeared. The reporting medium and typeface are unknown. The account also describes a lab processing problem."
+  },
+  {
+    "id": "printout",
+    "group": "Physician",
+    "role": "Ophthalmic surgeon",
+    "setting": "IOLMaster printout",
+    "text": "-2.00 D",
+    "misread": "0.00 D",
+    "source": "https://crstoday.com/articles/2011-aug/my-most-difficult-case-incorrect-iol-power",
+    "note": "The surgeon recalled reading a different refractive target on a printout and suspected defocus at a longer viewing distance."
+  },
+  {
+    "id": "assistant",
+    "group": "Transfer",
+    "role": "Surgical assistant",
+    "setting": "Lens power verification",
+    "text": "26.5 D",
+    "misread": "21.5 D",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2258113/",
+    "note": "Lens power was misread during verification. The exact surface and visual cause are unknown."
+  },
+  {
+    "id": "damage",
+    "group": "Transfer",
+    "role": "Multiple observers",
+    "setting": "Lens box",
+    "text": "26 D",
+    "misread": "20 D",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2258113/",
+    "note": "The box label was damaged. The simulation shows intact print, so it cannot reproduce that defect."
+  },
+  {
+    "id": "blood",
+    "group": "Transfer",
+    "role": "Unknown",
+    "setting": "Blood gas machine",
+    "text": "HHb 50",
+    "misread": "Hb 50",
+    "source": "https://www.shotuk.org/wp-content/uploads/2025/04/10b.-Avoidable-Transfusions.pdf",
+    "note": "A gas machine result was mistaken for a different field. Label and number are joined for this reconstruction."
+  },
+  {
+    "id": "connector",
+    "group": "Transfer",
+    "role": "Handoff reader unspecified",
+    "setting": "Connector label",
+    "text": "DF-1",
+    "misread": "DF4",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2965163",
+    "note": "The report attributes the confusion to small print and reflections. The person who read the label is unclear."
+  },
+  {
+    "id": "pharmacy",
+    "group": "Transfer",
+    "role": "Pharmacy technician",
+    "setting": "Prescription",
+    "text": "Trazodone HCl 50",
+    "misread": "Trazodone HC 150",
+    "source": "https://www.ismp.org/sites/default/files/attachments/2018-04/LTC201712.pdf",
+    "note": "The technician interpreted the strength as 150 mg. These fragments reconstruct the L and digit boundary."
+  },
+  {
+    "id": "meter",
+    "group": "Transfer",
+    "role": "Practitioner unspecified",
+    "setting": "Meter display",
+    "text": "LO",
+    "misread": "10",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf",
+    "note": "An unspecified practitioner read a low indicator as a number. There was another error in the same episode."
+  },
+  {
+    "id": "phenytoin",
+    "group": "Transfer",
+    "role": "Junior doctor",
+    "setting": "Phenytoin vial",
+    "text": "250 mg",
+    "misread": "25 mg",
+    "source": "https://discovery.ucl.ac.uk/10105420/1/The_incidence%2C_severity_and_ca.pdf",
+    "note": "A doctor reportedly misread a vial. The 25 mg value is inferred from counting and the intended total, not a quoted transcription."
+  },
+  {
+    "id": "hand",
+    "group": "Excluded",
+    "role": "Physician",
+    "setting": "Handwritten dosing note",
+    "text": "4.0 mg/kg",
+    "misread": "40 mg/kg",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2008-07CylophosphamideNearMiss.pdf",
+    "note": "Handwritten near miss. A typeset version would change the underlying evidence."
+  },
+  {
+    "id": "overwrite",
+    "group": "Excluded",
+    "role": "House officer",
+    "setting": "Discharge chart",
+    "text": "10mg",
+    "misread": "40mg",
+    "source": "https://www.hdc.org.nz/decisions/search-decisions/2017/16hdc00072/",
+    "note": "A handwritten digit had been overwritten."
+  },
+  {
+    "id": "letter",
+    "group": "Excluded",
+    "role": "GP",
+    "setting": "Specialist letter",
+    "text": "7.5mg morning / 5mg evening",
+    "misread": "12.5mg morning / 10mg evening",
+    "source": "https://www.medicalprotection.org/uk/articles/stretch-marks-and-steroids",
+    "note": "The GP may have misread a letter. The visual mechanism and exact text are unknown."
+  },
+  {
+    "id": "popup",
+    "group": "Excluded",
+    "role": "Practitioner unspecified",
+    "setting": "Meter display",
+    "text": "1.8",
+    "misread": "18",
+    "source": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf",
+    "note": "A pop-up obscured the display. This is the same incident as the low indicator."
+  },
+  {
+    "id": "size",
+    "group": "Excluded",
+    "role": "Surgeon shown label, reader implicit",
+    "setting": "Implant label",
+    "text": "X-LARGE R4",
+    "misread": "XL-NECK R4",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18639792",
+    "note": "The account may describe ambiguous product terminology rather than visual confusion."
+  },
+  {
+    "id": "selection",
+    "group": "Excluded",
+    "role": "Surgical team",
+    "setting": "Implant label",
+    "text": "MEDIUM/LARGE",
+    "misread": "LARGE",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:18654",
+    "note": "A product was selected incorrectly. The report does not give a transcription."
+  },
+  {
+    "id": "sign",
+    "group": "Sign development",
+    "role": "Two paramedics checked lenses, initial selector not stated",
+    "setting": "IOL packaging",
+    "text": "−5.0 D",
+    "misread": "+5.0 D",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S088633500500917X",
+    "note": "A small minus distinguished the packaging. Power magnitudes come from the incident. The sign control adds a plus on the positive value. Only the signs stage uses this case."
+  },
+  {
+    "id": "wrap",
+    "group": "Transfer",
+    "role": "Nurse",
+    "setting": "Pump display",
+    "text": "50 MG/HR",
+    "misread": "0.5 MG/HR",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1005267",
+    "note": "A nurse misread the rate after the pump scrolled past zero to its maximum. A control issue also contributed."
+  },
+  {
+    "id": "hip",
+    "group": "Transfer",
+    "role": "Orthopaedic surgeon",
+    "setting": "Implant carton",
+    "text": "36 MM",
+    "misread": "32 MM",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:9255022",
+    "note": "The surgeon described difficulty checking small size text at a distance. These are implanted and requested sizes. The account does not state a literal transcription."
+  },
+  {
+    "id": "mesh",
+    "group": "Excluded",
+    "role": "Surgical team",
+    "setting": "Mesh packaging",
+    "text": "NOT FOR IPOM",
+    "misread": null,
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:6325419",
+    "note": "Small warning discovered after surgery. There is no reported alternate reading."
+  },
+  {
+    "id": "infusion",
+    "group": "Excluded",
+    "role": "Nurse",
+    "setting": "Infusion bags",
+    "text": "HEPARIN",
+    "misread": "HESPAN",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:1852952",
+    "note": "Similar print was implicated in a selection error, but no transcription was reported."
+  },
+  {
+    "id": "delivery",
+    "group": "Excluded",
+    "role": "Surgeon",
+    "setting": "Pump programming",
+    "text": null,
+    "misread": null,
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:4853886",
+    "note": "The surgeon missed a decimal during entry. We could not verify a pair of displayed and perceived values."
+  },
+  {
+    "id": "comma",
+    "group": "Excluded",
+    "role": "Provider",
+    "setting": "Pump display",
+    "text": null,
+    "misread": null,
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:6186146",
+    "note": "A thousands separator was interpreted as a decimal. Locale conventions confound a visual test."
+  },
+  {
+    "id": "same",
+    "group": "Excluded",
+    "role": "Staff",
+    "setting": "Lens box",
+    "text": "SIZE 13",
+    "misread": "DIOPTER 13",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:16476",
+    "note": "Two fields shared the same value. The incident describes selection of the wrong dimension."
+  },
+  {
+    "id": "wrap-sign",
+    "group": "Excluded",
+    "role": "Provider",
+    "setting": "Lens packaging",
+    "text": "−3",
+    "misread": "+3",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:22873734",
+    "note": "Several readers were unaware of both signs. The manufacturer reported that a word and sign both indicated negative power. No physician transcription is given."
+  },
+  {
+    "id": "orientation",
+    "group": "Excluded",
+    "role": "Doctor raised concern, individual readers unspecified",
+    "setting": "Neonatal endotracheal tube",
+    "text": "6",
+    "misread": "9",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:2326889",
+    "note": "No direction specified. Repeated reintubations reported, no direct evidence of a physician misreading the numerals."
+  },
+  {
+    "id": "balloon",
+    "group": "Excluded",
+    "role": "Cardiologist and technician",
+    "setting": "Angioplasty balloon",
+    "text": "3.5/9",
+    "misread": "2.5/9",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:236400",
+    "note": "Verbal request discrepancy, no confirmed visual misreading. Printed size on packaging reportedly clear."
+  },
+  {
+    "id": "timebase",
+    "group": "Excluded",
+    "role": "Reader unspecified",
+    "setting": "Implantable pump programmer",
+    "text": "187 MCG/HOUR",
+    "misread": "187 MCG/DAY",
+    "source": "https://api.fda.gov/device/event.json?search=mdr_report_key:3914289",
+    "note": "Entered vs previous dosing basis. Actual misreading not attested."
+  }
+]

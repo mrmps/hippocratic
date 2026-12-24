@@ -14,6 +14,44 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Reported misreadings
+
+[Compare the 504 matched rows locally](http://127.0.0.1:3417/misreads) · [Source register](vision/misreads.json) · [Pixel evidence, raw readings and trial fonts](artifacts/misreads/proof.zip) · [Masked specimen](artifacts/misreads/blind-1.png)
+
+A targeted screen of 2,104 distinct FDA device records returned 1,861 complete responses and 243 partial responses. The three anchor FDA accounts were complete. The examples are reconstructions and some contain unsafe notation. They are for typography evaluation only. They cannot estimate incident frequency.
+
+- A [surgeon and circulating nurse](https://api.fda.gov/device/event.json?search=mdr_report_key:2128516) missed a small negative lens marking. The model and powers come from the report. Sign placement is reconstructed.
+- [Physicians misread a lab result](https://api.fda.gov/device/event.json?search=mdr_report_key:3758643) as 75000 instead of <75.000. The original surface and typeface are unknown.
+- An [ophthalmic surgeon](https://crstoday.com/articles/2011-aug/my-most-difficult-case-incorrect-iol-power) recalled reading a printed −2.00 D as 0.00 D and suspected defocus.
+- An [attending physician](https://api.fda.gov/device/event.json?search=mdr_report_key:2973890) misread smaller fractional digits after a pump update. No exact numbers were reported. Six development and twelve separate evaluation pairs compare simulated 65% fractional digits with uniform sizing.
+
+The [search](vision/misreads.py) changes period scale, period advance, digit advance, numeric stroke weight, sign scale and minus thickness. Cost is five per exact alternate substitution and one per other miss. A keyboard hyphen and mathematical minus count as the same sign. Raw strings are preserved after outer whitespace trimming. Lowest cost wins, then lowest design ID. The 24 initial settings lead to 18 local refinements around the first three leaders. Six sign settings include the unchanged sign control. The physician pairs remain out of selection. Reverse directions are controls. The 50 medication names were used in earlier experiments.
+
+**Nova remains the release candidate.** The selected P03 / S00 trial adds 40 font units of digit advance. Inter, Nova and the trial each matched 20/24 readings in the reported direction, and none reproduced a designated swap. All four misses for each face were outputs with an extra closing angle bracket, sometimes with a unit case change. The four conditions and two models cover just three physician pairs.
+
+Across all strata, excluding the same malformed ribavirin model task for every face leaves 984/1,007 matches for the trial, 983 for Nova, 979 for Inter and 977 for Arial. The net change against Nova came from Cyrillic substitutions in blood-gas text. On the 56 replayed comparisons Nova and the trial tied. See [raw evaluation rows](artifacts/misreads/evaluate.json), [sensitivity](artifacts/misreads/sensitivity.json) and [fit check](artifacts/misreads/fit.json).
+
+Only the field enters the models. The web frames illustrate context. The four conditions use supersampled grayscale, fixed blur, and rescaling to a 256 × 64 canvas. Neither the simulated blur nor model transcriptions are calibrated to human performance. Repeated conditions and two related models do not create independent clinical observations.
+
+After the standard comparison setup, use the pinned [vision dependencies](vision/requirements.txt) on Apple Silicon with the cached Qwen revisions from [run.py](vision/run.py), macOS Arial and the repository’s normal Playwright environment.
+
+```sh
+py=dist/vision-env/bin/python
+for stage in search refine signs evaluate; do
+  "$py" vision/misreads.py "$stage"
+  "$py" vision/misreads.py "$stage" --2b
+done
+"$py" vision/misread_report.py
+.venv/bin/python vision/misread_fit.py
+"$py" vision/misread_replay.py
+"$py" vision/misread_replay.py --2b
+"$py" vision/misread_report.py
+node web/prepare.mjs
+.venv/bin/python vision/check_misreads.py
+```
+
+The [replay](vision/misread_replay.py) checks both readers on all three physician cases and any comparison with a miss in any font, using reversed order and 6.25% smaller content. It measures sensitivity on a selected subset. The [blind sheet](vision/misread_blind.py) randomizes positions for a new review. Keep its key hidden until scoring. The archived [review](artifacts/misreads/visual.json) belongs only to the original sheet.
+
 ## Blind reading test
 
 Open [the timed test](http://127.0.0.1:3417/read). Focus on the orange box, press Space or select Show image, then type the boxed text and press Enter. Capitalization, punctuation and internal spaces count. The default is 12 simulated clinical scenes at 350 ms each, shown once per font. Half start with Nova. The second block shuffles the repeats with at least half a block between presentations. New sessions favor previously unseen text.

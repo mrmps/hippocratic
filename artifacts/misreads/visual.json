@@ -1,0 +1,76 @@
+{
+  "mapping": {
+    "A": "Nova",
+    "B": "Inter",
+    "C": "S00"
+  },
+  "hashes": {
+    "A-400": "b4ef885ccb45cb53475e7773c2106695c23bc2fed76925d87a3c7835b28d461a",
+    "A-700": "567272af405949551c01ef46aca3c62240d621f2dfd9143d58c13d2ba5a83a58",
+    "B-400": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "B-700": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "C-400": "8404110a3a8947b1949916a32864ca8448450bb857dec6e906ba93d308fbb7b7",
+    "C-700": "3455e0f827af417e77aeecb67c26cf4714f5f1a8e5fe6d91f20f2f5225ec592d",
+    "chromium": "161.0.8219.4",
+    "blind-1.png": "bc65b4a8b57a7326ac93288150b5b0ed5febd81b599c7571685b2b172ccf8f2d"
+  },
+  "dimensions": [
+    "aesthetics",
+    "legibility",
+    "spacing"
+  ],
+  "judges": [
+    {
+      "A": [
+        9,
+        9,
+        9
+      ],
+      "B": [
+        8.5,
+        8.5,
+        8.5
+      ],
+      "C": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "A": [
+        9,
+        9,
+        9
+      ],
+      "B": [
+        9,
+        9,
+        9
+      ],
+      "C": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "A": [
+        9,
+        9,
+        9
+      ],
+      "B": [
+        8.5,
+        8.5,
+        8.5
+      ],
+      "C": [
+        9,
+        9,
+        9
+      ]
+    }
+  ],
+  "note": "Three masked agent reviews of the same screenshot. The same model family can make correlated judgments. Scores are qualitative, not clinician data."
+}
