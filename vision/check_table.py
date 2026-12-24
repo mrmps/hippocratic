@@ -68,9 +68,11 @@ with sync_playwright() as pw:
             page.on('pageerror',lambda exc:errors.append(str(exc)))
             page.goto(root+path)
             page.wait_for_selector('tbody tr:first-child canvas[data-key]')
+            page.wait_for_selector('tbody tr:first-child .target-box')
+            assert page.locator('thead select').count()==4
             assert page.locator('tbody tr').count()==(874 if ids else 1457)
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
-            assert page.evaluate(CHECK,ids)==(6992 if ids else 4662)
+            assert page.evaluate(CHECK,ids)==(6992 if ids else 9324)
             page.screenshot(path=out/f'{name}-{width}.png')
             if width==1360:
                 if ids:
@@ -82,7 +84,7 @@ with sync_playwright() as pw:
                 else:
                     for font in ['Hippocratic','Inter','Atkinson']:
                         page.select_option('#right',font)
-                        assert page.evaluate(CHECK,ids)==4662
+                        assert page.evaluate(CHECK,ids)==9324
                     page.select_option('#right','Auto')
             page.locator('tbody tr').last.scroll_into_view_if_needed()
             page.wait_for_selector('tbody tr:last-child canvas[data-key]')
@@ -99,7 +101,7 @@ with sync_playwright() as pw:
                 page.goto(root+'?scope=source&left=Hippocratic&right=Clinical')
                 page.wait_for_selector('tbody tr:first-child canvas[data-key]')
                 assert page.locator('tbody tr').count()==583
-                assert page.evaluate(CHECK,False)==1166
+                assert page.evaluate(CHECK,False)==2332
                 assert page.evaluate("document.fonts.check('20px Clinical')&&document.documentElement.scrollWidth<=innerWidth")
                 assert page.inner_text('#against')=='Hippocratic Clinical vs Hippocratic'
                 page.screenshot(path=out/f'cut-{width}.png')
@@ -123,16 +125,29 @@ with sync_playwright() as pw:
         page.wait_for_selector('canvas[data-key]')
         assert page.locator('tbody tr').count()==128
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        page.wait_for_selector('tbody tr:first-child .zoom')
+        assert page.locator('tbody tr:first-child .target-box').count()==6
+        assert page.evaluate('''()=>[...document.querySelectorAll('tbody tr')].every(tr=>{
+            const truth=tr.querySelector('th code').textContent
+            return tr.cells.length===7&&[...tr.querySelectorAll('td')].every(td=>{
+                const r=td.querySelector('.shot').reading
+                return r.expected===truth&&td.querySelector('.sample').textContent===truth&&
+                  [...td.querySelectorAll('.readout code')].every((c,i)=>c.textContent===([r.small,r.large][i]||'(empty)'))
+            })
+        })''')
+        assert '204 of 256' in page.inner_text('#plot')
         assert '159 of 256' in page.inner_text('#plot')
         page.screenshot(path=out/f'signals-{width}.png')
         page.click('button[data-result="loss"]')
         assert page.locator('tbody tr').count()==3
+        page.select_option('#reference','Inter')
+        assert '45 fewer' in page.inner_text('#status')
         page.select_option('#set','source')
         page.wait_for_selector('canvas[data-key]')
         assert page.locator('tbody tr').count()==4
         if width==1360:
             report['signals']=page.evaluate(PIXELS)
-            assert report['signals'][0]>0 and report['signals'][1]==0
+            assert report['signals'][0]==792 and report['signals'][1]==0
             for family in ['Signals','Clinical']:
                 if family=='Clinical':
                     page.goto(root+'?scope=source&left=Hippocratic&right=Clinical&split=held')

@@ -3,6 +3,29 @@ const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&g
 const fonts={Auto:'Hippocratic + ID',Base:'Liberation Sans',Hippocratic:'Hippocratic',Inter:'Inter',Atkinson:'Atkinson Hyperlegible Next'}
 const labels={incident:'Incident',report:'Confusion report',policy:'Hospital policy'}
 const frames=[...document.querySelectorAll('thead select')]
+function addComparators(){
+  for(const font of ['Inter','Atkinson']){
+    const th=document.createElement('th')
+    th.scope='col'
+    const select=document.createElement('select')
+    select.setAttribute('aria-label','Font '+(frames.length+1))
+    for(const [value,label] of Object.entries(fonts))select.add(new Option(label,value))
+    select.value=font
+    th.append(select)
+    $('left').closest('tr').append(th)
+    frames.push(select)
+  }
+}
+function distinctFonts(changed){
+  const used=new Set([changed.value])
+  for(const el of frames){
+    if(el===changed)continue
+    if(used.has(el.value))el.value=[changed.previous,'Base','Auto','Inter','Atkinson'].find(f=>
+      f&&(f!=='Clinical'||$('scope').value==='source')&&!used.has(f)&&!frames.some(other=>other.value===f))
+    used.add(el.value)
+  }
+  for(const el of frames)el.previous=el.value
+}
 for(const el of frames){
   for(const [value,label] of Object.entries(fonts))el.add(new Option(label,value))
 }
@@ -66,7 +89,7 @@ function updateFonts(){
     const clinical=frames.some(el=>el.value==='Clinical')
     $('splitPanel').hidden=!clinical
     if(!clinical)$('split').value=''
-    $('intro').textContent='Live type appears above the image each Qwen3.5 model saw. '+(clinical?
+    $('intro').textContent='Boxes mark the ground truth in each image. Both Qwen3.5 models saw the image without boxes. '+(clinical?
       'Clinical changes the lowercase l, dots on i, letter spacing and arrows. Bold and numbers stay unchanged.':
       'Hippocratic + ID uses Hippocratic ID for identifiers and Hippocratic elsewhere.')
   }
@@ -107,14 +130,12 @@ function classify(reading,base,model){
   return ok?'correct':'error'
 }
 function baseline(){
-  if($('right').value==='Clinical')return $('left').value
-  if($('left').value==='Clinical')return $('right').value
-  return 'Base'
+  return $('left').value
 }
 function summarize(records){
   const totals={win:0,loss:0,error:0,correct:0}
   const reference=baseline()
-  const font=$('right').value===reference?$('left').value:$('right').value
+  const font=$('right').value
   const selected=records.filter(r=>{
     let match=!filter
     r.changes=0
@@ -150,7 +171,7 @@ function readingHTML(record,font,side){
     const state=classify(reading,base,model)
     return `<div class="readout" data-result="${state}"><small>${name}</small><code></code><strong>${labels[state]}</strong></div>`
   }).join('')
-  const specimen=record.c.synthetic?`<div class="sample"><span>${esc(reading.expected)}</span></div>`:''
+  const specimen=`<div class="sample">${reading.expected.split(' | ').map(t=>'<span>'+esc(t)+'</span>').join('')}</div>`
   return `<div class="test">${specimen}<div class="shot" data-side="${side}"></div>
     <div class="expected">Expected <code>${esc(reading.expected)}</code></div>${predictions}</div>`
 }
@@ -200,14 +221,17 @@ function compare(){
     const a=esc(c.text),b=esc(c.mistakenFor)
     const idFont=idCase(c)
     const origin=c.source?`<a href="${c.source}" target="_blank" rel="noopener" title="${esc(c.summary).replaceAll('"','&quot;')}">${c.synthetic?'Prior model error':labels[c.evidence]||c.evidence} ↗</a>`:'<small>Controlled pair</small>'
+    const target=tested?result(record,'Base','a').expected:c.text
+    const truth=c.synthetic?`<small>Ground truth A</small><b>${a}</b><small>Ground truth B</small><b>${b}</b>`:
+      `<small>Ground truth</small><b>${esc(target)}</b>${target===c.text?`<small>Could be read as</small><b class="alternate">${b}</b>`:''}`
     tr.innerHTML=`<th scope="row"><div class="setting">${settings[p]}</div>
-      <small>Text</small><b>${a}</b><small>Could be read as</small><b>${b}</b>
+      ${truth}
       ${c.focus?.where.includes(p)?`<div class="reason">${esc(c.focus.reason)}</div>`:''}
       ${origin}
       <small>${c.synthetic?(c.model?c.model+' · '+c.font:'Synthetic')+' · '+c.mechanism:(c.reconstruction?'Reconstructed · ':'')+c.id}</small></th>`+
       frames.map(({value},n)=>{
         const sample=`<div class="sample" style="font-family:var(--face),Base"><span>${a}</span><span>${b}</span></div>`
-        const content=tested?(c.synthetic?'':sample)+`<div class="tests">${record.sides.map(side=>readingHTML(record,value,side)).join('')}</div>`:
+        const content=tested?`<div class="tests"><div class="columnName">${fonts[value]}</div>${record.sides.map(side=>readingHTML(record,value,side)).join('')}</div>`:
           `<div class="frame" aria-hidden="true" data-place="${p}"></div>`+sample
         return `<td style="--face:var(--${idFont?'idfont':'font'}${n})">${content}</td>`
       }).join('')
@@ -269,6 +293,8 @@ async function init(){
           if(Object.hasOwn(fonts,requested))el.value=requested
         }
       }
+      addComparators()
+      distinctFonts($('right'))
       tested=true
       document.body.classList.add('tested')
       $('score').hidden=false
@@ -285,7 +311,7 @@ async function init(){
   }
   syncScope()
   if(frames.some(el=>el.value==='Clinical'))$('order').value='changes'
-  for(const el of frames)el.onchange=()=>{syncScope();updateFonts();if(tested)compare()}
+  for(const el of frames)el.onchange=()=>{if(tested)distinctFonts(el);syncScope();updateFonts();if(tested)compare()}
   for(const button of $('outcomes').children)button.onclick=()=>{filter=button.dataset.result;compare()}
   $('model').onchange=compare
   const [id]=location.hash.slice(1).split('~')
@@ -293,7 +319,7 @@ async function init(){
   $('scope').onchange=()=>{
     if($('scope').value!=='source'){
       for(const el of frames)if(el.value==='Clinical')el.value=el.id==='right'?'Auto':'Base'
-      if($('left').value===$('right').value){$('left').value='Base';$('right').value='Auto'}
+      if(tested)distinctFonts($('right'))
       updateFonts()
     }
     options()

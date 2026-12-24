@@ -208,7 +208,7 @@ def held(case):
 def selection(cases,phase):
     rng=random.Random(772)
     rows=[r for r in cap.jobs(cases) if r['font']=='Hippocratic']
-    if phase in ('all','fresh','signs','blind'):return rows
+    if phase in ('all','fresh','signs','blind','arrows'):return rows
     train={c['id'] for c in cases if not held(c)}
     rows=[r for r in rows if r['id'] in train]
     if phase=='train':return rows
@@ -233,15 +233,20 @@ def selection(cases,phase):
 
 async def capture(phase,names):
     OUT.mkdir(parents=True,exist_ok=True)
+    external={'Geist':'geist','Source':'source-sans-3'}
+    existing={'Hippocratic','Inter',*external}
     with ProcessPoolExecutor(max_workers=10) as pool:
-        list(pool.map(build,[(n,s) for n in names for s in ['Regular','Bold'] if n!='Hippocratic']))
+        list(pool.map(build,[(n,s) for n in names for s in ['Regular','Bold'] if n not in existing]))
     source=cap.SITE
     cap.SITE=OUT
     cap.DEST=OUT/'clinical'
     cap.DEST.mkdir(exist_ok=True)
     css=(source/'faces.css').read_text().replace('url(','url(../room/')
     for name in names:
-        if name=='Hippocratic':continue
+        if name in external:
+            for weight in (400,700):
+                css+=f'@font-face{{font-family:{name};font-weight:{weight};src:url(../room/{external[name]}-latin-{weight}-normal.woff2)}}'
+        if name in existing:continue
         for style,weight in [('Regular',400),('Bold',700)]:
             css+=f'@font-face{{font-family:{name};font-weight:{weight};src:url({name}-{style}.ttf)}}'
     (OUT/'faces.css').write_text(css)
@@ -249,12 +254,14 @@ async def capture(phase,names):
     if phase=='fresh':
         from fresh import fresh_cases
         cases=fresh_cases()
-    if phase in ('signs','blind'):
+    if phase in ('signs','blind','arrows'):
         from fresh import SIGNS
         labels=SIGNS if phase=='signs' else [mark+num for num in
             ('4','9','12','18','27','38','51','64','73','99','102','138','0.8','2.4','5.1','12.6') for mark in ('↑','↓')]
+        source_rows=[c for c in cases if c['id']=='clinical-12']
         cases=[dict(id=f'trend-{j}',text=value,mistakenFor='',field='Change',illustration=46,
                     appearsIn=['chart','mar','paper','fax']) for j,value in enumerate(labels)]
+        if phase=='arrows':cases.extend(source_rows)
     cap.FONTS=['Hippocratic']
     rows=selection(cases,phase)
     jobs=[dict(r,font=n) for r in rows for n in names]

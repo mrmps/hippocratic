@@ -11,8 +11,8 @@ const Bench = (() => {
     const {rows,images,held:ids=[]}=await (await fetchAsset(manifest)).json()
     for(const id of ids)held.add(id)
     for(const [id,p,font,side,index,expected,small,large] of rows){
-      const [key,file,start,length,patch]=images[index]
-      readings.set(address(id,p,font,side),{key,file,start,length,patch,p,expected,small,large})
+      const [key,file,start,length,patch,boxes]=images[index]
+      readings.set(address(id,p,font,side),{key,file,start,length,patch,boxes,p,expected,small,large})
     }
     return rows
   })()
@@ -22,7 +22,7 @@ const Bench = (() => {
     ).catch(e=>{assets.delete(path);throw e}))
     return assets.get(path)
   }
-  async function paint(canvas,{file,start,length,patch,p,key}){
+  async function paint(canvas,{file,start,length,patch,p,key,boxes}){
     const [bytes,bg]=await Promise.all([asset(file),patch&&asset('bench-'+p+'.png')])
     const image=await createImageBitmap(new Blob([new Uint8Array(bytes,start,length)],{type:patch?'image/png':'image/webp'}))
     const ctx=canvas.getContext('2d')
@@ -30,6 +30,15 @@ const Bench = (() => {
     ctx.drawImage(image,...(patch||[0,0]))
     image.close()
     canvas.dataset.key=key
+    const host=canvas.closest('.shot')
+    if(!host)return
+    for(const [x,y,w,h] of boxes){
+      const box=document.createElement('span')
+      box.className='target-box'
+      box.setAttribute('aria-hidden','true')
+      box.style.cssText=`left:${(x-4)/3.2}%;top:${(y-2)/1.6}%;width:${(w+8)/3.2}%;height:${(h+4)/1.6}%`
+      host.append(box)
+    }
   }
   function transcription(value,expected){
     if(value==null)return 'Pending'

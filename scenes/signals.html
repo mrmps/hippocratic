@@ -7,49 +7,97 @@
 <link rel="stylesheet" href="compare.css">
 <style>
 @font-face{font-family:Signals;src:url(Signals-Regular.woff2)}
-body{max-width:1250px}
-.sample{font-family:var(--face);font-size:29px}
+@font-face{font-family:Geist;src:url(geist-latin-400-normal.woff2)}
+@font-face{font-family:Source;src:url(source-sans-3-latin-400-normal.woff2)}
+body{max-width:2040px}
+.tested .sample{display:block;min-height:0;font:28px/1.45 var(--face)}
 .test{margin:auto}
-thead th:first-child{width:19%}
-tr[hidden]{display:none}
-button{font-variant-numeric:tabular-nums}
-#plot{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-#plot div{flex:1;min-width:155px;border-radius:10px;background:#e6eee9;padding:12px 16px}
-#plot strong{display:block;font-size:23px}
+.tested td{padding:4px 6px 13px}
+thead th:first-child{width:12%}
+thead th{padding:11px 6px}
+tbody th{vertical-align:top;padding:16px 6px}
+tbody th code{display:block;font:600 30px/1.25 system-ui;margin:6px 0}
+.direction{font-weight:600;color:#205b50}
+.mobile{display:none}
+.zoom{display:block;width:132px;max-width:100%;margin:6px auto 10px;border-radius:4px}
+#plot{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0}
+#plot div{background:#e8eee8;border-radius:9px;padding:10px 14px}
+#plot strong{display:block;font-size:23px;line-height:1.3}
 #plot span{font-size:13px}
-#plot i{display:block;height:5px;border-radius:4px;margin-top:9px;background:#cbd9d1}
+#plot i{display:block;height:4px;border-radius:4px;margin-top:8px;background:#cbd9d1}
 #plot b{display:block;height:100%;background:#19614d;border-radius:4px}
-@media(max-width:850px){thead th:first-child{display:none}thead th{font-size:13px;padding:10px 3px}tbody th{padding:0 5px}tbody th small{display:inline}.sample{font-size:22px}td{padding:0 3px}#plot div{padding:8px;min-width:130px}}
+#plot .best{background:#d6eee1}
+#score{display:flex}
+#score label{font-size:13px}
+@media(max-width:1160px){
+  table,tbody{display:block}
+  thead{display:none}
+  tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  tbody th{grid-column:1/-1;position:sticky;top:0;z-index:2;background:#184b40;color:white;display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:6px}
+  tbody th code{font-size:22px;margin:0}
+  tbody th small,.direction{color:white}
+  .mobile{display:block;font-size:13px;font-weight:600}
+  .tested td{padding:8px 5px}
+  #plot div{padding:7px}
+}
+@media(max-width:850px){#plot{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:625px){
+  tbody tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #plot span{font-size:11px}
+  #plot strong{font-size:18px}
+  #plot{gap:4px}
+  .tested td{padding:7px 3px}
+  tbody th{gap:3px 7px;font-size:13px}
+  .tested .sample{font-size:22px}
+}
 </style>
 <body class="tested">
 <header><a class="brand" href="./"><b>H</b> Hippocratic</a><a href="./?scope=source&amp;left=Hippocratic&amp;right=Clinical">Clinical comparison</a><a href="signals-results.csv" download>Readings ↓</a><a href="Signals.zip" download>Download Signals ↓</a></header>
 <main>
 <h1>Can you see the direction?</h1>
-<p>Hippocratic Signals widens ↑ and ↓. All letters, digits and punctuation keep their original shapes and spacing.</p>
+<p>Compare the ground truth with the boxed text in each scene. The enlarged detail below each image shows the pixels both models saw.</p>
 <div id="plot"></div>
-<p>Both Qwen3.5 models read 32 new values in four simulated settings. Exact matches require the arrow and the full number. Each model counts separately.</p>
+<p>Each Qwen3.5 reading counts separately. Exact matches require the arrow and the full number.</p>
 <div class="scoreline" id="score">
   <select aria-label="Test set" id="set"><option value="test">128 new placements</option><option value="source">4 original placements</option></select>
+  <label>Compare Signals with <select id="reference"></select></label>
   <div id="outcomes"><button data-result="">All rows</button><button data-result="win">Wins</button><button data-result="loss">Regressions</button><button data-result="error">Both wrong</button></div>
 </div>
 <div class="status"><span id="status" role="status">Loading…</span><span>Experimental · Never use for care</span></div>
-<table aria-label="Matched readings"><thead><tr><th>Setting</th><th>Hippocratic 0.102</th><th>Hippocratic Signals</th></tr></thead><tbody></tbody></table>
-<footer>On the four original placements of ↑80, Signals fixed six readings and lost none. All 579 other clinical images matched the previous font pixel for pixel. Arrow width increases from 0.50 to 0.67 em. Check line fit. Transcription by related models cannot establish human safety or readability.</footer>
+<table aria-label="Matched readings"><thead><tr><th scope="col">Ground truth</th></tr></thead><tbody></tbody></table>
+<footer>Signals and Clinical are experimental Hippocratic variants. Hippocratic is version 0.102. On the four original placements of ↑80, Signals fixed six readings and lost none. All 579 other clinical images matched the previous font pixel for pixel. Arrow width increases from 0.50 to 0.67 em. Check line fit. Transcription by related models cannot establish human safety or readability.</footer>
 </main>
 <script src="bench.js" data-manifest="indicators.json"></script>
 <script>
 const $=id=>document.getElementById(id)
-const fonts=['Hippocratic','Signals']
+const fonts=['Hippocratic','Signals','Clinical','Inter','Geist','Source']
+const names=['Hippocratic','Signals','Clinical','Inter','Geist','Source Sans 3']
+fonts.forEach((f,i)=>{
+  const th=document.createElement('th')
+  th.scope='col'
+  th.textContent=names[i]
+  document.querySelector('thead tr').append(th)
+  if(f!=='Signals')$('reference').add(new Option(names[i],f))
+})
 const labels={chart:'Chart',mar:'Medication record',paper:'Paper',fax:'Fax'}
 const near=new IntersectionObserver(entries=>{
   for(const {target,isIntersecting} of entries){
     if(!target.isConnected)continue
     for(const host of target.querySelectorAll('.shot')){
-      if(!isIntersecting){host.replaceChildren();continue}
+      const zoom=host.nextElementSibling
+      if(!isIntersecting){host.replaceChildren();zoom.replaceChildren();continue}
       const c=document.createElement('canvas')
       c.width=320;c.height=160
       host.replaceChildren(c)
-      Bench.paint(c,host.reading).catch(()=>{if(c.isConnected)host.textContent='Image unavailable'})
+      Bench.paint(c,host.reading).then(()=>{
+        if(!c.isConnected)return
+        const [x,y,w,h]=host.reading.boxes[0]
+        const detail=document.createElement('canvas')
+        detail.width=66;detail.height=24
+        detail.className='zoom'
+        detail.getContext('2d').drawImage(c,Math.round(x+w/2)-33,Math.round(y+h/2)-12,66,24,0,0,66,24)
+        zoom.replaceChildren(detail)
+      }).catch(()=>{if(c.isConnected)host.textContent='Image unavailable'})
     }
   }
 },{rootMargin:'900px'})
@@ -57,6 +105,8 @@ let filter=''
 Bench.ready.then(rows=>{
   function render(){
     const all=rows.filter(([id,,f])=>f===fonts[0]&&id.startsWith('trend-')===($('set').value==='test'))
+    const totals=fonts.map(()=>0)
+    const baseline=fonts.indexOf($('reference').value)
     const states={win:0,loss:0,correct:0,error:0}
     const fragment=document.createDocumentFragment()
     let matches=0
@@ -66,42 +116,43 @@ Bench.ready.then(rows=>{
       const results=fonts.map(f=>Bench.get(id,p,f,'a'))
       tr.id=id+'~'+p
       const outcomes=['small','large'].map(k=>{
-        const [a,b]=results.map(r=>r[k]===text)
+        results.forEach((r,i)=>{if(r[k]===text)totals[i]++})
+        const a=results[baseline][k]===text,b=results[1][k]===text
         const key=b?(a?'correct':'win'):(a?'loss':'error')
         states[key]++
         return key
       })
       if(filter&&!outcomes.includes(filter))continue
       matches++
-      tr.innerHTML='<th scope="row">'+labels[p]+' <small>Expected <code>'+text+'</code></small></th>'
+      tr.innerHTML='<th scope="row"><small>Ground truth</small><code>'+text+'</code><span class="direction">'+(text[0]==='↑'?'Up':'Down')+'</span> · '+labels[p]+'</th>'
       results.forEach((r,i)=>{
         const td=tr.insertCell()
         td.style.setProperty('--face',fonts[i])
         const reads=['small','large'].map((k,m)=>{
-          const state=i?outcomes[m]:r[k]===text?'correct':'error'
+          const state=i===1?outcomes[m]:r[k]===text?'correct':'error'
           const label={win:'Win',loss:'Loss',correct:'Exact',error:'Wrong'}[state]
           return '<div class="readout" data-result="'+state+'"><small>'+(m?'2B':'0.8B')+'</small><code>'+Bench.transcription(r[k],text)+'</code><strong>'+label+'</strong></div>'
         }).join('')
-        td.innerHTML='<div class="test"><div class="sample">'+text+'</div><div class="shot" role="img" aria-label="'+fonts[i]+' '+text+'"></div>'+reads+'</div>'
+        td.innerHTML='<div class="test"><span class="mobile">'+names[i]+'</span><div class="sample">'+text+'</div><div class="shot" role="img" aria-label="'+fonts[i]+' '+text+'"></div><div aria-hidden="true"></div>'+reads+'</div>'
         td.querySelector('.shot').reading=r
       })
       fragment.append(tr)
       near.observe(tr)
     }
     document.querySelector('tbody').replaceChildren(fragment)
-    $('plot').innerHTML=[states.correct+states.loss,states.correct+states.win].map((n,i)=>{
+    $('plot').innerHTML=totals.map((n,i)=>{
       const pct=(100*n/(2*all.length)).toFixed(1)
-      return '<div><span>'+(i?'Signals':'Hippocratic 0.102')+'</span><strong>'+pct+'%</strong><span>'+n+' of '+2*all.length+' exact</span><i><b style="width:'+pct+'%"></b></i></div>'
+      return '<div class="'+(n===Math.max(...totals)?'best':'')+'"><span>'+names[i]+'</span><strong>'+pct+'%</strong><span>'+n+' of '+2*all.length+' exact</span><i><b style="width:'+pct+'%"></b></i></div>'
     }).join('')
     for(const btn of $('outcomes').children){
       const key=btn.dataset.result
       btn.ariaPressed=String(key===filter)
       if(key)btn.textContent={win:'Wins',loss:'Regressions',error:'Both wrong'}[key]+' '+states[key]
     }
-    $('status').textContent=matches+' rows · '+Bench.summary(states)
+    $('status').textContent=matches+' rows · Signals vs '+names[baseline]+' · '+Bench.summary(states)
   }
   for(const btn of $('outcomes').children)btn.onclick=()=>{filter=btn.dataset.result;render()}
-  $('set').onchange=()=>{filter='';render()}
+  $('reference').onchange=$('set').onchange=()=>{filter='';render()}
   render()
 }).catch(e=>{$('status').textContent='Unable to load readings';console.error(e)})
 </script>

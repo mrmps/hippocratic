@@ -73,16 +73,26 @@ async batch=>{
     const root=host.shadowRoot
     if(!root.querySelector('[data-focus]'))throw Error('Missing target')
     let overflow=false
+    const boxes=[]
     const scene=host.getBoundingClientRect()
     for(const target of root.querySelectorAll('[data-focus],[data-option]')){
       const r=target.getBoundingClientRect()
+      const range=document.createRange()
+      range.selectNodeContents(target.querySelector(':scope > span')||target)
+      const ink=range.getBoundingClientRect()
+      const parent=target.parentElement
+      const right=getComputedStyle(parent).overflowX==='hidden'?Math.min(ink.right,parent.getBoundingClientRect().right):ink.right
+      const nested=target.querySelector('[data-option]')
+      const units=host.dataset.place==='meter' && target.hasAttribute('data-option')
+      if(ink.width && (!nested || host.dataset.place==='meter') && (!units || host.parentNode.record.c.illustration===16))
+        boxes.push([ink.left-scene.left,ink.top-scene.top,right-ink.left,ink.height].map(Math.round))
       for(let el=target;el;el=el.parentElement){
         if(['hidden','clip'].includes(getComputedStyle(el).overflowX)&&el.scrollWidth>el.clientWidth+1)overflow=true
       }
       if(r.left<scene.left-1||r.right>scene.right+1||r.top<scene.top-1||r.bottom>scene.bottom+1)
         throw Error('Target outside crop: '+host.parentNode.record.c.id+' '+host.dataset.place+' '+target.textContent)
     }
-    clipped.push(overflow)
+    clipped.push({overflow,boxes})
   }
   return clipped
 }
@@ -104,10 +114,14 @@ def save_batch(png, batch):
             file.write_bytes(buf.getvalue())
 
 
-async def worker(browser, cases, batches, output):
+async def worker(browser, cases, batches, output, bounds_only=False):
     page=await browser.new_page(viewport={'width':N*W,'height':N*H})
     await page.goto((SITE/'faces.css').resolve().as_uri())
-    await page.set_content(f"""<!doctype html><style>{(SITE/'faces.css').read_text()}
+    css=(SITE/'faces.css').read_text()
+    if bounds_only:
+        for weight,style in [(400,'Regular'),(700,'Bold')]:
+            css+=f'@font-face{{font-family:Clinical;font-weight:{weight};src:url(Clinical-{style}.woff2)}}'
+    await page.set_content(f"""<!doctype html><style>{css}
         body{{margin:0;display:grid;grid-template-columns:repeat({N},{W}px);grid-auto-rows:{H}px}}
         .frame{{position:relative;overflow:hidden;width:{W}px;height:{H}px;contain:strict}}
         </style><body></body>""")
@@ -121,7 +135,9 @@ async def worker(browser, cases, batches, output):
     for batch in batches:
         clipped=await page.evaluate(SHOW,batch)
         for row,flag in zip(batch,clipped,strict=True):
-            if flag:row['clipped']=True
+            row['boxes']=flag['boxes']
+            if flag['overflow']:row['clipped']=True
+        if bounds_only:continue
         png=await page.screenshot()
         await asyncio.to_thread(save_batch,png,batch)
         for row in batch:

@@ -41,6 +41,8 @@ def package():
         'Only U+2191 and U+2193 differ from Hippocratic 0.102. Check line fit around these wider arrows.\n'
         'For evaluation only. The model experiment did not measure human legibility or clinical safety.\n'
         'Derived from Liberation Sans. Retain OFL.txt when redistributing.\n')
+    comparison={(r['id'],r['p'],r['font']):r for r in records('arrows-Signals')}
+    assert len(comparison)==132*6
     reads=[{(r['key'],r['prompt']):r['read'] for r in records(m)} for m in ['08b','2b']]
     buf=bytearray(b'HIPPO3')
     images,rows=[],[]
@@ -50,6 +52,9 @@ def package():
         for phase in ('blind','all'):
             batch=sorted(records(phase+'-Signals'),key=lambda r:(r['id'],r['p'],r['font']))
             base={(r['id'],r['p']):r for r in batch if r['font']=='Hippocratic'}
+            # Preserve the frozen two-font images and readings, including the original sheet.
+            batch.extend(r for (i,p,f),r in comparison.items()
+                         if (i,p) in base and f not in ('Hippocratic','Signals'))
             scores=Counter()
             for r in batch:
                 i,p,k,t=r['id'],r['p'],r['key'],r['expected']
@@ -65,8 +70,10 @@ def package():
                     continue
                 chunk=(OUT/'clinical'/(k+'.webp')).read_bytes()
                 assert hashlib.sha256(Image.open(io.BytesIO(chunk)).convert('RGB').tobytes()).hexdigest()==k
+                boxes=comparison[i,p,r['font']]['boxes']
+                assert len(boxes)==1 and all(v>0 for v in boxes[0])
                 rows.append([i,p,r['font'],'a',len(images),t,*pair])
-                images.append([k,'indicators.bin',len(buf),len(chunk),None])
+                images.append([k,'indicators.bin',len(buf),len(chunk),None,boxes])
                 buf.extend(chunk)
             print(phase,scores)
     (DEST/'indicators.bin').write_bytes(buf)

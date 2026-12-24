@@ -7,7 +7,7 @@ import json
 import shutil
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops
 from id_capture import PATCH, SIZE, SITE, OUT
 
 ROOT = OUT.parent
@@ -74,11 +74,16 @@ def stage():
         bench['held']=extra['held']
         for field in ['images','rows']:
             bench[field].extend(extra[field])
-        raw=json.dumps(bench,ensure_ascii=False,separators=(',',':')).encode()
+
         if (DEST/'indicators.json.gz').exists():
             (SITE/'indicators.json').write_bytes(gzip.decompress((DEST/'indicators.json.gz').read_bytes()))
             shutil.copyfile(DEST/'indicators.bin',SITE/'indicators.bin')
             shutil.copyfile('scenes/signals.html',SITE/'signals.html')
+            for slug in ['geist','source-sans-3']:
+                package=Path('compare/node_modules/@fontsource')/slug
+                shutil.copyfile(package/'LICENSE',SITE/(slug+'-LICENSE.txt'))
+                for weight in (400,700):
+                    shutil.copy(package/'files'/f'{slug}-latin-{weight}-normal.woff2',SITE)
         for family in ['Clinical','Signals']:
             folder=Path('fonts')/family.lower()
             if not folder.exists():continue
@@ -90,7 +95,21 @@ def stage():
                     if path.suffix=='.csv':shutil.copyfile(path,SITE/(family.lower()+'-'+path.name))
     for name in {im[1] for im in bench['images']} | {'bench-'+p+'.png' for p in PATCH}:
         shutil.copyfile(DEST/name,SITE/name)
-    (SITE/'bench.json').write_bytes(raw)
+    boxes=json.loads(gzip.decompress((DEST/'boxes.json.gz').read_bytes()))
+    backgrounds={p:Image.open(DEST/f'bench-{p}.png').crop((x,y,x+SIZE[0],y+SIZE[1])) for p,(x,y) in PATCH.items()}
+    tiles={}
+    for i,p,font,_,index,*_ in bench['rows']:
+        image=bench['images'][index]
+        if len(image)>5:continue
+        _,name,start,length,patch=image
+        if patch:
+            if name not in tiles:tiles[name]=(DEST/name).read_bytes()
+            tile=Image.open(io.BytesIO(tiles[name][start:start+length]))
+            l,t,r,b=ImageChops.difference(tile,backgrounds[p]).getbbox()
+            image.append([[patch[0]+l,patch[1]+t,r-l,b-t]])
+        else:
+            image.append(boxes['~'.join((i,p,font))])
+    (SITE/'bench.json').write_text(json.dumps(bench,ensure_ascii=False,separators=(',',':')))
     base = {(i,p,s):(expected,a,b) for i,p,font,s,_,expected,a,b,_ in bench['rows'] if font=='Base'}
     with (SITE/'bench.csv').open('w',newline='') as out:
         csvout = csv.writer(out)

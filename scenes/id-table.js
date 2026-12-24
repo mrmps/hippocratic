@@ -32,7 +32,7 @@ const near=new IntersectionObserver(records=>{
       visible.add(target)
       mount(target)
     }else if(visible.delete(target)){
-      for(const canvas of target.querySelectorAll('canvas'))canvas.remove()
+      for(const photo of target.querySelectorAll('.shot'))photo.replaceChildren()
     }
   }
   measure()

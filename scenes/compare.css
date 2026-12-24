@@ -142,3 +142,33 @@ tbody th .reason{width:100%}
 #datasets .downloads{top:auto;right:3%}
 .tested header{font-size:12px;gap:8px}
 }
+.shot{position:relative}
+.target-box{position:absolute;pointer-events:none;border-radius:4px;outline:2px solid #ed5a23;box-shadow:0 0 0 3px #fff9}
+.comparison.tested thead th:first-child{width:18%}
+.comparison.tested thead th:not(:first-child){padding:8px 6px}
+.comparison.tested thead select{font-size:14px}
+.comparison.tested td{padding:8px 6px 16px}
+.comparison.tested .tests{flex-direction:column;align-items:center}
+.comparison.tested .test{width:100%}
+.comparison.tested .sample{flex-direction:column;gap:2px;justify-content:center;margin-bottom:5px}
+.comparison.tested .sample span{max-width:100%}
+.comparison.tested tbody th{vertical-align:top}
+.comparison.tested tbody th b{font-family:ui-monospace,monospace;font-variant-numeric:slashed-zero;white-space:pre-wrap;color:#104e40;margin-bottom:10px}
+.comparison.tested tbody th .alternate{color:#53675f;font-weight:400}
+.columnName{display:none}
+@media(max-width:1100px){
+.comparison.tested thead select{font-size:13px;padding-inline:2px}
+.comparison.tested .test code{font-size:13px}
+.comparison.tested .sample{font-size:18px}
+.comparison.tested tbody th{padding-left:6px}
+}
+@media(max-width:850px){
+.comparison.tested td{padding:4px 2px 12px}
+.comparison.tested thead th:not(:first-child){padding:4px}
+.comparison.tested thead tr{gap:0}
+.comparison.tested tr{scroll-margin-top:94px}
+.comparison.tested .tests{gap:5px}
+.comparison.tested .columnName{display:block;font-weight:650;font-size:12px;text-align:center;line-height:1.2;min-height:2.4em;text-wrap:balance}
+.comparison.tested tbody th b{margin:0}
+.comparison.tested .sample{font-size:16px;min-height:2em}
+}

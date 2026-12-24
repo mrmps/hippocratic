@@ -5,7 +5,7 @@
 <title>Hippocratic · Clinical type comparisons</title>
 <link rel="stylesheet" href="faces.css">
 <link rel="stylesheet" href="compare.css">
-<body>
+<body class="comparison">
 <header><a class="brand" href="./"><b>H</b> Hippocratic</a>
 <a href="id.html">ID table</a><a href="vision.html">Vision results</a><a href="read.html">Reading room</a><a href="bench.csv" download>Readings ↓</a><details id="datasets"><summary>Sources</summary><div class="downloads"><a href="cases.ts" download>Cases.ts ↓</a><a href="id-pairs.ts" download>ID pairs.ts ↓</a><a href="writing.json" download>JSON ↓</a><a href="placements.csv" download>Placements CSV ↓</a></div></details></header>
 <main>
@@ -25,7 +25,7 @@
     </div>
     <select id="model" aria-label="Model for totals and filters"><option value="">Both models</option><option value="small">Qwen3.5 0.8B</option><option value="large">Qwen3.5 2B</option></select>
   </div>
-  <div class="line"><span>Each placement counts once per model, including repeats. A win fixes an error in <span id="reference">Liberation Sans</span>. A regression introduces one. Rows can include both. Exact matches include spacing and case.</span></div>
+  <div class="line"><span>Filters compare font 2 with font 1. Each placement counts once per model. A win fixes an error in <span id="reference">Liberation Sans</span>. A regression introduces one. Rows can include both. Exact matches include spacing and case.</span></div>
 </div>
 <details id="ids"><summary>Inspect the original ID spacing experiment</summary>
   <div class="line"><h2>Can you pick out the I between 1 and 8?</h2><a href="trial.html">Try a blind reading test →</a></div>
@@ -43,7 +43,7 @@
 <div class="status"><span id="matches" role="status">Loading writing…</span><span>Simulated settings · Never use for care</span></div>
 <p id="fallback" hidden>Atkinson uses Liberation Sans for μ and ↑ in this collection.</p>
 <table aria-label="Writing comparisons">
-<thead><tr><th scope="col">Writing &amp; setting</th>
+<thead><tr><th scope="col">Ground truth</th>
 <th scope="col"><select id="left" aria-label="Left font"></select></th>
 <th scope="col"><select id="right" aria-label="Right font"></select></th></tr></thead>
 <tbody id="rows"></tbody>
