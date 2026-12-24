@@ -33,20 +33,24 @@ def inputs():
             items[f'{case}~{place}~{font}'] = (digest, boxes)
     assert len(items) == 583 * 15
     for key, (digest, boxes) in items.items():
-        # The focus spans in these scenes cover only the point or part of the number.
-        if key.startswith('clinical-1~fax~'):
-            boxes = [[135, 66, 70, 21]]
-        if key.startswith('maude-2973890~pump~'):
-            boxes = [[100, 55, 100, 50]]
-        yield key, digest, [[max(0, x - 3), max(0, y - 2), w + 6, h + 4] for x, y, w, h in boxes]
+        yield key, digest, padded_boxes(key, boxes)
 
 
-def prepare():
+def padded_boxes(key, boxes):
+    # The focus spans in these scenes cover only the point or part of the number.
+    if key.startswith('clinical-1~fax~'):
+        boxes = [[135, 66, 70, 21]]
+    if key.startswith('maude-2973890~pump~'):
+        boxes = [[100, 55, 100, 50]]
+    return [[max(0, x - 3), max(0, y - 2), w + 6, h + 4] for x, y, w, h in boxes]
+
+
+def prepare(items=None, folder=PUBLIC / "scenes"):
     crops, tasks, rects = {}, {}, {}
     for key, digest, boxes in sorted(
-        inputs(), key=lambda r: (not r[0].startswith(('maude-624911~meter', 'maude-648844~paper')), r[0])
+        inputs() if items is None else items, key=lambda r: (not r[0].startswith(('maude-624911~meter', 'maude-648844~paper')), r[0])
     ):
-        scene = Image.open(PUBLIC / 'scenes' / (digest + '.webp')).convert('RGB')
+        scene = Image.open(folder / (digest + '.webp')).convert('RGB')
         assert hashlib.sha256(scene.tobytes()).hexdigest() == digest, key
         tasks[key] = []
         rects[key] = boxes
@@ -91,7 +95,10 @@ def main():
             gzip.compress(json.dumps(payload, separators=(',', ':')).encode(), mtime=0)
         )
         return
-    path = paths['--2b' in sys.argv]
+    infer(crops, paths['--2b' in sys.argv])
+
+
+def infer(crops, path):
     done = reads(path)
     keys = [token for token in crops if token not in done]
     print(MODEL, len(keys), flush=True)

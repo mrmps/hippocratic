@@ -1,0 +1,109 @@
+{
+  "order": {
+    "A": "V20",
+    "B": "V13",
+    "C": "V14",
+    "D": "V19",
+    "E": "V15",
+    "F": "V17",
+    "G": "V16",
+    "H": "Inter",
+    "I": "V18"
+  },
+  "hashes": {
+    "A-400": "277b7897a820da7fedc3a2a8c89b047fe2edb78268c732897ccb2d883098a6fa",
+    "A-700": "6602c77d645e0e49df1ac39824d035c7e2a2b4e409c0f3be6ab3bd5463778136",
+    "B-400": "9307c411c34fc0ea82ed3f1e5ae9c126b66b785e3d7f98856689fd00a5173236",
+    "B-700": "96658523afa82757aa34ce09ca0c7c3ad08054398bd399e9f825a2513d07b930",
+    "C-400": "699fa8424b543c9c7e77a14b6e51e01a43184a1ae5dd837e026c160651ce81ef",
+    "C-700": "bf42d7d2952a06b6d7ec819ba0f619f040f8ee5d9c7a9898e39eb5ad0cfe12af",
+    "D-400": "474f549fc7be88ee3ff2e8ef12c0d1aaa23d29e4368207d8169ab78527659339",
+    "D-700": "f2ca627ffb5ed30eba068659fb87e29cca0dc6d5d6e0066d5b803e70491aaed1",
+    "E-400": "d4b0949114700ad73ec15a7ce4419ce30b798102d5b1f2825acad671693baaa2",
+    "E-700": "846d99bd12b9f9a9a83889d9f0c6f4ca03078acc6ebfe90c11772771a14530aa",
+    "F-400": "f7e8d5572213bdf275f72a16ccb1e64f6476a005bbfdb8320cdd2ed45321aa08",
+    "F-700": "3b1d95d1fea5e1a2ffe417edee96c0e920a6c224cbfc3ab13d59fd275d6ea8ab",
+    "G-400": "a4740f1fcabc33ca349226de2d83429160d4cc2fb7bb509149d86766c3f11c0a",
+    "G-700": "3caa3d754c1752a09d0c45dad5ec756e0e36d5634982485ef40d4ea1efc53f1f",
+    "H-400": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "H-700": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "I-400": "4078426d64ae4b9982248520734b2f46a61b317a53bf46823c201e3a8d1355a2",
+    "I-700": "b4e632aff559c4672c1790f2019d5a24e73956d4f5f59601b59b4ecc31c4f9e7",
+    "chromium": "161.0.8219.4",
+    "round2-1.png": "1c54558a1a7077895539ea4d795d0d6bc66db686ed8c5c8eb0ab6a845c8bc7b8",
+    "round2-2.png": "8de1bfee68799f661ecd68edd83e74eb725d30c7ca97e5407ab168be4f669926"
+  },
+  "weights": {
+    "form": 0.4,
+    "spacing": 0.3,
+    "recognition": 0.3
+  },
+  "reviews": {
+    "A": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Shorter appearance in the first bold drug label. Distinct I but narrow zero resembles O."
+    },
+    "B": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Good vertical rhythm and bold text. Relying on width alone to distinguish zero."
+    },
+    "C": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Decimal visible against white. Clear I and l, round O and zero remain close."
+    },
+    "D": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Consistent body and label spacing. I and l separate easily, O and zero less so."
+    },
+    "E": {
+      "form": 9,
+      "spacing": 9,
+      "recognition": 8.5,
+      "note": "The body line is generous and cohesive. Similar O and zero."
+    },
+    "F": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 9,
+      "note": "Dotted zero is distinct but adds texture to the display line. Good label spacing."
+    },
+    "G": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 9,
+      "note": "Slightly dense short bold drug label. The center dot helps separate O from zero."
+    },
+    "H": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 7.5,
+      "note": "Smooth body rhythm. I and l become vertical bars and O resembles zero."
+    },
+    "I": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Compact with a clear decimal point. O and zero need closer inspection."
+    }
+  },
+  "scores": {
+    "V20": 8.7,
+    "V13": 8.8,
+    "V14": 8.8,
+    "V19": 8.8,
+    "V15": 8.9,
+    "V17": 8.8,
+    "V16": 8.8,
+    "Inter": 8.5,
+    "V18": 8.8
+  },
+  "judge": "One blinded GPT-6 visual review. Not a human reading study."
+}

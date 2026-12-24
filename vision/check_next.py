@@ -11,6 +11,12 @@ url = 'http://127.0.0.1:3417/'
 out = Path('dist/table-check')
 out.mkdir(parents=True, exist_ok=True)
 public = Path('web/public')
+with (public/'crops.csv').open(newline='') as file:
+    crops=list(csv.DictReader(file))
+has_nova=Path('vision/table/nova.json.gz').exists()
+font_count=16 if has_nova else 15
+default_fonts=['Inter','Hippocratic Nova','Arial','Hippocratic Refined'] if has_nova else [
+    'Arial','Hippocratic Refined','Hippocratic Clinical','Verdana']
 report = {}
 errors = []
 
@@ -35,9 +41,13 @@ with sync_playwright() as pw:
         page.wait_for_selector('tbody tr:first-child .scene i')
         assert '117 cases · 583 rows' in page.get_by_role('status').inner_text()
         assert '.10' in page.locator('.truth').first.inner_text()
-        assert page.locator('tbody tr:first-child .reading code').all_text_contents() == ['.10']*8
-        assert page.locator('tbody tr:first-child .fontName').all_text_contents() == [
-            'Arial', 'Hippocratic Refined', 'Hippocratic Clinical', 'Verdana']
+        assert page.locator('tbody tr:first-child .fontName').all_text_contents() == default_fonts
+        if has_nova:
+            assert page.get_by_role('link',name='Font kit').get_attribute('href')=='/HippocraticNova.zip'
+            assert page.evaluate('''async () => (await document.fonts.load('14px Nova')).length>0''')
+            assert page.locator('tbody tr:first-child .reading code').all_text_contents()[:2]==['.10']*2
+        else:
+            assert page.locator('tbody tr:first-child .reading code').all_text_contents()==['.10']*8
         check_width(page)
         page.screenshot(path=out/f'next-{width}.png')
         page.get_by_role('button', name='One-character splits').click()
@@ -63,7 +73,12 @@ with sync_playwright() as pw:
         page.goto(url+'?q=31.4')
         meter = page.locator('[id="maude-624911~meter~a"]')
         meter.wait_for()
-        assert meter.locator('.reading code').all_text_contents()==['31.4']*8
+        values=meter.locator('.reading code').all_text_contents()
+        if has_nova:
+            reading=next(r for r in crops if r['case']=='maude-624911' and r['setting']=='meter' and r['font']=='Nova')
+            assert values==['31.4']*2+[reading['Qwen3.5-0.8B'],reading['Qwen3.5-2B']]+['31.4']*4
+        else:
+            assert values==['31.4']*8
         meter.screenshot(path=out/f'meter-crop-{width}.png')
         page.get_by_role('link',name='View original readings').click()
         page.get_by_text('Full scene · original run').wait_for()
@@ -82,10 +97,41 @@ with sync_playwright() as pw:
         page.goto(url+'?view=stats')
         check_width(page)
         report['clinical_fonts'] = page.get_by_role('table', name='All fonts').locator('tbody tr').count()
-        assert report['clinical_fonts'] == 15
+        assert report['clinical_fonts'] == font_count
+        if has_nova:
+            held=set(json.loads((public/'bench.json').read_text())['held'])
+            model_hits=[sum(r[m]==r['expected'] for r in crops if r['case'] in held and r['scored']=='true' and r['font']=='Nova')
+                        for m in ('Qwen3.5-0.8B','Qwen3.5-2B')]
+            table=page.get_by_role('table',name='Held-out readings')
+            assert table.locator('tbody td:nth-child(4)').all_text_contents()==list(map(str,[*model_hits,sum(model_hits)]))
+            report['nova_held']=model_hits
+            assert page.get_by_role('table',name='Input comparison').locator('tbody td:nth-child(2)').all_text_contents()==['8730']*2
         page.screenshot(path=out/f'stats-{width}.png')
         assert page.get_by_role('table',name='Input comparison').locator('tbody tr').count()==2
         assert ' / 1164' in page.get_by_role('table',name='All fonts').inner_text()
+        if has_nova:
+            assert page.get_by_role('table',name='Robustness checks').locator('tbody tr').count()==3
+            page.get_by_role('heading',name='Test quality').evaluate('el=>el.scrollIntoView()')
+            page.screenshot(path=out/f'audit-{width}.png')
+            page.get_by_role('link',name='Review flagged examples').click()
+            page.wait_for_selector('tbody tr:first-child .scene i')
+            assert page.locator('.evidence:has-text("Review note")').count()>0
+            check_width(page)
+            page.screenshot(path=out/f'flagged-{width}.png')
+            page.goto(url+'?view=stats')
+            search=json.loads((public/'nova-results.json').read_text())
+            ranking=page.get_by_role('table',name='Nova design search')
+            assert ranking.locator('tbody tr').count()==len(search['candidates'])
+            assert ranking.locator('tbody th').first.inner_text()==search['winner']
+            assert all((public/path.lstrip('/')).is_file() for path in ranking.locator('a').evaluate_all(
+                "links=>links.map(link=>link.pathname)"))
+            page.locator('.trial').evaluate('el=>el.scrollIntoView()')
+            page.screenshot(path=out/f'nova-search-{width}.png')
+            page.get_by_role('link',name='142 placements').click()
+            page.wait_for_selector('tbody tr:first-child .scene i')
+            assert '142 rows · Hippocratic Nova vs Inter' in page.get_by_role('status').inner_text()
+            page.screenshot(path=out/f'nova-held-{width}.png')
+            page.goto(url+'?view=stats')
         page.get_by_role('link',name='Original design search and aesthetic review').click()
         page.get_by_role('link',name='See the three held-out fixes vs Clinical').click()
         page.wait_for_selector('tbody tr:first-child .scene i')
@@ -99,16 +145,14 @@ with sync_playwright() as pw:
     assert report['server_rendered_rows'] > 0
     browser.close()
 assert not errors, errors
-with (public/'crops.csv').open(newline='') as file:
-    crops=list(csv.DictReader(file))
-assert len({(r['case'],r['setting'],r['font']) for r in crops})==len(crops)==583*15
+assert len({(r['case'],r['setting'],r['font']) for r in crops})==len(crops)==583*font_count
 meter=[r for r in crops if r['case']=='maude-624911' and r['setting']=='meter']
-assert len(meter)==15 and all(r['Qwen3.5-0.8B']==r['Qwen3.5-2B']=='31.4' for r in meter)
-report['meter_correct']=len(meter)*2
+assert len(meter)==font_count and all(r['Qwen3.5-0.8B']==r['Qwen3.5-2B']=='31.4' for r in meter if r['font']!='Nova')
+report['meter_correct']=sum(r[m]=='31.4' for r in meter for m in ('Qwen3.5-0.8B','Qwen3.5-2B'))
 report['scored_crop_readings']=2*sum(r['scored']=='true' for r in crops)
-assert report['scored_crop_readings']==582*15*2
+assert report['scored_crop_readings']==582*font_count*2
 seen = set()
-for dataset in ['bench','peers','refined']:
+for dataset in ['bench','peers','refined']+(['nova'] if has_nova else []):
     path = public/(dataset+'.json')
     if dataset=='refined' and not path.exists():
         continue

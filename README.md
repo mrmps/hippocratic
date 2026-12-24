@@ -6,6 +6,77 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Hippocratic Nova 0.400
+
+[Experimental font kit](fonts/nova/HippocraticNova.zip) · [Inter comparison](http://127.0.0.1:3417/?review=held) · [Held-out wins](http://127.0.0.1:3417/?review=held-win) · [Held-out regressions](http://127.0.0.1:3417/?review=held-loss) · [Scores](vision/nova-results.json) · [All search readings](artifacts/interlab/search.csv.gz)
+
+Nova is an Inter derivative for Latin clinical text. The kit contains regular and bold TTF and WOFF2 files, CSS, a Greek web fallback, installation notes and the SIL Open Font License. Check widths, line breaks and fallback coverage in your application. Use the supplied CSS for the same Greek behavior as the benchmark.
+
+The selected cut, V32, has a barred capital I, a curved foot on lowercase l, a 6% wider O, 2% more x-height, a larger decimal and extra spacing around narrow letters. Median width increased by 1.43% in regular and 1.37% in bold at 14px over 217 distinct strings. Short strings can grow much more. See [measured widths](artifacts/interlab/widths.json).
+
+| Paired exact readings | Inter | Nova | Nova wins | Nova losses |
+|---|---:|---:|---:|---:|
+| Design search | 735/772 | 748/772 | 18 | 5 |
+| Shared text | 94/108 | 94/108 | 0 | 0 |
+| Held out | 270/284 | 269/284 | 3 | 4 |
+| Held out with tighter crops | 263/284 | 265/284 | 6 | 4 |
+| Additional medication names | 938/962 | 939/962 | 10 | 9 |
+
+Nova missed the four-net-fix target. The held-out deficit came from a single syringe reading of `100 UNITS/ML`. Removing the two-pixel top and bottom margins changed 15 verdicts. The independent medication check used the existing 107-name challenge without its arrows, with the same locked font. These results give no reliable evidence of better human legibility. [Inspect flagged cases](http://127.0.0.1:3417/?review=audit) · [Output audit](artifacts/interlab/audit.json) · [Geometry](artifacts/interlab/geometry.json) · [Sensitivity](artifacts/interlab/padding.csv) · [Medication check](artifacts/interlab/medications.csv)
+
+![Inter and Hippocratic Nova in the same clinical samples](artifacts/interlab/specimen.png)
+
+Four rounds compared 34 designs on 386 placements across 80 cases, using the corrected crops. The search excluded all 28 held-out cases, nine cases sharing either label with those cases after case folding, and one truncated placement. The 54 shared-text placements appear only in overall results. The original Inter baseline and its aggregate test score were known before this search. Only the selected Nova variant was run on the held-out set.
+
+The reward uses the mean exact transcription percentage across cases, minus 0.5 points per missing visual point out of ten and two points per new overflow flag. A design must match or beat Inter's blinded score in its round and introduce no new layout flags. A single model reviewer assessed form, spacing and small-size recognition on shuffled specimens. The four rounds varied glyph widths, x-height, weight, spacing, decimal size, zero marking, letter openings and the shapes of I, l and O. The last round isolated I and O changes around V03.
+
+<details>
+<summary>Reproduce the Nova comparison on Apple silicon</summary>
+
+Prepare the Next.js assets as above. Install the pinned MLX environment from [vision/requirements.txt](vision/requirements.txt) at `dist/vision-env`, with both model snapshots from [run.py](vision/run.py) cached. Run the commands below in Bash from the repository root. The control step checks every stock Inter scene against the original image hashes. The replay commands verify the frozen specimen sheets. The subjective reviews are stored with those sheets.
+
+```bash
+set -e
+py=.venv/bin/python
+lab=vision/inter_search.py
+"$py" vision/inter_design.py
+"$py" "$lab" capture control Inter
+"$py" "$lab" capture first V{01..12}
+"$py" "$lab" capture second V{13..20}
+"$py" "$lab" capture third V{21..28}
+"$py" "$lab" capture fourth V{29..34}
+for n in 1 2 3 4; do "$py" vision/inter_judge.py round$n --replay; done
+read_crops() {
+  dist/vision-env/bin/python "$lab" read "$1" &
+  small=$!
+  dist/vision-env/bin/python "$lab" read "$1" --2b
+  wait "$small"
+}
+for phase in first second third fourth; do read_crops "$phase"; done
+"$py" "$lab" select first second third fourth
+winner=$("$py" -c 'import json;print(json.load(open("dist/interlab/selection.json"))["winner"])')
+"$py" vision/inter_design.py "$winner"
+"$py" "$lab" capture test "$winner"
+read_crops test
+"$py" "$lab" pack
+"$py" vision/nova_external.py capture
+read_crops external
+"$py" vision/nova_external.py report
+node web/prepare.mjs
+for model in --08b --2b; do dist/vision-env/bin/python vision/nova_padding.py "$model"; done
+"$py" vision/nova_padding.py --report
+"$py" vision/nova_geometry.py
+"$py" vision/check_nova.py "$winner"
+"$py" vision/check_next.py
+"$py" vision/nova_specimen.py
+```
+
+The [audit script](vision/nova_audit.py) runs with the vision environment on the capture machine. It requires original local inference caches from the historical runs and all four search rounds. The [frozen audit CSV](artifacts/interlab/audit.csv.gz) lists 85,866 exported model outputs including repeated inputs across experiments, controls and unscored rows. Categories are heuristic review flags. They do not change strict scores. The geometry audit requires the original local fonts. Run `node web/prepare.mjs` after refreshing audit artifacts.
+
+</details>
+
+## Earlier Liberation Sans designs
+
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.
 
 [Download the original font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)

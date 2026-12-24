@@ -1,0 +1,89 @@
+{
+  "order": {
+    "A": "V34",
+    "B": "V29",
+    "C": "V33",
+    "D": "Inter",
+    "E": "V30",
+    "F": "V32",
+    "G": "V31"
+  },
+  "hashes": {
+    "A-400": "e060158e117852abd0a7b31b28819b6e82d46065c770e10746029a98d5269452",
+    "A-700": "d9e680d3efbd0c02eebeb178057ae503f097926e434a59bdfff39c74c1c4e90a",
+    "B-400": "6d3be75272ff80780dbb4a10dd7da799fb842700c65e5fbd8751cc3622d5f6a4",
+    "B-700": "727e8b3d2e2d61f4e04683b37ea8fa60798394f449b7c6446e51ffe17c8def88",
+    "C-400": "77f7b8166a9c1e537df62451945e494e7e568949ab85e5d3ac7d1b0d5b1608f1",
+    "C-700": "51a3be5f84115b5f2b13241ca28958851df3b785497af1dc4f721922efee7239",
+    "D-400": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "D-700": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "E-400": "4ef30208d6b649e448feb0e2cbdf655270c272496329ad04de21f3120ebd8918",
+    "E-700": "cd5c45756d06797e86d3f23a0cf0499fc682a9d27f6741e6f5962ba0497626b2",
+    "F-400": "c698da5ecd7e116a89a01de4a799210f5357cf38d9e70ed785352ba9b0a62f93",
+    "F-700": "693cb3e922c882f0c2c161b99d018696527f9407feb8cdceface9e4a8b1b33af",
+    "G-400": "1529c9fc5c24df90cc6b42634637887b41a7b7fb881c5056be09277ded582ff6",
+    "G-700": "26e71210c37aa097e2642e729254daa5cf903567b510ea92099f9d7ffbcdc4d4",
+    "chromium": "161.0.8219.4",
+    "round4-1.png": "e963b50c4c256ce6e326645b45c1449cc24031c3c70fef62b587dd723267b6dd",
+    "round4-2.png": "6ef1e5573eeb875c5fc30fd6b53d7930d5abc5cde461f15deb91fc34de868a1e"
+  },
+  "weights": {
+    "form": 0.4,
+    "spacing": 0.3,
+    "recognition": 0.3
+  },
+  "reviews": {
+    "A": {
+      "form": 8.75,
+      "spacing": 9,
+      "recognition": 8.75,
+      "note": "Wide I bars clearly separate the character in codes but stand out against the sans-serif texture. The round O and zero remain similar."
+    },
+    "B": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Compact proportions and good consistency from body to heading. The I next to l is tight at 11 px."
+    },
+    "C": {
+      "form": 9,
+      "spacing": 9,
+      "recognition": 8.75,
+      "note": "Strong I bars and well separated display figures. Small O and zero still require attention."
+    },
+    "D": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 7.5,
+      "note": "Balanced prose and bold labels. Capital I and lowercase l are nearly identical and O resembles zero."
+    },
+    "E": {
+      "form": 9,
+      "spacing": 9,
+      "recognition": 8.75,
+      "note": "The capital I and lower l are distinct and the decimal is clear. Zero still relies on proportions."
+    },
+    "F": {
+      "form": 9,
+      "spacing": 9,
+      "recognition": 8.5,
+      "note": "Open spacing and clear decimal. Slightly narrower I bars become subtle in the small specimen ID."
+    },
+    "G": {
+      "form": 8.75,
+      "spacing": 9,
+      "recognition": 8.75,
+      "note": "Prominent capital I helps in the ID but looks mechanical at display size. Good spacing in bold pairs."
+    }
+  },
+  "scores": {
+    "V34": 8.8,
+    "V29": 8.8,
+    "V33": 8.9,
+    "Inter": 8.5,
+    "V30": 8.9,
+    "V32": 8.9,
+    "V31": 8.8
+  },
+  "judge": "One blinded GPT-6 visual review. Not a human reading study."
+}

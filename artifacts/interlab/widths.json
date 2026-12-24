@@ -1,0 +1,14 @@
+{
+  "400": {
+    "count": 217,
+    "medianPercent": 1.434,
+    "maxPercent": 12.226,
+    "widest": "IV"
+  },
+  "700": {
+    "count": 217,
+    "medianPercent": 1.373,
+    "maxPercent": 11.572,
+    "widest": "IU"
+  }
+}

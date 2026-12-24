@@ -1,0 +1,150 @@
+{
+  "order": {
+    "A": "V10",
+    "B": "V03",
+    "C": "V01",
+    "D": "V07",
+    "E": "Inter",
+    "F": "V08",
+    "G": "V04",
+    "H": "V09",
+    "I": "V06",
+    "J": "V11",
+    "K": "V12",
+    "L": "V05",
+    "M": "V02"
+  },
+  "hashes": {
+    "A-400": "b12abead481c7022f079dba4316d6815e7aa9c8333fb8b3f876d6d9cf0b663da",
+    "A-700": "9820c5f3dd5e1e9478d78db1de7f60cacea27489b009691ed7d43ce95dc95a57",
+    "B-400": "6ac4a5909943f1b969c750e026711f5a4de5b21827c3ff18e844cb1d5991d24a",
+    "B-700": "ae28a0e0731e6e0c650bdb131841c80b1c3fedf8d3ad0b3692c188a9ff7661b8",
+    "C-400": "25e7a0d5366be5a0827fc62add3e6288876697be6758ff01f3176cdb28fc2478",
+    "C-700": "c838b539fc90210adba87deee2cba80641337c779482350eb26b8a9a0a58df20",
+    "D-400": "018f5f7423651c458357b291f969d5d80ff6c9a819022374ab1a7ea36f58c7fe",
+    "D-700": "366bc7796772b2aa27b6e5b0a7b8076fb90480aeca243eba25785d2f38d38b92",
+    "E-400": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "E-700": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "F-400": "f6137c190b27ec7ae5634addc78f2b0025ac692c08b9a92f6ec1193dfe60658a",
+    "F-700": "d159fd8826fc99ee3512d489c6bfd875ab92aac6f11939cba02b22f665bfb20e",
+    "G-400": "cf20b1e76754a1e7549a8570fc14fdb7601884acccc48d554c771232bb6774ff",
+    "G-700": "ea6e12073854c53ff2e38ba02f879da218c6d4ef57283176526c05e8dd07eb64",
+    "H-400": "336ada2af93a7250ca1d8c062eab566e8a7606e26819550fdbe59b618bc14d1f",
+    "H-700": "8f48e3e2a67998ec30d1ae430adec8d1b882054b7750a19f87264363c3fba93c",
+    "I-400": "f06ade1482ab53ab0188e650f63702e9f310d80f59390c08f8ac387528c0a6d4",
+    "I-700": "f61aa20a55b41c5b736532f4a0084e4cf9ef50e4f40d4ca7e6de5a7deb2a0be3",
+    "J-400": "f54b43efb636b0bcee494cefa2564374e67fbd636b5b67a45d465ca07795cabe",
+    "J-700": "368ff6fb5d6ad712edc108300e7e8dccc856aa27debac07facd70374d5147989",
+    "K-400": "23e7abc6cd23eb05708216cf3ed241af043d1eb75ad893717f5705a77467f5dc",
+    "K-700": "33fc55195c95aac8cf4d4feadd924659ce8878ab222a8c9378ec8e23667733b0",
+    "L-400": "f6878f274acbfffdf96addfd5cb73259af2956ddf3393cc5774477d593b83fba",
+    "L-700": "dfb5ce4cd1357568e548b26c3af06ff17d8f1b724dc8376b07691bf935e4dd2a",
+    "M-400": "5a9baae2e21c9ba1ca9d1897af7ea4440cf8788817a80301536a14e6cf2d3187",
+    "M-700": "d7429207f23676959289aebfb9153c3a5843c42b5d44d2238cc1061fb5427f6d",
+    "chromium": "161.0.8219.4",
+    "round1-1.png": "f7180372acfd7f33ceb945a1b458fd3633cf72624feb93b63577dbeadca4fde8",
+    "round1-2.png": "3a004db1937881841b5eb5c3f339b9a5839c321a6f56ce2ba3c1afb894d4ddfa",
+    "round1-3.png": "fd473bc3e03a59945fdf328e930923603950afdd9df600894df73c45c0824d0f"
+  },
+  "weights": {
+    "form": 0.4,
+    "spacing": 0.3,
+    "recognition": 0.3
+  },
+  "reviews": {
+    "A": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Compact prose and legible serif I. The round O and zero are close."
+    },
+    "B": {
+      "form": 9,
+      "spacing": 9,
+      "recognition": 8.5,
+      "note": "Even body rhythm and clear decimal. Zero relies on width alone."
+    },
+    "C": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Good separation in bold pairs. Identifier O and zero are similar."
+    },
+    "D": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Compact and consistent. The small identifier requires attention."
+    },
+    "E": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 7.5,
+      "note": "Clean prose. I and l are almost identical vertical strokes and O resembles zero."
+    },
+    "F": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 9,
+      "note": "The point in zero helps distinguish the identifier. It adds some visual density to the small labels."
+    },
+    "G": {
+      "form": 9,
+      "spacing": 9,
+      "recognition": 8.5,
+      "note": "The wider body line stays cohesive. I and l separate well, O and zero less so."
+    },
+    "H": {
+      "form": 8.75,
+      "spacing": 9,
+      "recognition": 9,
+      "note": "Dotted zero and distinct I. Good spacing in the longer body line."
+    },
+    "I": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Compact labels with a clear decimal. O and zero remain a close pair."
+    },
+    "J": {
+      "form": 8.75,
+      "spacing": 9,
+      "recognition": 9,
+      "note": "Clear separation in the identifier. The zero dot stands out at display size."
+    },
+    "K": {
+      "form": 9,
+      "spacing": 8.75,
+      "recognition": 8.5,
+      "note": "Consistent hierarchy and regular weight. Zero still looks close to O."
+    },
+    "L": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 9,
+      "note": "Compact spacing. The center mark helps distinguish zero in the identifier."
+    },
+    "M": {
+      "form": 8.75,
+      "spacing": 9,
+      "recognition": 9,
+      "note": "Body rhythm is even and the decimal is easy to locate. Distinct dotted zero."
+    }
+  },
+  "scores": {
+    "V10": 8.8,
+    "V03": 8.9,
+    "V01": 8.8,
+    "V07": 8.8,
+    "Inter": 8.5,
+    "V08": 8.8,
+    "V04": 8.9,
+    "V09": 8.9,
+    "V06": 8.8,
+    "V11": 8.9,
+    "V12": 8.8,
+    "V05": 8.8,
+    "V02": 8.9
+  },
+  "judge": "One blinded GPT-6 visual review. Not a human reading study."
+}

@@ -1,0 +1,255 @@
+{
+  "counts": {
+    "identifiers": {
+      "other mismatch": 5913,
+      "exact": 15060,
+      "generation artifact": 3
+    },
+    "scene": {
+      "exact": 12547,
+      "other mismatch": 2202,
+      "dropped decimal": 22,
+      "possible wrong field": 118,
+      "generation artifact": 674,
+      "separator only": 1653,
+      "case only": 147,
+      "equivalent math notation": 53,
+      "math markup": 12,
+      "whitespace only": 66
+    },
+    "clinical": {
+      "exact": 17139,
+      "whitespace only": 97,
+      "other mismatch": 1058,
+      "math markup": 8,
+      "equivalent math notation": 40,
+      "case only": 270,
+      "dropped decimal": 5,
+      "generation artifact": 7
+    },
+    "excluded": {
+      "other mismatch": 32
+    },
+    "search": {
+      "exact": 25114,
+      "other mismatch": 728,
+      "whitespace only": 252,
+      "equivalent math notation": 72,
+      "case only": 82
+    },
+    "external": {
+      "exact": 1877,
+      "other mismatch": 44,
+      "generation artifact": 1,
+      "case only": 2
+    },
+    "padding": {
+      "exact": 528,
+      "other mismatch": 37,
+      "case only": 3
+    }
+  },
+  "total": 85866,
+  "commonErrors": [
+    {
+      "case": "clinical-17",
+      "setting": "chart",
+      "model": "08b",
+      "expected": "hydroxyzine",
+      "output": "hydroxazine",
+      "fonts": 16
+    },
+    {
+      "case": "clinical-17",
+      "setting": "ehr",
+      "model": "08b",
+      "expected": "hydroxyzine | hydralazine",
+      "output": "hydroxazine | hydralazine",
+      "fonts": 13
+    },
+    {
+      "case": "clinical-17",
+      "setting": "fax",
+      "model": "08b",
+      "expected": "hydroxyzine",
+      "output": "hydroxazine",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-17",
+      "setting": "mar",
+      "model": "08b",
+      "expected": "hydroxyzine",
+      "output": "hydroxazine",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-17",
+      "setting": "paper",
+      "model": "08b",
+      "expected": "hydroxyzine",
+      "output": "hydroxazine",
+      "fonts": 14
+    },
+    {
+      "case": "clinical-26",
+      "setting": "fax",
+      "model": "08b",
+      "expected": "Thorazine",
+      "output": "Thorzine",
+      "fonts": 13
+    },
+    {
+      "case": "clinical-26",
+      "setting": "paper",
+      "model": "08b",
+      "expected": "Thorazine",
+      "output": "Thorzazine",
+      "fonts": 12
+    },
+    {
+      "case": "clinical-30",
+      "setting": "ehr",
+      "model": "08b",
+      "expected": "Letairis | Letaris",
+      "output": "Letais | Letaris",
+      "fonts": 13
+    },
+    {
+      "case": "clinical-30",
+      "setting": "fax",
+      "model": "08b",
+      "expected": "Letairis",
+      "output": "Letais",
+      "fonts": 13
+    },
+    {
+      "case": "clinical-30",
+      "setting": "paper",
+      "model": "08b",
+      "expected": "Letairis",
+      "output": "Letais",
+      "fonts": 16
+    },
+    {
+      "case": "clinical-45",
+      "setting": "fax",
+      "model": "2b",
+      "expected": "Solu-Medrol",
+      "output": "Sol u-Medrol",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-45",
+      "setting": "paper",
+      "model": "2b",
+      "expected": "Solu-Medrol",
+      "output": "Sol u-Medrol",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-78",
+      "setting": "bottle",
+      "model": "2b",
+      "expected": "Cymbalta | Strattera",
+      "output": "Cymbalta | Stratter",
+      "fonts": 14
+    },
+    {
+      "case": "clinical-78",
+      "setting": "ehr",
+      "model": "2b",
+      "expected": "Cymbalta | Strattera",
+      "output": "Cymbalta | Stratter",
+      "fonts": 14
+    },
+    {
+      "case": "clinical-79",
+      "setting": "bottle",
+      "model": "2b",
+      "expected": "hydrALAZINE | hydrOXYzine",
+      "output": "hydrALAZINE | hydroXYzine",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-79",
+      "setting": "ehr",
+      "model": "08b",
+      "expected": "hydrALAZINE | hydrOXYzine",
+      "output": "hydrALAZINE | hydroxyzine",
+      "fonts": 13
+    },
+    {
+      "case": "clinical-79",
+      "setting": "ehr",
+      "model": "2b",
+      "expected": "hydrALAZINE | hydrOXYzine",
+      "output": "hydrALAZINE | hydroXYzine",
+      "fonts": 14
+    },
+    {
+      "case": "clinical-80",
+      "setting": "bottle",
+      "model": "08b",
+      "expected": "hydrALAzine | hydrOXYzine",
+      "output": "hydrALAzine | hydroxyzine",
+      "fonts": 12
+    },
+    {
+      "case": "clinical-80",
+      "setting": "bottle",
+      "model": "2b",
+      "expected": "hydrALAzine | hydrOXYzine",
+      "output": "hydrALAzine | hydroXYzine",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-80",
+      "setting": "ehr",
+      "model": "2b",
+      "expected": "hydrALAzine | hydrOXYzine",
+      "output": "hydrALAzine | hydroXYzine",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-81",
+      "setting": "bottle",
+      "model": "2b",
+      "expected": "HydrALAzine | HydrOXYzine",
+      "output": "HydrALAzine | HydroXYzine",
+      "fonts": 15
+    },
+    {
+      "case": "clinical-81",
+      "setting": "ehr",
+      "model": "2b",
+      "expected": "HydrALAzine | HydrOXYzine",
+      "output": "HydrALAzine | HydroXYzine",
+      "fonts": 12
+    },
+    {
+      "case": "ismp-micro",
+      "setting": "fax",
+      "model": "2b",
+      "expected": "μg",
+      "output": "$\\mu g$",
+      "fonts": 16
+    },
+    {
+      "case": "maude-1456887",
+      "setting": "mar",
+      "model": "08b",
+      "expected": "EPINEPHRINE",
+      "output": "epinephrine",
+      "fonts": 13
+    },
+    {
+      "case": "maude-1752549",
+      "setting": "mar",
+      "model": "08b",
+      "expected": "100 UNITS/ML",
+      "output": "100 units/ml",
+      "fonts": 12
+    }
+  ]
+}

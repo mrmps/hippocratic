@@ -70,6 +70,7 @@ const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids,cropped})
       </div>
       <div className="evidence">
         {ids && /[O0I1l]/.test(row.intended) && <small>{[...row.intended].map(c=>({O:'letter O','0':'zero',I:'capital I','1':'one',l:'lowercase L'})[c]||c).join(' · ')}</small>}
+        {row.flag&&!row.excluded&&<p><b>Review note.</b> {row.flag}</p>}
         {row.excluded&&<p><b>Excluded from scores.</b> The screen truncates both names in every font.</p>}
         {row.summary && <p>{row.summary}</p>}
         {row.source?<Link href={row.source} external>{row.evidence}</Link>:row.evidence}
@@ -98,6 +99,8 @@ const CaseRow=memo(function CaseRow({row,fonts,reference,candidate,ids,cropped})
 export default function Comparison({rows,ids,review,cropped,queryText}) {
   const choices=available(rows,ids)
   const heldWins=!ids&&review==='held-wins'
+  const nova=choices.includes('Nova')
+  const heldFilter=nova&&['held-win','held-loss'].includes(review)?review.slice(5):null
   const [fonts,setFonts]=useState(()=>heldWins?['Clinical','Refined','Arial','Inter']:choices.slice(0,4))
   const [reference,candidate]=fonts
   function changeColumn(index,font) {
@@ -113,11 +116,29 @@ export default function Comparison({rows,ids,review,cropped,queryText}) {
   const [kind,setKind]=useState('')
   const [query,setQuery]=useState(queryText)
   const search=useDeferredValue(query.trim().toLowerCase())
-  const [filter,setFilter]=useState(heldWins?'win':cropped&&review==='character'?'character':!ids&&['loss','alternate','win'].includes(review)?review:'all')
+  const [filter,setFilter]=useState(()=>{
+    if(heldWins)return 'win'
+    if(heldFilter)return heldFilter
+    if(cropped&&review==='character')return 'character'
+    return !ids&&['loss','alternate','win'].includes(review)?review:'all'
+  })
   const [limit,setLimit]=useState(36)
   const more=useRef(null)
-  const [split,setSplit]=useState(heldWins?'held':'all')
-  const active=rows.filter(r=>(split==='all'||(split==='held')===r.held)&&(!place||r.place===place)&&(!kind||r.kind===kind)&&
+  const [split,setSplit]=useState(()=>{
+    if(heldWins||heldFilter)return 'held'
+    return nova&&['held','search','overlap','audit'].includes(review)?review:'all'
+  })
+  const subsets=[{label:'All placements',value:'all'},{label:'Held out',value:'held'},{label:'Design search',value:'search'}]
+  if(nova&&rows.some(r=>r.overlap))subsets.push({label:'Shared text',value:'overlap'})
+  if(nova&&rows.some(r=>r.flag))subsets.push({label:'Audit flags',value:'audit'})
+  function inSubset(row) {
+    if(split==='audit')return Boolean(row.flag)
+    if(split==='held')return row.held
+    if(split==='overlap')return row.overlap
+    if(split==='search')return !row.held&&!row.overlap&&!row.excluded
+    return true
+  }
+  const active=rows.filter(r=>inSubset(r)&&(!place||r.place===place)&&(!kind||r.kind===kind)&&
     (!search||[r.intended,r.alternate,r.summary,r.id,r.kind,r.place].join(' ').toLowerCase().includes(search)))
   const totals=fonts.map(f=>active.reduce(([hit,count],r)=>{
     if(r.excluded)return [hit,count]
@@ -149,7 +170,7 @@ export default function Comparison({rows,ids,review,cropped,queryText}) {
       </div>
       {!ids&&<Choice label="Writing" value={kind} items={options(rows,'kind','All categories')} onChange={setKind}/>}
       <Choice label="Setting" value={place} items={options(rows,'place','All settings')} onChange={setPlace}/>
-      {!ids&&<Choice label="Evaluation set" value={split} items={[{label:'All placements',value:'all'},{label:'Held out',value:'held'},{label:'Design search',value:'search'}]} onChange={setSplit}/>}
+      {!ids&&<Choice label="Evaluation set" value={split} items={subsets} onChange={setSplit}/>}
     </section>
     <div className="columns">{fonts.map((font,index)=><Choice key={index}
       label={['Reference font','Font under test','Comparison 1','Comparison 2'][index]}

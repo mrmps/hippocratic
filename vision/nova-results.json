@@ -1,0 +1,1603 @@
+{
+  "winner": "V32",
+  "overlap": [
+    "clinical-24",
+    "clinical-28",
+    "clinical-54",
+    "clinical-66",
+    "clinical-70",
+    "clinical-78",
+    "clinical-79",
+    "clinical-80",
+    "clinical-81"
+  ],
+  "held": [
+    "clinical-14",
+    "clinical-17",
+    "clinical-20",
+    "clinical-21",
+    "clinical-22",
+    "clinical-3",
+    "clinical-38",
+    "clinical-40",
+    "clinical-47",
+    "clinical-5",
+    "clinical-50",
+    "clinical-57",
+    "clinical-59",
+    "clinical-62",
+    "clinical-63",
+    "clinical-68",
+    "clinical-72",
+    "clinical-75",
+    "clinical-8",
+    "clinical-82",
+    "maude-1544104",
+    "maude-1752549",
+    "maude-24883905",
+    "maude-340956",
+    "maude-428000",
+    "maude-540887",
+    "maude-772389",
+    "maude-841535"
+  ],
+  "split": "Hold out all benchmark test IDs and quarantine training cases sharing either label (case folded).",
+  "reward": "Mean per-case exact percent - 0.5 * (10 - blind visual score) - 2 * new overflow flags. Require zero new flags and visual >= Inter.",
+  "target": "At least four net fixes on 284 paired held-out readings, with no new layout overflow flags.",
+  "rounds": [
+    "first",
+    "second",
+    "third",
+    "fourth"
+  ],
+  "candidates": [
+    {
+      "name": "V32",
+      "phase": "fourth",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0,
+        60,
+        1.06
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.96042,
+      "cases": 80,
+      "readings": 772,
+      "exact": 748,
+      "inter": 735,
+      "perModel": [
+        373,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.51042,
+      "wins": 18,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V33",
+      "phase": "fourth",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0,
+        110,
+        1.06
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.73125,
+      "cases": 80,
+      "readings": 772,
+      "exact": 745,
+      "inter": 735,
+      "perModel": [
+        371,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.28125,
+      "wins": 18,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V31",
+      "phase": "fourth",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0,
+        155,
+        1
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.65,
+      "cases": 80,
+      "readings": 772,
+      "exact": 746,
+      "inter": 735,
+      "perModel": [
+        371,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.25,
+      "wins": 18,
+      "losses": 7,
+      "newClips": 0
+    },
+    {
+      "name": "V34",
+      "phase": "fourth",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0,
+        155,
+        1.06
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.54583,
+      "cases": 80,
+      "readings": 772,
+      "exact": 745,
+      "inter": 735,
+      "perModel": [
+        370,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.14583,
+      "wins": 17,
+      "losses": 7,
+      "newClips": 0
+    },
+    {
+      "name": "V22",
+      "phase": "third",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0.45
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.52292,
+      "cases": 80,
+      "readings": 772,
+      "exact": 748,
+      "inter": 735,
+      "perModel": [
+        375,
+        373
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.07292,
+      "wins": 18,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V03",
+      "phase": "first",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.31458,
+      "cases": 80,
+      "readings": 772,
+      "exact": 746,
+      "inter": 735,
+      "perModel": [
+        372,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.86458,
+      "wins": 16,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V29",
+      "phase": "fourth",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0,
+        60,
+        1
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.28542,
+      "cases": 80,
+      "readings": 772,
+      "exact": 746,
+      "inter": 735,
+      "perModel": [
+        372,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.88542,
+      "wins": 16,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V25",
+      "phase": "third",
+      "parameters": [
+        10,
+        2.6,
+        0,
+        14,
+        1.18,
+        155,
+        false
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 95.10625,
+      "cases": 80,
+      "readings": 772,
+      "exact": 744,
+      "inter": 735,
+      "perModel": [
+        370,
+        374
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.65625,
+      "wins": 16,
+      "losses": 7,
+      "newClips": 0
+    },
+    {
+      "name": "V24",
+      "phase": "third",
+      "parameters": [
+        8,
+        2,
+        0,
+        16,
+        1.15,
+        145,
+        false
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.95208,
+      "cases": 80,
+      "readings": 772,
+      "exact": 743,
+      "inter": 735,
+      "perModel": [
+        370,
+        373
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.55208,
+      "wins": 14,
+      "losses": 6,
+      "newClips": 0
+    },
+    {
+      "name": "V30",
+      "phase": "fourth",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        0,
+        110,
+        1
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.89792,
+      "cases": 80,
+      "readings": 772,
+      "exact": 743,
+      "inter": 735,
+      "perModel": [
+        371,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.44792,
+      "wins": 16,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V21",
+      "phase": "third",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        true
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.72083,
+      "cases": 80,
+      "readings": 772,
+      "exact": 743,
+      "inter": 735,
+      "perModel": [
+        372,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.27083,
+      "wins": 16,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V15",
+      "phase": "second",
+      "parameters": [
+        10,
+        2,
+        0,
+        14,
+        1.18,
+        155,
+        false,
+        1.25
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.58542,
+      "cases": 80,
+      "readings": 772,
+      "exact": 740,
+      "inter": 735,
+      "perModel": [
+        367,
+        373
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.13542,
+      "wins": 15,
+      "losses": 10,
+      "newClips": 0
+    },
+    {
+      "name": "V06",
+      "phase": "first",
+      "parameters": [
+        -5,
+        1,
+        0.09,
+        18,
+        1.08,
+        130,
+        false
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.51458,
+      "cases": 80,
+      "readings": 772,
+      "exact": 739,
+      "inter": 735,
+      "perModel": [
+        368,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.11458,
+      "wins": 9,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V23",
+      "phase": "third",
+      "parameters": [
+        10,
+        2,
+        0.055,
+        14,
+        1.16,
+        155,
+        false
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.48125,
+      "cases": 80,
+      "readings": 772,
+      "exact": 741,
+      "inter": 735,
+      "perModel": [
+        371,
+        370
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.03125,
+      "wins": 15,
+      "losses": 9,
+      "newClips": 0
+    },
+    {
+      "name": "V26",
+      "phase": "third",
+      "parameters": [
+        9,
+        1.5,
+        0.04,
+        15,
+        1.14,
+        140,
+        true
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.43125,
+      "cases": 80,
+      "readings": 772,
+      "exact": 738,
+      "inter": 735,
+      "perModel": [
+        366,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 95.03125,
+      "wins": 12,
+      "losses": 9,
+      "newClips": 0
+    },
+    {
+      "name": "V20",
+      "phase": "second",
+      "parameters": [
+        5,
+        1.5,
+        0.08,
+        6,
+        1.1,
+        140,
+        false,
+        1.5
+      ],
+      "visual": 8.7,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.32917,
+      "cases": 80,
+      "readings": 772,
+      "exact": 736,
+      "inter": 735,
+      "perModel": [
+        363,
+        373
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.97917,
+      "wins": 10,
+      "losses": 9,
+      "newClips": 0
+    },
+    {
+      "name": "V13",
+      "phase": "second",
+      "parameters": [
+        -5,
+        1,
+        0.09,
+        18,
+        1.08,
+        130,
+        false,
+        1
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.32708,
+      "cases": 80,
+      "readings": 772,
+      "exact": 736,
+      "inter": 735,
+      "perModel": [
+        365,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.92708,
+      "wins": 11,
+      "losses": 10,
+      "newClips": 0
+    },
+    {
+      "name": "V18",
+      "phase": "second",
+      "parameters": [
+        0,
+        1,
+        0.12,
+        0,
+        1.08,
+        125,
+        false,
+        0.55
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.30625,
+      "cases": 80,
+      "readings": 772,
+      "exact": 737,
+      "inter": 735,
+      "perModel": [
+        365,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.90625,
+      "wins": 9,
+      "losses": 7,
+      "newClips": 0
+    },
+    {
+      "name": "V07",
+      "phase": "first",
+      "parameters": [
+        4,
+        3,
+        0.12,
+        16,
+        1.12,
+        140,
+        false
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.275,
+      "cases": 80,
+      "readings": 772,
+      "exact": 736,
+      "inter": 735,
+      "perModel": [
+        364,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.875,
+      "wins": 12,
+      "losses": 11,
+      "newClips": 0
+    },
+    {
+      "name": "V01",
+      "phase": "first",
+      "parameters": [
+        0,
+        0,
+        0,
+        0,
+        1.1,
+        125,
+        false
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.23333,
+      "cases": 80,
+      "readings": 772,
+      "exact": 736,
+      "inter": 735,
+      "perModel": [
+        364,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.83333,
+      "wins": 6,
+      "losses": 5,
+      "newClips": 0
+    },
+    {
+      "name": "V10",
+      "phase": "first",
+      "parameters": [
+        -8,
+        2,
+        0,
+        22,
+        1.13,
+        140,
+        false
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.22292,
+      "cases": 80,
+      "readings": 772,
+      "exact": 735,
+      "inter": 735,
+      "perModel": [
+        364,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.82292,
+      "wins": 8,
+      "losses": 8,
+      "newClips": 0
+    },
+    {
+      "name": "V09",
+      "phase": "first",
+      "parameters": [
+        12,
+        1,
+        0.04,
+        20,
+        1.2,
+        155,
+        true
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.22083,
+      "cases": 80,
+      "readings": 772,
+      "exact": 736,
+      "inter": 735,
+      "perModel": [
+        366,
+        370
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.77083,
+      "wins": 11,
+      "losses": 10,
+      "newClips": 0
+    },
+    {
+      "name": "V04",
+      "phase": "first",
+      "parameters": [
+        14,
+        0,
+        0.12,
+        6,
+        1.1,
+        140,
+        false
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.11667,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        363,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.66667,
+      "wins": 10,
+      "losses": 11,
+      "newClips": 0
+    },
+    {
+      "name": "V19",
+      "phase": "second",
+      "parameters": [
+        -4,
+        2.5,
+        0.1,
+        14,
+        1.1,
+        125,
+        false,
+        1.5
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.09792,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        362,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.69792,
+      "wins": 11,
+      "losses": 12,
+      "newClips": 0
+    },
+    {
+      "name": "V02",
+      "phase": "first",
+      "parameters": [
+        6,
+        1,
+        0,
+        10,
+        1.15,
+        140,
+        true
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.09583,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        364,
+        370
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.64583,
+      "wins": 10,
+      "losses": 11,
+      "newClips": 0
+    },
+    {
+      "name": "V27",
+      "phase": "third",
+      "parameters": [
+        -5,
+        1,
+        0.09,
+        18,
+        1.08,
+        130,
+        true
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 94.04583,
+      "cases": 80,
+      "readings": 772,
+      "exact": 737,
+      "inter": 735,
+      "perModel": [
+        367,
+        370
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.64583,
+      "wins": 9,
+      "losses": 7,
+      "newClips": 0
+    },
+    {
+      "name": "V12",
+      "phase": "first",
+      "parameters": [
+        0,
+        1.5,
+        0.1,
+        0,
+        1.12,
+        155,
+        false
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.99375,
+      "cases": 80,
+      "readings": 772,
+      "exact": 736,
+      "inter": 735,
+      "perModel": [
+        365,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.59375,
+      "wins": 10,
+      "losses": 9,
+      "newClips": 0
+    },
+    {
+      "name": "V11",
+      "phase": "first",
+      "parameters": [
+        8,
+        0,
+        0,
+        26,
+        1.16,
+        165,
+        true
+      ],
+      "visual": 8.9,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.8875,
+      "cases": 80,
+      "readings": 772,
+      "exact": 733,
+      "inter": 735,
+      "perModel": [
+        363,
+        370
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.4375,
+      "wins": 12,
+      "losses": 14,
+      "newClips": 0
+    },
+    {
+      "name": "V17",
+      "phase": "second",
+      "parameters": [
+        2,
+        2,
+        0.06,
+        10,
+        1.12,
+        135,
+        true,
+        0.75
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.86875,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        362,
+        372
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.46875,
+      "wins": 11,
+      "losses": 12,
+      "newClips": 0
+    },
+    {
+      "name": "V08",
+      "phase": "first",
+      "parameters": [
+        0,
+        0,
+        0.24,
+        0,
+        1.08,
+        150,
+        true
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.8375,
+      "cases": 80,
+      "readings": 772,
+      "exact": 735,
+      "inter": 735,
+      "perModel": [
+        364,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.4375,
+      "wins": 9,
+      "losses": 9,
+      "newClips": 0
+    },
+    {
+      "name": "V05",
+      "phase": "first",
+      "parameters": [
+        0,
+        2,
+        0.18,
+        12,
+        1.15,
+        135,
+        true
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.78542,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        363,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.38542,
+      "wins": 11,
+      "losses": 12,
+      "newClips": 0
+    },
+    {
+      "name": "V14",
+      "phase": "second",
+      "parameters": [
+        0,
+        1.5,
+        0.1,
+        0,
+        1.12,
+        155,
+        false,
+        1.25
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.78542,
+      "cases": 80,
+      "readings": 772,
+      "exact": 734,
+      "inter": 735,
+      "perModel": [
+        363,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.38542,
+      "wins": 10,
+      "losses": 11,
+      "newClips": 0
+    },
+    {
+      "name": "V28",
+      "phase": "third",
+      "parameters": [
+        -3,
+        1.25,
+        0.09,
+        18,
+        1.12,
+        130,
+        false,
+        0.3
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.70208,
+      "cases": 80,
+      "readings": 772,
+      "exact": 731,
+      "inter": 735,
+      "perModel": [
+        360,
+        371
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 94.30208,
+      "wins": 11,
+      "losses": 15,
+      "newClips": 0
+    },
+    {
+      "name": "V16",
+      "phase": "second",
+      "parameters": [
+        -6,
+        1.5,
+        0.1,
+        8,
+        1.1,
+        130,
+        true,
+        0.65
+      ],
+      "visual": 8.8,
+      "interVisual": 8.5,
+      "eligible": true,
+      "reward": 93.30625,
+      "cases": 80,
+      "readings": 772,
+      "exact": 731,
+      "inter": 735,
+      "perModel": [
+        362,
+        369
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 93.90625,
+      "wins": 9,
+      "losses": 13,
+      "newClips": 0
+    }
+  ],
+  "results": {
+    "search": {
+      "cases": 80,
+      "readings": 772,
+      "exact": 748,
+      "inter": 735,
+      "perModel": [
+        373,
+        375
+      ],
+      "interPerModel": [
+        363,
+        372
+      ],
+      "caseAccuracy": 96.51042,
+      "wins": 18,
+      "losses": 5,
+      "newClips": 0
+    },
+    "held": {
+      "cases": 28,
+      "readings": 284,
+      "exact": 269,
+      "inter": 270,
+      "perModel": [
+        130,
+        139
+      ],
+      "interPerModel": [
+        130,
+        140
+      ],
+      "caseAccuracy": 95.0,
+      "wins": 3,
+      "losses": 4,
+      "newClips": 0
+    },
+    "overlap": {
+      "cases": 9,
+      "readings": 108,
+      "exact": 94,
+      "inter": 94,
+      "perModel": [
+        48,
+        46
+      ],
+      "interPerModel": [
+        48,
+        46
+      ],
+      "caseAccuracy": 87.03704,
+      "wins": 0,
+      "losses": 0,
+      "newClips": 0
+    },
+    "all": {
+      "cases": 117,
+      "readings": 1164,
+      "exact": 1111,
+      "inter": 1099,
+      "perModel": [
+        551,
+        560
+      ],
+      "interPerModel": [
+        541,
+        558
+      ],
+      "caseAccuracy": 95.42023,
+      "wins": 21,
+      "losses": 9,
+      "newClips": 0
+    }
+  },
+  "heldBootstrap": {
+    "unit": "case ID",
+    "resamples": 10000,
+    "percentile95Points": [
+      -1.128,
+      0.0
+    ]
+  },
+  "heldChanges": [
+    {
+      "name": "V32",
+      "id": "maude-1752549",
+      "place": "chart",
+      "target": "100 UNITS/ML",
+      "outputs": [
+        "100 UNITS/ML",
+        "100 UNITS/ML"
+      ],
+      "base": [
+        "100 UNIT/ML",
+        "100 UNITS/ML"
+      ],
+      "boxes": [
+        [
+          106,
+          87,
+          70,
+          15
+        ]
+      ],
+      "hash": "8f1eb4fb7682c5c118acd64119646f65a0edb3d3422a23887dc5cf9b689e9261",
+      "newClip": false,
+      "split": "held"
+    },
+    {
+      "name": "V32",
+      "id": "maude-1752549",
+      "place": "fax",
+      "target": "100 UNITS/ML",
+      "outputs": [
+        "100 UNITSM/L",
+        "100 UNITS/ML"
+      ],
+      "base": [
+        "100 UNITS/ML",
+        "100 UNITS/ML"
+      ],
+      "boxes": [
+        [
+          122,
+          65,
+          89,
+          23
+        ]
+      ],
+      "hash": "13d84eff2dac3f99cf88e4c1bc7fc00807af9f10d1ba04777377ac619c02ec9a",
+      "newClip": false,
+      "split": "held"
+    },
+    {
+      "name": "V32",
+      "id": "maude-1752549",
+      "place": "syringe",
+      "target": "100 UNITS/ML",
+      "outputs": [
+        "yoo umitsima",
+        "400 UNITS/MA"
+      ],
+      "base": [
+        "100 UNIT/ml",
+        "100 UNITS/ML"
+      ],
+      "boxes": [
+        [
+          140,
+          81,
+          39,
+          12
+        ]
+      ],
+      "hash": "015e0506796ff20ca8a5aefbc9c303b88f0c290d61c6d3edebf0a8efeb2300e1",
+      "newClip": false,
+      "split": "held"
+    },
+    {
+      "name": "V32",
+      "id": "clinical-38",
+      "place": "fax",
+      "target": "Zetia",
+      "outputs": [
+        "Zetia",
+        "Zetia"
+      ],
+      "base": [
+        "Zetla",
+        "Zetia"
+      ],
+      "boxes": [
+        [
+          149,
+          66,
+          35,
+          20
+        ]
+      ],
+      "hash": "e96895b883654693b4f55ee590923459496b4d9daff432f576ffa583f912aa9f",
+      "newClip": false,
+      "split": "held"
+    },
+    {
+      "name": "V32",
+      "id": "clinical-38",
+      "place": "ehr",
+      "target": "Zetia | Zestril",
+      "outputs": [
+        "Zeta | Zestril",
+        "Zetia | Zestril"
+      ],
+      "base": [
+        "Zetia | Zestril",
+        "Zetia | Zestril"
+      ],
+      "boxes": [
+        [
+          56,
+          80,
+          27,
+          14
+        ],
+        [
+          56,
+          100,
+          33,
+          14
+        ]
+      ],
+      "hash": "e5f7e0d25c198b2be2a6c3751714f1cb36565f795d4b31b69ace9cd0cda87f1c",
+      "newClip": false,
+      "split": "held"
+    },
+    {
+      "name": "V32",
+      "id": "clinical-40",
+      "place": "vial",
+      "target": "nitroglycerin | nitroprusside",
+      "outputs": [
+        "nitroglycerin | nitroprusside",
+        "nitroglycerin | nitroprusside"
+      ],
+      "base": [
+        "nitroglycerin | nitroprusside",
+        "nitroglycerin | nitropruside"
+      ],
+      "boxes": [
+        [
+          52,
+          71,
+          71,
+          16
+        ],
+        [
+          195,
+          75,
+          74,
+          16
+        ]
+      ],
+      "hash": "a7ca0ebb1bfb571ae1248f2483693f4920ef84d0e8d3f0387b01e622d0739e3d",
+      "newClip": false,
+      "split": "held"
+    },
+    {
+      "name": "V32",
+      "id": "clinical-40",
+      "place": "ehr",
+      "target": "nitroglycerin | nitroprusside",
+      "outputs": [
+        "nitroglycerin | nitroprusside",
+        "nitroglycerin | nitropruside"
+      ],
+      "base": [
+        "nitroglycerin | nitroprusside",
+        "nitroglycerin | nitroprusside"
+      ],
+      "boxes": [
+        [
+          56,
+          80,
+          59,
+          14
+        ],
+        [
+          56,
+          100,
+          61,
+          14
+        ]
+      ],
+      "hash": "7fcd071728b8f5f0017986668bfe12f4b833a05db6062124c73f0563a68c3f9c",
+      "newClip": false,
+      "split": "held"
+    }
+  ],
+  "externalMedications": {
+    "drugNames": 107,
+    "overall": {
+      "cases": 54,
+      "readings": 962,
+      "exact": 939,
+      "inter": 938,
+      "perModel": [
+        465,
+        474
+      ],
+      "interPerModel": [
+        463,
+        475
+      ],
+      "caseAccuracy": 97.63374,
+      "wins": 10,
+      "losses": 9,
+      "newClips": 0
+    },
+    "pairedByAdjacentNames": {
+      "unit": "case ID",
+      "resamples": 10000,
+      "percentile95Points": [
+        -0.823,
+        1.132
+      ]
+    },
+    "bySetting": {
+      "chart": {
+        "cases": 54,
+        "readings": 214,
+        "exact": 210,
+        "inter": 211,
+        "perModel": [
+          105,
+          105
+        ],
+        "interPerModel": [
+          105,
+          106
+        ],
+        "caseAccuracy": 98.14815,
+        "wins": 1,
+        "losses": 2,
+        "newClips": 0
+      },
+      "ehr": {
+        "cases": 53,
+        "readings": 106,
+        "exact": 103,
+        "inter": 99,
+        "perModel": [
+          51,
+          52
+        ],
+        "interPerModel": [
+          48,
+          51
+        ],
+        "caseAccuracy": 97.16981,
+        "wins": 4,
+        "losses": 0,
+        "newClips": 0
+      },
+      "fax": {
+        "cases": 54,
+        "readings": 214,
+        "exact": 209,
+        "inter": 208,
+        "perModel": [
+          104,
+          105
+        ],
+        "interPerModel": [
+          103,
+          105
+        ],
+        "caseAccuracy": 97.68519,
+        "wins": 2,
+        "losses": 1,
+        "newClips": 0
+      },
+      "mar": {
+        "cases": 54,
+        "readings": 214,
+        "exact": 211,
+        "inter": 208,
+        "perModel": [
+          105,
+          106
+        ],
+        "interPerModel": [
+          102,
+          106
+        ],
+        "caseAccuracy": 98.61111,
+        "wins": 3,
+        "losses": 0,
+        "newClips": 0
+      },
+      "paper": {
+        "cases": 54,
+        "readings": 214,
+        "exact": 206,
+        "inter": 212,
+        "perModel": [
+          100,
+          106
+        ],
+        "interPerModel": [
+          105,
+          107
+        ],
+        "caseAccuracy": 96.2963,
+        "wins": 0,
+        "losses": 6,
+        "newClips": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scores": {
+    "cases": 28,
+    "readings": 284,
+    "exact": 265,
+    "inter": 263,
+    "perModel": [
+      127,
+      138
+    ],
+    "interPerModel": [
+      124,
+      139
+    ],
+    "caseAccuracy": 93.86905,
+    "wins": 6,
+    "losses": 4,
+    "newClips": 0
+  },
+  "changedVerdicts": {
+    "Nova": 8,
+    "Inter": 7
+  }
+}

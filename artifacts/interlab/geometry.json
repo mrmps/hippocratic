@@ -1,0 +1,272 @@
+{
+  "cells": 9328,
+  "verifiedSceneHashes": 9328,
+  "boxes": 11568,
+  "scored": 9312,
+  "flaggedOrExcluded": [
+    [
+      "maude-17564476",
+      "ehr",
+      "Arial",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Atkinson",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Base",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Clinical",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Courier",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Georgia",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Helvetica",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Hippocratic",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Inter",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Narrow",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Nova",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Refined",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Roboto",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Tahoma",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Times",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ],
+    [
+      "maude-17564476",
+      "ehr",
+      "Verdana",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ]
+  ],
+  "probeOrder": [
+    "A Regular",
+    "Greek mu Regular",
+    "A Bold",
+    "Greek mu Bold"
+  ],
+  "renderedPostScriptNames": {
+    "Atkinson": [
+      "AtkinsonHyperlegibleNext-Regular",
+      "LiberationSans",
+      "AtkinsonHyperlegibleNext-Bold",
+      "LiberationSans-Bold"
+    ],
+    "Base": [
+      "LiberationSans",
+      "LiberationSans",
+      "LiberationSans-Bold",
+      "LiberationSans-Bold"
+    ],
+    "Clinical": [
+      "HippocraticClinical-Regular",
+      "HippocraticClinical-Regular",
+      "HippocraticClinical-Bold",
+      "HippocraticClinical-Bold"
+    ],
+    "Hippocratic": [
+      "Hippocratic-Regular",
+      "Hippocratic-Regular",
+      "Hippocratic-Bold",
+      "Hippocratic-Bold"
+    ],
+    "Inter": [
+      "Inter-Regular",
+      "Inter-Regular",
+      "Inter-Bold",
+      "Inter-Bold"
+    ],
+    "Nova": [
+      "HippocraticNova-Regular",
+      "Inter-Regular",
+      "HippocraticNova-Bold",
+      "Inter-Bold"
+    ],
+    "Arial": [
+      "ArialMT",
+      "ArialMT",
+      "Arial-BoldMT",
+      "Arial-BoldMT"
+    ],
+    "Courier": [
+      "CourierNewPSMT",
+      "CourierNewPSMT",
+      "CourierNewPS-BoldMT",
+      "CourierNewPS-BoldMT"
+    ],
+    "Georgia": [
+      "Georgia",
+      "Georgia",
+      "Georgia-Bold",
+      "Georgia-Bold"
+    ],
+    "Helvetica": [
+      "Helvetica",
+      "Helvetica",
+      "Helvetica-Bold",
+      "Helvetica-Bold"
+    ],
+    "Narrow": [
+      "ArialNarrow",
+      "ArialNarrow",
+      "ArialNarrow-Bold",
+      "ArialNarrow-Bold"
+    ],
+    "Roboto": [
+      "Roboto-Regular",
+      "Roboto-Regular",
+      "Roboto-Bold",
+      "Roboto-Bold"
+    ],
+    "Tahoma": [
+      "Tahoma",
+      "Tahoma",
+      "Tahoma-Bold",
+      "Tahoma-Bold"
+    ],
+    "Times": [
+      "TimesNewRomanPSMT",
+      "TimesNewRomanPSMT",
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPS-BoldMT"
+    ],
+    "Verdana": [
+      "Verdana",
+      "Verdana",
+      "Verdana-Bold",
+      "Verdana-Bold"
+    ],
+    "Refined": [
+      "HippocraticRefined-Regular",
+      "HippocraticRefined-Regular",
+      "HippocraticClinical-Bold",
+      "HippocraticClinical-Bold"
+    ]
+  }
+}

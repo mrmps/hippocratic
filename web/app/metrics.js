@@ -1,5 +1,5 @@
 export const names = {
-  Base:'Liberation Sans', Hippocratic:'Hippocratic 0.102', Clinical:'Hippocratic Clinical',
+  Nova:'Hippocratic Nova', Base:'Liberation Sans', Hippocratic:'Hippocratic 0.102', Clinical:'Hippocratic Clinical',
   Inter:'Inter', Atkinson:'Atkinson Hyperlegible Next', Candidate:'Hippocratic ID', IDTrial:'First ID trial',
   Arial:'Arial', Tahoma:'Tahoma', Verdana:'Verdana', Times:'Times New Roman', Helvetica:'Helvetica',
   Courier:'Courier New', Narrow:'Arial Narrow', Roboto:'Roboto', Georgia:'Georgia', Refined:'Hippocratic Refined'
@@ -7,6 +7,10 @@ export const names = {
 export function available(rows,ids) {
   const order=ids?['Base','Candidate','Hippocratic','Inter','Atkinson','IDTrial']:
     ['Arial','Refined','Clinical','Verdana','Hippocratic','Base','Tahoma','Helvetica','Inter','Times','Roboto','Atkinson','Courier','Narrow','Georgia']
+  if(!ids&&rows[0]?.reads.Nova){
+    order.splice(order.indexOf('Inter'),1)
+    order.unshift('Inter','Nova')
+  }
   return order.filter(f=>rows.some(r=>r.reads[f]))
 }
 export function outcome(row,reference,candidate,i) {

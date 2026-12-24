@@ -17,6 +17,8 @@ async function loadCases(ids,cropped,stats) {
   const crops=cropped?JSON.parse(await readFile('public/crops.json','utf8')):null
   const datasets=[bench]
   if(!ids)for(const file of ['peers','refined'])datasets.push(JSON.parse(await readFile('public/'+file+'.json','utf8')))
+  if(crops?.nova)
+    datasets.push(JSON.parse(await readFile('public/nova.json','utf8')))
   const cases=writing.cases.filter(c=>Boolean(c.synthetic)===ids)
   const groups=new Map()
   for(const item of cases){
@@ -46,13 +48,17 @@ async function loadCases(ids,cropped,stats) {
       const excluded=crops.excluded.includes(key)
       if(row.excluded!=null&&row.excluded!==excluded)throw Error('Inconsistent exclusion for '+key)
       row.excluded=excluded
+      if(crops.nova){
+        row.overlap=crops.nova.overlap.includes(id)
+        row.flag=crops.nova.flags?.[id+'~'+setting]
+      }
     }
     row.reads[font]={
       src:'/scenes/'+hash+(patch?'.png':'.webp'),
       boxes:crops?crops.boxes[key]:boxes,
       outputs:crops?crops.rows[key]:[small,large]
     }
-    if(crops&&stats)row.reads[font].original=[small,large]
+    if(crops&&stats&&font!=='Nova')row.reads[font].original=[small,large]
   }
   const ordered=cases.slice().sort((a,b)=>(examples.indexOf(a.id)+1||100)-(examples.indexOf(b.id)+1||100))
   const result=[]
@@ -79,7 +85,7 @@ export default async function Page({searchParams}) {
       <Link aria-current={ids?'page':undefined} variant={ids?'default':'muted'} href="/?view=ids">Identifier tests</Link>
       <Link aria-current={stats?'page':undefined} variant={stats?'default':'muted'} href={"/?view=stats"+mode}>Full results</Link>
       <Link variant="muted" href={cropped?"/crops.csv":"/bench.csv"} download>{cropped?"Crop readings":"All readings"} ↓</Link>
-      <Link variant="muted" href={ids?'/HippocraticID.zip':'/HippocraticRefined.zip'} download>Font kit ↓</Link>
+      <Link variant="muted" href={ids?'/HippocraticID.zip':rows[0].reads.Nova?'/HippocraticNova.zip':'/HippocraticRefined.zip'} download>Font kit ↓</Link>
     </nav>
     <Heading level={1} size="xl3">{stats?'Clinical results':ids?'Identifier tests':'Clinical text mix-ups'}</Heading>
     {!stats&&<Text size="sm" tone="muted">{ids?'Fictional identifiers test similar letters and digits. Each member of a pair appears as the target in its own row.':'Compare the intended text and possible misreading across fonts. The scenes are simulations based on reports and guidance. They do not establish how often a mix-up occurs.'}</Text>}

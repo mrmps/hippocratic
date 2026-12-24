@@ -46,15 +46,33 @@ const places = new Map(rows.map(([, place, , , index]) => [index, place]))
 const base = new Map(rows.filter(r => r[2] === 'Base').map(r => [[r[0], r[1], r[3]].join('~'), r]))
 const bundles = new Map()
 const csv = []
-for (const name of ['peers', 'refined']) {
+const novaFiles = ['Nova-400.woff2', 'Nova-700.woff2', 'HippocraticNova.zip']
+const novaReady = novaFiles.every(file => existsSync(join(root, 'fonts/nova', file))) &&
+  ['table/nova.json.gz', 'table/nova.bin', 'nova-results.json'].every(file => existsSync(join(root, 'vision', file)))
+if (novaReady) {
+  for (const file of novaFiles) copyFileSync(join(root, 'fonts/nova', file), join(target, file))
+  copyFileSync(join(root, 'vision/nova-results.json'), join(target, 'nova-results.json'))
+  const lab = join(root, 'artifacts/interlab')
+  mkdirSync(join(target, 'interlab'), { recursive: true })
+  for (const name of readdirSync(lab)) {
+    if (/^round\d+(-\d+\.png|\.json)$/.test(name) || ['audit.csv.gz','audit.json','geometry.json','search.csv.gz','medications.csv','padding.csv','padding.json'].includes(name)) {
+      copyFileSync(join(lab, name), join(target, 'interlab', name))
+    }
+  }
+}
+let nova
+for (const name of ['peers', 'refined', 'nova']) {
+  if (name === 'nova' && !novaReady) continue
   const source = join(root, 'vision/table', name)
   if (!existsSync(source + '.json.gz')) continue
   const raw = gunzipSync(readFileSync(source + '.json.gz'))
   const extra = JSON.parse(raw)
+  if (name === 'nova') nova = extra
   bundles.set(name + '.bin', readFileSync(source + '.bin'))
   for (const [id, place, font, side, idx, text, small, large, prompt] of extra.rows) {
     const ref = base.get([id, place, side].join('~'))
     if (!ref || ref[5] !== text) throw Error('Target mismatch ' + id)
+    if (name === 'nova') continue
     const outcomes = [small, large].map((read, i) => {
       const matched = ref[6 + i] === text
       return read === text ? (matched ? 'both correct' : 'win') : (matched ? 'loss' : 'both wrong')
@@ -104,6 +122,35 @@ const cropPath = join(root, 'vision/table/crops.json.gz')
 if (existsSync(cropPath)) {
   const raw = gunzipSync(readFileSync(cropPath))
   const crops = JSON.parse(raw)
+  if (nova) {
+    crops.nova = { overlap: JSON.parse(readFileSync(join(target, 'nova-results.json'), 'utf8')).overlap || [] }
+    const flags = {
+      'maude-1752549~syringe': 'Tiny print with nearby marks. Both fonts missed on both models with tighter padding.',
+      'maude-340956~syringe': 'The two volume labels are heavily blurred. Some model outputs include generation artifacts.',
+      'maude-494732~syringe': 'Parts of a neighboring line are visible above the labels.',
+      'maude-1079816~vial': 'The crop includes fragments above the strength.',
+      'maude-17564476~ehr': 'Both names end in an ellipsis.'
+    }
+    for (const r of JSON.parse(readFileSync(join(target,'interlab/audit.json'),'utf8')).commonErrors) {
+      const key = [r.case,r.setting].join('~')
+      const model = r.model === '08b' ? '0.8B' : '2B'
+      flags[key] = [flags[key], model + ' returned “' + r.output + '” in ' + r.fonts + ' of 16 fonts.'].filter(Boolean).join(' ')
+    }
+    crops.nova.flags = flags
+    const pending = new Set(Object.keys(crops.rows).filter(key => key.endsWith('~Inter')))
+    for (const [id, place, font, , index, , small, large] of nova.rows) {
+      const peer = [id, place, 'Inter'].join('~')
+      const key = [id, place, font].join('~')
+      const [hash, , , , , boxes] = nova.images[index]
+      if (font !== 'Nova' || !pending.delete(peer) || !boxes.length ||
+          typeof small !== 'string' || typeof large !== 'string') throw Error('Invalid Nova crop ' + key)
+      crops.rows[key] = [small, large]
+      crops.hashes[key] = hash
+      crops.boxes[key] = boxes
+      if (crops.excluded.includes(peer)) crops.excluded.push(key)
+    }
+    if (pending.size) throw Error('Incomplete Nova benchmark')
+  }
   const lines = ['case,setting,font,expected,Qwen3.5-0.8B,Qwen3.5-2B,scored,scene_rgb_sha256,boxes_xywh,prompt']
   for (const [key, outputs] of Object.entries(crops.rows)) {
     const [id, place, font] = key.split('~')
@@ -112,6 +159,6 @@ if (existsSync(cropPath)) {
       crops.hashes[key], JSON.stringify(crops.boxes[key]), crops.prompt]
       .map(value => '"' + String(value).replaceAll('"', '""') + '"').join(','))
   }
-  writeFileSync(join(target, 'crops.json'), raw)
+  writeFileSync(join(target, 'crops.json'), JSON.stringify(crops))
   writeFileSync(join(target, 'crops.csv'), lines.join('\r\n') + '\r\n')
 }
