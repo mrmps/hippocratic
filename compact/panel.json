@@ -1,0 +1,722 @@
+[
+  {
+    "category": "dose",
+    "text": "0.8 mL SC",
+    "alternative": "08 mL SC",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "1.5 mg per dose",
+    "alternative": "15 mg per dose",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "2.25 g IV",
+    "alternative": "225 g IV",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.3 mg IM",
+    "alternative": "03 mg IM",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "6.25 mg BID",
+    "alternative": "625 mg BID",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "12.5 mg q8h",
+    "alternative": "125 mg q8h",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.4 mg SL",
+    "alternative": "04 mg SL",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "2.5 mg nebulized",
+    "alternative": "25 mg nebulized",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "1.75 mg weekly",
+    "alternative": "175 mg weekly",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.075 mg patch",
+    "alternative": "0075 mg patch",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.15 mcg/kg/min",
+    "alternative": "015 mcg/kg/min",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.05 units/kg/h",
+    "alternative": "005 units/kg/h",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.125 mg tablet",
+    "alternative": "0125 mg tablet",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "2.5 mL q6h",
+    "alternative": "25 mL q6h",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "3.5 g oral",
+    "alternative": "35 g oral",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "1.8 mL per vial",
+    "alternative": "18 mL per vial",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.75 mg SC",
+    "alternative": "075 mg SC",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "7.25 units bolus",
+    "alternative": "725 units bolus",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "1.6 g/day",
+    "alternative": "16 g/day",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "0.2 mg/h basal",
+    "alternative": "02 mg/h basal",
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "25 mcg/h patch",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "1000 units bolus",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "80 mg q12h",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "40 mg at bedtime",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "75 mcg PO",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "250 mL over 1 h",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "20 mEq in 100 mL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "500 mg in 50 mL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "8 units with meals",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "dose",
+    "text": "2 puffs q4h",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "RBC 4.18 M/uL",
+    "alternative": "RBC 418 M/uL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "MCV 81.3 fL",
+    "alternative": "MCV 813 fL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "MCH 28.1 pg",
+    "alternative": "MCH 281 pg",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "MCHC 33.5 g/dL",
+    "alternative": "MCHC 335 g/dL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "RDW 14.8%",
+    "alternative": "RDW 148%",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "MPV 10.6 fL",
+    "alternative": "MPV 106 fL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "ALC 1.08 K/uL",
+    "alternative": "ALC 108 K/uL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Basophils 0.6%",
+    "alternative": "Basophils 06%",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Ferritin 81 ng/mL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Iron 118 mcg/dL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "TIBC 301 mcg/dL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Folate 8.1 ng/mL",
+    "alternative": "Folate 81 ng/mL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "B12 418 pg/mL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "ESR 18 mm/h",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Fibrinogen 310 mg/dL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Free T4 1.18 ng/dL",
+    "alternative": "Free T4 118 ng/dL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "D-dimer 0.38 mg/L",
+    "alternative": "D-dimer 038 mg/L",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Troponin I 18 ng/L",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "BNP 181 pg/mL",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Urate 5.8 mg/dL",
+    "alternative": "Urate 58 mg/dL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Phosphate 3.8 mg/dL",
+    "alternative": "Phosphate 38 mg/dL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Protein 7.1 g/dL",
+    "alternative": "Protein 71 g/dL",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "GGT 28 U/L",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Lipase 51 U/L",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "CK 118 U/L",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "LDH 218 U/L",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "HCO3 21.8 mmol/L",
+    "alternative": "HCO3 218 mmol/L",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Anion gap 11 mmol/L",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Lithium 0.81 mmol/L",
+    "alternative": "Lithium 081 mmol/L",
+    "source": null
+  },
+  {
+    "category": "lab",
+    "text": "Urine SG 1.018",
+    "alternative": "Urine SG 1018",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Cassette B7-31",
+    "alternative": "Cassette 87-31",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Cassette 86-C2",
+    "alternative": "Cassette B6-C2",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Slide ID I4-72",
+    "alternative": "Slide ID 14-72",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Slide ID 16-A3",
+    "alternative": "Slide ID I6-A3",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Sample O2-741",
+    "alternative": "Sample 02-741",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Sample 03-925",
+    "alternative": "Sample O3-925",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Accession B4721",
+    "alternative": "Accession 84721",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Accession 84027",
+    "alternative": "Accession B4027",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Study I-2837",
+    "alternative": "Study 1-2837",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Study 1-6924",
+    "alternative": "Study I-6924",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Scan O-174",
+    "alternative": "Scan 0-174",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Scan 0-637",
+    "alternative": "Scan O-637",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Batch 34B7",
+    "alternative": "Batch 3487",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Batch 9286",
+    "alternative": "Batch 92B6",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Kit 52I8",
+    "alternative": "Kit 5218",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Kit 7416",
+    "alternative": "Kit 74I6",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Rack O14",
+    "alternative": "Rack 014",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Rack 059",
+    "alternative": "Rack O59",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Device X8-29",
+    "alternative": "Device XB-29",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Device KB-71",
+    "alternative": "Device K8-71",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Implant I729",
+    "alternative": "Implant 1729",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Implant 1613",
+    "alternative": "Implant I613",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Serial AO8943",
+    "alternative": "Serial A08943",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Serial V06473",
+    "alternative": "Serial VO6473",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Vial B036",
+    "alternative": "Vial 8036",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Vial 8397",
+    "alternative": "Vial B397",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Label TI56",
+    "alternative": "Label T156",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Label L138",
+    "alternative": "Label LI38",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Bag 7O241",
+    "alternative": "Bag 70241",
+    "source": null
+  },
+  {
+    "category": "identifier",
+    "text": "Bag 40539",
+    "alternative": "Bag 4O539",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "apixaban 2.5 mg",
+    "alternative": "apixaban 25 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "rivaroxaban 15 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "clopidogrel 75 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "diltiazem 60 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "carvedilol 6.25 mg",
+    "alternative": "carvedilol 625 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "enalapril 5 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "amlodipine 10 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "valsartan 80 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "furosemide 40 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "bumetanide 1 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "atenolol 25 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "digoxin 0.125 mg",
+    "alternative": "digoxin 0125 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "buspirone 7.5 mg",
+    "alternative": "buspirone 75 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "alprazolam 0.5 mg",
+    "alternative": "alprazolam 05 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "lorazepam 1 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "olanzapine 2.5 mg",
+    "alternative": "olanzapine 25 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "quetiapine 100 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "venlafaxine 37.5 mg",
+    "alternative": "venlafaxine 375 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "duloxetine 30 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "gabapentin 300 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "lamotrigine 25 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "clonidine 0.1 mg",
+    "alternative": "clonidine 01 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "glipizide 5 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "sitagliptin 50 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "albuterol 2.5 mg",
+    "alternative": "albuterol 25 mg",
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "cephalexin 500 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "amoxicillin 875 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "ondansetron 8 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "pantoprazole 20 mg",
+    "alternative": null,
+    "source": null
+  },
+  {
+    "category": "medication",
+    "text": "ibuprofen 600 mg",
+    "alternative": null,
+    "source": null
+  }
+]
