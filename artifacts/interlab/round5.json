@@ -1,0 +1,119 @@
+{
+  "order": {
+    "A": "V42",
+    "B": "V32",
+    "C": "V41",
+    "D": "V37",
+    "E": "Inter",
+    "F": "V36",
+    "G": "V35",
+    "H": "V40",
+    "I": "V39",
+    "J": "V38"
+  },
+  "hashes": {
+    "A-400": "2ed730368a86dab985069a8b01ded6347e5a939a8ae68d998e48ea64a158a1c0",
+    "A-700": "e426dd50988ca28c4b57e0f1c004a7aeed9796b6934f0edd16f413e86c191fde",
+    "B-400": "c698da5ecd7e116a89a01de4a799210f5357cf38d9e70ed785352ba9b0a62f93",
+    "B-700": "693cb3e922c882f0c2c161b99d018696527f9407feb8cdceface9e4a8b1b33af",
+    "C-400": "feb9f33a02b7383974b85ebef0df04943326f9d4604cac42cd58ab2f06f282af",
+    "C-700": "e83a290674857e44ff20f24e66037ca898664c8dfdbaafae0610d5d7d090d14a",
+    "D-400": "02058e85b30b4b590fc242206635dc6b1ff2b15c955d5a8f0bcc5bdd2c63fad1",
+    "D-700": "2df716214d6ef8c2bfe62b17e821f434fb28a5db7c61a11211fe4fc579f883d6",
+    "E-400": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "E-700": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "F-400": "5c1375f0b08b38268c03c3404b9db6133f503999e76b4db6cfeeee685fcb22a8",
+    "F-700": "08ac8816a698bfcf49b1ace85938c3fc2309252e5f04e0f145d31e7c2e504268",
+    "G-400": "32a22a2498b5b0284c0ed0c3e2b0072ab932b7977eacc2bc2fed33a2dfe17ab1",
+    "G-700": "a4834ada56621489db6feacde167b0712af943491316a7354e61df0c59da39d0",
+    "H-400": "31a9e722405a85d237224781cce153c061595587832d8d29e7f802fb7e42fc32",
+    "H-700": "392b847b4489d1cc90df4b1655556de8083c9bf1f51d5fb8dc4d0fefee2de6f7",
+    "I-400": "13fc81d499dfbc5268c3932790db610c200253db9f3a87039162c89efe6b2d69",
+    "I-700": "207b37d5685ea1097bf6e581ffdca4451886fef9982a27ad174f0d03c7c045bc",
+    "J-400": "b36374db1bedf0c6da599b5d3c6fe42d03a75c6b48bd0861483aa7d2f2335e21",
+    "J-700": "696288c4b3fe9b93aeff6bea11e9217a11ca653a9ddd8ff2386321817adfad2e",
+    "chromium": "161.0.8219.4",
+    "round5-1.png": "9b3e8a6eb76ae062d26d454f09bba579638b70d4304a465b45aa233683e9be4b",
+    "round5-2.png": "ea5f707d6032d49d80df62927c7be6eaa5eaacbd064bde2d6ca2aad5cb065330"
+  },
+  "weights": {
+    "form": 0.4,
+    "spacing": 0.3,
+    "recognition": 0.3
+  },
+  "reviews": {
+    "A": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 9.25,
+      "note": "The foot on 1 and the curve on l separate the three narrow marks. The decimal holds up at monitor size."
+    },
+    "B": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 8.75,
+      "note": "The heading and sentence have an even rhythm. The open base of 1 relies on its upper stroke in the specimen code."
+    },
+    "C": {
+      "form": 8.5,
+      "spacing": 8.5,
+      "recognition": 8.5,
+      "note": "The narrow l turns only slightly at the baseline. It sits close to 1 in the large sample."
+    },
+    "D": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 8.75,
+      "note": "The curved l and barred I work well in the large sample. The narrow 1 is less obvious in the code."
+    },
+    "E": {
+      "form": 8.75,
+      "spacing": 8.5,
+      "recognition": 7.25,
+      "note": "Fluid sentence and heading, but the adjacent capital I and lowercase l look nearly identical even enlarged. The decimal is small."
+    },
+    "F": {
+      "form": 8.5,
+      "spacing": 8.75,
+      "recognition": 8.75,
+      "note": "Clear barred I and readable bold labels. The short curl on l and the straight 1 require a closer look at small sizes."
+    },
+    "G": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 8.75,
+      "note": "Good separation between the three stems and a clean line of text. The top flag carries most of the identification of 1."
+    },
+    "H": {
+      "form": 8.75,
+      "spacing": 9,
+      "recognition": 9.25,
+      "note": "Distinct bases to l and 1 with room around the capital I. The decimal and unit stay clear in the dose sample."
+    },
+    "I": {
+      "form": 8.5,
+      "spacing": 8.5,
+      "recognition": 9,
+      "note": "Footed 1 reads well although its base nearly meets the l. Even weight in the monitor label and body text."
+    },
+    "J": {
+      "form": 8.75,
+      "spacing": 8.75,
+      "recognition": 8.75,
+      "note": "Comfortable prose and a visible turn on l. The unfooted 1 has a less distinctive silhouette at small sizes."
+    }
+  },
+  "scores": {
+    "V42": 8.9,
+    "V32": 8.8,
+    "V41": 8.5,
+    "V37": 8.8,
+    "Inter": 8.2,
+    "V36": 8.7,
+    "V35": 8.8,
+    "V40": 9.0,
+    "V39": 8.7,
+    "V38": 8.8
+  },
+  "judge": "One blinded GPT-6 visual review. Not a human reading study."
+}
