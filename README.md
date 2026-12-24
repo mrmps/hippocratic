@@ -14,6 +14,44 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Digit outlines
+
+[Inspect G02](http://127.0.0.1:3417/g02.html) · [Earlier G01](http://127.0.0.1:3417/g01.html) · [Experimental WOFF2 files and OFL](artifacts/shape2/G02.zip) · [Paired estimates](artifacts/shape2/stats.json) · [All readings](artifacts/shape2/reads.json)
+
+These are machine experiments on isolated numbers and symbols. Each round used 64 development pairs and 128 distinct new synthetic pairs in both directions across four conditions. The three reconstructions and their synthetic reversals are displayed separately. Each pair contributes eight correlated observations. Confidence intervals resample whole pairs. Qwen ran on the 12 px synthetic condition and all reconstructions, with both answer orders. A blank-image batch follows the scored fields in qwen.json. No physician responses were collected.
+
+| Errors on G02's fresh fields | Inter | D01 | Matching metrics, original digits | G02 | Arial |
+|---|---:|---:|---:|---:|---:|
+| CNN choice / 1,024 | 111 | 94 | 82 | 71 | 121 |
+| Tesseract transcription / 1,024 | 388 | 370 | 346 | 349 | 443 |
+| Qwen averaged choice / 256 | 2 | — | 0 | 2 | — |
+| Qwen order changes / 256 | 185 | — | 194 | 171 | — |
+
+G02 opens 6 and 9, subtly reshapes 3, 5, 0 and 8, enlarges the period and adds spacing. The control keeps the same metrics and punctuation. The CNN gained 3.91 percentage points over Inter (paired 95% interval 2.05 to 5.86). Tesseract returned fewer blanks (212 to 170) but more wrong nonempty strings (176 to 179). The 9 px high-noise condition defeated nearly all OCR. A follow-up at 10 px with less blur on 256 new pairs produced 75 vs 60 CNN errors and 313 vs 282 OCR errors per 1,024. This was an exploratory check after seeing the floor. Tesseract 5.5.3 used a numeric whitelist and single-line mode. Only minus and hyphen were treated as equivalent.
+
+[First blind sheet](artifacts/shape/blind.png) showed A control, B Inter and C G01. Two blinded AI reviews preferred A and flagged the short foot on 1. [Second sheet](artifacts/shape2/blind.png) showed A Inter, B control and C G02. Both judged B and C tied. One preferred A at display sizes. These reviews cannot establish aesthetic equivalence for people. Both trials passed the scored scene boundaries. The previously excluded clipped order remains in fit.json.
+
+The 321 and 195 designs were ranked on CNN log loss plus 0.35 times error rate, 0.001 times mean squared contour settings and 0.001 times squared tracking normalized by 68 units. Tesseract error rate was added for 21 and 10 diverse finalists. Only selection.json row one advanced per round. The first blind review constrained round two. No trial replaced the default font.
+
+With the local pair environments, macOS fonts, cached Qwen and Tesseract installed, run from the repository root. The generated review files also open offline.
+
+```sh
+set -e
+for trial in G01 G02; do
+  export GLYPH_TRIAL=$trial
+  for phase in search select eval layout; do
+    dist/pair/env/bin/python vision/shape_$phase.py
+  done
+  if [ "$trial" = G02 ]; then dist/pair/env/bin/python vision/shape_replication.py; fi
+  dist/pair/env/bin/python vision/shape_stats.py
+  for phase in pack verify proof; do
+    .venv/bin/python vision/shape_$phase.py
+  done
+done
+node web/prepare.mjs
+.venv/bin/python vision/check_shapes.py
+```
+
 ## Two possible readings
 
 [Inspect each pair locally](http://127.0.0.1:3417/decisions) · [Model scores](artifacts/pair/decisions.csv) · [Research fonts](artifacts/pair/D01.zip) · [Settings](artifacts/pair/selection.json)

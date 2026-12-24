@@ -1,0 +1,3467 @@
+{
+  "fresh": {
+    "G02": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 111,
+        "trial": 71,
+        "wins": 54,
+        "losses": 14,
+        "gain_pp": 3.91,
+        "interval_pp": [
+          2.05,
+          5.86
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 388,
+        "trial": 349,
+        "wins": 54,
+        "losses": 15,
+        "gain_pp": 3.81,
+        "interval_pp": [
+          2.15,
+          5.57
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 212,
+        "trial": 170,
+        "wins": 103,
+        "losses": 61,
+        "gain_pp": 4.1,
+        "interval_pp": [
+          1.37,
+          6.84
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 176,
+        "trial": 179,
+        "wins": 68,
+        "losses": 71,
+        "gain_pp": -0.29,
+        "interval_pp": [
+          -2.83,
+          2.15
+        ]
+      },
+      "qwen": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 2,
+        "wins": 1,
+        "losses": 1,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.17,
+          1.17
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 172,
+        "wins": 29,
+        "losses": 16,
+        "gain_pp": 5.08,
+        "interval_pp": [
+          -0.78,
+          10.94
+        ]
+      },
+      "flip": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 171,
+        "wins": 30,
+        "losses": 16,
+        "gain_pp": 5.47,
+        "interval_pp": [
+          -0.39,
+          11.33
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 111,
+        "trial": 82,
+        "wins": 42,
+        "losses": 13,
+        "gain_pp": 2.83,
+        "interval_pp": [
+          1.17,
+          4.59
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 388,
+        "trial": 346,
+        "wins": 55,
+        "losses": 13,
+        "gain_pp": 4.1,
+        "interval_pp": [
+          2.54,
+          5.76
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 212,
+        "trial": 167,
+        "wins": 104,
+        "losses": 59,
+        "gain_pp": 4.39,
+        "interval_pp": [
+          1.66,
+          7.13
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 176,
+        "trial": 179,
+        "wins": 68,
+        "losses": 71,
+        "gain_pp": -0.29,
+        "interval_pp": [
+          -2.93,
+          2.34
+        ]
+      },
+      "qwen": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 0,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          1.95
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 194,
+        "wins": 14,
+        "losses": 23,
+        "gain_pp": -3.52,
+        "interval_pp": [
+          -8.59,
+          1.17
+        ]
+      },
+      "flip": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 194,
+        "wins": 14,
+        "losses": 23,
+        "gain_pp": -3.52,
+        "interval_pp": [
+          -8.59,
+          1.17
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 111,
+        "trial": 121,
+        "wins": 42,
+        "losses": 52,
+        "gain_pp": -0.98,
+        "interval_pp": [
+          -3.12,
+          1.17
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 388,
+        "trial": 443,
+        "wins": 34,
+        "losses": 89,
+        "gain_pp": -5.37,
+        "interval_pp": [
+          -7.71,
+          -3.03
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 212,
+        "trial": 197,
+        "wins": 100,
+        "losses": 85,
+        "gain_pp": 1.46,
+        "interval_pp": [
+          -1.66,
+          4.49
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 176,
+        "trial": 246,
+        "wins": 81,
+        "losses": 151,
+        "gain_pp": -6.84,
+        "interval_pp": [
+          -9.77,
+          -3.91
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 111,
+        "trial": 94,
+        "wins": 38,
+        "losses": 21,
+        "gain_pp": 1.66,
+        "interval_pp": [
+          -0.2,
+          3.52
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 388,
+        "trial": 370,
+        "wins": 37,
+        "losses": 19,
+        "gain_pp": 1.76,
+        "interval_pp": [
+          0.2,
+          3.42
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 212,
+        "trial": 161,
+        "wins": 105,
+        "losses": 54,
+        "gain_pp": 4.98,
+        "interval_pp": [
+          2.54,
+          7.42
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 176,
+        "trial": 209,
+        "wins": 59,
+        "losses": 92,
+        "gain_pp": -3.22,
+        "interval_pp": [
+          -5.57,
+          -0.78
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 82,
+        "trial": 71,
+        "wins": 15,
+        "losses": 4,
+        "gain_pp": 1.07,
+        "interval_pp": [
+          0.2,
+          1.96
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 346,
+        "trial": 349,
+        "wins": 3,
+        "losses": 6,
+        "gain_pp": -0.29,
+        "interval_pp": [
+          -0.88,
+          0.29
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 167,
+        "trial": 170,
+        "wins": 29,
+        "losses": 32,
+        "gain_pp": -0.29,
+        "interval_pp": [
+          -1.86,
+          1.27
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 179,
+        "trial": 179,
+        "wins": 32,
+        "losses": 32,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.56,
+          1.56
+        ]
+      },
+      "qwen": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 2,
+        "wins": 0,
+        "losses": 2,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -1.95,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 256,
+        "baseline": 194,
+        "trial": 172,
+        "wins": 29,
+        "losses": 7,
+        "gain_pp": 8.59,
+        "interval_pp": [
+          3.91,
+          13.29
+        ]
+      },
+      "flip": {
+        "n": 256,
+        "baseline": 194,
+        "trial": 171,
+        "wins": 30,
+        "losses": 7,
+        "gain_pp": 8.98,
+        "interval_pp": [
+          4.3,
+          14.06
+        ]
+      }
+    }
+  },
+  "anchors": {
+    "G02": {
+      "cnn": {
+        "n": 24,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 24,
+        "baseline": 9,
+        "trial": 6,
+        "wins": 3,
+        "losses": 0,
+        "gain_pp": 12.5,
+        "interval_pp": [
+          0.0,
+          25.0
+        ]
+      },
+      "empty": {
+        "n": 24,
+        "baseline": 4,
+        "trial": 2,
+        "wins": 3,
+        "losses": 1,
+        "gain_pp": 8.33,
+        "interval_pp": [
+          -12.5,
+          25.0
+        ]
+      },
+      "substitution": {
+        "n": 24,
+        "baseline": 5,
+        "trial": 4,
+        "wins": 2,
+        "losses": 1,
+        "gain_pp": 4.17,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "qwen": {
+        "n": 24,
+        "baseline": 3,
+        "trial": 2,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 4.17,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 24,
+        "baseline": 15,
+        "trial": 15,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "flip": {
+        "n": 24,
+        "baseline": 14,
+        "trial": 14,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 24,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 24,
+        "baseline": 9,
+        "trial": 7,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 8.33,
+        "interval_pp": [
+          0.0,
+          25.0
+        ]
+      },
+      "empty": {
+        "n": 24,
+        "baseline": 4,
+        "trial": 1,
+        "wins": 3,
+        "losses": 0,
+        "gain_pp": 12.5,
+        "interval_pp": [
+          0.0,
+          25.0
+        ]
+      },
+      "substitution": {
+        "n": 24,
+        "baseline": 5,
+        "trial": 6,
+        "wins": 1,
+        "losses": 2,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "qwen": {
+        "n": 24,
+        "baseline": 3,
+        "trial": 3,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 24,
+        "baseline": 15,
+        "trial": 14,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 4.17,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "flip": {
+        "n": 24,
+        "baseline": 14,
+        "trial": 13,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 4.17,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 24,
+        "baseline": 0,
+        "trial": 1,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 24,
+        "baseline": 9,
+        "trial": 10,
+        "wins": 1,
+        "losses": 2,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -25.0,
+          12.5
+        ]
+      },
+      "empty": {
+        "n": 24,
+        "baseline": 4,
+        "trial": 4,
+        "wins": 1,
+        "losses": 1,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -12.5,
+          12.5
+        ]
+      },
+      "substitution": {
+        "n": 24,
+        "baseline": 5,
+        "trial": 6,
+        "wins": 2,
+        "losses": 3,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 24,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 24,
+        "baseline": 9,
+        "trial": 10,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "empty": {
+        "n": 24,
+        "baseline": 4,
+        "trial": 4,
+        "wins": 2,
+        "losses": 2,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -12.5,
+          25.0
+        ]
+      },
+      "substitution": {
+        "n": 24,
+        "baseline": 5,
+        "trial": 6,
+        "wins": 1,
+        "losses": 2,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -25.0,
+          12.5
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 24,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 24,
+        "baseline": 7,
+        "trial": 6,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 4.17,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "empty": {
+        "n": 24,
+        "baseline": 1,
+        "trial": 2,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 24,
+        "baseline": 6,
+        "trial": 4,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 8.33,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "qwen": {
+        "n": 24,
+        "baseline": 3,
+        "trial": 2,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 4.17,
+        "interval_pp": [
+          0.0,
+          12.5
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 24,
+        "baseline": 14,
+        "trial": 15,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "flip": {
+        "n": 24,
+        "baseline": 13,
+        "trial": 14,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -4.17,
+        "interval_pp": [
+          -12.5,
+          0.0
+        ]
+      }
+    }
+  },
+  "fraction": {
+    "G02": {
+      "cnn": {
+        "n": 256,
+        "baseline": 74,
+        "trial": 47,
+        "wins": 34,
+        "losses": 7,
+        "gain_pp": 10.55,
+        "interval_pp": [
+          5.08,
+          16.02
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 135,
+        "trial": 129,
+        "wins": 7,
+        "losses": 1,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          0.39,
+          4.69
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 65,
+        "trial": 53,
+        "wins": 26,
+        "losses": 14,
+        "gain_pp": 4.69,
+        "interval_pp": [
+          -0.78,
+          10.16
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 70,
+        "trial": 76,
+        "wins": 19,
+        "losses": 25,
+        "gain_pp": -2.34,
+        "interval_pp": [
+          -8.59,
+          3.52
+        ]
+      },
+      "qwen": {
+        "n": 64,
+        "baseline": 2,
+        "trial": 1,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 1.56,
+        "interval_pp": [
+          0.0,
+          4.69
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 64,
+        "baseline": 44,
+        "trial": 37,
+        "wins": 14,
+        "losses": 7,
+        "gain_pp": 10.94,
+        "interval_pp": [
+          -6.25,
+          28.12
+        ]
+      },
+      "flip": {
+        "n": 64,
+        "baseline": 44,
+        "trial": 36,
+        "wins": 15,
+        "losses": 7,
+        "gain_pp": 12.5,
+        "interval_pp": [
+          -4.69,
+          29.69
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 74,
+        "trial": 53,
+        "wins": 28,
+        "losses": 7,
+        "gain_pp": 8.2,
+        "interval_pp": [
+          3.12,
+          13.28
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 135,
+        "trial": 130,
+        "wins": 7,
+        "losses": 2,
+        "gain_pp": 1.95,
+        "interval_pp": [
+          -0.39,
+          4.3
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 65,
+        "trial": 54,
+        "wins": 28,
+        "losses": 17,
+        "gain_pp": 4.3,
+        "interval_pp": [
+          -2.34,
+          10.95
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 70,
+        "trial": 76,
+        "wins": 22,
+        "losses": 28,
+        "gain_pp": -2.34,
+        "interval_pp": [
+          -9.77,
+          5.47
+        ]
+      },
+      "qwen": {
+        "n": 64,
+        "baseline": 2,
+        "trial": 0,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 3.12,
+        "interval_pp": [
+          0.0,
+          7.81
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 64,
+        "baseline": 44,
+        "trial": 45,
+        "wins": 7,
+        "losses": 8,
+        "gain_pp": -1.56,
+        "interval_pp": [
+          -15.62,
+          10.94
+        ]
+      },
+      "flip": {
+        "n": 64,
+        "baseline": 44,
+        "trial": 45,
+        "wins": 7,
+        "losses": 8,
+        "gain_pp": -1.56,
+        "interval_pp": [
+          -15.62,
+          10.94
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 256,
+        "baseline": 74,
+        "trial": 73,
+        "wins": 18,
+        "losses": 17,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -4.69,
+          5.47
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 135,
+        "trial": 151,
+        "wins": 5,
+        "losses": 21,
+        "gain_pp": -6.25,
+        "interval_pp": [
+          -10.16,
+          -1.95
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 65,
+        "trial": 56,
+        "wins": 30,
+        "losses": 21,
+        "gain_pp": 3.52,
+        "interval_pp": [
+          -2.73,
+          9.77
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 70,
+        "trial": 95,
+        "wins": 23,
+        "losses": 48,
+        "gain_pp": -9.77,
+        "interval_pp": [
+          -16.8,
+          -2.73
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 256,
+        "baseline": 74,
+        "trial": 60,
+        "wins": 22,
+        "losses": 8,
+        "gain_pp": 5.47,
+        "interval_pp": [
+          0.0,
+          10.94
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 135,
+        "trial": 135,
+        "wins": 4,
+        "losses": 4,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.95,
+          1.95
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 65,
+        "trial": 53,
+        "wins": 27,
+        "losses": 15,
+        "gain_pp": 4.69,
+        "interval_pp": [
+          0.39,
+          9.38
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 70,
+        "trial": 82,
+        "wins": 18,
+        "losses": 30,
+        "gain_pp": -4.69,
+        "interval_pp": [
+          -10.16,
+          0.78
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 53,
+        "trial": 47,
+        "wins": 9,
+        "losses": 3,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          -0.39,
+          5.08
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 130,
+        "trial": 129,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 54,
+        "trial": 53,
+        "wins": 7,
+        "losses": 6,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -1.95,
+          3.12
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 76,
+        "trial": 76,
+        "wins": 7,
+        "losses": 7,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -2.73,
+          2.73
+        ]
+      },
+      "qwen": {
+        "n": 64,
+        "baseline": 0,
+        "trial": 1,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -1.56,
+        "interval_pp": [
+          -4.69,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 64,
+        "baseline": 45,
+        "trial": 37,
+        "wins": 12,
+        "losses": 4,
+        "gain_pp": 12.5,
+        "interval_pp": [
+          0.0,
+          25.0
+        ]
+      },
+      "flip": {
+        "n": 64,
+        "baseline": 45,
+        "trial": 36,
+        "wins": 13,
+        "losses": 4,
+        "gain_pp": 14.06,
+        "interval_pp": [
+          0.0,
+          26.56
+        ]
+      }
+    }
+  },
+  "full digits": {
+    "G02": {
+      "cnn": {
+        "n": 256,
+        "baseline": 26,
+        "trial": 15,
+        "wins": 15,
+        "losses": 4,
+        "gain_pp": 4.3,
+        "interval_pp": [
+          0.78,
+          8.2
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 81,
+        "trial": 69,
+        "wins": 17,
+        "losses": 5,
+        "gain_pp": 4.69,
+        "interval_pp": [
+          0.39,
+          8.98
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 53,
+        "trial": 42,
+        "wins": 29,
+        "losses": 18,
+        "gain_pp": 4.3,
+        "interval_pp": [
+          -2.34,
+          10.55
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 28,
+        "trial": 27,
+        "wins": 16,
+        "losses": 15,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -4.69,
+          5.47
+        ]
+      },
+      "qwen": {
+        "n": 64,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 64,
+        "baseline": 54,
+        "trial": 54,
+        "wins": 6,
+        "losses": 6,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -10.94,
+          12.5
+        ]
+      },
+      "flip": {
+        "n": 64,
+        "baseline": 54,
+        "trial": 54,
+        "wins": 6,
+        "losses": 6,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -10.94,
+          12.5
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 26,
+        "trial": 21,
+        "wins": 9,
+        "losses": 4,
+        "gain_pp": 1.95,
+        "interval_pp": [
+          -0.39,
+          4.69
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 81,
+        "trial": 67,
+        "wins": 17,
+        "losses": 3,
+        "gain_pp": 5.47,
+        "interval_pp": [
+          1.56,
+          9.38
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 53,
+        "trial": 40,
+        "wins": 27,
+        "losses": 14,
+        "gain_pp": 5.08,
+        "interval_pp": [
+          -0.39,
+          9.77
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 28,
+        "trial": 27,
+        "wins": 12,
+        "losses": 11,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -3.52,
+          4.3
+        ]
+      },
+      "qwen": {
+        "n": 64,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 64,
+        "baseline": 54,
+        "trial": 59,
+        "wins": 2,
+        "losses": 7,
+        "gain_pp": -7.81,
+        "interval_pp": [
+          -18.75,
+          1.56
+        ]
+      },
+      "flip": {
+        "n": 64,
+        "baseline": 54,
+        "trial": 59,
+        "wins": 2,
+        "losses": 7,
+        "gain_pp": -7.81,
+        "interval_pp": [
+          -18.75,
+          1.56
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 256,
+        "baseline": 26,
+        "trial": 25,
+        "wins": 14,
+        "losses": 13,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -4.3,
+          5.08
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 81,
+        "trial": 92,
+        "wins": 7,
+        "losses": 18,
+        "gain_pp": -4.3,
+        "interval_pp": [
+          -8.98,
+          0.39
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 53,
+        "trial": 55,
+        "wins": 23,
+        "losses": 25,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -8.2,
+          6.25
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 28,
+        "trial": 37,
+        "wins": 18,
+        "losses": 27,
+        "gain_pp": -3.52,
+        "interval_pp": [
+          -8.59,
+          1.95
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 256,
+        "baseline": 26,
+        "trial": 20,
+        "wins": 12,
+        "losses": 6,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          -0.78,
+          5.86
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 81,
+        "trial": 79,
+        "wins": 7,
+        "losses": 5,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -2.73,
+          3.91
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 53,
+        "trial": 36,
+        "wins": 28,
+        "losses": 11,
+        "gain_pp": 6.64,
+        "interval_pp": [
+          1.56,
+          11.72
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 28,
+        "trial": 43,
+        "wins": 6,
+        "losses": 21,
+        "gain_pp": -5.86,
+        "interval_pp": [
+          -10.16,
+          -1.56
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 21,
+        "trial": 15,
+        "wins": 6,
+        "losses": 0,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          0.39,
+          4.69
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 67,
+        "trial": 69,
+        "wins": 0,
+        "losses": 2,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -1.95,
+          0.0
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 40,
+        "trial": 42,
+        "wins": 7,
+        "losses": 9,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -3.91,
+          2.73
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 27,
+        "trial": 27,
+        "wins": 9,
+        "losses": 9,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -3.52,
+          3.12
+        ]
+      },
+      "qwen": {
+        "n": 64,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 64,
+        "baseline": 59,
+        "trial": 54,
+        "wins": 7,
+        "losses": 2,
+        "gain_pp": 7.81,
+        "interval_pp": [
+          -1.56,
+          18.75
+        ]
+      },
+      "flip": {
+        "n": 64,
+        "baseline": 59,
+        "trial": 54,
+        "wins": 7,
+        "losses": 2,
+        "gain_pp": 7.81,
+        "interval_pp": [
+          -1.56,
+          18.75
+        ]
+      }
+    }
+  },
+  "signs": {
+    "G02": {
+      "cnn": {
+        "n": 384,
+        "baseline": 4,
+        "trial": 2,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.52,
+        "interval_pp": [
+          0.0,
+          1.3
+        ]
+      },
+      "ocr": {
+        "n": 384,
+        "baseline": 120,
+        "trial": 113,
+        "wins": 15,
+        "losses": 8,
+        "gain_pp": 1.82,
+        "interval_pp": [
+          -0.52,
+          4.17
+        ]
+      },
+      "empty": {
+        "n": 384,
+        "baseline": 54,
+        "trial": 47,
+        "wins": 30,
+        "losses": 23,
+        "gain_pp": 1.82,
+        "interval_pp": [
+          -2.34,
+          5.99
+        ]
+      },
+      "substitution": {
+        "n": 384,
+        "baseline": 66,
+        "trial": 66,
+        "wins": 25,
+        "losses": 25,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -3.91,
+          3.91
+        ]
+      },
+      "qwen": {
+        "n": 96,
+        "baseline": 0,
+        "trial": 1,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -1.04,
+        "interval_pp": [
+          -3.12,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 96,
+        "baseline": 71,
+        "trial": 65,
+        "wins": 9,
+        "losses": 3,
+        "gain_pp": 6.25,
+        "interval_pp": [
+          -1.04,
+          13.54
+        ]
+      },
+      "flip": {
+        "n": 96,
+        "baseline": 71,
+        "trial": 65,
+        "wins": 9,
+        "losses": 3,
+        "gain_pp": 6.25,
+        "interval_pp": [
+          -1.04,
+          13.54
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 384,
+        "baseline": 4,
+        "trial": 2,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.52,
+        "interval_pp": [
+          0.0,
+          1.3
+        ]
+      },
+      "ocr": {
+        "n": 384,
+        "baseline": 120,
+        "trial": 110,
+        "wins": 17,
+        "losses": 7,
+        "gain_pp": 2.6,
+        "interval_pp": [
+          0.52,
+          4.69
+        ]
+      },
+      "empty": {
+        "n": 384,
+        "baseline": 54,
+        "trial": 43,
+        "wins": 32,
+        "losses": 21,
+        "gain_pp": 2.86,
+        "interval_pp": [
+          -1.3,
+          6.77
+        ]
+      },
+      "substitution": {
+        "n": 384,
+        "baseline": 66,
+        "trial": 67,
+        "wins": 25,
+        "losses": 26,
+        "gain_pp": -0.26,
+        "interval_pp": [
+          -3.91,
+          3.65
+        ]
+      },
+      "qwen": {
+        "n": 96,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 96,
+        "baseline": 71,
+        "trial": 73,
+        "wins": 5,
+        "losses": 7,
+        "gain_pp": -2.08,
+        "interval_pp": [
+          -9.38,
+          4.17
+        ]
+      },
+      "flip": {
+        "n": 96,
+        "baseline": 71,
+        "trial": 73,
+        "wins": 5,
+        "losses": 7,
+        "gain_pp": -2.08,
+        "interval_pp": [
+          -9.38,
+          4.17
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 384,
+        "baseline": 4,
+        "trial": 22,
+        "wins": 3,
+        "losses": 21,
+        "gain_pp": -4.69,
+        "interval_pp": [
+          -7.29,
+          -2.34
+        ]
+      },
+      "ocr": {
+        "n": 384,
+        "baseline": 120,
+        "trial": 156,
+        "wins": 9,
+        "losses": 45,
+        "gain_pp": -9.38,
+        "interval_pp": [
+          -12.24,
+          -6.51
+        ]
+      },
+      "empty": {
+        "n": 384,
+        "baseline": 54,
+        "trial": 53,
+        "wins": 32,
+        "losses": 31,
+        "gain_pp": 0.26,
+        "interval_pp": [
+          -3.91,
+          4.43
+        ]
+      },
+      "substitution": {
+        "n": 384,
+        "baseline": 66,
+        "trial": 103,
+        "wins": 32,
+        "losses": 69,
+        "gain_pp": -9.64,
+        "interval_pp": [
+          -14.06,
+          -4.95
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 384,
+        "baseline": 4,
+        "trial": 6,
+        "wins": 1,
+        "losses": 3,
+        "gain_pp": -0.52,
+        "interval_pp": [
+          -1.82,
+          0.52
+        ]
+      },
+      "ocr": {
+        "n": 384,
+        "baseline": 120,
+        "trial": 113,
+        "wins": 15,
+        "losses": 8,
+        "gain_pp": 1.82,
+        "interval_pp": [
+          -0.78,
+          4.43
+        ]
+      },
+      "empty": {
+        "n": 384,
+        "baseline": 54,
+        "trial": 45,
+        "wins": 30,
+        "losses": 21,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          -1.3,
+          5.99
+        ]
+      },
+      "substitution": {
+        "n": 384,
+        "baseline": 66,
+        "trial": 68,
+        "wins": 29,
+        "losses": 31,
+        "gain_pp": -0.52,
+        "interval_pp": [
+          -4.17,
+          3.39
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 384,
+        "baseline": 2,
+        "trial": 2,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 384,
+        "baseline": 110,
+        "trial": 113,
+        "wins": 1,
+        "losses": 4,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -1.82,
+          0.26
+        ]
+      },
+      "empty": {
+        "n": 384,
+        "baseline": 43,
+        "trial": 47,
+        "wins": 11,
+        "losses": 15,
+        "gain_pp": -1.04,
+        "interval_pp": [
+          -3.91,
+          1.82
+        ]
+      },
+      "substitution": {
+        "n": 384,
+        "baseline": 67,
+        "trial": 66,
+        "wins": 13,
+        "losses": 12,
+        "gain_pp": 0.26,
+        "interval_pp": [
+          -2.6,
+          2.86
+        ]
+      },
+      "qwen": {
+        "n": 96,
+        "baseline": 0,
+        "trial": 1,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -1.04,
+        "interval_pp": [
+          -3.12,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 96,
+        "baseline": 73,
+        "trial": 65,
+        "wins": 9,
+        "losses": 1,
+        "gain_pp": 8.33,
+        "interval_pp": [
+          2.08,
+          15.62
+        ]
+      },
+      "flip": {
+        "n": 96,
+        "baseline": 73,
+        "trial": 65,
+        "wins": 9,
+        "losses": 1,
+        "gain_pp": 8.33,
+        "interval_pp": [
+          2.08,
+          15.62
+        ]
+      }
+    }
+  },
+  "decimal": {
+    "G02": {
+      "cnn": {
+        "n": 128,
+        "baseline": 7,
+        "trial": 7,
+        "wins": 3,
+        "losses": 3,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -5.47,
+          6.25
+        ]
+      },
+      "ocr": {
+        "n": 128,
+        "baseline": 52,
+        "trial": 38,
+        "wins": 15,
+        "losses": 1,
+        "gain_pp": 10.94,
+        "interval_pp": [
+          5.47,
+          16.41
+        ]
+      },
+      "empty": {
+        "n": 128,
+        "baseline": 40,
+        "trial": 28,
+        "wins": 18,
+        "losses": 6,
+        "gain_pp": 9.38,
+        "interval_pp": [
+          3.12,
+          16.41
+        ]
+      },
+      "substitution": {
+        "n": 128,
+        "baseline": 12,
+        "trial": 10,
+        "wins": 8,
+        "losses": 6,
+        "gain_pp": 1.56,
+        "interval_pp": [
+          -3.12,
+          7.03
+        ]
+      },
+      "qwen": {
+        "n": 32,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 32,
+        "baseline": 16,
+        "trial": 16,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "flip": {
+        "n": 32,
+        "baseline": 16,
+        "trial": 16,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 128,
+        "baseline": 7,
+        "trial": 6,
+        "wins": 3,
+        "losses": 2,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -3.12,
+          6.25
+        ]
+      },
+      "ocr": {
+        "n": 128,
+        "baseline": 52,
+        "trial": 39,
+        "wins": 14,
+        "losses": 1,
+        "gain_pp": 10.16,
+        "interval_pp": [
+          4.69,
+          15.62
+        ]
+      },
+      "empty": {
+        "n": 128,
+        "baseline": 40,
+        "trial": 30,
+        "wins": 17,
+        "losses": 7,
+        "gain_pp": 7.81,
+        "interval_pp": [
+          0.0,
+          15.62
+        ]
+      },
+      "substitution": {
+        "n": 128,
+        "baseline": 12,
+        "trial": 9,
+        "wins": 9,
+        "losses": 6,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          -3.12,
+          7.81
+        ]
+      },
+      "qwen": {
+        "n": 32,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 32,
+        "baseline": 16,
+        "trial": 17,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -3.12,
+        "interval_pp": [
+          -9.38,
+          0.0
+        ]
+      },
+      "flip": {
+        "n": 32,
+        "baseline": 16,
+        "trial": 17,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -3.12,
+        "interval_pp": [
+          -9.38,
+          0.0
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 128,
+        "baseline": 7,
+        "trial": 1,
+        "wins": 7,
+        "losses": 1,
+        "gain_pp": 4.69,
+        "interval_pp": [
+          -0.78,
+          10.94
+        ]
+      },
+      "ocr": {
+        "n": 128,
+        "baseline": 52,
+        "trial": 44,
+        "wins": 13,
+        "losses": 5,
+        "gain_pp": 6.25,
+        "interval_pp": [
+          -0.78,
+          13.28
+        ]
+      },
+      "empty": {
+        "n": 128,
+        "baseline": 40,
+        "trial": 33,
+        "wins": 15,
+        "losses": 8,
+        "gain_pp": 5.47,
+        "interval_pp": [
+          -3.12,
+          13.28
+        ]
+      },
+      "substitution": {
+        "n": 128,
+        "baseline": 12,
+        "trial": 11,
+        "wins": 8,
+        "losses": 7,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -4.69,
+          6.25
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 128,
+        "baseline": 7,
+        "trial": 8,
+        "wins": 3,
+        "losses": 4,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -6.25,
+          5.47
+        ]
+      },
+      "ocr": {
+        "n": 128,
+        "baseline": 52,
+        "trial": 43,
+        "wins": 11,
+        "losses": 2,
+        "gain_pp": 7.03,
+        "interval_pp": [
+          1.56,
+          12.5
+        ]
+      },
+      "empty": {
+        "n": 128,
+        "baseline": 40,
+        "trial": 27,
+        "wins": 20,
+        "losses": 7,
+        "gain_pp": 10.16,
+        "interval_pp": [
+          1.56,
+          18.75
+        ]
+      },
+      "substitution": {
+        "n": 128,
+        "baseline": 12,
+        "trial": 16,
+        "wins": 6,
+        "losses": 10,
+        "gain_pp": -3.12,
+        "interval_pp": [
+          -7.81,
+          3.12
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 128,
+        "baseline": 6,
+        "trial": 7,
+        "wins": 0,
+        "losses": 1,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -2.34,
+          0.0
+        ]
+      },
+      "ocr": {
+        "n": 128,
+        "baseline": 39,
+        "trial": 38,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          2.34
+        ]
+      },
+      "empty": {
+        "n": 128,
+        "baseline": 30,
+        "trial": 28,
+        "wins": 4,
+        "losses": 2,
+        "gain_pp": 1.56,
+        "interval_pp": [
+          -2.34,
+          6.25
+        ]
+      },
+      "substitution": {
+        "n": 128,
+        "baseline": 9,
+        "trial": 10,
+        "wins": 3,
+        "losses": 4,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -5.47,
+          3.91
+        ]
+      },
+      "qwen": {
+        "n": 32,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 32,
+        "baseline": 17,
+        "trial": 16,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 3.12,
+        "interval_pp": [
+          0.0,
+          9.38
+        ]
+      },
+      "flip": {
+        "n": 32,
+        "baseline": 17,
+        "trial": 16,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 3.12,
+        "interval_pp": [
+          0.0,
+          9.38
+        ]
+      }
+    }
+  },
+  "0": {
+    "G02": {
+      "cnn": {
+        "n": 256,
+        "baseline": 21,
+        "trial": 12,
+        "wins": 13,
+        "losses": 4,
+        "gain_pp": 3.52,
+        "interval_pp": [
+          0.39,
+          6.64
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 1,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 1,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 21,
+        "trial": 11,
+        "wins": 12,
+        "losses": 2,
+        "gain_pp": 3.91,
+        "interval_pp": [
+          1.17,
+          7.03
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 1,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 1,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "Arial": {
+      "cnn": {
+        "n": 256,
+        "baseline": 21,
+        "trial": 17,
+        "wins": 12,
+        "losses": 8,
+        "gain_pp": 1.56,
+        "interval_pp": [
+          -1.95,
+          5.08
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 0,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          1.95
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 0,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          1.95
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 256,
+        "baseline": 21,
+        "trial": 19,
+        "wins": 8,
+        "losses": 6,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -2.34,
+          3.91
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 3,
+        "wins": 1,
+        "losses": 2,
+        "gain_pp": -0.39,
+        "interval_pp": [
+          -1.56,
+          0.78
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 3,
+        "wins": 1,
+        "losses": 2,
+        "gain_pp": -0.39,
+        "interval_pp": [
+          -1.56,
+          0.78
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 11,
+        "trial": 12,
+        "wins": 1,
+        "losses": 2,
+        "gain_pp": -0.39,
+        "interval_pp": [
+          -1.95,
+          0.78
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 1,
+        "trial": 1,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 1,
+        "trial": 1,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    }
+  },
+  "1": {
+    "G02": {
+      "cnn": {
+        "n": 256,
+        "baseline": 20,
+        "trial": 11,
+        "wins": 14,
+        "losses": 5,
+        "gain_pp": 3.52,
+        "interval_pp": [
+          0.39,
+          7.03
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 9,
+        "wins": 4,
+        "losses": 4,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -2.34,
+          2.34
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 3,
+        "wins": 0,
+        "losses": 3,
+        "gain_pp": -1.17,
+        "interval_pp": [
+          -2.73,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 6,
+        "wins": 4,
+        "losses": 1,
+        "gain_pp": 1.17,
+        "interval_pp": [
+          -0.39,
+          2.73
+        ]
+      },
+      "qwen": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 2,
+        "wins": 1,
+        "losses": 1,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.17,
+          1.17
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 172,
+        "wins": 29,
+        "losses": 16,
+        "gain_pp": 5.08,
+        "interval_pp": [
+          -0.78,
+          10.94
+        ]
+      },
+      "flip": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 171,
+        "wins": 30,
+        "losses": 16,
+        "gain_pp": 5.47,
+        "interval_pp": [
+          -0.39,
+          11.33
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 20,
+        "trial": 15,
+        "wins": 9,
+        "losses": 4,
+        "gain_pp": 1.95,
+        "interval_pp": [
+          -0.78,
+          4.69
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 10,
+        "wins": 4,
+        "losses": 5,
+        "gain_pp": -0.39,
+        "interval_pp": [
+          -2.73,
+          1.95
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 3,
+        "wins": 0,
+        "losses": 3,
+        "gain_pp": -1.17,
+        "interval_pp": [
+          -2.73,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 7,
+        "wins": 4,
+        "losses": 2,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -1.17,
+          2.73
+        ]
+      },
+      "qwen": {
+        "n": 256,
+        "baseline": 2,
+        "trial": 0,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          1.95
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 194,
+        "wins": 14,
+        "losses": 23,
+        "gain_pp": -3.52,
+        "interval_pp": [
+          -8.59,
+          1.17
+        ]
+      },
+      "flip": {
+        "n": 256,
+        "baseline": 185,
+        "trial": 194,
+        "wins": 14,
+        "losses": 23,
+        "gain_pp": -3.52,
+        "interval_pp": [
+          -8.59,
+          1.17
+        ]
+      }
+    },
+    "Arial": {
+      "cnn": {
+        "n": 256,
+        "baseline": 20,
+        "trial": 18,
+        "wins": 8,
+        "losses": 6,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -1.95,
+          3.52
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 27,
+        "wins": 5,
+        "losses": 23,
+        "gain_pp": -7.03,
+        "interval_pp": [
+          -11.72,
+          -2.73
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 3,
+        "wins": 0,
+        "losses": 3,
+        "gain_pp": -1.17,
+        "interval_pp": [
+          -3.12,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 24,
+        "wins": 5,
+        "losses": 20,
+        "gain_pp": -5.86,
+        "interval_pp": [
+          -10.55,
+          -1.56
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 256,
+        "baseline": 20,
+        "trial": 13,
+        "wins": 12,
+        "losses": 5,
+        "gain_pp": 2.73,
+        "interval_pp": [
+          -0.39,
+          5.86
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 9,
+        "wins": 2,
+        "losses": 2,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.56,
+          1.56
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 0,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 9,
+        "trial": 9,
+        "wins": 2,
+        "losses": 2,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.56,
+          1.56
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 15,
+        "trial": 11,
+        "wins": 5,
+        "losses": 1,
+        "gain_pp": 1.56,
+        "interval_pp": [
+          0.0,
+          3.52
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 10,
+        "trial": 9,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 3,
+        "trial": 3,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 7,
+        "trial": 6,
+        "wins": 1,
+        "losses": 0,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          0.0,
+          1.17
+        ]
+      },
+      "qwen": {
+        "n": 256,
+        "baseline": 0,
+        "trial": 2,
+        "wins": 0,
+        "losses": 2,
+        "gain_pp": -0.78,
+        "interval_pp": [
+          -1.95,
+          0.0
+        ]
+      },
+      "unstable_or_wrong": {
+        "n": 256,
+        "baseline": 194,
+        "trial": 172,
+        "wins": 29,
+        "losses": 7,
+        "gain_pp": 8.59,
+        "interval_pp": [
+          3.91,
+          13.29
+        ]
+      },
+      "flip": {
+        "n": 256,
+        "baseline": 194,
+        "trial": 171,
+        "wins": 30,
+        "losses": 7,
+        "gain_pp": 8.98,
+        "interval_pp": [
+          4.3,
+          14.06
+        ]
+      }
+    }
+  },
+  "2": {
+    "G02": {
+      "cnn": {
+        "n": 256,
+        "baseline": 33,
+        "trial": 16,
+        "wins": 19,
+        "losses": 2,
+        "gain_pp": 6.64,
+        "interval_pp": [
+          3.52,
+          10.16
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 121,
+        "trial": 85,
+        "wins": 47,
+        "losses": 11,
+        "gain_pp": 14.06,
+        "interval_pp": [
+          7.42,
+          21.09
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 60,
+        "trial": 25,
+        "wins": 49,
+        "losses": 14,
+        "gain_pp": 13.67,
+        "interval_pp": [
+          7.03,
+          20.7
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 61,
+        "trial": 60,
+        "wins": 17,
+        "losses": 16,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -4.69,
+          5.47
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 33,
+        "trial": 24,
+        "wins": 12,
+        "losses": 3,
+        "gain_pp": 3.52,
+        "interval_pp": [
+          0.78,
+          6.25
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 121,
+        "trial": 81,
+        "wins": 48,
+        "losses": 8,
+        "gain_pp": 15.62,
+        "interval_pp": [
+          9.38,
+          21.88
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 60,
+        "trial": 26,
+        "wins": 50,
+        "losses": 16,
+        "gain_pp": 13.28,
+        "interval_pp": [
+          6.25,
+          20.31
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 61,
+        "trial": 55,
+        "wins": 21,
+        "losses": 15,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          -3.12,
+          7.81
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "Arial": {
+      "cnn": {
+        "n": 256,
+        "baseline": 33,
+        "trial": 45,
+        "wins": 11,
+        "losses": 23,
+        "gain_pp": -4.69,
+        "interval_pp": [
+          -8.98,
+          -0.39
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 121,
+        "trial": 160,
+        "wins": 27,
+        "losses": 66,
+        "gain_pp": -15.23,
+        "interval_pp": [
+          -23.44,
+          -7.03
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 60,
+        "trial": 35,
+        "wins": 46,
+        "losses": 21,
+        "gain_pp": 9.77,
+        "interval_pp": [
+          2.34,
+          17.19
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 61,
+        "trial": 125,
+        "wins": 13,
+        "losses": 77,
+        "gain_pp": -25.0,
+        "interval_pp": [
+          -32.42,
+          -17.97
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 256,
+        "baseline": 33,
+        "trial": 24,
+        "wins": 11,
+        "losses": 2,
+        "gain_pp": 3.52,
+        "interval_pp": [
+          0.78,
+          6.25
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 121,
+        "trial": 102,
+        "wins": 34,
+        "losses": 15,
+        "gain_pp": 7.42,
+        "interval_pp": [
+          1.56,
+          13.67
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 60,
+        "trial": 43,
+        "wins": 35,
+        "losses": 18,
+        "gain_pp": 6.64,
+        "interval_pp": [
+          0.0,
+          12.89
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 61,
+        "trial": 59,
+        "wins": 20,
+        "losses": 18,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -4.69,
+          6.25
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 24,
+        "trial": 16,
+        "wins": 8,
+        "losses": 0,
+        "gain_pp": 3.12,
+        "interval_pp": [
+          1.17,
+          5.47
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 81,
+        "trial": 85,
+        "wins": 2,
+        "losses": 6,
+        "gain_pp": -1.56,
+        "interval_pp": [
+          -3.91,
+          0.39
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 26,
+        "trial": 25,
+        "wins": 5,
+        "losses": 4,
+        "gain_pp": 0.39,
+        "interval_pp": [
+          -2.34,
+          3.12
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 55,
+        "trial": 60,
+        "wins": 3,
+        "losses": 8,
+        "gain_pp": -1.95,
+        "interval_pp": [
+          -5.08,
+          0.78
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    }
+  },
+  "3": {
+    "G02": {
+      "cnn": {
+        "n": 256,
+        "baseline": 37,
+        "trial": 32,
+        "wins": 8,
+        "losses": 3,
+        "gain_pp": 1.95,
+        "interval_pp": [
+          -0.39,
+          4.69
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 256,
+        "trial": 254,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          1.95
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 152,
+        "trial": 142,
+        "wins": 54,
+        "losses": 44,
+        "gain_pp": 3.91,
+        "interval_pp": [
+          -4.69,
+          12.5
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 104,
+        "trial": 112,
+        "wins": 46,
+        "losses": 54,
+        "gain_pp": -3.12,
+        "interval_pp": [
+          -11.72,
+          5.47
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 37,
+        "trial": 32,
+        "wins": 9,
+        "losses": 4,
+        "gain_pp": 1.95,
+        "interval_pp": [
+          -0.78,
+          4.69
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 256,
+        "trial": 254,
+        "wins": 2,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.0,
+          1.95
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 152,
+        "trial": 138,
+        "wins": 54,
+        "losses": 40,
+        "gain_pp": 5.47,
+        "interval_pp": [
+          -2.34,
+          13.28
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 104,
+        "trial": 116,
+        "wins": 42,
+        "losses": 54,
+        "gain_pp": -4.69,
+        "interval_pp": [
+          -12.89,
+          3.52
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "Arial": {
+      "cnn": {
+        "n": 256,
+        "baseline": 37,
+        "trial": 41,
+        "wins": 11,
+        "losses": 15,
+        "gain_pp": -1.56,
+        "interval_pp": [
+          -5.47,
+          1.95
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 256,
+        "trial": 256,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 152,
+        "trial": 159,
+        "wins": 54,
+        "losses": 61,
+        "gain_pp": -2.73,
+        "interval_pp": [
+          -11.72,
+          5.86
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 104,
+        "trial": 97,
+        "wins": 61,
+        "losses": 54,
+        "gain_pp": 2.73,
+        "interval_pp": [
+          -5.86,
+          11.72
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "D01": {
+      "cnn": {
+        "n": 256,
+        "baseline": 37,
+        "trial": 38,
+        "wins": 7,
+        "losses": 8,
+        "gain_pp": -0.39,
+        "interval_pp": [
+          -3.52,
+          2.34
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 256,
+        "trial": 256,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 152,
+        "trial": 118,
+        "wins": 70,
+        "losses": 36,
+        "gain_pp": 13.28,
+        "interval_pp": [
+          5.08,
+          21.48
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 104,
+        "trial": 138,
+        "wins": 36,
+        "losses": 70,
+        "gain_pp": -13.28,
+        "interval_pp": [
+          -21.48,
+          -5.08
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    },
+    "G02 vs Control": {
+      "cnn": {
+        "n": 256,
+        "baseline": 32,
+        "trial": 32,
+        "wins": 1,
+        "losses": 1,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          -1.17,
+          1.17
+        ]
+      },
+      "ocr": {
+        "n": 256,
+        "baseline": 254,
+        "trial": 254,
+        "wins": 0,
+        "losses": 0,
+        "gain_pp": 0.0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "empty": {
+        "n": 256,
+        "baseline": 138,
+        "trial": 142,
+        "wins": 24,
+        "losses": 28,
+        "gain_pp": -1.56,
+        "interval_pp": [
+          -7.42,
+          4.69
+        ]
+      },
+      "substitution": {
+        "n": 256,
+        "baseline": 116,
+        "trial": 112,
+        "wins": 28,
+        "losses": 24,
+        "gain_pp": 1.56,
+        "interval_pp": [
+          -4.69,
+          7.42
+        ]
+      },
+      "qwen": null,
+      "unstable_or_wrong": null,
+      "flip": null
+    }
+  },
+  "replication": {
+    "Inter": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 75,
+        "trial": 60,
+        "wins": 28,
+        "losses": 13,
+        "gain_pp": 1.46,
+        "interval_pp": [
+          0.1,
+          2.83
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 313,
+        "trial": 282,
+        "wins": 95,
+        "losses": 64,
+        "gain_pp": 3.03,
+        "interval_pp": [
+          0.29,
+          5.86
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 119,
+        "trial": 95,
+        "wins": 85,
+        "losses": 61,
+        "gain_pp": 2.34,
+        "interval_pp": [
+          -0.49,
+          5.27
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 194,
+        "trial": 187,
+        "wins": 48,
+        "losses": 41,
+        "gain_pp": 0.68,
+        "interval_pp": [
+          -1.37,
+          2.73
+        ]
+      }
+    },
+    "Control": {
+      "cnn": {
+        "n": 1024,
+        "baseline": 68,
+        "trial": 60,
+        "wins": 8,
+        "losses": 0,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          0.29,
+          1.37
+        ]
+      },
+      "ocr": {
+        "n": 1024,
+        "baseline": 291,
+        "trial": 282,
+        "wins": 26,
+        "losses": 17,
+        "gain_pp": 0.88,
+        "interval_pp": [
+          -0.39,
+          2.15
+        ]
+      },
+      "empty": {
+        "n": 1024,
+        "baseline": 103,
+        "trial": 95,
+        "wins": 20,
+        "losses": 12,
+        "gain_pp": 0.78,
+        "interval_pp": [
+          -0.29,
+          1.95
+        ]
+      },
+      "substitution": {
+        "n": 1024,
+        "baseline": 188,
+        "trial": 187,
+        "wins": 20,
+        "losses": 19,
+        "gain_pp": 0.1,
+        "interval_pp": [
+          -1.17,
+          1.37
+        ]
+      }
+    }
+  }
+}

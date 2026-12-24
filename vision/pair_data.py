@@ -32,6 +32,8 @@ CONDITIONS = [
 def face(name, w):
     if isinstance(name, tuple):
         f = design(name, w)
+    elif isinstance(name, Path):
+        f = TTFont(name / f"trial-{w}.woff2")
     elif name in ("Nova", "Inter"):
         f = TTFont(
             f"fonts/nova/Nova-{w}.woff2"

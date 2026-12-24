@@ -1,0 +1,20 @@
+{
+  "rows": 583,
+  "faces": [
+    "HippocraticTrialG01-Regular",
+    "HippocraticTrialG01-Regular",
+    "HippocraticTrialG01-Bold",
+    "HippocraticTrialG01-Bold"
+  ],
+  "issues": [
+    [
+      "maude-17564476",
+      "ehr",
+      false,
+      [
+        "clippedX",
+        "outsideBox"
+      ]
+    ]
+  ]
+}

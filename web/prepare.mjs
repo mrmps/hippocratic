@@ -34,6 +34,11 @@ if (existsSync(proof)) {
   copyFileSync(proof,join(folder,'proof.zip'))
 }
 
+for (const [trial, folder] of [['g01','shape'], ['g02','shape2']]) {
+  const review = join(root, 'artifacts', folder, 'review.html')
+  if (existsSync(review)) copyFileSync(review, join(target, trial + '.html'))
+}
+
 const decisions = join(root,'artifacts/pair/fields.zip')
 if (existsSync(decisions)) {
   const folder = join(target,'decisions')

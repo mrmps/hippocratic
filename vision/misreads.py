@@ -55,6 +55,9 @@ TEST = [
 
 
 def design(p, weight):
+    if len(p) == 10:
+        from shape_digits import adjust
+        return adjust(design(p[:6], weight), weight, p[6:])
     scale, gap, tracking, blend, *sign = p
     params = list(DESIGNS["V32"])
     f = make(weight, params)
