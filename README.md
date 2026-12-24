@@ -1,5 +1,7 @@
 # Hippocratic
 
+Run the [local Next.js comparison](http://127.0.0.1:3417/) with `cd web && npm ci && npm run dev`. It uses the frozen model images and readings. Next.js renders the arrow table on request and serves the clinical and ID tables alongside it. On a fresh checkout, install the Python requirements, Playwright Chromium, Bun and `npm ci --prefix compare` from the repository root first. The first run prepares missing scene assets. No production build or model inference is required.
+
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.
 
 [Clinical writing table](https://hollow-walrus-e2aq.here.now/) · [Compare medical text](https://pastel-pulsar-kq2h.here.now/) · [Pixel tests](https://pastel-pulsar-kq2h.here.now/comparison/index.html) · [Download the font kit](fonts/Hippocratic.zip) · [Print specimen](examples/comparison.pdf) · [Word sample](examples/handoff.docx) · [Evidence index](tests/SOURCES.md) · [Device reports](maude/README.md)
