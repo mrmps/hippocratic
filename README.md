@@ -91,6 +91,44 @@ The [audit script](vision/nova_audit.py) runs with the vision environment on the
 
 </details>
 
+## Post-release-candidate experiment
+
+[400 side-by-side comparisons](http://127.0.0.1:3417/confirmation/index.html) · [Offline gallery](artifacts/interlab/Hippocratic-100-strings.zip) · [Frozen criteria](artifacts/interlab/round5-plan.json) · [Masked review](artifacts/interlab/round5.json) · [Raw readings](artifacts/interlab/unseen.csv)
+
+Eight further designs varied the dot on i, the spacing and foot of l, the arms of I and a base on 1. The blinded model review required a score at least as high as both Nova and Inter. V35 enlarged the dot on i by 15%. It matched V32 on 748/772 search readings and the 8.8/10 visual score. Equal weighting by case favored V35 by 0.10 percentage points. We advanced only V35 alongside the frozen V32 and Inter controls.
+
+The follow-up used 100 synthetic strings that differ from earlier clinical and supplemental targets even after removing spaces and ignoring case. Each string used the same four templates. Lab values in medication layouts test transcription only. The two Qwen models saw one isolated field each. The same crops and unchanged pixels can recur across fonts. The 95% interval resamples whole strings, keeping the four layouts and both models together.
+
+| Fresh strings | Inter | Nova V32 | Trial V35 |
+|---|---:|---:|---:|
+| Medication names | 391/400 | 383/400 | 384/400 |
+| Measurements | 239/240 | 239/240 | 239/240 |
+| Lab values | 158/160 | 160/160 | 160/160 |
+| All | 788/800 | 782/800 | 783/800 |
+
+V35 missed the selection criteria and remains experimental. Its difference from Inter was −0.625 percentage points (95% case bootstrap interval −1.625 to +0.375). All 47 misses came from the smaller model. Three included malformed output. Both Nova designs preserved the capital I in `2.15 mIU/L` where Inter lost it twice, but both changed `5.25 mL/h` to `5.25 mL/m` in one chart reading. The same two drug names accounted for eight misses per font. No observations were discarded. See the [audit of 9,348 readings](artifacts/interlab/round5-audit.csv.gz).
+
+<details>
+<summary>Reproduce the follow-up after the original search</summary>
+
+Use the same Bash session, environments, read_crops function and frozen specimens as above.
+
+```bash
+"$py" vision/round_five.py --capture
+"$py" vision/inter_judge.py round5 --replay
+read_crops fifth
+"$py" vision/confirm_five.py select
+"$py" vision/confirm_five.py capture
+read_crops unseen
+"$py" vision/confirm_five.py report
+dist/vision-env/bin/python vision/audit_five.py
+dist/vision-env/bin/python vision/confirmation_gallery.py
+"$py" vision/check_confirmation.py
+node web/prepare.mjs
+```
+
+</details>
+
 ## Earlier Liberation Sans designs
 
 A clinical typeface experiment for software that already fits its text tightly. Version 0.102 changes just two glyphs in Liberation Sans 2.1.5. Short horizontal bars distinguish capital I from lowercase l. A compact period with rounded corners gives a faint decimal more ink. The build rejects tall, narrow, or off-center dots. Both changes apply everywhere, including ordinary prose.

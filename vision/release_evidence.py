@@ -45,10 +45,10 @@ code{font-size:13px}.inputs img{margin:3px 0}th,td{font-size:13px;padding:4px}}
 """
 
 
-def images(row, files):
+def images(row, files, folder=PUBLIC):
     digest = row['scene_rgb_sha256']
     name = f'scenes/{digest}.webp'
-    files[name] = (PUBLIC / name).read_bytes()
+    files[name] = (folder / name).read_bytes()
     scene = Image.open(io.BytesIO(files[name])).convert('RGB')
     assert scene.size == (320, 160) and hashlib.sha256(scene.tobytes()).hexdigest() == digest
     markers, inputs, tokens = [], [], []

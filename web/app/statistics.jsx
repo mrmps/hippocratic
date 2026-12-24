@@ -90,6 +90,25 @@ async function AuditResults() {
   </>
 }
 
+async function NewStrings() {
+  const [plan,results]=await Promise.all(['round5-plan','unseen'].map(async name=>
+    JSON.parse(await readFile('public/confirmation/'+name+'.json','utf8'))))
+  const label=name=>name==='V32'?names.Nova:name==='Inter'?name:'Trial '+name
+  const finalist=results[plan.finalist]
+  return <>
+    <Heading>100 new synthetic strings</Heading>
+    <p>After the release candidate was frozen, we tested eight more designs on the search set. {label(plan.finalist)} advanced to this separate check. The two models read 50 drug names, 30 measurements and 20 lab values in four layouts. We reused the same templates for every category as a typography stress test.</p>
+    <Grid label="New strings" columns={['Font','Exact','Rate','Drug names','Measurements','Lab values','Wins','Losses']}
+      entries={Object.entries(results).map(([font,{overall:m,categories:c}])=>[
+        label(font),m.exact+' / '+m.readings,percent(m.exact/m.readings),
+        ...[c.drug,c.measurement,c.lab].map(x=>x.exact+' / '+x.readings),
+        font==='Inter'?'—':m.wins,font==='Inter'?'—':m.losses])}/>
+    <p>The 2B model read all 400 fields correctly in every font. All 47 errors came from the 0.8B model, including three malformed responses. With Inter, it read “2.15 mIU/L” as “2.15 mlU/L” twice. With both Nova versions, it read “5.25 mL/h” as “5.25 mL/m” on the chart.</p>
+    <p>{label(plan.finalist)} {finalist.passed?'met':'missed'} the target of 99% exact readings, a gain of at least 1.5 percentage points over Inter, a positive lower confidence bound and no new clipping. Resampling whole strings gives a 95% interval of {finalist.interval.percentile95Points.join(' to ')} percentage points for the difference.</p>
+    <p><Link href="/confirmation/index.html">Compare all 400 renderings</Link> · <Link href="/confirmation/unseen.csv" download>All new readings</Link> · <Link href="/confirmation/round5-plan.json">Selection scores</Link> · <Link href="/confirmation/round5-audit.csv.gz" download>Output audit</Link></p>
+  </>
+}
+
 async function NovaTrials() {
   const report=JSON.parse(await readFile('public/nova-results.json','utf8'))
   const rounds=await Promise.all(report.rounds.map(async (_,i)=>
@@ -179,7 +198,7 @@ export default async function Statistics({rows:all,cropped}) {
     <Grid label="By setting" columns={['Setting',...columns]} entries={breakdown(rows,'place',reference,candidate)}/>
     <Heading>{names[candidate]} by writing category</Heading>
     <Grid label="By writing" columns={['Writing',...columns]} entries={breakdown(rows,'kind',reference,candidate)}/>
-    {candidate==='Nova'&&<><AuditResults/><NovaTrials/></>}
+    {candidate==='Nova'&&<><AuditResults/><NewStrings/><NovaTrials/></>}
     {!cropped&&<Trials/>}
     {cropped&&<p>Hippocratic Refined was optimized using whole scenes. <Link href="/?view=stats&input=scene">Original design search and aesthetic review</Link></p>}
   </>

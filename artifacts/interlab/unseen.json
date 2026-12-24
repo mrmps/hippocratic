@@ -1,0 +1,257 @@
+{
+  "Inter": {
+    "overall": {
+      "cases": 100,
+      "readings": 800,
+      "exact": 788,
+      "inter": 788,
+      "perModel": [
+        388,
+        400
+      ],
+      "interPerModel": [
+        388,
+        400
+      ],
+      "caseAccuracy": 98.5,
+      "wins": 0,
+      "losses": 0,
+      "newClips": 0
+    },
+    "interval": {
+      "unit": "case ID",
+      "resamples": 10000,
+      "percentile95Points": [
+        0.0,
+        0.0
+      ]
+    },
+    "categories": {
+      "drug": {
+        "cases": 50,
+        "readings": 400,
+        "exact": 391,
+        "inter": 391,
+        "perModel": [
+          191,
+          200
+        ],
+        "interPerModel": [
+          191,
+          200
+        ],
+        "caseAccuracy": 97.75,
+        "wins": 0,
+        "losses": 0,
+        "newClips": 0
+      },
+      "measurement": {
+        "cases": 30,
+        "readings": 240,
+        "exact": 239,
+        "inter": 239,
+        "perModel": [
+          119,
+          120
+        ],
+        "interPerModel": [
+          119,
+          120
+        ],
+        "caseAccuracy": 99.58333,
+        "wins": 0,
+        "losses": 0,
+        "newClips": 0
+      },
+      "lab": {
+        "cases": 20,
+        "readings": 160,
+        "exact": 158,
+        "inter": 158,
+        "perModel": [
+          78,
+          80
+        ],
+        "interPerModel": [
+          78,
+          80
+        ],
+        "caseAccuracy": 98.75,
+        "wins": 0,
+        "losses": 0,
+        "newClips": 0
+      }
+    },
+    "passed": false
+  },
+  "V32": {
+    "overall": {
+      "cases": 100,
+      "readings": 800,
+      "exact": 782,
+      "inter": 788,
+      "perModel": [
+        382,
+        400
+      ],
+      "interPerModel": [
+        388,
+        400
+      ],
+      "caseAccuracy": 97.75,
+      "wins": 3,
+      "losses": 9,
+      "newClips": 0
+    },
+    "interval": {
+      "unit": "case ID",
+      "resamples": 10000,
+      "percentile95Points": [
+        -1.75,
+        0.25
+      ]
+    },
+    "categories": {
+      "drug": {
+        "cases": 50,
+        "readings": 400,
+        "exact": 383,
+        "inter": 391,
+        "perModel": [
+          183,
+          200
+        ],
+        "interPerModel": [
+          191,
+          200
+        ],
+        "caseAccuracy": 95.75,
+        "wins": 0,
+        "losses": 8,
+        "newClips": 0
+      },
+      "measurement": {
+        "cases": 30,
+        "readings": 240,
+        "exact": 239,
+        "inter": 239,
+        "perModel": [
+          119,
+          120
+        ],
+        "interPerModel": [
+          119,
+          120
+        ],
+        "caseAccuracy": 99.58333,
+        "wins": 1,
+        "losses": 1,
+        "newClips": 0
+      },
+      "lab": {
+        "cases": 20,
+        "readings": 160,
+        "exact": 160,
+        "inter": 158,
+        "perModel": [
+          80,
+          80
+        ],
+        "interPerModel": [
+          78,
+          80
+        ],
+        "caseAccuracy": 100,
+        "wins": 2,
+        "losses": 0,
+        "newClips": 0
+      }
+    },
+    "passed": false
+  },
+  "V35": {
+    "overall": {
+      "cases": 100,
+      "readings": 800,
+      "exact": 783,
+      "inter": 788,
+      "perModel": [
+        383,
+        400
+      ],
+      "interPerModel": [
+        388,
+        400
+      ],
+      "caseAccuracy": 97.875,
+      "wins": 4,
+      "losses": 9,
+      "newClips": 0
+    },
+    "interval": {
+      "unit": "case ID",
+      "resamples": 10000,
+      "percentile95Points": [
+        -1.625,
+        0.375
+      ]
+    },
+    "categories": {
+      "drug": {
+        "cases": 50,
+        "readings": 400,
+        "exact": 384,
+        "inter": 391,
+        "perModel": [
+          184,
+          200
+        ],
+        "interPerModel": [
+          191,
+          200
+        ],
+        "caseAccuracy": 96.0,
+        "wins": 1,
+        "losses": 8,
+        "newClips": 0
+      },
+      "measurement": {
+        "cases": 30,
+        "readings": 240,
+        "exact": 239,
+        "inter": 239,
+        "perModel": [
+          119,
+          120
+        ],
+        "interPerModel": [
+          119,
+          120
+        ],
+        "caseAccuracy": 99.58333,
+        "wins": 1,
+        "losses": 1,
+        "newClips": 0
+      },
+      "lab": {
+        "cases": 20,
+        "readings": 160,
+        "exact": 160,
+        "inter": 158,
+        "perModel": [
+          80,
+          80
+        ],
+        "interPerModel": [
+          78,
+          80
+        ],
+        "caseAccuracy": 100,
+        "wins": 2,
+        "losses": 0,
+        "newClips": 0
+      }
+    },
+    "passed": false
+  }
+}
