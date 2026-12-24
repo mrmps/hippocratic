@@ -32,10 +32,18 @@ export default function Library() {
       </header>
       <h1>Clinical reading cases</h1>
       <p>
-        195 text comparisons from 149 source links. The trials reuse 40
-        reconstructions. The rest include earlier comparisons, handwritten
-        orders, reading studies and cases where someone saw the text but
-        interpreted it differently.
+        <a
+          style={{ color: "var(--accent)", textDecoration: "underline" }}
+          href={root + "physicians/"}
+        >
+          View the expanded physician reports with side-by-side renderings
+        </a>
+      </p>
+      <p>
+        The original collection contains 195 text comparisons from 149 source
+        links. The trials reuse 40 reconstructions. The rest include earlier
+        comparisons, handwritten orders, reading studies and cases where someone
+        saw the text but interpreted it differently.
       </p>
       <p>
         Each pair shows the intended text and a possible or reported reading.

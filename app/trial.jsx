@@ -390,7 +390,8 @@ export default function Trial({ compact = false }) {
           Hippocratic
         </a>
         <nav>
-          <a href={root + "/library/"}>Case library</a>
+          <a href={root + "/physicians/"}>Physician cases</a>
+          <a href={root + "/library/"}>Library</a>
           <a href="#results">Results</a>
           <a href="#cases">Readings</a>
           <a href="https://github.com/mrmps/hippocratic-research">GitHub</a>

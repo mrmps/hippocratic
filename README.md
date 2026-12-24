@@ -2,13 +2,33 @@
 
 **Can changing the shape of a letter help a reader catch a clinical detail at a glance?** Hippocratic is an open typeface experiment built on Inter. Try two designs, inspect every machine reading and trace the cases back to their sources.
 
-[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Explore 195 cases](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
+[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
 
 ![A reconstructed CT coordinate with capital I beside the number 185 in Compact, Inter and Arial](docs/biopsy.png)
 
 An interventional radiology fellow reported reading a CT direction marker as the digit **1**. A biopsy site was almost marked 10 cm away. In this illustration, `I85` reconstructs the coordinate from the account. The [FDA report](https://api.fda.gov/device/event.json?search=mdr_report_key:5292436) describes the confusion, without identifying the typeface. The image above is a new rendering.
 
 > **Research preview.** The reported gains are in machine transcription. We have no evidence yet that clinicians read faster, make fewer errors or achieve better patient outcomes with these fonts. Do not use these examples as clinical instructions.
+
+## Physician reports
+
+A GP read **84% as 94%** on a typed request for care. The [coroner response, concern 2](https://www.judiciary.uk/wp-content/uploads/2025/11/2025-0554-Response-from-Marine-Lake-Medical-Practice.pdf) gives both values. We reconstructed the field below. The typeface and original layout are unknown.
+
+[![Illustrative oxygen saturation field in Compact, Inter and Arial](docs/oxygen.png)](https://mrmps.github.io/hippocratic-research/physicians/#oxygen)
+
+[Browse the physician collection](https://mrmps.github.io/hippocratic-research/physicians/) · [Download the records](public/physicians.json)
+
+| Evidence in the source | Incidents |
+|---|---:|
+| Both the field and the reading, sometimes translated or normalized | 6 |
+| Reconstructed pair or inferred alternative | 7 |
+| Misreading without the values or direction | 4 |
+| Partial readings, missed fields or assumptions, counted separately | 8 |
+| Reference interpretation, counted separately | 3 |
+
+Four of the 17 misreadings are also in the original collection. The 11 related events are separate from that count. The [insulin order](https://mrmps.github.io/hippocratic-research/physicians/#insulin) illustrates a concentration denominator error. The [syringe pump](https://mrmps.github.io/hippocratic-research/physicians/#pump) has no numbers to render. Each entry provides a source and locator. Japanese-only fields use a system font. Mixed-script fields use fallback for unsupported glyphs.
+
+We searched public case series, inquiry records, safety bulletins and cached device reports. We excluded cases where the reader was unspecified, the text was handwritten or the incident involved only interpretation of a medical image. A study can document many errors without describing each event. For example, [this anesthesiology survey](https://pubmed.ncbi.nlm.nih.gov/26768939) reports 274 administration errors and names misreading as a possible contributor. We did not turn the aggregate into individual examples. These additions are outside the frozen machine trials.
 
 ## Three readings worth inspecting
 
@@ -79,6 +99,7 @@ Use Python 3.12, Pillow 13.0.0, NumPy 2.5.5 and fontTools 4.69.1 with Brotli. Th
 python benchmark/audit.py
 TRIAL=compact python benchmark/audit.py
 python benchmark/check_site.py
+python benchmark/check_physicians.py http://127.0.0.1:3421
 python benchmark/figures.py http://127.0.0.1:3421
 ```
 
