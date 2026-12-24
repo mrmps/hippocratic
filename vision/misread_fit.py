@@ -10,7 +10,7 @@ from nova_geometry import AUDIT, WEB, cap, probes
 from playwright.async_api import async_playwright
 
 
-async def main():
+async def main(folder="misreads", output=OUT):
     with (WEB / "crops.csv").open() as source:
         rows = [
             {
@@ -26,7 +26,7 @@ async def main():
         ]
     assert len(rows) == 583
     css = "".join(
-        f"@font-face{{font-family:Trial;src:url(misreads/trial-{w}.woff2);font-weight:{w}}}"
+        f"@font-face{{font-family:Trial;src:url({folder}/trial-{w}.woff2);font-weight:{w}}}"
         for w in [400, 700]
     )
     js = Path("scenes/compare.js").read_text()
@@ -65,7 +65,7 @@ async def main():
         await browser.close()
     report = {"rows": len(rows), "faces": faces, "issues": issues}
     print(report)
-    (OUT / "fit.json").write_text(json.dumps(report, indent=2) + "\n")
+    (output / "fit.json").write_text(json.dumps(report, indent=2) + "\n")
 
 
 if __name__ == "__main__":

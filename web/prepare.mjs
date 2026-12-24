@@ -34,6 +34,15 @@ if (existsSync(proof)) {
   copyFileSync(proof,join(folder,'proof.zip'))
 }
 
+const decisions = join(root,'artifacts/pair/fields.zip')
+if (existsSync(decisions)) {
+  const folder = join(target,'decisions')
+  mkdirSync(folder,{recursive:true})
+  execFileSync('unzip',['-qo',decisions,'-d',folder])
+  for(const name of ['frame-0.png','frame-1.png','frame-2.png'])copyFileSync(join(root,'artifacts/pair',name),join(folder,name))
+  copyFileSync(join(root,'artifacts/pair/D01.zip'),join(folder,'D01.zip'))
+}
+
 const roboto = join(root, 'compare/node_modules/@fontsource/roboto')
 for (const subset of ['latin', 'greek']) {
   for (const weight of [400, 700]) {

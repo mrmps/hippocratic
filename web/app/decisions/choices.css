@@ -1,0 +1,25 @@
+.decisions p{max-width:970px;font-size:14px;line-height:1.5}
+.decisions .comparison thead th:not(:first-child){text-align:center}
+.decisions .comparison img{display:block;width:100%;height:auto;margin:8px 0 12px;border-radius:6px;outline:1px solid var(--border)}
+.decisions .prob{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3px;font-size:13px;line-height:1.7;font-variant-numeric:tabular-nums}
+.decisions .prob>:not(:first-child){text-align:right}
+.decisions .comparison .error{background:#ed6a2e2b;color:var(--foreground);border-radius:4px}
+.decisions .comparison small{margin-top:5px}
+.decisions .search{min-width:160px}
+@media(max-width:760px){
+.decisions .prob{font-size:12px;grid-template-columns:1fr 1fr}
+.decisions .prob>:first-child{grid-column:1/-1}
+.decisions .prob>:nth-child(2){text-align:left}
+.decisions .fontName{min-height:48px}
+}
+
+.decisions .plate{background-size:cover;position:relative;aspect-ratio:520/250;border-radius:6px;overflow:hidden}
+.decisions .comparison .plate img{width:19%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;outline:none;mix-blend-mode:multiply}
+@media(max-width:760px){
+.decisions .stats :is(table,tbody){display:block}
+.decisions .stats thead{display:none}
+.decisions .stats tbody tr{display:grid;grid-template-columns:repeat(3,1fr)}
+.decisions .stats tbody th:first-child{grid-column:1/-1;max-width:none;position:static;background:var(--muted)}
+.decisions .stats tbody tr td[data-label]{text-align:left;padding:6px 10px;font-size:13px}
+.decisions .stats td:before{content:attr(data-label);display:block;font-size:12px;color:var(--muted-foreground)}
+}

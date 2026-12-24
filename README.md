@@ -14,6 +14,39 @@ The default [target-only review](http://127.0.0.1:3417/?q=31.4) isolates the tex
 
 The [full-scene trial](http://127.0.0.1:3417/?input=scene&q=31.4) also tested the models’ ability to locate fields and follow formatting instructions. Its results below are historical. The new protocol changes scale, prompting and label handling. Neither study measures human misreading rates. To reproduce the crop run after preparing the web assets, run [crop_reads.py](vision/crop_reads.py) using the pinned local MLX models, once per size, then with `--pack`. Run `node web/prepare.mjs` and `.venv/bin/python vision/check_next.py` with the dev server running.
 
+## Two possible readings
+
+[Inspect each pair locally](http://127.0.0.1:3417/decisions) · [Model scores](artifacts/pair/decisions.csv) · [Research fonts](artifacts/pair/D01.zip) · [Settings](artifacts/pair/selection.json)
+
+The pair experiment asks which of two strings is visible. Three reconstructed fields use the reported lens, printout and troponin readings below. The comparison isolates the numeric portion. Reverse readings are experimental controls. These cases were known before development and are reported separately from synthetic evaluation. No physician responses were collected.
+
+D01 recorded 13 errors on 376 reserved readings versus 19 for Inter with the trained reader. Its advantage in log loss has a paired 95% interval spanning zero. For the same fields, Qwen made 34 errors versus 36 after averaging both orders. The template matcher made 70 versus 63. Qwen was correct in both orders on 131 D01 fields and 127 Inter fields. The trained reader and Qwen tied at 12/12 on the physician reconstructions for both fonts. See the [full results](artifacts/pair/summary.json). Keep Nova as the release candidate.
+
+The [visual reader](vision/pair_train.py) compares an 88 × 20 grayscale field to two references rendered in Tahoma. Reversing the choices negates its logit. Its 19,952 parameters were trained on 15,000 balanced examples using Georgia, Verdana, Courier New, Times New Roman and Trebuchet MS. A single temperature was fitted on 1,600 separate examples. The [template check](vision/pair_logit.py) uses a logistic model fitted on 3,000 examples from the same source. These two readers share the references and are not independent evidence. A [frozen Qwen3.5 0.8B reader](vision/pair_qwen.py) uses the first A/B token logits in both orders. Its score is the mean support assigned to the same string after reversing the choices. This conditional score has no human calibration.
+
+The [search](vision/pair_climb.py) freezes all three readers. It evaluates 96 initial settings and local changes around the best five. The objective is mean negative log probability of the correct option plus a quadratic penalty for geometric departures from Nova. The final eight add Qwen loss on 16 development pairs in two conditions. Within each pair every font sees both directions with identical simulated noise and alignment. The split groups numeric values across sign and trailing-zero variants. One pair overlapping the prior pump experiment was removed before scoring, leaving 47 reserved synthetic pairs. Twelve reported-direction readings per font represent three underlying incidents, each in four conditions.
+
+[Repeated rendering results](artifacts/pair/repeat.json) vary alignment, noise and blur 16 times on the same reserved strings after selection. Confidence intervals resample whole text pairs. D01 retains Nova's numeral outlines and enlarges the advances by 52 units per digit and 64 units per period at 2,048 units per em. It remains an experimental font. The [geometry audit](artifacts/pair/fit.json) covers the previous 583 placements and preserves the known clipped exclusion.
+
+To reproduce on the original Mac, use the existing vision environment and the cached Qwen model. Run these commands from the repository root. Training can vary by hardware. The archived model, scores and fields preserve the observed run.
+
+```sh
+uv venv --python 3.12 dist/pair/env
+py=dist/pair/env/bin/python
+uv pip install --python "$py" torch==2.16.0 numpy==2.5.5 pillow==13.0.0 fonttools==4.74.1 brotli==1.2.0
+"$py" vision/pair_data.py
+"$py" vision/pair_train.py
+dist/vision-env/bin/python vision/pair_logit.py
+"$py" vision/pair_climb.py
+dist/vision-env/bin/python vision/pair_qwen.py dist/pair/q.json artifacts/pair/qwen.json
+"$py" vision/pair_repeat.py
+"$py" vision/pair_scenes.py
+.venv/bin/python vision/pair_fit.py
+"$py" vision/pair_report.py
+node web/prepare.mjs
+.venv/bin/python vision/check_decisions.py
+```
+
 ## Reported misreadings
 
 [Compare the 504 matched rows locally](http://127.0.0.1:3417/misreads) · [Source register](vision/misreads.json) · [Pixel evidence, raw readings and trial fonts](artifacts/misreads/proof.zip) · [Masked specimen](artifacts/misreads/blind-1.png)

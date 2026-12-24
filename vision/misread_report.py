@@ -46,6 +46,33 @@ def audit(job):
             dest.write_bytes(buf.getvalue())
 
 
+def trial_fonts(name, params, folder):
+    for weight in [400, 700]:
+        f = design(params, weight)
+        for record in f["name"].names:
+            style = "Regular" if weight == 400 else "Bold"
+            family = "Hippocratic Trial " + name
+            ps = family.replace(" ", "") + "-" + style
+            value = {
+                1: family,
+                2: style,
+                3: "0.401;HIPT;" + ps,
+                4: family + " " + style,
+                5: "Version 0.401",
+                6: ps,
+                16: family,
+                17: style,
+            }.get(record.nameID)
+            if value:
+                record.string = value.encode(record.getEncoding())
+        for table in f["cmap"].tables:
+            if table.isUnicode() and 0xB5 in table.cmap:
+                table.cmap[0x3BC] = table.cmap[0xB5]
+        f["OS/2"].recalcUnicodeRanges(f)
+        f["head"].fontRevision = 0.401
+        f.save(folder / f"trial-{weight}.woff2")
+
+
 def publish():
     PUBLIC.mkdir(exist_ok=True, parents=True)
     cases = {r["id"]: r for r in json.loads(CASES.read_text())}
@@ -90,30 +117,7 @@ def publish():
                     if out != text and comparable(out) == comparable(text):
                         checks["minus variants"] += 1
     name, params = next(iter(run["params"].items()))
-    for weight in [400, 700]:
-        f = design(params, weight)
-        for record in f["name"].names:
-            style = "Regular" if weight == 400 else "Bold"
-            family = "Hippocratic Trial " + name
-            ps = family.replace(" ", "") + "-" + style
-            value = {
-                1: family,
-                2: style,
-                3: "0.401;HIPT;" + ps,
-                4: family + " " + style,
-                5: "Version 0.401",
-                6: ps,
-                16: family,
-                17: style,
-            }.get(record.nameID)
-            if value:
-                record.string = value.encode(record.getEncoding())
-        for table in f["cmap"].tables:
-            if table.isUnicode() and 0xB5 in table.cmap:
-                table.cmap[0x3BC] = table.cmap[0xB5]
-        f["OS/2"].recalcUnicodeRanges(f)
-        f["head"].fontRevision = 0.401
-        f.save(PUBLIC / f"trial-{weight}.woff2")
+    trial_fonts(name, params, PUBLIC)
     proof = {}
     with (PUBLIC / "readings.csv").open("w", newline="") as fh:
         w = csv.writer(fh)

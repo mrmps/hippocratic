@@ -11,6 +11,7 @@ export default async function Misreads(){
   const report=JSON.parse(await readFile('public/misreads/report.json','utf8'))
   return <main className="misreads">
     <nav><strong>Hippocratic</strong>
+      <Link variant="muted" href="/decisions">Two possible readings</Link>
       <Link href="/misreads" aria-current="page">Reported misreadings</Link>
       <Link variant="muted" href="/">Clinical cases</Link>
       <Link variant="muted" href="/?view=stats">Original results</Link>
