@@ -390,7 +390,7 @@ export default function Trial({ compact = false }) {
           Hippocratic
         </a>
         <nav>
-          <a href={root + "/physicians/"}>Physician cases</a>
+          <a href={root + "/readings/"}>Clinical cases</a>
           <a href={root + "/library/"}>Library</a>
           <a href="#results">Results</a>
           <a href="#cases">Readings</a>

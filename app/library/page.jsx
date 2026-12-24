@@ -34,9 +34,9 @@ export default function Library() {
       <p>
         <a
           style={{ color: "var(--accent)", textDecoration: "underline" }}
-          href={root + "physicians/"}
+          href={root + "readings/"}
         >
-          View the expanded physician reports with side-by-side renderings
+          Compare reported misreadings across clinical professions
         </a>
       </p>
       <p>

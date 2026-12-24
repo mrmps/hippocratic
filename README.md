@@ -2,13 +2,37 @@
 
 **Can changing the shape of a letter help a reader catch a clinical detail at a glance?** Hippocratic is an open typeface experiment built on Inter. Try two designs, inspect every machine reading and trace the cases back to their sources.
 
-[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
+[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Clinical cases](https://mrmps.github.io/hippocratic-research/readings/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
 
 ![A reconstructed CT coordinate with capital I beside the number 185 in Compact, Inter and Arial](docs/biopsy.png)
 
 An interventional radiology fellow reported reading a CT direction marker as the digit **1**. A biopsy site was almost marked 10 cm away. In this illustration, `I85` reconstructs the coordinate from the account. The [FDA report](https://api.fda.gov/device/event.json?search=mdr_report_key:5292436) describes the confusion, without identifying the typeface. The image above is a new rendering.
 
 > **Research preview.** The reported gains are in machine transcription. We have no evidence yet that clinicians read faster, make fewer errors or achieve better patient outcomes with these fonts. Do not use these examples as clinical instructions.
+
+## What clinicians read
+
+A printed infusion order split `0.1mL/h` after the `m`. A nurse read the **L** at the start of the next line as **1**. [PMDA case 142](https://www.pmda.go.jp/files/000271649.pdf) describes the break. The reconstruction below preserves it. Keeping a number and its unit together is a layout intervention worth testing alongside letter shapes.
+
+[![An infusion order broken across two lines in Hippocratic Compact, Inter and Arial](docs/line-break.png)](https://mrmps.github.io/hippocratic-research/readings/#line-break)
+
+[Compare all 117 pairs](https://mrmps.github.io/hippocratic-research/readings/) · [Download the source-linked data](public/readings.json)
+
+| Evidence | Pairs | What the comparison shows |
+|---|---:|---|
+| Reported pair | 28 | Both readings on a documented label, printed form or digital display. Formatting can be normalized. |
+| Reported values | 11 | Quantities, interpretations or entries where the precise display or reading is uncertain. |
+| Format uncertain | 78 | Records including prescription and fax errors. Some originals may be handwritten. The second field can be the product selected after a documented misreading. |
+
+The first group covers **27 incidents**, with 19 pairs new to this site. One [glucose meter incident](https://ismpcanada.ca/wp-content/uploads/ISMPCSB2003-04Insulin.pdf) involved both `1.8` read as `18` and `LO` read as `10`. Across all three groups, 99 comparisons are new and 18 revisit earlier examples. Use the `incident` field to group readings within an event. Use `category` to separate the evidence levels. A dispensing role does not establish a professional credential.
+
+Three more cases illustrate different limits of a font change.
+
+* A nurse checking a pump from a corridor saw `41` and assumed the decimal in `4.1` was there. [JCQHC report 61, page 54](https://www.med-safe.jp/pdf/report_2020_1_T002.pdf)
+* A pharmacist checked a Tegretol box before glancing at a `TRENTAL` label. The strengths matched. [New Zealand HDC, paragraphs 11–19](https://www.hdc.org.nz/decisions/search-decisions/2020/18hdc01943/)
+* A radiopharmacy technologist read `0.915 mCi` as `9.15 μCi`. A second technologist then misread the dose label. The report does not specify how that label was produced. [NRC, Pharmacy Errors](https://www.nrc.gov/docs/ML0620/ML062060013.pdf)
+
+We screened incident reports, regulator decisions, journal articles, Japanese safety bulletins and cached FDA device narratives. Search results and duplicate accounts do not count as cases. The collection has no population denominator. The renderings illustrate the reported field in a simulated setting. Japanese examples use a system font. Unsupported characters can fall back individually, including Greek μ in the bundled Inter subset. None of these additions changed the frozen trials.
 
 ## Physician reports
 
@@ -100,6 +124,7 @@ python benchmark/audit.py
 TRIAL=compact python benchmark/audit.py
 python benchmark/check_site.py
 python benchmark/check_physicians.py http://127.0.0.1:3421
+python benchmark/check_physicians.py http://127.0.0.1:3421 readings
 python benchmark/figures.py http://127.0.0.1:3421
 ```
 
