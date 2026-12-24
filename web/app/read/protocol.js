@@ -21,6 +21,7 @@ export function cue({Inter, Nova}) {
 
 export function makeDeck(pool, count, history) {
   const previous = new Set(history.flatMap(run => run.answers.map(a => a.text.toLowerCase())))
+  const previousCases = new Set(history.flatMap(run => run.answers.map(a => a.id)))
   const seen = new Set()
   const selected = []
   // Randomize cases before placements so cases with many scenes don't dominate.
@@ -29,7 +30,8 @@ export function makeDeck(pool, count, history) {
     if (!cases.has(pair.id)) cases.set(pair.id, [])
     cases.get(pair.id).push(pair)
   }
-  const groups = shuffle([...cases.values()])
+  const groups = shuffle([...cases.values()]).sort((a,b) =>
+    Number(previousCases.has(a[0].id)) - Number(previousCases.has(b[0].id)))
   for (const freshOnly of [true, false]) {
     for (const group of groups) {
       if (selected.length === count) break
@@ -46,7 +48,7 @@ export function makeDeck(pool, count, history) {
   function trial(i, font) {
     const pair = order[i]
     const {key,id,place,kind,text,alternate,held} = pair
-    return {key,id,place,kind,text,alternate,held,font,...pair[font],cue:cue(pair)}
+    return {key,id,place,kind,text,alternate,held,font,seenBefore:previous.has(text.toLowerCase())||previousCases.has(id),...pair[font],cue:cue(pair)}
   }
   const indexes = order.map((_, i) => i)
   // A constrained permutation separates repeats by at least half a block.

@@ -175,7 +175,7 @@ export default function ReadingTest({pool,example}) {
   return <main className={styles.shell}>
     <nav><strong>Hippocratic</strong><Link href="/">Clinical cases</Link><Link href="/?view=stats">Model results</Link></nav>
     {warning&&<p role="alert">{warning}</p>}
-    {run?<Results session={run} onNew={reset}/>:<div className={styles.setup}>
+    {run?<Results history={history} session={run} onNew={reset}/>:<div className={styles.setup}>
       <h1>Blind reading test</h1>
       <p>See how accurately you read Hippocratic Nova and Inter at a glance. The fonts stay hidden until the end.</p>
       <div className={styles.example}>

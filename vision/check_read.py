@@ -71,7 +71,7 @@ def trial(page, index, duration):
         page.keyboard.press('Space')
     else:
         show.click()
-    image.wait_for(state='visible', timeout=5000)
+    page.wait_for_function('(i)=>window.framesSeen[i]?.loaded', arg=index, timeout=5000)
     if not index:
         capture(page, 'flash')
     prompt = page.get_by_role('textbox', name='What did you see?')
@@ -169,6 +169,36 @@ def run(browser, width, duration):
     page.reload()
     page.get_by_role('button', name=re.compile('Review$')).click()
     page.get_by_role('heading', name='Your reading results').wait_for()
+    button(page, 'New test').click()
+    # Seed independent, repeated, interrupted and incompatible sessions in this isolated profile.
+    page.evaluate('''run => {
+      const make = (id, offset, options={}) => ({
+        ...run, id, finishedAt:run.finishedAt-offset, ...options
+      })
+      const earlier = run.answers.slice(0,3).map(a=>a.key)
+      const older = run.answers.filter(a=>earlier.includes(a.key))
+      const sessions = [run,
+        make('repeat',1,{answers:older.filter(a=>a.key===earlier[0])}),
+        make('otherFlash',2,{ms:800,answers:older.filter(a=>a.key===earlier[1])}),
+        make('otherWidth',3,{answers:older.filter(a=>a.key===earlier[2]).map(a=>({...a,width:320}))}),
+        make('interrupted',4,{answers:run.answers.filter(a=>a.key===run.answers[3].key).map(a=>({...a,interrupted:true}))})
+      ]
+      localStorage.setItem('hippocratic.read.nova.1',JSON.stringify(sessions))
+    }''',data)
+    page.reload()
+    page.get_by_role('button', name=re.compile('Review$')).first.click()
+    button(page, 'Combine matching tests').click()
+    page.get_by_text('3 of 4 pairs scored', exact=False).wait_for()
+    assert page.locator('article').count() == 4
+    assert page.get_by_text('Interrupted', exact=True).count() == 2
+    capture(page, 'combined')
+    with page.expect_download() as combined:
+        button(page, 'Download JSON').click()
+    export = json.loads(combined.value.path().read_text())
+    assert {p['sessionId'] for p in export['pairs']} == {'repeat','interrupted',data['id']}
+    assert len(export['pairs']) == 4
+    button(page, 'This test only').click()
+    assert page.locator('article').count() == 6
     button(page, 'New test').click()
     button(page, 'Start test').click()
     button(page, 'Show image').click()

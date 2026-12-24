@@ -13,7 +13,7 @@ import styles from './results.module.css'
 
 const labels={all:'All pairs',win:'Nova wins',loss:'Nova losses',miss:'Both missed',exact:'Both correct',excluded:'Excluded'}
 const tones={win:'success',loss:'destructive',miss:'warning',exact:'secondary',excluded:'outline'}
-const rate=(hits,n)=>n?Math.round(100*hits/n)+'%':'—'
+const rate=(hits,n)=>n?(100*hits/n).toFixed(hits===n||!hits?0:1)+'%':'—'
 
 function pairAnswers(answers){
   const groups=new Map()
@@ -27,6 +27,29 @@ function pairAnswers(answers){
     const result=excluded?'excluded':Nova.hit?(Inter.hit?'exact':'win'):(Inter.hit?'loss':'miss')
     return {...pair,result}
   })
+}
+
+function matchingTests(history,session){
+  const width=session.answers[0].width
+  const seen=new Set(), cases=new Set(), pairs=[]
+  let tests=0, repeated=0
+  for(const run of [...history].reverse()){
+    const matches=run.ms===session.ms && run.protocolVersion===session.protocolVersion &&
+      run.novaVersion===session.novaVersion && run.answers.every(a=>a.width===width)
+    if(matches)tests++
+    for(const pair of pairAnswers(run.answers)){
+      const {text,id,seenBefore}=pair.first
+      const label=text.toLowerCase()
+      if(matches){
+        if(seenBefore||seen.has(label)||cases.has(id))repeated++
+        else pairs.push({...pair,sessionId:run.id,finishedAt:run.finishedAt})
+      }
+      seen.add(label)
+      cases.add(id)
+    }
+  }
+  return {id:'combined-'+session.id,tests,repeated,pairs,width,ms:session.ms,
+    protocolVersion:session.protocolVersion,novaVersion:session.novaVersion}
 }
 
 function count(pairs,result){
@@ -92,20 +115,27 @@ function download(session){
   setTimeout(()=>URL.revokeObjectURL(url),1000)
 }
 
-export default function Results({session,onNew}){
+export default function Results({session,history,onNew}){
   const [filter,setFilter]=useState('all')
-  const pairs=pairAnswers(session.answers)
+  const [combined,setCombined]=useState(false)
+  const group=matchingTests(history,session)
+  const pairs=combined?group.pairs:pairAnswers(session.answers)
   const scored=pairs.filter(pair=>pair.result!=='excluded')
   const shown=filter==='all'?pairs:pairs.filter(pair=>pair.result===filter)
   const wins=count(scored,'win'),losses=count(scored,'loss')
   return <div className={styles.results}>
     <div className={styles.line}>
-      <Heading level={1} size="xl3">Your reading results</Heading>
+      <Heading level={1} size="xl3">{combined?'Combined reading results':'Your reading results'}</Heading>
       <div className={styles.actions}>
-        <Button variant="outline" onClick={()=>download(session)}>Download JSON</Button>
+        <Button variant="outline" onClick={()=>download(combined?group:session)}>Download JSON</Button>
         <Button onClick={onNew}>New test</Button>
       </div>
     </div>
+    {group.tests>1&&session.answers.every(a=>a.width===group.width)&&
+      <Button variant="outline" onClick={()=>{setCombined(!combined);setFilter('all')}}>
+        {combined?'This test only':'Combine matching tests'}
+      </Button>}
+    {combined&&<p>{group.tests} saved tests at {group.width} px with the same font version and duration. Omitted {group.repeated} pairs with text or cases seen in earlier tests, even at other durations. Only combine tests from the same reader and display.</p>}
     <p>{scored.length} of {pairs.length} pairs scored · {session.ms} ms requested per trial · {pairs.length-scored.length} pairs excluded for an interruption or missing trial. Skips count as misses.</p>
     <div className={styles.summary}>
       {['Inter','Nova'].map(font=>{
@@ -124,7 +154,7 @@ export default function Results({session,onNew}){
         <small>{wins} wins · {losses} losses · {scored.length-wins-losses} ties</small>
       </div>
     </div>
-    <p>A win means you read the target correctly only in Hippocratic Nova. A loss means you read it correctly only in Inter. “Seen first” uses the first trial of each scored pair. Repeat exposure can help recall. These results describe this session only. Download the JSON to share your readings.</p>
+    <p>A win means you read the target correctly only in Hippocratic Nova. A loss means you read it correctly only in Inter. “Seen first” uses the first trial of each scored pair. Repeat exposure can help recall. These scores describe your selected readings only. Download the JSON to share your readings.</p>
     {scored.length>0&&<div className={styles.breakdowns}>
       <Breakdown pairs={scored} field="kind" title="By writing category"/>
       <Breakdown pairs={scored} field="place" title="By setting"/>
@@ -137,10 +167,11 @@ export default function Results({session,onNew}){
           onClick={()=>setFilter(key)}>{label} {key==='all'?pairs.length:count(pairs,key)}</Button>)}
     </div>
     {!shown.length&&<p>No pairs in this group.</p>}
-    {shown.map(({first,Inter,Nova,result})=><article key={first.key} className={styles.row}>
+    {shown.map(({first,Inter,Nova,result,finishedAt})=><article key={first.key} className={styles.row}>
       <div className={styles.target}>
         <Badge variant={tones[result]}>{labels[result]}</Badge>
         <strong>{first.place}</strong>
+        {combined&&<small>{new Date(finishedAt).toLocaleString()}</small>}
         <small>{first.kind} · Target</small>
         <code>{first.text}</code>
         {first.alternate&&<small>Possible confusion · {first.alternate}</small>}
