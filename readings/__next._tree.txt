@@ -1,0 +1,6 @@
+:HL["/hippocratic-research/_next/static/chunks/06z5esckgsqux.css","style"]
+:HC["/",""]
+:HL["/hippocratic-research/_next/static/chunks/0qyre503l3r75.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"readings","h":96,"c":"$Q2"}]]
+0:{"b":"yB7bHODR6qWBbjUMiMQK-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -3,4 +3,4 @@
 :HL["/hippocratic-research/_next/static/chunks/29_p5zqhvgl63.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"library","h":96,"c":"$Q2"}]]
-0:{"b":"sUWV6JlQ1OXrkW9jxeUkL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yB7bHODR6qWBbjUMiMQK-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

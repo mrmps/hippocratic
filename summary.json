@@ -647,6 +647,7 @@
     "library.json": "dc25bd35d417130e7110bfe460dcb1db3c423256bb3685bc73786b9026055645",
     "panel.json": "97c08cc288049bd18173a88ec830929fc6fdbf42e5ec515a85c6d050e68557a5",
     "physicians.json": "fa391c5b95ebca92894c165b84a9cbd51e77322a4cbe2f0e6e7ccde0fed1bc29",
+    "readings.json": "6a14372da4303a54279854f6eb47c1158c2c0fd56447b05e1383d5ba6e95a991",
     "reconstructions.json": "dfea869ddad39394987a910688ec9f3b96f880b49e1134b225cb96eb635c357e",
     "results.json": "b2fca1adce156198e62ec7cf3791f4aec7ff41a82798944a6b905ecf47ec903a",
     "specimen.png": "6fc6ba111efb94b94abe21201dbfc3d3b4bf691f29d1eea5f1d74ac7727ac17c"
