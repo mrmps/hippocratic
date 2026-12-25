@@ -1,4 +1,4 @@
 :HL["/hippocratic-research/_next/static/chunks/0l_g3jbp-fsw9.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Eq35IYUpmojFiBpndv5-V","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"PF-RW9wSNYm0E3mCZLEm_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

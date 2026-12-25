@@ -1,0 +1,1915 @@
+panel,font,model,baseline,n,exact,baselineExact,gains,losses,ties,listedAlternative,newListedAlternative
+fresh,compact,small,compact,2048,1665,1665,0,0,2048,29,0
+fresh,compact,small,inter,2048,1665,1660,89,84,1875,29,4
+fresh,compact,small,arial,2048,1665,1581,164,80,1804,29,16
+fresh,compact,large,compact,2048,1769,1769,0,0,2048,9,0
+fresh,compact,large,inter,2048,1769,1705,136,72,1840,9,4
+fresh,compact,large,arial,2048,1769,1560,274,65,1709,9,4
+fresh,challenger,small,compact,2048,1671,1665,12,6,2030,28,0
+fresh,challenger,small,inter,2048,1671,1660,89,78,1881,28,4
+fresh,challenger,small,arial,2048,1671,1581,164,74,1810,28,15
+fresh,challenger,large,compact,2048,1780,1769,20,9,2019,7,1
+fresh,challenger,large,inter,2048,1780,1705,142,67,1839,7,3
+fresh,challenger,large,arial,2048,1780,1560,277,57,1714,7,3
+fresh,precision,small,compact,2048,1665,1665,0,0,2048,28,0
+fresh,precision,small,inter,2048,1665,1660,89,84,1875,28,4
+fresh,precision,small,arial,2048,1665,1581,164,80,1804,28,15
+fresh,precision,large,compact,2048,1772,1769,3,0,2045,8,0
+fresh,precision,large,inter,2048,1772,1705,137,70,1841,8,3
+fresh,precision,large,arial,2048,1772,1560,275,63,1710,8,3
+fresh,lead,small,compact,2048,1665,1665,0,0,2048,29,0
+fresh,lead,small,inter,2048,1665,1660,89,84,1875,29,4
+fresh,lead,small,arial,2048,1665,1581,164,80,1804,29,16
+fresh,lead,large,compact,2048,1770,1769,1,0,2047,9,0
+fresh,lead,large,inter,2048,1770,1705,136,71,1841,9,4
+fresh,lead,large,arial,2048,1770,1560,275,65,1708,9,4
+fresh,inter,small,compact,2048,1660,1665,84,89,1875,52,27
+fresh,inter,small,inter,2048,1660,1660,0,0,2048,52,0
+fresh,inter,small,arial,2048,1660,1581,141,62,1845,52,29
+fresh,inter,large,compact,2048,1705,1769,72,136,1840,34,29
+fresh,inter,large,inter,2048,1705,1705,0,0,2048,34,0
+fresh,inter,large,arial,2048,1705,1560,207,62,1779,34,17
+fresh,arial,small,compact,2048,1581,1665,80,164,1804,95,82
+fresh,arial,small,inter,2048,1581,1660,62,141,1845,95,72
+fresh,arial,small,arial,2048,1581,1581,0,0,2048,95,0
+fresh,arial,large,compact,2048,1560,1769,65,274,1709,66,61
+fresh,arial,large,inter,2048,1560,1705,62,207,1779,66,49
+fresh,arial,large,arial,2048,1560,1560,0,0,2048,66,0
+fresh,decimal,small,compact,2048,1719,1665,128,74,1846,13,9
+fresh,decimal,small,inter,2048,1719,1660,142,83,1823,13,5
+fresh,decimal,small,arial,2048,1719,1581,199,61,1788,13,7
+fresh,decimal,large,compact,2048,1774,1769,109,104,1835,0,0
+fresh,decimal,large,inter,2048,1774,1705,158,89,1801,0,0
+fresh,decimal,large,arial,2048,1774,1560,278,64,1706,0,0
+fresh,pair,small,compact,2048,1685,1665,44,24,1980,23,0
+fresh,pair,small,inter,2048,1685,1660,107,82,1859,23,3
+fresh,pair,small,arial,2048,1685,1581,176,72,1800,23,10
+fresh,pair,large,compact,2048,1767,1769,43,45,1960,6,0
+fresh,pair,large,inter,2048,1767,1705,137,75,1836,6,3
+fresh,pair,large,arial,2048,1767,1560,267,60,1721,6,2
+fresh,inset,small,compact,2048,1670,1665,15,10,2023,25,0
+fresh,inset,small,inter,2048,1670,1660,91,81,1876,25,4
+fresh,inset,small,arial,2048,1670,1581,164,75,1809,25,12
+fresh,inset,large,compact,2048,1777,1769,20,12,2016,7,1
+fresh,inset,large,inter,2048,1777,1705,138,66,1844,7,3
+fresh,inset,large,arial,2048,1777,1560,277,60,1711,7,3
+fresh,contour,small,compact,2048,1695,1665,82,52,1914,22,5
+fresh,contour,small,inter,2048,1695,1660,101,66,1881,22,2
+fresh,contour,small,arial,2048,1695,1581,186,72,1790,22,12
+fresh,contour,large,compact,2048,1777,1769,64,56,1928,2,0
+fresh,contour,large,inter,2048,1777,1705,150,78,1820,2,1
+fresh,contour,large,arial,2048,1777,1560,284,67,1697,2,0
+fresh,research,small,compact,2048,1680,1665,73,58,1917,42,14
+fresh,research,small,inter,2048,1680,1660,103,83,1862,42,10
+fresh,research,small,arial,2048,1680,1581,177,78,1793,42,25
+fresh,research,large,compact,2048,1809,1769,107,67,1874,11,4
+fresh,research,large,inter,2048,1809,1705,179,75,1794,11,5
+fresh,research,large,arial,2048,1809,1560,312,63,1673,11,7
+holdout,compact,small,compact,2048,1658,1658,0,0,2048,28,0
+holdout,compact,small,inter,2048,1658,1629,83,54,1911,28,8
+holdout,compact,small,arial,2048,1658,1562,165,69,1814,28,13
+holdout,compact,large,compact,2048,1754,1754,0,0,2048,1,0
+holdout,compact,large,inter,2048,1754,1695,110,51,1887,1,0
+holdout,compact,large,arial,2048,1754,1572,253,71,1724,1,1
+holdout,challenger,small,compact,2048,1664,1658,9,3,2036,26,0
+holdout,challenger,small,inter,2048,1664,1629,86,51,1911,26,6
+holdout,challenger,small,arial,2048,1664,1562,168,66,1814,26,11
+holdout,challenger,large,compact,2048,1760,1754,9,3,2036,1,0
+holdout,challenger,large,inter,2048,1760,1695,111,46,1891,1,0
+holdout,challenger,large,arial,2048,1760,1572,257,69,1722,1,1
+holdout,precision,small,compact,2048,1659,1658,1,0,2047,28,0
+holdout,precision,small,inter,2048,1659,1629,83,53,1912,28,8
+holdout,precision,small,arial,2048,1659,1562,166,69,1813,28,13
+holdout,precision,large,compact,2048,1754,1754,1,1,2046,1,0
+holdout,precision,large,inter,2048,1754,1695,110,51,1887,1,0
+holdout,precision,large,arial,2048,1754,1572,253,71,1724,1,1
+holdout,lead,small,compact,2048,1657,1658,0,1,2047,28,0
+holdout,lead,small,inter,2048,1657,1629,83,55,1910,28,8
+holdout,lead,small,arial,2048,1657,1562,165,70,1813,28,13
+holdout,lead,large,compact,2048,1755,1754,2,1,2045,1,0
+holdout,lead,large,inter,2048,1755,1695,112,52,1884,1,0
+holdout,lead,large,arial,2048,1755,1572,255,72,1721,1,1
+holdout,inter,small,compact,2048,1629,1658,54,83,1911,46,26
+holdout,inter,small,inter,2048,1629,1629,0,0,2048,46,0
+holdout,inter,small,arial,2048,1629,1562,129,62,1857,46,16
+holdout,inter,large,compact,2048,1695,1754,51,110,1887,18,17
+holdout,inter,large,inter,2048,1695,1695,0,0,2048,18,0
+holdout,inter,large,arial,2048,1695,1572,205,82,1761,18,10
+holdout,arial,small,compact,2048,1562,1658,69,165,1814,77,62
+holdout,arial,small,inter,2048,1562,1629,62,129,1857,77,47
+holdout,arial,small,arial,2048,1562,1562,0,0,2048,77,0
+holdout,arial,large,compact,2048,1572,1754,71,253,1724,43,43
+holdout,arial,large,inter,2048,1572,1695,82,205,1761,43,35
+holdout,arial,large,arial,2048,1572,1572,0,0,2048,43,0
+holdout,decimal,small,compact,2048,1688,1658,103,73,1872,10,3
+holdout,decimal,small,inter,2048,1688,1629,133,74,1841,10,2
+holdout,decimal,small,arial,2048,1688,1562,185,59,1804,10,4
+holdout,decimal,large,compact,2048,1759,1754,84,79,1885,0,0
+holdout,decimal,large,inter,2048,1759,1695,135,71,1842,0,0
+holdout,decimal,large,arial,2048,1759,1572,251,64,1733,0,0
+holdout,pair,small,compact,2048,1666,1658,24,16,2008,24,0
+holdout,pair,small,inter,2048,1666,1629,88,51,1909,24,4
+holdout,pair,small,arial,2048,1666,1562,165,61,1822,24,9
+holdout,pair,large,compact,2048,1763,1754,23,14,2011,0,0
+holdout,pair,large,inter,2048,1763,1695,116,48,1884,0,0
+holdout,pair,large,arial,2048,1763,1572,261,70,1717,0,0
+holdout,inset,small,compact,2048,1658,1658,6,6,2036,27,1
+holdout,inset,small,inter,2048,1658,1629,83,54,1911,27,6
+holdout,inset,small,arial,2048,1658,1562,166,70,1812,27,12
+holdout,inset,large,compact,2048,1758,1754,9,5,2034,1,0
+holdout,inset,large,inter,2048,1758,1695,112,49,1887,1,0
+holdout,inset,large,arial,2048,1758,1572,254,68,1726,1,1
+holdout,contour,small,compact,2048,1685,1658,59,32,1957,26,9
+holdout,contour,small,inter,2048,1685,1629,112,56,1880,26,10
+holdout,contour,small,arial,2048,1685,1562,190,67,1791,26,14
+holdout,contour,large,compact,2048,1755,1754,71,70,1907,0,0
+holdout,contour,large,inter,2048,1755,1695,128,68,1852,0,0
+holdout,contour,large,arial,2048,1755,1572,255,72,1721,0,0
+holdout,research,small,compact,2048,1649,1658,58,67,1923,43,17
+holdout,research,small,inter,2048,1649,1629,106,86,1856,43,19
+holdout,research,small,arial,2048,1649,1562,174,87,1787,43,24
+holdout,research,large,compact,2048,1786,1754,82,50,1916,3,3
+holdout,research,large,inter,2048,1786,1695,149,58,1841,3,3
+holdout,research,large,arial,2048,1786,1572,284,70,1694,3,3
+prior,compact,small,compact,42,24,24,0,0,42,3,0
+prior,compact,small,inter,42,24,24,2,2,38,3,1
+prior,compact,small,arial,42,24,24,6,6,30,3,2
+prior,compact,large,compact,42,34,34,0,0,42,1,0
+prior,compact,large,inter,42,34,32,3,1,38,1,1
+prior,compact,large,arial,42,34,29,6,1,35,1,1
+prior,challenger,small,compact,42,24,24,0,0,42,3,0
+prior,challenger,small,inter,42,24,24,2,2,38,3,1
+prior,challenger,small,arial,42,24,24,6,6,30,3,2
+prior,challenger,large,compact,42,34,34,0,0,42,1,0
+prior,challenger,large,inter,42,34,32,3,1,38,1,1
+prior,challenger,large,arial,42,34,29,6,1,35,1,1
+prior,precision,small,compact,42,24,24,0,0,42,3,0
+prior,precision,small,inter,42,24,24,2,2,38,3,1
+prior,precision,small,arial,42,24,24,6,6,30,3,2
+prior,precision,large,compact,42,34,34,0,0,42,1,0
+prior,precision,large,inter,42,34,32,3,1,38,1,1
+prior,precision,large,arial,42,34,29,6,1,35,1,1
+prior,lead,small,compact,42,24,24,0,0,42,3,0
+prior,lead,small,inter,42,24,24,2,2,38,3,1
+prior,lead,small,arial,42,24,24,6,6,30,3,2
+prior,lead,large,compact,42,34,34,0,0,42,1,0
+prior,lead,large,inter,42,34,32,3,1,38,1,1
+prior,lead,large,arial,42,34,29,6,1,35,1,1
+prior,inter,small,compact,42,24,24,2,2,38,3,1
+prior,inter,small,inter,42,24,24,0,0,42,3,0
+prior,inter,small,arial,42,24,24,4,4,34,3,1
+prior,inter,large,compact,42,32,34,1,3,38,1,1
+prior,inter,large,inter,42,32,32,0,0,42,1,0
+prior,inter,large,arial,42,32,29,6,3,33,1,0
+prior,arial,small,compact,42,24,24,6,6,30,2,1
+prior,arial,small,inter,42,24,24,4,4,34,2,0
+prior,arial,small,arial,42,24,24,0,0,42,2,0
+prior,arial,large,compact,42,29,34,1,6,35,2,2
+prior,arial,large,inter,42,29,32,3,6,33,2,1
+prior,arial,large,arial,42,29,29,0,0,42,2,0
+prior,decimal,small,compact,42,25,24,2,1,39,2,1
+prior,decimal,small,inter,42,25,24,2,1,39,2,0
+prior,decimal,small,arial,42,25,24,6,5,31,2,1
+prior,decimal,large,compact,42,36,34,2,0,40,0,0
+prior,decimal,large,inter,42,36,32,5,1,36,0,0
+prior,decimal,large,arial,42,36,29,7,0,35,0,0
+prior,pair,small,compact,42,25,24,1,0,41,2,0
+prior,pair,small,inter,42,25,24,2,1,39,2,0
+prior,pair,small,arial,42,25,24,6,5,31,2,1
+prior,pair,large,compact,42,35,34,1,0,41,0,0
+prior,pair,large,inter,42,35,32,4,1,37,0,0
+prior,pair,large,arial,42,35,29,6,0,36,0,0
+prior,inset,small,compact,42,24,24,0,0,42,3,0
+prior,inset,small,inter,42,24,24,2,2,38,3,1
+prior,inset,small,arial,42,24,24,6,6,30,3,2
+prior,inset,large,compact,42,35,34,1,0,41,0,0
+prior,inset,large,inter,42,35,32,4,1,37,0,0
+prior,inset,large,arial,42,35,29,6,0,36,0,0
+prior,contour,small,compact,42,24,24,2,2,38,1,0
+prior,contour,small,inter,42,24,24,4,4,34,1,1
+prior,contour,small,arial,42,24,24,6,6,30,1,1
+prior,contour,large,compact,42,33,34,1,2,39,1,0
+prior,contour,large,inter,42,33,32,2,1,39,1,1
+prior,contour,large,arial,42,33,29,6,2,34,1,1
+prior,research,small,compact,42,26,24,4,2,36,1,0
+prior,research,small,inter,42,26,24,5,3,34,1,0
+prior,research,small,arial,42,26,24,8,6,28,1,1
+prior,research,large,compact,42,35,34,1,0,41,1,0
+prior,research,large,inter,42,35,32,3,0,39,1,1
+prior,research,large,arial,42,35,29,7,1,34,1,1
+fresh/7,compact,small,compact,512,193,193,0,0,512,29,0
+fresh/7,compact,small,inter,512,193,166,63,36,413,29,4
+fresh/7,compact,small,arial,512,193,136,101,44,367,29,16
+fresh/7,compact,large,compact,512,293,293,0,0,512,9,0
+fresh/7,compact,large,inter,512,293,213,116,36,360,9,4
+fresh/7,compact,large,arial,512,293,132,197,36,279,9,4
+fresh/7,challenger,small,compact,512,194,193,6,5,501,28,0
+fresh/7,challenger,small,inter,512,194,166,63,35,414,28,4
+fresh/7,challenger,small,arial,512,194,136,100,42,370,28,15
+fresh/7,challenger,large,compact,512,299,293,13,7,492,7,1
+fresh/7,challenger,large,inter,512,299,213,122,36,354,7,3
+fresh/7,challenger,large,arial,512,299,132,199,32,281,7,3
+fresh/7,precision,small,compact,512,193,193,0,0,512,28,0
+fresh/7,precision,small,inter,512,193,166,63,36,413,28,4
+fresh/7,precision,small,arial,512,193,136,101,44,367,28,15
+fresh/7,precision,large,compact,512,296,293,3,0,509,8,0
+fresh/7,precision,large,inter,512,296,213,117,34,361,8,3
+fresh/7,precision,large,arial,512,296,132,198,34,280,8,3
+fresh/7,lead,small,compact,512,193,193,0,0,512,29,0
+fresh/7,lead,small,inter,512,193,166,63,36,413,29,4
+fresh/7,lead,small,arial,512,193,136,101,44,367,29,16
+fresh/7,lead,large,compact,512,294,293,1,0,511,9,0
+fresh/7,lead,large,inter,512,294,213,116,35,361,9,4
+fresh/7,lead,large,arial,512,294,132,198,36,278,9,4
+fresh/7,inter,small,compact,512,166,193,36,63,413,49,24
+fresh/7,inter,small,inter,512,166,166,0,0,512,49,0
+fresh/7,inter,small,arial,512,166,136,77,47,388,49,28
+fresh/7,inter,large,compact,512,213,293,36,116,360,34,29
+fresh/7,inter,large,inter,512,213,213,0,0,512,34,0
+fresh/7,inter,large,arial,512,213,132,124,43,345,34,17
+fresh/7,arial,small,compact,512,136,193,44,101,367,41,28
+fresh/7,arial,small,inter,512,136,166,47,77,388,41,20
+fresh/7,arial,small,arial,512,136,136,0,0,512,41,0
+fresh/7,arial,large,compact,512,132,293,36,197,279,52,47
+fresh/7,arial,large,inter,512,132,213,43,124,345,52,35
+fresh/7,arial,large,arial,512,132,132,0,0,512,52,0
+fresh/7,decimal,small,compact,512,238,193,91,46,375,12,8
+fresh/7,decimal,small,inter,512,238,166,111,39,362,12,4
+fresh/7,decimal,small,arial,512,238,136,129,27,356,12,7
+fresh/7,decimal,large,compact,512,289,293,72,76,364,0,0
+fresh/7,decimal,large,inter,512,289,213,133,57,322,0,0
+fresh/7,decimal,large,arial,512,289,132,196,39,277,0,0
+fresh/7,pair,small,compact,512,207,193,31,17,464,23,0
+fresh/7,pair,small,inter,512,207,166,79,38,395,23,3
+fresh/7,pair,small,arial,512,207,136,110,39,363,23,10
+fresh/7,pair,large,compact,512,284,293,25,34,453,6,0
+fresh/7,pair,large,inter,512,284,213,114,43,355,6,3
+fresh/7,pair,large,arial,512,284,132,185,33,294,6,2
+fresh/7,inset,small,compact,512,196,193,9,6,497,25,0
+fresh/7,inset,small,inter,512,196,166,65,35,412,25,4
+fresh/7,inset,small,arial,512,196,136,101,41,370,25,12
+fresh/7,inset,large,compact,512,298,293,15,10,487,7,1
+fresh/7,inset,large,inter,512,298,213,118,33,361,7,3
+fresh/7,inset,large,arial,512,298,132,200,34,278,7,3
+fresh/7,contour,small,compact,512,222,193,57,28,427,22,5
+fresh/7,contour,small,inter,512,222,166,82,26,404,22,2
+fresh/7,contour,small,arial,512,222,136,127,41,344,22,12
+fresh/7,contour,large,compact,512,316,293,48,25,439,2,0
+fresh/7,contour,large,inter,512,316,213,130,27,355,2,1
+fresh/7,contour,large,arial,512,316,132,216,32,264,2,0
+fresh/7,research,small,compact,512,205,193,48,36,428,42,14
+fresh/7,research,small,inter,512,205,166,79,40,393,42,10
+fresh/7,research,small,arial,512,205,136,111,42,359,42,25
+fresh/7,research,large,compact,512,323,293,70,40,402,11,4
+fresh/7,research,large,inter,512,323,213,147,37,328,11,5
+fresh/7,research,large,arial,512,323,132,227,36,249,11,7
+fresh/8,compact,small,compact,512,450,450,0,0,512,0,0
+fresh/8,compact,small,inter,512,450,473,24,47,441,0,0
+fresh/8,compact,small,arial,512,450,431,54,35,423,0,0
+fresh/8,compact,large,compact,512,452,452,0,0,512,0,0
+fresh/8,compact,large,inter,512,452,470,18,36,458,0,0
+fresh/8,compact,large,arial,512,452,408,73,29,410,0,0
+fresh/8,challenger,small,compact,512,455,450,6,1,505,0,0
+fresh/8,challenger,small,inter,512,455,473,24,42,446,0,0
+fresh/8,challenger,small,arial,512,455,431,55,31,426,0,0
+fresh/8,challenger,large,compact,512,457,452,7,2,503,0,0
+fresh/8,challenger,large,inter,512,457,470,18,31,463,0,0
+fresh/8,challenger,large,arial,512,457,408,74,25,413,0,0
+fresh/8,precision,small,compact,512,450,450,0,0,512,0,0
+fresh/8,precision,small,inter,512,450,473,24,47,441,0,0
+fresh/8,precision,small,arial,512,450,431,54,35,423,0,0
+fresh/8,precision,large,compact,512,452,452,0,0,512,0,0
+fresh/8,precision,large,inter,512,452,470,18,36,458,0,0
+fresh/8,precision,large,arial,512,452,408,73,29,410,0,0
+fresh/8,lead,small,compact,512,450,450,0,0,512,0,0
+fresh/8,lead,small,inter,512,450,473,24,47,441,0,0
+fresh/8,lead,small,arial,512,450,431,54,35,423,0,0
+fresh/8,lead,large,compact,512,452,452,0,0,512,0,0
+fresh/8,lead,large,inter,512,452,470,18,36,458,0,0
+fresh/8,lead,large,arial,512,452,408,73,29,410,0,0
+fresh/8,inter,small,compact,512,473,450,47,24,441,3,3
+fresh/8,inter,small,inter,512,473,473,0,0,512,3,0
+fresh/8,inter,small,arial,512,473,431,56,14,442,3,1
+fresh/8,inter,large,compact,512,470,452,36,18,458,0,0
+fresh/8,inter,large,inter,512,470,470,0,0,512,0,0
+fresh/8,inter,large,arial,512,470,408,79,17,416,0,0
+fresh/8,arial,small,compact,512,431,450,35,54,423,47,47
+fresh/8,arial,small,inter,512,431,473,14,56,442,47,45
+fresh/8,arial,small,arial,512,431,431,0,0,512,47,0
+fresh/8,arial,large,compact,512,408,452,29,73,410,14,14
+fresh/8,arial,large,inter,512,408,470,17,79,416,14,14
+fresh/8,arial,large,arial,512,408,408,0,0,512,14,0
+fresh/8,decimal,small,compact,512,459,450,36,27,449,1,1
+fresh/8,decimal,small,inter,512,459,473,28,42,442,1,1
+fresh/8,decimal,small,arial,512,459,431,60,32,420,1,0
+fresh/8,decimal,large,compact,512,461,452,37,28,447,0,0
+fresh/8,decimal,large,inter,512,461,470,23,32,457,0,0
+fresh/8,decimal,large,arial,512,461,408,78,25,409,0,0
+fresh/8,pair,small,compact,512,456,450,13,7,492,0,0
+fresh/8,pair,small,inter,512,456,473,26,43,443,0,0
+fresh/8,pair,small,arial,512,456,431,57,32,423,0,0
+fresh/8,pair,large,compact,512,459,452,18,11,483,0,0
+fresh/8,pair,large,inter,512,459,470,21,32,459,0,0
+fresh/8,pair,large,arial,512,459,408,78,27,407,0,0
+fresh/8,inset,small,compact,512,452,450,6,4,502,0,0
+fresh/8,inset,small,inter,512,452,473,24,45,443,0,0
+fresh/8,inset,small,arial,512,452,431,54,33,425,0,0
+fresh/8,inset,large,compact,512,455,452,5,2,505,0,0
+fresh/8,inset,large,inter,512,455,470,18,33,461,0,0
+fresh/8,inset,large,arial,512,455,408,73,26,413,0,0
+fresh/8,contour,small,compact,512,452,450,24,22,466,0,0
+fresh/8,contour,small,inter,512,452,473,19,40,453,0,0
+fresh/8,contour,small,arial,512,452,431,51,30,431,0,0
+fresh/8,contour,large,compact,512,438,452,16,30,466,0,0
+fresh/8,contour,large,inter,512,438,470,18,50,444,0,0
+fresh/8,contour,large,arial,512,438,408,64,34,414,0,0
+fresh/8,research,small,compact,512,452,450,23,21,468,0,0
+fresh/8,research,small,inter,512,452,473,22,43,447,0,0
+fresh/8,research,small,arial,512,452,431,57,36,419,0,0
+fresh/8,research,large,compact,512,462,452,37,27,448,0,0
+fresh/8,research,large,inter,512,462,470,30,38,444,0,0
+fresh/8,research,large,arial,512,462,408,81,27,404,0,0
+fresh/10,compact,small,compact,512,510,510,0,0,512,0,0
+fresh/10,compact,small,inter,512,510,509,2,1,509,0,0
+fresh/10,compact,small,arial,512,510,502,9,1,502,0,0
+fresh/10,compact,large,compact,512,512,512,0,0,512,0,0
+fresh/10,compact,large,inter,512,512,510,2,0,510,0,0
+fresh/10,compact,large,arial,512,512,508,4,0,508,0,0
+fresh/10,challenger,small,compact,512,510,510,0,0,512,0,0
+fresh/10,challenger,small,inter,512,510,509,2,1,509,0,0
+fresh/10,challenger,small,arial,512,510,502,9,1,502,0,0
+fresh/10,challenger,large,compact,512,512,512,0,0,512,0,0
+fresh/10,challenger,large,inter,512,512,510,2,0,510,0,0
+fresh/10,challenger,large,arial,512,512,508,4,0,508,0,0
+fresh/10,precision,small,compact,512,510,510,0,0,512,0,0
+fresh/10,precision,small,inter,512,510,509,2,1,509,0,0
+fresh/10,precision,small,arial,512,510,502,9,1,502,0,0
+fresh/10,precision,large,compact,512,512,512,0,0,512,0,0
+fresh/10,precision,large,inter,512,512,510,2,0,510,0,0
+fresh/10,precision,large,arial,512,512,508,4,0,508,0,0
+fresh/10,lead,small,compact,512,510,510,0,0,512,0,0
+fresh/10,lead,small,inter,512,510,509,2,1,509,0,0
+fresh/10,lead,small,arial,512,510,502,9,1,502,0,0
+fresh/10,lead,large,compact,512,512,512,0,0,512,0,0
+fresh/10,lead,large,inter,512,512,510,2,0,510,0,0
+fresh/10,lead,large,arial,512,512,508,4,0,508,0,0
+fresh/10,inter,small,compact,512,509,510,1,2,509,0,0
+fresh/10,inter,small,inter,512,509,509,0,0,512,0,0
+fresh/10,inter,small,arial,512,509,502,8,1,503,0,0
+fresh/10,inter,large,compact,512,510,512,0,2,510,0,0
+fresh/10,inter,large,inter,512,510,510,0,0,512,0,0
+fresh/10,inter,large,arial,512,510,508,4,2,506,0,0
+fresh/10,arial,small,compact,512,502,510,1,9,502,7,7
+fresh/10,arial,small,inter,512,502,509,1,8,503,7,7
+fresh/10,arial,small,arial,512,502,502,0,0,512,7,0
+fresh/10,arial,large,compact,512,508,512,0,4,508,0,0
+fresh/10,arial,large,inter,512,508,510,2,4,506,0,0
+fresh/10,arial,large,arial,512,508,508,0,0,512,0,0
+fresh/10,decimal,small,compact,512,511,510,1,0,511,0,0
+fresh/10,decimal,small,inter,512,511,509,3,1,508,0,0
+fresh/10,decimal,small,arial,512,511,502,10,1,501,0,0
+fresh/10,decimal,large,compact,512,512,512,0,0,512,0,0
+fresh/10,decimal,large,inter,512,512,510,2,0,510,0,0
+fresh/10,decimal,large,arial,512,512,508,4,0,508,0,0
+fresh/10,pair,small,compact,512,510,510,0,0,512,0,0
+fresh/10,pair,small,inter,512,510,509,2,1,509,0,0
+fresh/10,pair,small,arial,512,510,502,9,1,502,0,0
+fresh/10,pair,large,compact,512,512,512,0,0,512,0,0
+fresh/10,pair,large,inter,512,512,510,2,0,510,0,0
+fresh/10,pair,large,arial,512,512,508,4,0,508,0,0
+fresh/10,inset,small,compact,512,510,510,0,0,512,0,0
+fresh/10,inset,small,inter,512,510,509,2,1,509,0,0
+fresh/10,inset,small,arial,512,510,502,9,1,502,0,0
+fresh/10,inset,large,compact,512,512,512,0,0,512,0,0
+fresh/10,inset,large,inter,512,512,510,2,0,510,0,0
+fresh/10,inset,large,arial,512,512,508,4,0,508,0,0
+fresh/10,contour,small,compact,512,509,510,1,2,509,0,0
+fresh/10,contour,small,inter,512,509,509,0,0,512,0,0
+fresh/10,contour,small,arial,512,509,502,8,1,503,0,0
+fresh/10,contour,large,compact,512,511,512,0,1,511,0,0
+fresh/10,contour,large,inter,512,511,510,2,1,509,0,0
+fresh/10,contour,large,arial,512,511,508,4,1,507,0,0
+fresh/10,research,small,compact,512,511,510,2,1,509,0,0
+fresh/10,research,small,inter,512,511,509,2,0,510,0,0
+fresh/10,research,small,arial,512,511,502,9,0,503,0,0
+fresh/10,research,large,compact,512,512,512,0,0,512,0,0
+fresh/10,research,large,inter,512,512,510,2,0,510,0,0
+fresh/10,research,large,arial,512,512,508,4,0,508,0,0
+fresh/12,compact,small,compact,512,512,512,0,0,512,0,0
+fresh/12,compact,small,inter,512,512,512,0,0,512,0,0
+fresh/12,compact,small,arial,512,512,512,0,0,512,0,0
+fresh/12,compact,large,compact,512,512,512,0,0,512,0,0
+fresh/12,compact,large,inter,512,512,512,0,0,512,0,0
+fresh/12,compact,large,arial,512,512,512,0,0,512,0,0
+fresh/12,challenger,small,compact,512,512,512,0,0,512,0,0
+fresh/12,challenger,small,inter,512,512,512,0,0,512,0,0
+fresh/12,challenger,small,arial,512,512,512,0,0,512,0,0
+fresh/12,challenger,large,compact,512,512,512,0,0,512,0,0
+fresh/12,challenger,large,inter,512,512,512,0,0,512,0,0
+fresh/12,challenger,large,arial,512,512,512,0,0,512,0,0
+fresh/12,precision,small,compact,512,512,512,0,0,512,0,0
+fresh/12,precision,small,inter,512,512,512,0,0,512,0,0
+fresh/12,precision,small,arial,512,512,512,0,0,512,0,0
+fresh/12,precision,large,compact,512,512,512,0,0,512,0,0
+fresh/12,precision,large,inter,512,512,512,0,0,512,0,0
+fresh/12,precision,large,arial,512,512,512,0,0,512,0,0
+fresh/12,lead,small,compact,512,512,512,0,0,512,0,0
+fresh/12,lead,small,inter,512,512,512,0,0,512,0,0
+fresh/12,lead,small,arial,512,512,512,0,0,512,0,0
+fresh/12,lead,large,compact,512,512,512,0,0,512,0,0
+fresh/12,lead,large,inter,512,512,512,0,0,512,0,0
+fresh/12,lead,large,arial,512,512,512,0,0,512,0,0
+fresh/12,inter,small,compact,512,512,512,0,0,512,0,0
+fresh/12,inter,small,inter,512,512,512,0,0,512,0,0
+fresh/12,inter,small,arial,512,512,512,0,0,512,0,0
+fresh/12,inter,large,compact,512,512,512,0,0,512,0,0
+fresh/12,inter,large,inter,512,512,512,0,0,512,0,0
+fresh/12,inter,large,arial,512,512,512,0,0,512,0,0
+fresh/12,arial,small,compact,512,512,512,0,0,512,0,0
+fresh/12,arial,small,inter,512,512,512,0,0,512,0,0
+fresh/12,arial,small,arial,512,512,512,0,0,512,0,0
+fresh/12,arial,large,compact,512,512,512,0,0,512,0,0
+fresh/12,arial,large,inter,512,512,512,0,0,512,0,0
+fresh/12,arial,large,arial,512,512,512,0,0,512,0,0
+fresh/12,decimal,small,compact,512,511,512,0,1,511,0,0
+fresh/12,decimal,small,inter,512,511,512,0,1,511,0,0
+fresh/12,decimal,small,arial,512,511,512,0,1,511,0,0
+fresh/12,decimal,large,compact,512,512,512,0,0,512,0,0
+fresh/12,decimal,large,inter,512,512,512,0,0,512,0,0
+fresh/12,decimal,large,arial,512,512,512,0,0,512,0,0
+fresh/12,pair,small,compact,512,512,512,0,0,512,0,0
+fresh/12,pair,small,inter,512,512,512,0,0,512,0,0
+fresh/12,pair,small,arial,512,512,512,0,0,512,0,0
+fresh/12,pair,large,compact,512,512,512,0,0,512,0,0
+fresh/12,pair,large,inter,512,512,512,0,0,512,0,0
+fresh/12,pair,large,arial,512,512,512,0,0,512,0,0
+fresh/12,inset,small,compact,512,512,512,0,0,512,0,0
+fresh/12,inset,small,inter,512,512,512,0,0,512,0,0
+fresh/12,inset,small,arial,512,512,512,0,0,512,0,0
+fresh/12,inset,large,compact,512,512,512,0,0,512,0,0
+fresh/12,inset,large,inter,512,512,512,0,0,512,0,0
+fresh/12,inset,large,arial,512,512,512,0,0,512,0,0
+fresh/12,contour,small,compact,512,512,512,0,0,512,0,0
+fresh/12,contour,small,inter,512,512,512,0,0,512,0,0
+fresh/12,contour,small,arial,512,512,512,0,0,512,0,0
+fresh/12,contour,large,compact,512,512,512,0,0,512,0,0
+fresh/12,contour,large,inter,512,512,512,0,0,512,0,0
+fresh/12,contour,large,arial,512,512,512,0,0,512,0,0
+fresh/12,research,small,compact,512,512,512,0,0,512,0,0
+fresh/12,research,small,inter,512,512,512,0,0,512,0,0
+fresh/12,research,small,arial,512,512,512,0,0,512,0,0
+fresh/12,research,large,compact,512,512,512,0,0,512,0,0
+fresh/12,research,large,inter,512,512,512,0,0,512,0,0
+fresh/12,research,large,arial,512,512,512,0,0,512,0,0
+fresh/integer control,compact,small,compact,384,343,343,0,0,384,0,0
+fresh/integer control,compact,small,inter,384,343,339,9,5,370,0,0
+fresh/integer control,compact,small,arial,384,343,334,19,10,355,0,0
+fresh/integer control,compact,large,compact,384,337,337,0,0,384,0,0
+fresh/integer control,compact,large,inter,384,337,321,19,3,362,0,0
+fresh/integer control,compact,large,arial,384,337,305,46,14,324,0,0
+fresh/integer control,challenger,small,compact,384,343,343,0,0,384,0,0
+fresh/integer control,challenger,small,inter,384,343,339,9,5,370,0,0
+fresh/integer control,challenger,small,arial,384,343,334,19,10,355,0,0
+fresh/integer control,challenger,large,compact,384,337,337,0,0,384,0,0
+fresh/integer control,challenger,large,inter,384,337,321,19,3,362,0,0
+fresh/integer control,challenger,large,arial,384,337,305,46,14,324,0,0
+fresh/integer control,precision,small,compact,384,343,343,0,0,384,0,0
+fresh/integer control,precision,small,inter,384,343,339,9,5,370,0,0
+fresh/integer control,precision,small,arial,384,343,334,19,10,355,0,0
+fresh/integer control,precision,large,compact,384,337,337,0,0,384,0,0
+fresh/integer control,precision,large,inter,384,337,321,19,3,362,0,0
+fresh/integer control,precision,large,arial,384,337,305,46,14,324,0,0
+fresh/integer control,lead,small,compact,384,343,343,0,0,384,0,0
+fresh/integer control,lead,small,inter,384,343,339,9,5,370,0,0
+fresh/integer control,lead,small,arial,384,343,334,19,10,355,0,0
+fresh/integer control,lead,large,compact,384,337,337,0,0,384,0,0
+fresh/integer control,lead,large,inter,384,337,321,19,3,362,0,0
+fresh/integer control,lead,large,arial,384,337,305,46,14,324,0,0
+fresh/integer control,inter,small,compact,384,339,343,5,9,370,0,0
+fresh/integer control,inter,small,inter,384,339,339,0,0,384,0,0
+fresh/integer control,inter,small,arial,384,339,334,18,13,353,0,0
+fresh/integer control,inter,large,compact,384,321,337,3,19,362,0,0
+fresh/integer control,inter,large,inter,384,321,321,0,0,384,0,0
+fresh/integer control,inter,large,arial,384,321,305,38,22,324,0,0
+fresh/integer control,arial,small,compact,384,334,343,10,19,355,0,0
+fresh/integer control,arial,small,inter,384,334,339,13,18,353,0,0
+fresh/integer control,arial,small,arial,384,334,334,0,0,384,0,0
+fresh/integer control,arial,large,compact,384,305,337,14,46,324,0,0
+fresh/integer control,arial,large,inter,384,305,321,22,38,324,0,0
+fresh/integer control,arial,large,arial,384,305,305,0,0,384,0,0
+fresh/integer control,decimal,small,compact,384,342,343,5,6,373,0,0
+fresh/integer control,decimal,small,inter,384,342,339,11,8,365,0,0
+fresh/integer control,decimal,small,arial,384,342,334,20,12,352,0,0
+fresh/integer control,decimal,large,compact,384,336,337,8,9,367,0,0
+fresh/integer control,decimal,large,inter,384,336,321,23,8,353,0,0
+fresh/integer control,decimal,large,arial,384,336,305,50,19,315,0,0
+fresh/integer control,pair,small,compact,384,343,343,0,0,384,0,0
+fresh/integer control,pair,small,inter,384,343,339,9,5,370,0,0
+fresh/integer control,pair,small,arial,384,343,334,19,10,355,0,0
+fresh/integer control,pair,large,compact,384,337,337,0,0,384,0,0
+fresh/integer control,pair,large,inter,384,337,321,19,3,362,0,0
+fresh/integer control,pair,large,arial,384,337,305,46,14,324,0,0
+fresh/integer control,inset,small,compact,384,343,343,0,0,384,0,0
+fresh/integer control,inset,small,inter,384,343,339,9,5,370,0,0
+fresh/integer control,inset,small,arial,384,343,334,19,10,355,0,0
+fresh/integer control,inset,large,compact,384,337,337,0,0,384,0,0
+fresh/integer control,inset,large,inter,384,337,321,19,3,362,0,0
+fresh/integer control,inset,large,arial,384,337,305,46,14,324,0,0
+fresh/integer control,contour,small,compact,384,351,343,13,5,366,0,0
+fresh/integer control,contour,small,inter,384,351,339,19,7,358,0,0
+fresh/integer control,contour,small,arial,384,351,334,23,6,355,0,0
+fresh/integer control,contour,large,compact,384,332,337,13,18,353,0,0
+fresh/integer control,contour,large,inter,384,332,321,21,10,353,0,0
+fresh/integer control,contour,large,arial,384,332,305,42,15,327,0,0
+fresh/integer control,research,small,compact,384,354,343,15,4,365,0,0
+fresh/integer control,research,small,inter,384,354,339,18,3,363,0,0
+fresh/integer control,research,small,arial,384,354,334,24,4,356,0,0
+fresh/integer control,research,large,compact,384,343,337,26,20,338,0,0
+fresh/integer control,research,large,inter,384,343,321,35,13,336,0,0
+fresh/integer control,research,large,arial,384,343,305,57,19,308,0,0
+fresh/lab,compact,small,compact,384,306,306,0,0,384,0,0
+fresh/lab,compact,small,inter,384,306,309,15,18,351,0,0
+fresh/lab,compact,small,arial,384,306,295,27,16,341,0,0
+fresh/lab,compact,large,compact,384,287,287,0,0,384,0,0
+fresh/lab,compact,large,inter,384,287,291,18,22,344,0,0
+fresh/lab,compact,large,arial,384,287,255,46,14,324,0,0
+fresh/lab,challenger,small,compact,384,309,306,4,1,379,0,0
+fresh/lab,challenger,small,inter,384,309,309,16,16,352,0,0
+fresh/lab,challenger,small,arial,384,309,295,29,15,340,0,0
+fresh/lab,challenger,large,compact,384,291,287,5,1,378,0,0
+fresh/lab,challenger,large,inter,384,291,291,19,19,346,0,0
+fresh/lab,challenger,large,arial,384,291,255,50,14,320,0,0
+fresh/lab,precision,small,compact,384,306,306,0,0,384,0,0
+fresh/lab,precision,small,inter,384,306,309,15,18,351,0,0
+fresh/lab,precision,small,arial,384,306,295,27,16,341,0,0
+fresh/lab,precision,large,compact,384,287,287,0,0,384,0,0
+fresh/lab,precision,large,inter,384,287,291,18,22,344,0,0
+fresh/lab,precision,large,arial,384,287,255,46,14,324,0,0
+fresh/lab,lead,small,compact,384,306,306,0,0,384,0,0
+fresh/lab,lead,small,inter,384,306,309,15,18,351,0,0
+fresh/lab,lead,small,arial,384,306,295,27,16,341,0,0
+fresh/lab,lead,large,compact,384,287,287,0,0,384,0,0
+fresh/lab,lead,large,inter,384,287,291,18,22,344,0,0
+fresh/lab,lead,large,arial,384,287,255,46,14,324,0,0
+fresh/lab,inter,small,compact,384,309,306,18,15,351,0,0
+fresh/lab,inter,small,inter,384,309,309,0,0,384,0,0
+fresh/lab,inter,small,arial,384,309,295,22,8,354,0,0
+fresh/lab,inter,large,compact,384,291,287,22,18,344,0,0
+fresh/lab,inter,large,inter,384,291,291,0,0,384,0,0
+fresh/lab,inter,large,arial,384,291,255,44,8,332,0,0
+fresh/lab,arial,small,compact,384,295,306,16,27,341,0,0
+fresh/lab,arial,small,inter,384,295,309,8,22,354,0,0
+fresh/lab,arial,small,arial,384,295,295,0,0,384,0,0
+fresh/lab,arial,large,compact,384,255,287,14,46,324,0,0
+fresh/lab,arial,large,inter,384,255,291,8,44,332,0,0
+fresh/lab,arial,large,arial,384,255,255,0,0,384,0,0
+fresh/lab,decimal,small,compact,384,315,306,23,14,347,0,0
+fresh/lab,decimal,small,inter,384,315,309,21,15,348,0,0
+fresh/lab,decimal,small,arial,384,315,295,30,10,344,0,0
+fresh/lab,decimal,large,compact,384,291,287,30,26,328,0,0
+fresh/lab,decimal,large,inter,384,291,291,26,26,332,0,0
+fresh/lab,decimal,large,arial,384,291,255,50,14,320,0,0
+fresh/lab,pair,small,compact,384,305,306,8,9,367,0,0
+fresh/lab,pair,small,inter,384,305,309,18,22,344,0,0
+fresh/lab,pair,small,arial,384,305,295,29,19,336,0,0
+fresh/lab,pair,large,compact,384,289,287,13,11,360,0,0
+fresh/lab,pair,large,inter,384,289,291,16,18,350,0,0
+fresh/lab,pair,large,arial,384,289,255,49,15,320,0,0
+fresh/lab,inset,small,compact,384,307,306,4,3,377,0,0
+fresh/lab,inset,small,inter,384,307,309,15,17,352,0,0
+fresh/lab,inset,small,arial,384,307,295,26,14,344,0,0
+fresh/lab,inset,large,compact,384,289,287,4,2,378,0,0
+fresh/lab,inset,large,inter,384,289,291,20,22,342,0,0
+fresh/lab,inset,large,arial,384,289,255,50,16,318,0,0
+fresh/lab,contour,small,compact,384,300,306,12,18,354,0,0
+fresh/lab,contour,small,inter,384,300,309,13,22,349,0,0
+fresh/lab,contour,small,arial,384,300,295,24,19,341,0,0
+fresh/lab,contour,large,compact,384,287,287,11,11,362,0,0
+fresh/lab,contour,large,inter,384,287,291,20,24,340,0,0
+fresh/lab,contour,large,arial,384,287,255,45,13,326,0,0
+fresh/lab,research,small,compact,384,306,306,20,20,344,1,1
+fresh/lab,research,small,inter,384,306,309,18,21,345,1,1
+fresh/lab,research,small,arial,384,306,295,28,17,339,1,1
+fresh/lab,research,large,compact,384,294,287,29,22,333,0,0
+fresh/lab,research,large,inter,384,294,291,28,25,331,0,0
+fresh/lab,research,large,arial,384,294,255,52,13,319,0,0
+fresh/leading dot,compact,small,compact,256,174,174,0,0,256,19,0
+fresh/leading dot,compact,small,inter,256,174,165,26,17,213,19,3
+fresh/leading dot,compact,small,arial,256,174,133,48,7,201,19,8
+fresh/leading dot,compact,large,compact,256,239,239,0,0,256,2,0
+fresh/leading dot,compact,large,inter,256,239,210,32,3,221,2,1
+fresh/leading dot,compact,large,arial,256,239,178,62,1,193,2,1
+fresh/leading dot,challenger,small,compact,256,174,174,0,0,256,19,0
+fresh/leading dot,challenger,small,inter,256,174,165,26,17,213,19,3
+fresh/leading dot,challenger,small,arial,256,174,133,48,7,201,19,8
+fresh/leading dot,challenger,large,compact,256,239,239,0,0,256,2,0
+fresh/leading dot,challenger,large,inter,256,239,210,32,3,221,2,1
+fresh/leading dot,challenger,large,arial,256,239,178,62,1,193,2,1
+fresh/leading dot,precision,small,compact,256,174,174,0,0,256,19,0
+fresh/leading dot,precision,small,inter,256,174,165,26,17,213,19,3
+fresh/leading dot,precision,small,arial,256,174,133,48,7,201,19,8
+fresh/leading dot,precision,large,compact,256,239,239,0,0,256,2,0
+fresh/leading dot,precision,large,inter,256,239,210,32,3,221,2,1
+fresh/leading dot,precision,large,arial,256,239,178,62,1,193,2,1
+fresh/leading dot,lead,small,compact,256,174,174,0,0,256,19,0
+fresh/leading dot,lead,small,inter,256,174,165,26,17,213,19,3
+fresh/leading dot,lead,small,arial,256,174,133,48,7,201,19,8
+fresh/leading dot,lead,large,compact,256,239,239,0,0,256,2,0
+fresh/leading dot,lead,large,inter,256,239,210,32,3,221,2,1
+fresh/leading dot,lead,large,arial,256,239,178,62,1,193,2,1
+fresh/leading dot,inter,small,compact,256,165,174,17,26,213,36,20
+fresh/leading dot,inter,small,inter,256,165,165,0,0,256,36,0
+fresh/leading dot,inter,small,arial,256,165,133,37,5,214,36,17
+fresh/leading dot,inter,large,compact,256,210,239,3,32,221,22,21
+fresh/leading dot,inter,large,inter,256,210,210,0,0,256,22,0
+fresh/leading dot,inter,large,arial,256,210,178,32,0,224,22,12
+fresh/leading dot,arial,small,compact,256,133,174,7,48,201,76,65
+fresh/leading dot,arial,small,inter,256,133,165,5,37,214,76,57
+fresh/leading dot,arial,small,arial,256,133,133,0,0,256,76,0
+fresh/leading dot,arial,large,compact,256,178,239,1,62,193,44,43
+fresh/leading dot,arial,large,inter,256,178,210,0,32,224,44,34
+fresh/leading dot,arial,large,arial,256,178,178,0,0,256,44,0
+fresh/leading dot,decimal,small,compact,256,189,174,25,10,221,12,8
+fresh/leading dot,decimal,small,inter,256,189,165,42,18,196,12,5
+fresh/leading dot,decimal,small,arial,256,189,133,63,7,186,12,7
+fresh/leading dot,decimal,large,compact,256,249,239,15,5,236,0,0
+fresh/leading dot,decimal,large,inter,256,249,210,41,2,213,0,0
+fresh/leading dot,decimal,large,arial,256,249,178,71,0,185,0,0
+fresh/leading dot,pair,small,compact,256,174,174,0,0,256,19,0
+fresh/leading dot,pair,small,inter,256,174,165,26,17,213,19,3
+fresh/leading dot,pair,small,arial,256,174,133,48,7,201,19,8
+fresh/leading dot,pair,large,compact,256,239,239,0,0,256,2,0
+fresh/leading dot,pair,large,inter,256,239,210,32,3,221,2,1
+fresh/leading dot,pair,large,arial,256,239,178,62,1,193,2,1
+fresh/leading dot,inset,small,compact,256,174,174,0,0,256,19,0
+fresh/leading dot,inset,small,inter,256,174,165,26,17,213,19,3
+fresh/leading dot,inset,small,arial,256,174,133,48,7,201,19,8
+fresh/leading dot,inset,large,compact,256,239,239,0,0,256,2,0
+fresh/leading dot,inset,large,inter,256,239,210,32,3,221,2,1
+fresh/leading dot,inset,large,arial,256,239,178,62,1,193,2,1
+fresh/leading dot,contour,small,compact,256,173,174,14,15,227,15,3
+fresh/leading dot,contour,small,inter,256,173,165,21,13,222,15,1
+fresh/leading dot,contour,small,arial,256,173,133,46,6,204,15,5
+fresh/leading dot,contour,large,compact,256,245,239,7,1,248,0,0
+fresh/leading dot,contour,large,inter,256,245,210,37,2,217,0,0
+fresh/leading dot,contour,large,arial,256,245,178,67,0,189,0,0
+fresh/leading dot,research,small,compact,256,171,174,7,10,239,25,6
+fresh/leading dot,research,small,inter,256,171,165,21,15,220,25,4
+fresh/leading dot,research,small,arial,256,171,133,46,8,202,25,10
+fresh/leading dot,research,large,compact,256,241,239,5,3,248,2,0
+fresh/leading dot,research,large,inter,256,241,210,32,1,223,2,1
+fresh/leading dot,research,large,arial,256,241,178,63,0,193,2,1
+fresh/meter,compact,small,compact,256,231,231,0,0,256,10,0
+fresh/meter,compact,small,inter,256,231,220,16,5,235,10,1
+fresh/meter,compact,small,arial,256,231,211,28,8,220,10,8
+fresh/meter,compact,large,compact,256,237,237,0,0,256,7,0
+fresh/meter,compact,large,inter,256,237,229,16,8,232,7,3
+fresh/meter,compact,large,arial,256,237,219,25,7,224,7,3
+fresh/meter,challenger,small,compact,256,229,231,0,2,254,9,0
+fresh/meter,challenger,small,inter,256,229,220,15,6,235,9,1
+fresh/meter,challenger,small,arial,256,229,211,27,9,220,9,7
+fresh/meter,challenger,large,compact,256,240,237,4,1,251,5,1
+fresh/meter,challenger,large,inter,256,240,229,19,8,229,5,2
+fresh/meter,challenger,large,arial,256,240,219,26,5,225,5,2
+fresh/meter,precision,small,compact,256,231,231,0,0,256,9,0
+fresh/meter,precision,small,inter,256,231,220,16,5,235,9,1
+fresh/meter,precision,small,arial,256,231,211,28,8,220,9,7
+fresh/meter,precision,large,compact,256,237,237,0,0,256,6,0
+fresh/meter,precision,large,inter,256,237,229,16,8,232,6,2
+fresh/meter,precision,large,arial,256,237,219,25,7,224,6,2
+fresh/meter,lead,small,compact,256,231,231,0,0,256,10,0
+fresh/meter,lead,small,inter,256,231,220,16,5,235,10,1
+fresh/meter,lead,small,arial,256,231,211,28,8,220,10,8
+fresh/meter,lead,large,compact,256,237,237,0,0,256,7,0
+fresh/meter,lead,large,inter,256,237,229,16,8,232,7,3
+fresh/meter,lead,large,arial,256,237,219,25,7,224,7,3
+fresh/meter,inter,small,compact,256,220,231,5,16,235,16,7
+fresh/meter,inter,small,inter,256,220,220,0,0,256,16,0
+fresh/meter,inter,small,arial,256,220,211,20,11,225,16,12
+fresh/meter,inter,large,compact,256,229,237,8,16,232,12,8
+fresh/meter,inter,large,inter,256,229,229,0,0,256,12,0
+fresh/meter,inter,large,arial,256,229,219,15,5,236,12,5
+fresh/meter,arial,small,compact,256,211,231,8,28,220,19,17
+fresh/meter,arial,small,inter,256,211,220,11,20,225,19,15
+fresh/meter,arial,small,arial,256,211,211,0,0,256,19,0
+fresh/meter,arial,large,compact,256,219,237,7,25,224,22,18
+fresh/meter,arial,large,inter,256,219,229,5,15,236,22,15
+fresh/meter,arial,large,arial,256,219,219,0,0,256,22,0
+fresh/meter,decimal,small,compact,256,244,231,18,5,233,1,1
+fresh/meter,decimal,small,inter,256,244,220,26,2,228,1,0
+fresh/meter,decimal,small,arial,256,244,211,36,3,217,1,0
+fresh/meter,decimal,large,compact,256,250,237,16,3,237,0,0
+fresh/meter,decimal,large,inter,256,250,229,25,4,227,0,0
+fresh/meter,decimal,large,arial,256,250,219,33,2,221,0,0
+fresh/meter,pair,small,compact,256,234,231,4,1,251,4,0
+fresh/meter,pair,small,inter,256,234,220,20,6,230,4,0
+fresh/meter,pair,small,arial,256,234,211,29,6,221,4,2
+fresh/meter,pair,large,compact,256,241,237,4,0,252,4,0
+fresh/meter,pair,large,inter,256,241,229,19,7,230,4,2
+fresh/meter,pair,large,arial,256,241,219,26,4,226,4,1
+fresh/meter,inset,small,compact,256,232,231,2,1,253,6,0
+fresh/meter,inset,small,inter,256,232,220,17,5,234,6,1
+fresh/meter,inset,small,arial,256,232,211,28,7,221,6,4
+fresh/meter,inset,large,compact,256,240,237,4,1,251,5,1
+fresh/meter,inset,large,inter,256,240,229,19,8,229,5,2
+fresh/meter,inset,large,arial,256,240,219,26,5,225,5,2
+fresh/meter,contour,small,compact,256,235,231,10,6,240,7,2
+fresh/meter,contour,small,inter,256,235,220,17,2,237,7,1
+fresh/meter,contour,small,arial,256,235,211,33,9,214,7,7
+fresh/meter,contour,large,compact,256,242,237,8,3,245,2,0
+fresh/meter,contour,large,inter,256,242,229,19,6,231,2,1
+fresh/meter,contour,large,arial,256,242,219,29,6,221,2,0
+fresh/meter,research,small,compact,256,230,231,4,5,247,13,4
+fresh/meter,research,small,inter,256,230,220,12,2,242,13,2
+fresh/meter,research,small,arial,256,230,211,28,9,219,13,11
+fresh/meter,research,large,compact,256,237,237,4,4,248,9,4
+fresh/meter,research,large,inter,256,237,229,15,7,234,9,4
+fresh/meter,research,large,arial,256,237,219,27,9,220,9,6
+fresh/quantity,compact,small,compact,384,310,310,0,0,384,0,0
+fresh/quantity,compact,small,inter,384,310,320,16,26,342,0,0
+fresh/quantity,compact,small,arial,384,310,329,15,34,335,0,0
+fresh/quantity,compact,large,compact,384,330,330,0,0,384,0,0
+fresh/quantity,compact,large,inter,384,330,313,40,23,321,0,0
+fresh/quantity,compact,large,arial,384,330,286,60,16,308,0,0
+fresh/quantity,challenger,small,compact,384,318,310,8,0,376,0,0
+fresh/quantity,challenger,small,inter,384,318,320,17,19,348,0,0
+fresh/quantity,challenger,small,arial,384,318,329,16,27,341,0,0
+fresh/quantity,challenger,large,compact,384,331,330,7,6,371,0,0
+fresh/quantity,challenger,large,inter,384,331,313,40,22,322,0,0
+fresh/quantity,challenger,large,arial,384,331,286,57,12,315,0,0
+fresh/quantity,precision,small,compact,384,310,310,0,0,384,0,0
+fresh/quantity,precision,small,inter,384,310,320,16,26,342,0,0
+fresh/quantity,precision,small,arial,384,310,329,15,34,335,0,0
+fresh/quantity,precision,large,compact,384,330,330,0,0,384,0,0
+fresh/quantity,precision,large,inter,384,330,313,40,23,321,0,0
+fresh/quantity,precision,large,arial,384,330,286,60,16,308,0,0
+fresh/quantity,lead,small,compact,384,310,310,0,0,384,0,0
+fresh/quantity,lead,small,inter,384,310,320,16,26,342,0,0
+fresh/quantity,lead,small,arial,384,310,329,15,34,335,0,0
+fresh/quantity,lead,large,compact,384,331,330,1,0,383,0,0
+fresh/quantity,lead,large,inter,384,331,313,40,22,322,0,0
+fresh/quantity,lead,large,arial,384,331,286,61,16,307,0,0
+fresh/quantity,inter,small,compact,384,320,310,26,16,342,0,0
+fresh/quantity,inter,small,inter,384,320,320,0,0,384,0,0
+fresh/quantity,inter,small,arial,384,320,329,14,23,347,0,0
+fresh/quantity,inter,large,compact,384,313,330,23,40,321,0,0
+fresh/quantity,inter,large,inter,384,313,313,0,0,384,0,0
+fresh/quantity,inter,large,arial,384,313,286,46,19,319,0,0
+fresh/quantity,arial,small,compact,384,329,310,34,15,335,0,0
+fresh/quantity,arial,small,inter,384,329,320,23,14,347,0,0
+fresh/quantity,arial,small,arial,384,329,329,0,0,384,0,0
+fresh/quantity,arial,large,compact,384,286,330,16,60,308,0,0
+fresh/quantity,arial,large,inter,384,286,313,19,46,319,0,0
+fresh/quantity,arial,large,arial,384,286,286,0,0,384,0,0
+fresh/quantity,decimal,small,compact,384,328,310,36,18,330,0,0
+fresh/quantity,decimal,small,inter,384,328,320,26,18,340,0,0
+fresh/quantity,decimal,small,arial,384,328,329,20,21,343,0,0
+fresh/quantity,decimal,large,compact,384,323,330,26,33,325,0,0
+fresh/quantity,decimal,large,inter,384,323,313,32,22,330,0,0
+fresh/quantity,decimal,large,arial,384,323,286,50,13,321,0,0
+fresh/quantity,pair,small,compact,384,322,310,19,7,358,0,0
+fresh/quantity,pair,small,inter,384,322,320,22,20,342,0,0
+fresh/quantity,pair,small,arial,384,322,329,18,25,341,0,0
+fresh/quantity,pair,large,compact,384,331,330,18,17,349,0,0
+fresh/quantity,pair,large,inter,384,331,313,39,21,324,0,0
+fresh/quantity,pair,large,arial,384,331,286,59,14,311,0,0
+fresh/quantity,inset,small,compact,384,315,310,8,3,373,0,0
+fresh/quantity,inset,small,inter,384,315,320,16,21,347,0,0
+fresh/quantity,inset,small,arial,384,315,329,16,30,338,0,0
+fresh/quantity,inset,large,compact,384,330,330,7,7,370,0,0
+fresh/quantity,inset,large,inter,384,330,313,37,20,327,0,0
+fresh/quantity,inset,large,arial,384,330,286,57,13,314,0,0
+fresh/quantity,contour,small,compact,384,322,310,17,5,362,0,0
+fresh/quantity,contour,small,inter,384,322,320,18,16,350,0,0
+fresh/quantity,contour,small,arial,384,322,329,22,29,333,0,0
+fresh/quantity,contour,large,compact,384,315,330,7,22,355,0,0
+fresh/quantity,contour,large,inter,384,315,313,34,32,318,0,0
+fresh/quantity,contour,large,arial,384,315,286,55,26,303,0,0
+fresh/quantity,research,small,compact,384,306,310,11,15,358,3,3
+fresh/quantity,research,small,inter,384,306,320,18,32,334,3,3
+fresh/quantity,research,small,arial,384,306,329,15,38,331,3,3
+fresh/quantity,research,large,compact,384,332,330,20,18,346,0,0
+fresh/quantity,research,large,inter,384,332,313,44,25,315,0,0
+fresh/quantity,research,large,arial,384,332,286,64,18,302,0,0
+fresh/rate,compact,small,compact,384,301,301,0,0,384,0,0
+fresh/rate,compact,small,inter,384,301,307,7,13,364,0,0
+fresh/rate,compact,small,arial,384,301,279,27,5,352,0,0
+fresh/rate,compact,large,compact,384,339,339,0,0,384,0,0
+fresh/rate,compact,large,inter,384,339,341,11,13,360,0,0
+fresh/rate,compact,large,arial,384,339,317,35,13,336,0,0
+fresh/rate,challenger,small,compact,384,298,301,0,3,381,0,0
+fresh/rate,challenger,small,inter,384,298,307,6,15,363,0,0
+fresh/rate,challenger,small,arial,384,298,279,25,6,353,0,0
+fresh/rate,challenger,large,compact,384,342,339,4,1,379,0,0
+fresh/rate,challenger,large,inter,384,342,341,13,12,359,0,0
+fresh/rate,challenger,large,arial,384,342,317,36,11,337,0,0
+fresh/rate,precision,small,compact,384,301,301,0,0,384,0,0
+fresh/rate,precision,small,inter,384,301,307,7,13,364,0,0
+fresh/rate,precision,small,arial,384,301,279,27,5,352,0,0
+fresh/rate,precision,large,compact,384,342,339,3,0,381,0,0
+fresh/rate,precision,large,inter,384,342,341,12,11,361,0,0
+fresh/rate,precision,large,arial,384,342,317,36,11,337,0,0
+fresh/rate,lead,small,compact,384,301,301,0,0,384,0,0
+fresh/rate,lead,small,inter,384,301,307,7,13,364,0,0
+fresh/rate,lead,small,arial,384,301,279,27,5,352,0,0
+fresh/rate,lead,large,compact,384,339,339,0,0,384,0,0
+fresh/rate,lead,large,inter,384,339,341,11,13,360,0,0
+fresh/rate,lead,large,arial,384,339,317,35,13,336,0,0
+fresh/rate,inter,small,compact,384,307,301,13,7,364,0,0
+fresh/rate,inter,small,inter,384,307,307,0,0,384,0,0
+fresh/rate,inter,small,arial,384,307,279,30,2,352,0,0
+fresh/rate,inter,large,compact,384,341,339,13,11,360,0,0
+fresh/rate,inter,large,inter,384,341,341,0,0,384,0,0
+fresh/rate,inter,large,arial,384,341,317,32,8,344,0,0
+fresh/rate,arial,small,compact,384,279,301,5,27,352,0,0
+fresh/rate,arial,small,inter,384,279,307,2,30,352,0,0
+fresh/rate,arial,small,arial,384,279,279,0,0,384,0,0
+fresh/rate,arial,large,compact,384,317,339,13,35,336,0,0
+fresh/rate,arial,large,inter,384,317,341,8,32,344,0,0
+fresh/rate,arial,large,arial,384,317,317,0,0,384,0,0
+fresh/rate,decimal,small,compact,384,301,301,21,21,342,0,0
+fresh/rate,decimal,small,inter,384,301,307,16,22,346,0,0
+fresh/rate,decimal,small,arial,384,301,279,30,8,346,0,0
+fresh/rate,decimal,large,compact,384,325,339,14,28,342,0,0
+fresh/rate,decimal,large,inter,384,325,341,11,27,346,0,0
+fresh/rate,decimal,large,arial,384,325,317,24,16,344,0,0
+fresh/rate,pair,small,compact,384,307,301,13,7,364,0,0
+fresh/rate,pair,small,inter,384,307,307,12,12,360,0,0
+fresh/rate,pair,small,arial,384,307,279,33,5,346,0,0
+fresh/rate,pair,large,compact,384,330,339,8,17,359,0,0
+fresh/rate,pair,large,inter,384,330,341,12,23,349,0,0
+fresh/rate,pair,large,arial,384,330,317,25,12,347,0,0
+fresh/rate,inset,small,compact,384,299,301,1,3,380,0,0
+fresh/rate,inset,small,inter,384,299,307,8,16,360,0,0
+fresh/rate,inset,small,arial,384,299,279,27,7,350,0,0
+fresh/rate,inset,large,compact,384,342,339,5,2,377,0,0
+fresh/rate,inset,large,inter,384,342,341,11,10,363,0,0
+fresh/rate,inset,large,arial,384,342,317,36,11,337,0,0
+fresh/rate,contour,small,compact,384,314,301,16,3,365,0,0
+fresh/rate,contour,small,inter,384,314,307,13,6,365,0,0
+fresh/rate,contour,small,arial,384,314,279,38,3,343,0,0
+fresh/rate,contour,large,compact,384,356,339,18,1,365,0,0
+fresh/rate,contour,large,inter,384,356,341,19,4,361,0,0
+fresh/rate,contour,large,arial,384,356,317,46,7,331,0,0
+fresh/rate,research,small,compact,384,313,301,16,4,364,0,0
+fresh/rate,research,small,inter,384,313,307,16,10,358,0,0
+fresh/rate,research,small,arial,384,313,279,36,2,346,0,0
+fresh/rate,research,large,compact,384,362,339,23,0,361,0,0
+fresh/rate,research,large,inter,384,362,341,25,4,355,0,0
+fresh/rate,research,large,arial,384,362,317,49,4,331,0,0
+fresh/precision changed,compact,small,compact,221,171,171,0,0,221,6,0
+fresh/precision changed,compact,small,inter,221,171,169,11,9,201,6,1
+fresh/precision changed,compact,small,arial,221,171,160,17,6,198,6,6
+fresh/precision changed,compact,large,compact,221,194,194,0,0,221,3,0
+fresh/precision changed,compact,large,inter,221,194,198,7,11,203,3,1
+fresh/precision changed,compact,large,arial,221,194,185,21,12,188,3,2
+fresh/precision changed,challenger,small,compact,221,166,171,0,5,216,5,0
+fresh/precision changed,challenger,small,inter,221,166,169,9,12,200,5,1
+fresh/precision changed,challenger,small,arial,221,166,160,14,8,199,5,5
+fresh/precision changed,challenger,large,compact,221,200,194,8,2,211,1,1
+fresh/precision changed,challenger,large,inter,221,200,198,12,10,199,1,0
+fresh/precision changed,challenger,large,arial,221,200,185,23,8,190,1,1
+fresh/precision changed,precision,small,compact,221,171,171,0,0,221,5,0
+fresh/precision changed,precision,small,inter,221,171,169,11,9,201,5,1
+fresh/precision changed,precision,small,arial,221,171,160,17,6,198,5,5
+fresh/precision changed,precision,large,compact,221,197,194,3,0,218,2,0
+fresh/precision changed,precision,large,inter,221,197,198,8,9,204,2,0
+fresh/precision changed,precision,large,arial,221,197,185,22,10,189,2,1
+fresh/precision changed,lead,small,compact,221,171,171,0,0,221,6,0
+fresh/precision changed,lead,small,inter,221,171,169,11,9,201,6,1
+fresh/precision changed,lead,small,arial,221,171,160,17,6,198,6,6
+fresh/precision changed,lead,large,compact,221,194,194,0,0,221,3,0
+fresh/precision changed,lead,large,inter,221,194,198,7,11,203,3,1
+fresh/precision changed,lead,large,arial,221,194,185,21,12,188,3,2
+fresh/precision changed,inter,small,compact,221,169,171,9,11,201,8,3
+fresh/precision changed,inter,small,inter,221,169,169,0,0,221,8,0
+fresh/precision changed,inter,small,arial,221,169,160,20,11,190,8,8
+fresh/precision changed,inter,large,compact,221,198,194,11,7,203,4,2
+fresh/precision changed,inter,large,inter,221,198,198,0,0,221,4,0
+fresh/precision changed,inter,large,arial,221,198,185,21,8,192,4,3
+fresh/precision changed,arial,small,compact,221,160,171,6,17,198,0,0
+fresh/precision changed,arial,small,inter,221,160,169,11,20,190,0,0
+fresh/precision changed,arial,small,arial,221,160,160,0,0,221,0,0
+fresh/precision changed,arial,large,compact,221,185,194,12,21,188,1,0
+fresh/precision changed,arial,large,inter,221,185,198,8,21,192,1,0
+fresh/precision changed,arial,large,arial,221,185,185,0,0,221,1,0
+fresh/precision changed,decimal,small,compact,221,181,171,23,13,185,0,0
+fresh/precision changed,decimal,small,inter,221,181,169,23,11,187,0,0
+fresh/precision changed,decimal,small,arial,221,181,160,23,2,196,0,0
+fresh/precision changed,decimal,large,compact,221,192,194,14,16,191,0,0
+fresh/precision changed,decimal,large,inter,221,192,198,11,17,193,0,0
+fresh/precision changed,decimal,large,arial,221,192,185,15,8,198,0,0
+fresh/precision changed,pair,small,compact,221,180,171,17,8,196,0,0
+fresh/precision changed,pair,small,inter,221,180,169,20,9,192,0,0
+fresh/precision changed,pair,small,arial,221,180,160,24,4,193,0,0
+fresh/precision changed,pair,large,compact,221,189,194,12,17,192,0,0
+fresh/precision changed,pair,large,inter,221,189,198,11,20,190,0,0
+fresh/precision changed,pair,large,arial,221,189,185,12,8,201,0,0
+fresh/precision changed,inset,small,compact,221,170,171,3,4,214,2,0
+fresh/precision changed,inset,small,inter,221,170,169,13,12,196,2,1
+fresh/precision changed,inset,small,arial,221,170,160,17,7,197,2,2
+fresh/precision changed,inset,large,compact,221,200,194,9,3,209,1,1
+fresh/precision changed,inset,large,inter,221,200,198,10,8,203,1,0
+fresh/precision changed,inset,large,arial,221,200,185,23,8,190,1,1
+fresh/precision changed,contour,small,compact,221,177,171,10,4,207,6,1
+fresh/precision changed,contour,small,inter,221,177,169,12,4,205,6,1
+fresh/precision changed,contour,small,arial,221,177,160,25,8,188,6,6
+fresh/precision changed,contour,large,compact,221,204,194,11,1,209,1,0
+fresh/precision changed,contour,large,inter,221,204,198,11,5,205,1,0
+fresh/precision changed,contour,large,arial,221,204,185,27,8,186,1,0
+fresh/precision changed,research,small,compact,221,172,171,7,6,208,8,3
+fresh/precision changed,research,small,inter,221,172,169,13,10,198,8,2
+fresh/precision changed,research,small,arial,221,172,160,20,8,193,8,8
+fresh/precision changed,research,large,compact,221,205,194,14,3,204,5,3
+fresh/precision changed,research,large,inter,221,205,198,12,5,204,5,2
+fresh/precision changed,research,large,arial,221,205,185,27,7,187,5,4
+fresh/challenger changed,compact,small,compact,605,468,468,0,0,605,6,0
+fresh/challenger changed,compact,small,inter,605,468,475,25,32,548,6,1
+fresh/challenger changed,compact,small,arial,605,468,463,37,32,536,6,6
+fresh/challenger changed,compact,large,compact,605,500,500,0,0,605,3,0
+fresh/challenger changed,compact,large,inter,605,500,497,41,38,526,3,1
+fresh/challenger changed,compact,large,arial,605,500,452,75,27,503,3,2
+fresh/challenger changed,challenger,small,compact,605,474,468,12,6,587,5,0
+fresh/challenger changed,challenger,small,inter,605,474,475,25,26,554,5,1
+fresh/challenger changed,challenger,small,arial,605,474,463,37,26,542,5,5
+fresh/challenger changed,challenger,large,compact,605,511,500,20,9,576,1,1
+fresh/challenger changed,challenger,large,inter,605,511,497,47,33,525,1,0
+fresh/challenger changed,challenger,large,arial,605,511,452,78,19,508,1,1
+fresh/challenger changed,precision,small,compact,605,468,468,0,0,605,5,0
+fresh/challenger changed,precision,small,inter,605,468,475,25,32,548,5,1
+fresh/challenger changed,precision,small,arial,605,468,463,37,32,536,5,5
+fresh/challenger changed,precision,large,compact,605,503,500,3,0,602,2,0
+fresh/challenger changed,precision,large,inter,605,503,497,42,36,527,2,0
+fresh/challenger changed,precision,large,arial,605,503,452,76,25,504,2,1
+fresh/challenger changed,lead,small,compact,605,468,468,0,0,605,6,0
+fresh/challenger changed,lead,small,inter,605,468,475,25,32,548,6,1
+fresh/challenger changed,lead,small,arial,605,468,463,37,32,536,6,6
+fresh/challenger changed,lead,large,compact,605,501,500,1,0,604,3,0
+fresh/challenger changed,lead,large,inter,605,501,497,41,37,527,3,1
+fresh/challenger changed,lead,large,arial,605,501,452,76,27,502,3,2
+fresh/challenger changed,inter,small,compact,605,475,468,32,25,548,8,3
+fresh/challenger changed,inter,small,inter,605,475,475,0,0,605,8,0
+fresh/challenger changed,inter,small,arial,605,475,463,39,27,539,8,8
+fresh/challenger changed,inter,large,compact,605,497,500,38,41,526,4,2
+fresh/challenger changed,inter,large,inter,605,497,497,0,0,605,4,0
+fresh/challenger changed,inter,large,arial,605,497,452,67,22,516,4,3
+fresh/challenger changed,arial,small,compact,605,463,468,32,37,536,0,0
+fresh/challenger changed,arial,small,inter,605,463,475,27,39,539,0,0
+fresh/challenger changed,arial,small,arial,605,463,463,0,0,605,0,0
+fresh/challenger changed,arial,large,compact,605,452,500,27,75,503,1,0
+fresh/challenger changed,arial,large,inter,605,452,497,22,67,516,1,0
+fresh/challenger changed,arial,large,arial,605,452,452,0,0,605,1,0
+fresh/challenger changed,decimal,small,compact,605,498,468,60,30,515,0,0
+fresh/challenger changed,decimal,small,inter,605,498,475,55,32,518,0,0
+fresh/challenger changed,decimal,small,arial,605,498,463,56,21,528,0,0
+fresh/challenger changed,decimal,large,compact,605,504,500,47,43,515,0,0
+fresh/challenger changed,decimal,large,inter,605,504,497,45,38,522,0,0
+fresh/challenger changed,decimal,large,arial,605,504,452,68,16,521,0,0
+fresh/challenger changed,pair,small,compact,605,488,468,44,24,537,0,0
+fresh/challenger changed,pair,small,inter,605,488,475,43,30,532,0,0
+fresh/challenger changed,pair,small,arial,605,488,463,49,24,532,0,0
+fresh/challenger changed,pair,large,compact,605,498,500,43,45,517,0,0
+fresh/challenger changed,pair,large,inter,605,498,497,42,41,522,0,0
+fresh/challenger changed,pair,large,arial,605,498,452,68,22,515,0,0
+fresh/challenger changed,inset,small,compact,605,473,468,15,10,580,2,0
+fresh/challenger changed,inset,small,inter,605,473,475,27,29,549,2,1
+fresh/challenger changed,inset,small,arial,605,473,463,37,27,541,2,2
+fresh/challenger changed,inset,large,compact,605,508,500,20,12,573,1,1
+fresh/challenger changed,inset,large,inter,605,508,497,43,32,530,1,0
+fresh/challenger changed,inset,large,arial,605,508,452,78,22,505,1,1
+fresh/challenger changed,contour,small,compact,605,476,468,22,14,569,6,1
+fresh/challenger changed,contour,small,inter,605,476,475,28,27,550,6,1
+fresh/challenger changed,contour,small,arial,605,476,463,46,33,526,6,6
+fresh/challenger changed,contour,large,compact,605,506,500,21,15,569,1,0
+fresh/challenger changed,contour,large,inter,605,506,497,45,36,524,1,0
+fresh/challenger changed,contour,large,arial,605,506,452,86,32,487,1,0
+fresh/challenger changed,research,small,compact,605,458,468,16,26,563,12,7
+fresh/challenger changed,research,small,inter,605,458,475,26,43,536,12,6
+fresh/challenger changed,research,small,arial,605,458,463,35,40,530,12,12
+fresh/challenger changed,research,large,compact,605,511,500,34,23,548,5,3
+fresh/challenger changed,research,large,inter,605,511,497,47,33,525,5,2
+fresh/challenger changed,research,large,arial,605,511,452,85,26,494,5,4
+fresh/lead changed,compact,small,compact,169,137,137,0,0,169,2,0
+fresh/lead changed,compact,small,inter,169,137,143,7,13,149,2,0
+fresh/lead changed,compact,small,arial,169,137,141,9,13,147,2,2
+fresh/lead changed,compact,large,compact,169,137,137,0,0,169,1,0
+fresh/lead changed,compact,large,inter,169,137,139,15,17,137,1,0
+fresh/lead changed,compact,large,arial,169,137,127,19,9,141,1,0
+fresh/lead changed,challenger,small,compact,169,142,137,6,1,162,2,0
+fresh/lead changed,challenger,small,inter,169,142,143,6,7,156,2,0
+fresh/lead changed,challenger,small,arial,169,142,141,8,7,154,2,2
+fresh/lead changed,challenger,large,compact,169,141,137,8,4,157,0,0
+fresh/lead changed,challenger,large,inter,169,141,139,14,12,143,0,0
+fresh/lead changed,challenger,large,arial,169,141,127,22,8,139,0,0
+fresh/lead changed,precision,small,compact,169,137,137,0,0,169,2,0
+fresh/lead changed,precision,small,inter,169,137,143,7,13,149,2,0
+fresh/lead changed,precision,small,arial,169,137,141,9,13,147,2,2
+fresh/lead changed,precision,large,compact,169,137,137,0,0,169,1,0
+fresh/lead changed,precision,large,inter,169,137,139,15,17,137,1,0
+fresh/lead changed,precision,large,arial,169,137,127,19,9,141,1,0
+fresh/lead changed,lead,small,compact,169,137,137,0,0,169,2,0
+fresh/lead changed,lead,small,inter,169,137,143,7,13,149,2,0
+fresh/lead changed,lead,small,arial,169,137,141,9,13,147,2,2
+fresh/lead changed,lead,large,compact,169,138,137,1,0,168,1,0
+fresh/lead changed,lead,large,inter,169,138,139,15,16,138,1,0
+fresh/lead changed,lead,large,arial,169,138,127,20,9,140,1,0
+fresh/lead changed,inter,small,compact,169,143,137,13,7,149,4,2
+fresh/lead changed,inter,small,inter,169,143,143,0,0,169,4,0
+fresh/lead changed,inter,small,arial,169,143,141,9,7,153,4,4
+fresh/lead changed,inter,large,compact,169,139,137,17,15,137,2,1
+fresh/lead changed,inter,large,inter,169,139,139,0,0,169,2,0
+fresh/lead changed,inter,large,arial,169,139,127,20,8,141,2,1
+fresh/lead changed,arial,small,compact,169,141,137,13,9,147,0,0
+fresh/lead changed,arial,small,inter,169,141,143,7,9,153,0,0
+fresh/lead changed,arial,small,arial,169,141,141,0,0,169,0,0
+fresh/lead changed,arial,large,compact,169,127,137,9,19,141,1,0
+fresh/lead changed,arial,large,inter,169,127,139,8,20,141,1,0
+fresh/lead changed,arial,large,arial,169,127,127,0,0,169,1,0
+fresh/lead changed,decimal,small,compact,169,141,137,15,11,143,0,0
+fresh/lead changed,decimal,small,inter,169,141,143,12,14,143,0,0
+fresh/lead changed,decimal,small,arial,169,141,141,13,13,143,0,0
+fresh/lead changed,decimal,large,compact,169,150,137,22,9,138,0,0
+fresh/lead changed,decimal,large,inter,169,150,139,18,7,144,0,0
+fresh/lead changed,decimal,large,arial,169,150,127,24,1,144,0,0
+fresh/lead changed,pair,small,compact,169,142,137,14,9,146,0,0
+fresh/lead changed,pair,small,inter,169,142,143,11,12,146,0,0
+fresh/lead changed,pair,small,arial,169,142,141,11,10,148,0,0
+fresh/lead changed,pair,large,compact,169,144,137,18,11,140,0,0
+fresh/lead changed,pair,large,inter,169,144,139,17,12,140,0,0
+fresh/lead changed,pair,large,arial,169,144,127,23,6,140,0,0
+fresh/lead changed,inset,small,compact,169,142,137,8,3,158,1,0
+fresh/lead changed,inset,small,inter,169,142,143,7,8,154,1,0
+fresh/lead changed,inset,small,arial,169,142,141,10,9,150,1,1
+fresh/lead changed,inset,large,compact,169,140,137,7,4,158,0,0
+fresh/lead changed,inset,large,inter,169,140,139,15,14,140,0,0
+fresh/lead changed,inset,large,arial,169,140,127,22,9,138,0,0
+fresh/lead changed,contour,small,compact,169,138,137,6,5,158,3,1
+fresh/lead changed,contour,small,inter,169,138,143,8,13,148,3,0
+fresh/lead changed,contour,small,arial,169,138,141,10,13,146,3,3
+fresh/lead changed,contour,large,compact,169,131,137,5,11,153,1,0
+fresh/lead changed,contour,large,inter,169,131,139,14,22,133,1,0
+fresh/lead changed,contour,large,arial,169,131,127,21,17,131,1,0
+fresh/lead changed,research,small,compact,169,130,137,5,12,152,6,5
+fresh/lead changed,research,small,inter,169,130,143,6,19,144,6,4
+fresh/lead changed,research,small,arial,169,130,141,6,17,146,6,6
+fresh/lead changed,research,large,compact,169,136,137,8,9,152,3,2
+fresh/lead changed,research,large,inter,169,136,139,14,17,138,3,1
+fresh/lead changed,research,large,arial,169,136,127,21,12,136,3,2
+holdout/7,compact,small,compact,512,184,184,0,0,512,28,0
+holdout/7,compact,small,inter,512,184,158,52,26,434,28,8
+holdout/7,compact,small,arial,512,184,127,93,36,383,28,13
+holdout/7,compact,large,compact,512,273,273,0,0,512,1,0
+holdout/7,compact,large,inter,512,273,213,89,29,394,1,0
+holdout/7,compact,large,arial,512,273,133,177,37,298,1,1
+holdout/7,challenger,small,compact,512,188,184,6,2,504,26,0
+holdout/7,challenger,small,inter,512,188,158,54,24,434,26,6
+holdout/7,challenger,small,arial,512,188,127,94,33,385,26,11
+holdout/7,challenger,large,compact,512,275,273,4,2,506,1,0
+holdout/7,challenger,large,inter,512,275,213,89,27,396,1,0
+holdout/7,challenger,large,arial,512,275,133,178,36,298,1,1
+holdout/7,precision,small,compact,512,185,184,1,0,511,28,0
+holdout/7,precision,small,inter,512,185,158,52,25,435,28,8
+holdout/7,precision,small,arial,512,185,127,94,36,382,28,13
+holdout/7,precision,large,compact,512,272,273,0,1,511,1,0
+holdout/7,precision,large,inter,512,272,213,88,29,395,1,0
+holdout/7,precision,large,arial,512,272,133,176,37,299,1,1
+holdout/7,lead,small,compact,512,183,184,0,1,511,28,0
+holdout/7,lead,small,inter,512,183,158,52,27,433,28,8
+holdout/7,lead,small,arial,512,183,127,93,37,382,28,13
+holdout/7,lead,large,compact,512,274,273,1,0,511,1,0
+holdout/7,lead,large,inter,512,274,213,90,29,393,1,0
+holdout/7,lead,large,arial,512,274,133,178,37,297,1,1
+holdout/7,inter,small,compact,512,158,184,26,52,434,36,16
+holdout/7,inter,small,inter,512,158,158,0,0,512,36,0
+holdout/7,inter,small,arial,512,158,127,66,35,411,36,14
+holdout/7,inter,large,compact,512,213,273,29,89,394,18,17
+holdout/7,inter,large,inter,512,213,213,0,0,512,18,0
+holdout/7,inter,large,arial,512,213,133,124,44,344,18,10
+holdout/7,arial,small,compact,512,127,184,36,93,383,30,15
+holdout/7,arial,small,inter,512,127,158,35,66,411,30,8
+holdout/7,arial,small,arial,512,127,127,0,0,512,30,0
+holdout/7,arial,large,compact,512,133,273,37,177,298,34,34
+holdout/7,arial,large,inter,512,133,213,44,124,344,34,26
+holdout/7,arial,large,arial,512,133,133,0,0,512,34,0
+holdout/7,decimal,small,compact,512,207,184,64,41,407,10,3
+holdout/7,decimal,small,inter,512,207,158,84,35,393,10,2
+holdout/7,decimal,small,arial,512,207,127,108,28,376,10,4
+holdout/7,decimal,large,compact,512,266,273,51,58,403,0,0
+holdout/7,decimal,large,inter,512,266,213,102,49,361,0,0
+holdout/7,decimal,large,arial,512,266,133,171,38,303,0,0
+holdout/7,pair,small,compact,512,185,184,14,13,485,24,0
+holdout/7,pair,small,inter,512,185,158,53,26,433,24,4
+holdout/7,pair,small,arial,512,185,127,91,33,388,24,9
+holdout/7,pair,large,compact,512,277,273,14,10,488,0,0
+holdout/7,pair,large,inter,512,277,213,94,30,388,0,0
+holdout/7,pair,large,arial,512,277,133,181,37,294,0,0
+holdout/7,inset,small,compact,512,184,184,5,5,502,27,1
+holdout/7,inset,small,inter,512,184,158,52,26,434,27,6
+holdout/7,inset,small,arial,512,184,127,93,36,383,27,12
+holdout/7,inset,large,compact,512,272,273,4,5,503,1,0
+holdout/7,inset,large,inter,512,272,213,90,31,391,1,0
+holdout/7,inset,large,arial,512,272,133,175,36,301,1,1
+holdout/7,contour,small,compact,512,209,184,42,17,453,26,9
+holdout/7,contour,small,inter,512,209,158,77,26,409,26,10
+holdout/7,contour,small,arial,512,209,127,118,36,358,26,14
+holdout/7,contour,large,compact,512,281,273,53,45,414,0,0
+holdout/7,contour,large,inter,512,281,213,109,41,362,0,0
+holdout/7,contour,large,arial,512,281,133,182,34,296,0,0
+holdout/7,research,small,compact,512,179,184,33,38,441,38,12
+holdout/7,research,small,inter,512,179,158,65,44,403,38,16
+holdout/7,research,small,arial,512,179,127,102,50,360,38,22
+holdout/7,research,large,compact,512,298,273,52,27,433,3,3
+holdout/7,research,large,inter,512,298,213,117,32,363,3,3
+holdout/7,research,large,arial,512,298,133,200,35,277,3,3
+holdout/8,compact,small,compact,512,453,453,0,0,512,0,0
+holdout/8,compact,small,inter,512,453,450,29,26,457,0,0
+holdout/8,compact,small,arial,512,453,416,67,30,415,0,0
+holdout/8,compact,large,compact,512,457,457,0,0,512,0,0
+holdout/8,compact,large,inter,512,457,459,20,22,470,0,0
+holdout/8,compact,large,arial,512,457,419,72,34,406,0,0
+holdout/8,challenger,small,compact,512,455,453,3,1,508,0,0
+holdout/8,challenger,small,inter,512,455,450,30,25,457,0,0
+holdout/8,challenger,small,arial,512,455,416,69,30,413,0,0
+holdout/8,challenger,large,compact,512,461,457,5,1,506,0,0
+holdout/8,challenger,large,inter,512,461,459,21,19,472,0,0
+holdout/8,challenger,large,arial,512,461,419,75,33,404,0,0
+holdout/8,precision,small,compact,512,453,453,0,0,512,0,0
+holdout/8,precision,small,inter,512,453,450,29,26,457,0,0
+holdout/8,precision,small,arial,512,453,416,67,30,415,0,0
+holdout/8,precision,large,compact,512,458,457,1,0,511,0,0
+holdout/8,precision,large,inter,512,458,459,21,22,469,0,0
+holdout/8,precision,large,arial,512,458,419,73,34,405,0,0
+holdout/8,lead,small,compact,512,453,453,0,0,512,0,0
+holdout/8,lead,small,inter,512,453,450,29,26,457,0,0
+holdout/8,lead,small,arial,512,453,416,67,30,415,0,0
+holdout/8,lead,large,compact,512,457,457,1,1,510,0,0
+holdout/8,lead,large,inter,512,457,459,21,23,468,0,0
+holdout/8,lead,large,arial,512,457,419,73,35,404,0,0
+holdout/8,inter,small,compact,512,450,453,26,29,457,10,10
+holdout/8,inter,small,inter,512,450,450,0,0,512,10,0
+holdout/8,inter,small,arial,512,450,416,58,24,430,10,2
+holdout/8,inter,large,compact,512,459,457,22,20,470,0,0
+holdout/8,inter,large,inter,512,459,459,0,0,512,0,0
+holdout/8,inter,large,arial,512,459,419,77,37,398,0,0
+holdout/8,arial,small,compact,512,416,453,30,67,415,43,43
+holdout/8,arial,small,inter,512,416,450,24,58,430,43,35
+holdout/8,arial,small,arial,512,416,416,0,0,512,43,0
+holdout/8,arial,large,compact,512,419,457,34,72,406,9,9
+holdout/8,arial,large,inter,512,419,459,37,77,398,9,9
+holdout/8,arial,large,arial,512,419,419,0,0,512,9,0
+holdout/8,decimal,small,compact,512,459,453,36,30,446,0,0
+holdout/8,decimal,small,inter,512,459,450,46,37,429,0,0
+holdout/8,decimal,small,arial,512,459,416,74,31,407,0,0
+holdout/8,decimal,large,compact,512,469,457,33,21,458,0,0
+holdout/8,decimal,large,inter,512,469,459,32,22,458,0,0
+holdout/8,decimal,large,arial,512,469,419,76,26,410,0,0
+holdout/8,pair,small,compact,512,460,453,10,3,499,0,0
+holdout/8,pair,small,inter,512,460,450,33,23,456,0,0
+holdout/8,pair,small,arial,512,460,416,69,25,418,0,0
+holdout/8,pair,large,compact,512,462,457,9,4,499,0,0
+holdout/8,pair,large,inter,512,462,459,21,18,473,0,0
+holdout/8,pair,large,arial,512,462,419,76,33,403,0,0
+holdout/8,inset,small,compact,512,453,453,1,1,510,0,0
+holdout/8,inset,small,inter,512,453,450,29,26,457,0,0
+holdout/8,inset,small,arial,512,453,416,68,31,413,0,0
+holdout/8,inset,large,compact,512,462,457,5,0,507,0,0
+holdout/8,inset,large,inter,512,462,459,21,18,473,0,0
+holdout/8,inset,large,arial,512,462,419,75,32,405,0,0
+holdout/8,contour,small,compact,512,453,453,15,15,482,0,0
+holdout/8,contour,small,inter,512,453,450,33,30,449,0,0
+holdout/8,contour,small,arial,512,453,416,67,30,415,0,0
+holdout/8,contour,large,compact,512,450,457,18,25,469,0,0
+holdout/8,contour,large,inter,512,450,459,18,27,467,0,0
+holdout/8,contour,large,arial,512,450,419,69,38,405,0,0
+holdout/8,research,small,compact,512,448,453,23,28,461,5,5
+holdout/8,research,small,inter,512,448,450,38,40,434,5,3
+holdout/8,research,small,arial,512,448,416,67,35,410,5,2
+holdout/8,research,large,compact,512,464,457,30,23,459,0,0
+holdout/8,research,large,inter,512,464,459,31,26,455,0,0
+holdout/8,research,large,arial,512,464,419,80,35,397,0,0
+holdout/10,compact,small,compact,512,509,509,0,0,512,0,0
+holdout/10,compact,small,inter,512,509,509,2,2,508,0,0
+holdout/10,compact,small,arial,512,509,507,5,3,504,0,0
+holdout/10,compact,large,compact,512,512,512,0,0,512,0,0
+holdout/10,compact,large,inter,512,512,511,1,0,511,0,0
+holdout/10,compact,large,arial,512,512,508,4,0,508,0,0
+holdout/10,challenger,small,compact,512,509,509,0,0,512,0,0
+holdout/10,challenger,small,inter,512,509,509,2,2,508,0,0
+holdout/10,challenger,small,arial,512,509,507,5,3,504,0,0
+holdout/10,challenger,large,compact,512,512,512,0,0,512,0,0
+holdout/10,challenger,large,inter,512,512,511,1,0,511,0,0
+holdout/10,challenger,large,arial,512,512,508,4,0,508,0,0
+holdout/10,precision,small,compact,512,509,509,0,0,512,0,0
+holdout/10,precision,small,inter,512,509,509,2,2,508,0,0
+holdout/10,precision,small,arial,512,509,507,5,3,504,0,0
+holdout/10,precision,large,compact,512,512,512,0,0,512,0,0
+holdout/10,precision,large,inter,512,512,511,1,0,511,0,0
+holdout/10,precision,large,arial,512,512,508,4,0,508,0,0
+holdout/10,lead,small,compact,512,509,509,0,0,512,0,0
+holdout/10,lead,small,inter,512,509,509,2,2,508,0,0
+holdout/10,lead,small,arial,512,509,507,5,3,504,0,0
+holdout/10,lead,large,compact,512,512,512,0,0,512,0,0
+holdout/10,lead,large,inter,512,512,511,1,0,511,0,0
+holdout/10,lead,large,arial,512,512,508,4,0,508,0,0
+holdout/10,inter,small,compact,512,509,509,2,2,508,0,0
+holdout/10,inter,small,inter,512,509,509,0,0,512,0,0
+holdout/10,inter,small,arial,512,509,507,5,3,504,0,0
+holdout/10,inter,large,compact,512,511,512,0,1,511,0,0
+holdout/10,inter,large,inter,512,511,511,0,0,512,0,0
+holdout/10,inter,large,arial,512,511,508,4,1,507,0,0
+holdout/10,arial,small,compact,512,507,509,3,5,504,4,4
+holdout/10,arial,small,inter,512,507,509,3,5,504,4,4
+holdout/10,arial,small,arial,512,507,507,0,0,512,4,0
+holdout/10,arial,large,compact,512,508,512,0,4,508,0,0
+holdout/10,arial,large,inter,512,508,511,1,4,507,0,0
+holdout/10,arial,large,arial,512,508,508,0,0,512,0,0
+holdout/10,decimal,small,compact,512,510,509,3,2,507,0,0
+holdout/10,decimal,small,inter,512,510,509,3,2,507,0,0
+holdout/10,decimal,small,arial,512,510,507,3,0,509,0,0
+holdout/10,decimal,large,compact,512,512,512,0,0,512,0,0
+holdout/10,decimal,large,inter,512,512,511,1,0,511,0,0
+holdout/10,decimal,large,arial,512,512,508,4,0,508,0,0
+holdout/10,pair,small,compact,512,509,509,0,0,512,0,0
+holdout/10,pair,small,inter,512,509,509,2,2,508,0,0
+holdout/10,pair,small,arial,512,509,507,5,3,504,0,0
+holdout/10,pair,large,compact,512,512,512,0,0,512,0,0
+holdout/10,pair,large,inter,512,512,511,1,0,511,0,0
+holdout/10,pair,large,arial,512,512,508,4,0,508,0,0
+holdout/10,inset,small,compact,512,509,509,0,0,512,0,0
+holdout/10,inset,small,inter,512,509,509,2,2,508,0,0
+holdout/10,inset,small,arial,512,509,507,5,3,504,0,0
+holdout/10,inset,large,compact,512,512,512,0,0,512,0,0
+holdout/10,inset,large,inter,512,512,511,1,0,511,0,0
+holdout/10,inset,large,arial,512,512,508,4,0,508,0,0
+holdout/10,contour,small,compact,512,511,509,2,0,510,0,0
+holdout/10,contour,small,inter,512,511,509,2,0,510,0,0
+holdout/10,contour,small,arial,512,511,507,5,1,506,0,0
+holdout/10,contour,large,compact,512,512,512,0,0,512,0,0
+holdout/10,contour,large,inter,512,512,511,1,0,511,0,0
+holdout/10,contour,large,arial,512,512,508,4,0,508,0,0
+holdout/10,research,small,compact,512,510,509,2,1,509,0,0
+holdout/10,research,small,inter,512,510,509,3,2,507,0,0
+holdout/10,research,small,arial,512,510,507,5,2,505,0,0
+holdout/10,research,large,compact,512,512,512,0,0,512,0,0
+holdout/10,research,large,inter,512,512,511,1,0,511,0,0
+holdout/10,research,large,arial,512,512,508,4,0,508,0,0
+holdout/12,compact,small,compact,512,512,512,0,0,512,0,0
+holdout/12,compact,small,inter,512,512,512,0,0,512,0,0
+holdout/12,compact,small,arial,512,512,512,0,0,512,0,0
+holdout/12,compact,large,compact,512,512,512,0,0,512,0,0
+holdout/12,compact,large,inter,512,512,512,0,0,512,0,0
+holdout/12,compact,large,arial,512,512,512,0,0,512,0,0
+holdout/12,challenger,small,compact,512,512,512,0,0,512,0,0
+holdout/12,challenger,small,inter,512,512,512,0,0,512,0,0
+holdout/12,challenger,small,arial,512,512,512,0,0,512,0,0
+holdout/12,challenger,large,compact,512,512,512,0,0,512,0,0
+holdout/12,challenger,large,inter,512,512,512,0,0,512,0,0
+holdout/12,challenger,large,arial,512,512,512,0,0,512,0,0
+holdout/12,precision,small,compact,512,512,512,0,0,512,0,0
+holdout/12,precision,small,inter,512,512,512,0,0,512,0,0
+holdout/12,precision,small,arial,512,512,512,0,0,512,0,0
+holdout/12,precision,large,compact,512,512,512,0,0,512,0,0
+holdout/12,precision,large,inter,512,512,512,0,0,512,0,0
+holdout/12,precision,large,arial,512,512,512,0,0,512,0,0
+holdout/12,lead,small,compact,512,512,512,0,0,512,0,0
+holdout/12,lead,small,inter,512,512,512,0,0,512,0,0
+holdout/12,lead,small,arial,512,512,512,0,0,512,0,0
+holdout/12,lead,large,compact,512,512,512,0,0,512,0,0
+holdout/12,lead,large,inter,512,512,512,0,0,512,0,0
+holdout/12,lead,large,arial,512,512,512,0,0,512,0,0
+holdout/12,inter,small,compact,512,512,512,0,0,512,0,0
+holdout/12,inter,small,inter,512,512,512,0,0,512,0,0
+holdout/12,inter,small,arial,512,512,512,0,0,512,0,0
+holdout/12,inter,large,compact,512,512,512,0,0,512,0,0
+holdout/12,inter,large,inter,512,512,512,0,0,512,0,0
+holdout/12,inter,large,arial,512,512,512,0,0,512,0,0
+holdout/12,arial,small,compact,512,512,512,0,0,512,0,0
+holdout/12,arial,small,inter,512,512,512,0,0,512,0,0
+holdout/12,arial,small,arial,512,512,512,0,0,512,0,0
+holdout/12,arial,large,compact,512,512,512,0,0,512,0,0
+holdout/12,arial,large,inter,512,512,512,0,0,512,0,0
+holdout/12,arial,large,arial,512,512,512,0,0,512,0,0
+holdout/12,decimal,small,compact,512,512,512,0,0,512,0,0
+holdout/12,decimal,small,inter,512,512,512,0,0,512,0,0
+holdout/12,decimal,small,arial,512,512,512,0,0,512,0,0
+holdout/12,decimal,large,compact,512,512,512,0,0,512,0,0
+holdout/12,decimal,large,inter,512,512,512,0,0,512,0,0
+holdout/12,decimal,large,arial,512,512,512,0,0,512,0,0
+holdout/12,pair,small,compact,512,512,512,0,0,512,0,0
+holdout/12,pair,small,inter,512,512,512,0,0,512,0,0
+holdout/12,pair,small,arial,512,512,512,0,0,512,0,0
+holdout/12,pair,large,compact,512,512,512,0,0,512,0,0
+holdout/12,pair,large,inter,512,512,512,0,0,512,0,0
+holdout/12,pair,large,arial,512,512,512,0,0,512,0,0
+holdout/12,inset,small,compact,512,512,512,0,0,512,0,0
+holdout/12,inset,small,inter,512,512,512,0,0,512,0,0
+holdout/12,inset,small,arial,512,512,512,0,0,512,0,0
+holdout/12,inset,large,compact,512,512,512,0,0,512,0,0
+holdout/12,inset,large,inter,512,512,512,0,0,512,0,0
+holdout/12,inset,large,arial,512,512,512,0,0,512,0,0
+holdout/12,contour,small,compact,512,512,512,0,0,512,0,0
+holdout/12,contour,small,inter,512,512,512,0,0,512,0,0
+holdout/12,contour,small,arial,512,512,512,0,0,512,0,0
+holdout/12,contour,large,compact,512,512,512,0,0,512,0,0
+holdout/12,contour,large,inter,512,512,512,0,0,512,0,0
+holdout/12,contour,large,arial,512,512,512,0,0,512,0,0
+holdout/12,research,small,compact,512,512,512,0,0,512,0,0
+holdout/12,research,small,inter,512,512,512,0,0,512,0,0
+holdout/12,research,small,arial,512,512,512,0,0,512,0,0
+holdout/12,research,large,compact,512,512,512,0,0,512,0,0
+holdout/12,research,large,inter,512,512,512,0,0,512,0,0
+holdout/12,research,large,arial,512,512,512,0,0,512,0,0
+holdout/integer control,compact,small,compact,384,342,342,0,0,384,0,0
+holdout/integer control,compact,small,inter,384,342,340,7,5,372,0,0
+holdout/integer control,compact,small,arial,384,342,335,16,9,359,0,0
+holdout/integer control,compact,large,compact,384,332,332,0,0,384,0,0
+holdout/integer control,compact,large,inter,384,332,330,6,4,374,0,0
+holdout/integer control,compact,large,arial,384,332,306,47,21,316,0,0
+holdout/integer control,challenger,small,compact,384,342,342,0,0,384,0,0
+holdout/integer control,challenger,small,inter,384,342,340,7,5,372,0,0
+holdout/integer control,challenger,small,arial,384,342,335,16,9,359,0,0
+holdout/integer control,challenger,large,compact,384,332,332,0,0,384,0,0
+holdout/integer control,challenger,large,inter,384,332,330,6,4,374,0,0
+holdout/integer control,challenger,large,arial,384,332,306,47,21,316,0,0
+holdout/integer control,precision,small,compact,384,342,342,0,0,384,0,0
+holdout/integer control,precision,small,inter,384,342,340,7,5,372,0,0
+holdout/integer control,precision,small,arial,384,342,335,16,9,359,0,0
+holdout/integer control,precision,large,compact,384,332,332,0,0,384,0,0
+holdout/integer control,precision,large,inter,384,332,330,6,4,374,0,0
+holdout/integer control,precision,large,arial,384,332,306,47,21,316,0,0
+holdout/integer control,lead,small,compact,384,342,342,0,0,384,0,0
+holdout/integer control,lead,small,inter,384,342,340,7,5,372,0,0
+holdout/integer control,lead,small,arial,384,342,335,16,9,359,0,0
+holdout/integer control,lead,large,compact,384,332,332,0,0,384,0,0
+holdout/integer control,lead,large,inter,384,332,330,6,4,374,0,0
+holdout/integer control,lead,large,arial,384,332,306,47,21,316,0,0
+holdout/integer control,inter,small,compact,384,340,342,5,7,372,0,0
+holdout/integer control,inter,small,inter,384,340,340,0,0,384,0,0
+holdout/integer control,inter,small,arial,384,340,335,13,8,363,0,0
+holdout/integer control,inter,large,compact,384,330,332,4,6,374,0,0
+holdout/integer control,inter,large,inter,384,330,330,0,0,384,0,0
+holdout/integer control,inter,large,arial,384,330,306,47,23,314,0,0
+holdout/integer control,arial,small,compact,384,335,342,9,16,359,0,0
+holdout/integer control,arial,small,inter,384,335,340,8,13,363,0,0
+holdout/integer control,arial,small,arial,384,335,335,0,0,384,0,0
+holdout/integer control,arial,large,compact,384,306,332,21,47,316,0,0
+holdout/integer control,arial,large,inter,384,306,330,23,47,314,0,0
+holdout/integer control,arial,large,arial,384,306,306,0,0,384,0,0
+holdout/integer control,decimal,small,compact,384,346,342,7,3,374,0,0
+holdout/integer control,decimal,small,inter,384,346,340,11,5,368,0,0
+holdout/integer control,decimal,small,arial,384,346,335,18,7,359,0,0
+holdout/integer control,decimal,large,compact,384,330,332,5,7,372,0,0
+holdout/integer control,decimal,large,inter,384,330,330,10,10,364,0,0
+holdout/integer control,decimal,large,arial,384,330,306,46,22,316,0,0
+holdout/integer control,pair,small,compact,384,342,342,0,0,384,0,0
+holdout/integer control,pair,small,inter,384,342,340,7,5,372,0,0
+holdout/integer control,pair,small,arial,384,342,335,16,9,359,0,0
+holdout/integer control,pair,large,compact,384,332,332,0,0,384,0,0
+holdout/integer control,pair,large,inter,384,332,330,6,4,374,0,0
+holdout/integer control,pair,large,arial,384,332,306,47,21,316,0,0
+holdout/integer control,inset,small,compact,384,342,342,0,0,384,0,0
+holdout/integer control,inset,small,inter,384,342,340,7,5,372,0,0
+holdout/integer control,inset,small,arial,384,342,335,16,9,359,0,0
+holdout/integer control,inset,large,compact,384,332,332,0,0,384,0,0
+holdout/integer control,inset,large,inter,384,332,330,6,4,374,0,0
+holdout/integer control,inset,large,arial,384,332,306,47,21,316,0,0
+holdout/integer control,contour,small,compact,384,343,342,6,5,373,0,0
+holdout/integer control,contour,small,inter,384,343,340,11,8,365,0,0
+holdout/integer control,contour,small,arial,384,343,335,20,12,352,0,0
+holdout/integer control,contour,large,compact,384,327,332,12,17,355,0,0
+holdout/integer control,contour,large,inter,384,327,330,15,18,351,0,0
+holdout/integer control,contour,large,arial,384,327,306,43,22,319,0,0
+holdout/integer control,research,small,compact,384,342,342,11,11,362,0,0
+holdout/integer control,research,small,inter,384,342,340,14,12,358,0,0
+holdout/integer control,research,small,arial,384,342,335,22,15,347,0,0
+holdout/integer control,research,large,compact,384,345,332,19,6,359,0,0
+holdout/integer control,research,large,inter,384,345,330,21,6,357,0,0
+holdout/integer control,research,large,arial,384,345,306,56,17,311,0,0
+holdout/lab,compact,small,compact,384,276,276,0,0,384,0,0
+holdout/lab,compact,small,inter,384,276,278,9,11,364,0,0
+holdout/lab,compact,small,arial,384,276,265,22,11,351,0,0
+holdout/lab,compact,large,compact,384,278,278,0,0,384,0,0
+holdout/lab,compact,large,inter,384,278,276,17,15,352,0,0
+holdout/lab,compact,large,arial,384,278,264,34,20,330,0,0
+holdout/lab,challenger,small,compact,384,277,276,2,1,381,0,0
+holdout/lab,challenger,small,inter,384,277,278,10,11,363,0,0
+holdout/lab,challenger,small,arial,384,277,265,23,11,350,0,0
+holdout/lab,challenger,large,compact,384,280,278,3,1,380,0,0
+holdout/lab,challenger,large,inter,384,280,276,17,13,354,0,0
+holdout/lab,challenger,large,arial,384,280,264,36,20,328,0,0
+holdout/lab,precision,small,compact,384,277,276,1,0,383,0,0
+holdout/lab,precision,small,inter,384,277,278,9,10,365,0,0
+holdout/lab,precision,small,arial,384,277,265,23,11,350,0,0
+holdout/lab,precision,large,compact,384,278,278,0,0,384,0,0
+holdout/lab,precision,large,inter,384,278,276,17,15,352,0,0
+holdout/lab,precision,large,arial,384,278,264,34,20,330,0,0
+holdout/lab,lead,small,compact,384,276,276,0,0,384,0,0
+holdout/lab,lead,small,inter,384,276,278,9,11,364,0,0
+holdout/lab,lead,small,arial,384,276,265,22,11,351,0,0
+holdout/lab,lead,large,compact,384,277,278,0,1,383,0,0
+holdout/lab,lead,large,inter,384,277,276,17,16,351,0,0
+holdout/lab,lead,large,arial,384,277,264,34,21,329,0,0
+holdout/lab,inter,small,compact,384,278,276,11,9,364,0,0
+holdout/lab,inter,small,inter,384,278,278,0,0,384,0,0
+holdout/lab,inter,small,arial,384,278,265,24,11,349,0,0
+holdout/lab,inter,large,compact,384,276,278,15,17,352,0,0
+holdout/lab,inter,large,inter,384,276,276,0,0,384,0,0
+holdout/lab,inter,large,arial,384,276,264,30,18,336,0,0
+holdout/lab,arial,small,compact,384,265,276,11,22,351,0,0
+holdout/lab,arial,small,inter,384,265,278,11,24,349,0,0
+holdout/lab,arial,small,arial,384,265,265,0,0,384,0,0
+holdout/lab,arial,large,compact,384,264,278,20,34,330,0,0
+holdout/lab,arial,large,inter,384,264,276,18,30,336,0,0
+holdout/lab,arial,large,arial,384,264,264,0,0,384,0,0
+holdout/lab,decimal,small,compact,384,280,276,19,15,350,0,0
+holdout/lab,decimal,small,inter,384,280,278,20,18,346,0,0
+holdout/lab,decimal,small,arial,384,280,265,26,11,347,0,0
+holdout/lab,decimal,large,compact,384,279,278,21,20,343,0,0
+holdout/lab,decimal,large,inter,384,279,276,20,17,347,0,0
+holdout/lab,decimal,large,arial,384,279,264,35,20,329,0,0
+holdout/lab,pair,small,compact,384,279,276,9,6,369,0,0
+holdout/lab,pair,small,inter,384,279,278,8,7,369,0,0
+holdout/lab,pair,small,arial,384,279,265,24,10,350,0,0
+holdout/lab,pair,large,compact,384,282,278,8,4,372,0,0
+holdout/lab,pair,large,inter,384,282,276,19,13,352,0,0
+holdout/lab,pair,large,arial,384,282,264,36,18,330,0,0
+holdout/lab,inset,small,compact,384,275,276,1,2,381,0,0
+holdout/lab,inset,small,inter,384,275,278,9,12,363,0,0
+holdout/lab,inset,small,arial,384,275,265,22,12,350,0,0
+holdout/lab,inset,large,compact,384,278,278,2,2,380,0,0
+holdout/lab,inset,large,inter,384,278,276,17,15,352,0,0
+holdout/lab,inset,large,arial,384,278,264,33,19,332,0,0
+holdout/lab,contour,small,compact,384,281,276,9,4,371,0,0
+holdout/lab,contour,small,inter,384,281,278,14,11,359,0,0
+holdout/lab,contour,small,arial,384,281,265,25,9,350,0,0
+holdout/lab,contour,large,compact,384,277,278,13,14,357,0,0
+holdout/lab,contour,large,inter,384,277,276,17,16,351,0,0
+holdout/lab,contour,large,arial,384,277,264,32,19,333,0,0
+holdout/lab,research,small,compact,384,272,276,13,17,354,0,0
+holdout/lab,research,small,inter,384,272,278,14,20,350,0,0
+holdout/lab,research,small,arial,384,272,265,20,13,351,0,0
+holdout/lab,research,large,compact,384,285,278,24,17,343,0,0
+holdout/lab,research,large,inter,384,285,276,27,18,339,0,0
+holdout/lab,research,large,arial,384,285,264,42,21,321,0,0
+holdout/leading dot,compact,small,compact,256,182,182,0,0,256,23,0
+holdout/leading dot,compact,small,inter,256,182,161,30,9,217,23,3
+holdout/leading dot,compact,small,arial,256,182,134,54,6,196,23,9
+holdout/leading dot,compact,large,compact,256,242,242,0,0,256,0,0
+holdout/leading dot,compact,large,inter,256,242,215,31,4,221,0,0
+holdout/leading dot,compact,large,arial,256,242,185,60,3,193,0,0
+holdout/leading dot,challenger,small,compact,256,182,182,0,0,256,23,0
+holdout/leading dot,challenger,small,inter,256,182,161,30,9,217,23,3
+holdout/leading dot,challenger,small,arial,256,182,134,54,6,196,23,9
+holdout/leading dot,challenger,large,compact,256,242,242,0,0,256,0,0
+holdout/leading dot,challenger,large,inter,256,242,215,31,4,221,0,0
+holdout/leading dot,challenger,large,arial,256,242,185,60,3,193,0,0
+holdout/leading dot,precision,small,compact,256,182,182,0,0,256,23,0
+holdout/leading dot,precision,small,inter,256,182,161,30,9,217,23,3
+holdout/leading dot,precision,small,arial,256,182,134,54,6,196,23,9
+holdout/leading dot,precision,large,compact,256,242,242,0,0,256,0,0
+holdout/leading dot,precision,large,inter,256,242,215,31,4,221,0,0
+holdout/leading dot,precision,large,arial,256,242,185,60,3,193,0,0
+holdout/leading dot,lead,small,compact,256,182,182,0,0,256,23,0
+holdout/leading dot,lead,small,inter,256,182,161,30,9,217,23,3
+holdout/leading dot,lead,small,arial,256,182,134,54,6,196,23,9
+holdout/leading dot,lead,large,compact,256,242,242,0,0,256,0,0
+holdout/leading dot,lead,large,inter,256,242,215,31,4,221,0,0
+holdout/leading dot,lead,large,arial,256,242,185,60,3,193,0,0
+holdout/leading dot,inter,small,compact,256,161,182,9,30,217,44,24
+holdout/leading dot,inter,small,inter,256,161,161,0,0,256,44,0
+holdout/leading dot,inter,small,arial,256,161,134,31,4,221,44,15
+holdout/leading dot,inter,large,compact,256,215,242,4,31,221,17,17
+holdout/leading dot,inter,large,inter,256,215,215,0,0,256,17,0
+holdout/leading dot,inter,large,arial,256,215,185,30,0,226,17,9
+holdout/leading dot,arial,small,compact,256,134,182,6,54,196,71,57
+holdout/leading dot,arial,small,inter,256,134,161,4,31,221,71,42
+holdout/leading dot,arial,small,arial,256,134,134,0,0,256,71,0
+holdout/leading dot,arial,large,compact,256,185,242,3,60,193,35,35
+holdout/leading dot,arial,large,inter,256,185,215,0,30,226,35,27
+holdout/leading dot,arial,large,arial,256,185,185,0,0,256,35,0
+holdout/leading dot,decimal,small,compact,256,194,182,22,10,224,10,3
+holdout/leading dot,decimal,small,inter,256,194,161,41,8,207,10,2
+holdout/leading dot,decimal,small,arial,256,194,134,64,4,188,10,4
+holdout/leading dot,decimal,large,compact,256,246,242,10,6,240,0,0
+holdout/leading dot,decimal,large,inter,256,246,215,33,2,221,0,0
+holdout/leading dot,decimal,large,arial,256,246,185,61,0,195,0,0
+holdout/leading dot,pair,small,compact,256,182,182,0,0,256,23,0
+holdout/leading dot,pair,small,inter,256,182,161,30,9,217,23,3
+holdout/leading dot,pair,small,arial,256,182,134,54,6,196,23,9
+holdout/leading dot,pair,large,compact,256,242,242,0,0,256,0,0
+holdout/leading dot,pair,large,inter,256,242,215,31,4,221,0,0
+holdout/leading dot,pair,large,arial,256,242,185,60,3,193,0,0
+holdout/leading dot,inset,small,compact,256,182,182,0,0,256,23,0
+holdout/leading dot,inset,small,inter,256,182,161,30,9,217,23,3
+holdout/leading dot,inset,small,arial,256,182,134,54,6,196,23,9
+holdout/leading dot,inset,large,compact,256,242,242,0,0,256,0,0
+holdout/leading dot,inset,large,inter,256,242,215,31,4,221,0,0
+holdout/leading dot,inset,large,arial,256,242,185,60,3,193,0,0
+holdout/leading dot,contour,small,compact,256,186,182,12,8,236,20,7
+holdout/leading dot,contour,small,inter,256,186,161,35,10,211,20,4
+holdout/leading dot,contour,small,arial,256,186,134,55,3,198,20,8
+holdout/leading dot,contour,large,compact,256,244,242,7,5,244,0,0
+holdout/leading dot,contour,large,inter,256,244,215,31,2,223,0,0
+holdout/leading dot,contour,large,arial,256,244,185,60,1,195,0,0
+holdout/leading dot,research,small,compact,256,176,182,4,10,242,30,9
+holdout/leading dot,research,small,inter,256,176,161,26,11,219,30,6
+holdout/leading dot,research,small,arial,256,176,134,49,7,200,30,12
+holdout/leading dot,research,large,compact,256,241,242,4,5,247,0,0
+holdout/leading dot,research,large,inter,256,241,215,29,3,224,0,0
+holdout/leading dot,research,large,arial,256,241,185,57,1,198,0,0
+holdout/meter,compact,small,compact,256,220,220,0,0,256,4,0
+holdout/meter,compact,small,inter,256,220,222,8,10,238,4,4
+holdout/meter,compact,small,arial,256,220,217,21,18,217,4,3
+holdout/meter,compact,large,compact,256,240,240,0,0,256,1,0
+holdout/meter,compact,large,inter,256,240,233,12,5,239,1,0
+holdout/meter,compact,large,arial,256,240,215,32,7,217,1,1
+holdout/meter,challenger,small,compact,256,222,220,2,0,254,3,0
+holdout/meter,challenger,small,inter,256,222,222,9,9,238,3,3
+holdout/meter,challenger,small,arial,256,222,217,22,17,217,3,2
+holdout/meter,challenger,large,compact,256,242,240,2,0,254,1,0
+holdout/meter,challenger,large,inter,256,242,233,13,4,239,1,0
+holdout/meter,challenger,large,arial,256,242,215,33,6,217,1,1
+holdout/meter,precision,small,compact,256,220,220,0,0,256,4,0
+holdout/meter,precision,small,inter,256,220,222,8,10,238,4,4
+holdout/meter,precision,small,arial,256,220,217,21,18,217,4,3
+holdout/meter,precision,large,compact,256,240,240,0,0,256,1,0
+holdout/meter,precision,large,inter,256,240,233,12,5,239,1,0
+holdout/meter,precision,large,arial,256,240,215,32,7,217,1,1
+holdout/meter,lead,small,compact,256,219,220,0,1,255,4,0
+holdout/meter,lead,small,inter,256,219,222,8,11,237,4,4
+holdout/meter,lead,small,arial,256,219,217,21,19,216,4,3
+holdout/meter,lead,large,compact,256,240,240,0,0,256,1,0
+holdout/meter,lead,large,inter,256,240,233,12,5,239,1,0
+holdout/meter,lead,large,arial,256,240,215,32,7,217,1,1
+holdout/meter,inter,small,compact,256,222,220,10,8,238,2,2
+holdout/meter,inter,small,inter,256,222,222,0,0,256,2,0
+holdout/meter,inter,small,arial,256,222,217,19,14,223,2,1
+holdout/meter,inter,large,compact,256,233,240,5,12,239,1,0
+holdout/meter,inter,large,inter,256,233,233,0,0,256,1,0
+holdout/meter,inter,large,arial,256,233,215,29,11,216,1,1
+holdout/meter,arial,small,compact,256,217,220,18,21,217,5,4
+holdout/meter,arial,small,inter,256,217,222,14,19,223,5,4
+holdout/meter,arial,small,arial,256,217,217,0,0,256,5,0
+holdout/meter,arial,large,compact,256,215,240,7,32,217,8,8
+holdout/meter,arial,large,inter,256,215,233,11,29,216,8,8
+holdout/meter,arial,large,arial,256,215,215,0,0,256,8,0
+holdout/meter,decimal,small,compact,256,244,220,26,2,228,0,0
+holdout/meter,decimal,small,inter,256,244,222,25,3,228,0,0
+holdout/meter,decimal,small,arial,256,244,217,32,5,219,0,0
+holdout/meter,decimal,large,compact,256,253,240,15,2,239,0,0
+holdout/meter,decimal,large,inter,256,253,233,22,2,232,0,0
+holdout/meter,decimal,large,arial,256,253,215,38,0,218,0,0
+holdout/meter,pair,small,compact,256,226,220,7,1,248,1,0
+holdout/meter,pair,small,inter,256,226,222,12,8,236,1,1
+holdout/meter,pair,small,arial,256,226,217,23,14,219,1,0
+holdout/meter,pair,large,compact,256,242,240,5,3,248,0,0
+holdout/meter,pair,large,inter,256,242,233,14,5,237,0,0
+holdout/meter,pair,large,arial,256,242,215,33,6,217,0,0
+holdout/meter,inset,small,compact,256,221,220,1,0,255,3,1
+holdout/meter,inset,small,inter,256,221,222,8,9,239,3,2
+holdout/meter,inset,small,arial,256,221,217,22,18,216,3,2
+holdout/meter,inset,large,compact,256,241,240,2,1,253,1,0
+holdout/meter,inset,large,inter,256,241,233,13,5,238,1,0
+holdout/meter,inset,large,arial,256,241,215,32,6,218,1,1
+holdout/meter,contour,small,compact,256,221,220,5,4,247,5,2
+holdout/meter,contour,small,inter,256,221,222,8,9,239,5,5
+holdout/meter,contour,small,arial,256,221,217,24,20,212,5,5
+holdout/meter,contour,large,compact,256,241,240,6,5,245,0,0
+holdout/meter,contour,large,inter,256,241,233,13,5,238,0,0
+holdout/meter,contour,large,arial,256,241,215,34,8,214,0,0
+holdout/meter,research,small,compact,256,214,220,3,9,244,7,3
+holdout/meter,research,small,inter,256,214,222,9,17,230,7,7
+holdout/meter,research,small,arial,256,214,217,20,23,213,7,6
+holdout/meter,research,large,compact,256,236,240,3,7,246,3,3
+holdout/meter,research,large,inter,256,236,233,12,9,235,3,3
+holdout/meter,research,large,arial,256,236,215,30,9,217,3,3
+holdout/quantity,compact,small,compact,384,334,334,0,0,384,1,0
+holdout/quantity,compact,small,inter,384,334,330,17,13,354,1,1
+holdout/quantity,compact,small,arial,384,334,329,25,20,339,1,1
+holdout/quantity,compact,large,compact,384,326,326,0,0,384,0,0
+holdout/quantity,compact,large,inter,384,326,310,26,10,348,0,0
+holdout/quantity,compact,large,arial,384,326,285,47,6,331,0,0
+holdout/quantity,challenger,small,compact,384,339,334,5,0,379,0,0
+holdout/quantity,challenger,small,inter,384,339,330,19,10,355,0,0
+holdout/quantity,challenger,small,arial,384,339,329,27,17,340,0,0
+holdout/quantity,challenger,large,compact,384,329,326,3,0,381,0,0
+holdout/quantity,challenger,large,inter,384,329,310,28,9,347,0,0
+holdout/quantity,challenger,large,arial,384,329,285,50,6,328,0,0
+holdout/quantity,precision,small,compact,384,334,334,0,0,384,1,0
+holdout/quantity,precision,small,inter,384,334,330,17,13,354,1,1
+holdout/quantity,precision,small,arial,384,334,329,25,20,339,1,1
+holdout/quantity,precision,large,compact,384,326,326,1,1,382,0,0
+holdout/quantity,precision,large,inter,384,326,310,26,10,348,0,0
+holdout/quantity,precision,large,arial,384,326,285,47,6,331,0,0
+holdout/quantity,lead,small,compact,384,334,334,0,0,384,1,0
+holdout/quantity,lead,small,inter,384,334,330,17,13,354,1,1
+holdout/quantity,lead,small,arial,384,334,329,25,20,339,1,1
+holdout/quantity,lead,large,compact,384,328,326,2,0,382,0,0
+holdout/quantity,lead,large,inter,384,328,310,28,10,346,0,0
+holdout/quantity,lead,large,arial,384,328,285,49,6,329,0,0
+holdout/quantity,inter,small,compact,384,330,334,13,17,354,0,0
+holdout/quantity,inter,small,inter,384,330,330,0,0,384,0,0
+holdout/quantity,inter,small,arial,384,330,329,19,18,347,0,0
+holdout/quantity,inter,large,compact,384,310,326,10,26,348,0,0
+holdout/quantity,inter,large,inter,384,310,310,0,0,384,0,0
+holdout/quantity,inter,large,arial,384,310,285,42,17,325,0,0
+holdout/quantity,arial,small,compact,384,329,334,20,25,339,1,1
+holdout/quantity,arial,small,inter,384,329,330,18,19,347,1,1
+holdout/quantity,arial,small,arial,384,329,329,0,0,384,1,0
+holdout/quantity,arial,large,compact,384,285,326,6,47,331,0,0
+holdout/quantity,arial,large,inter,384,285,310,17,42,325,0,0
+holdout/quantity,arial,large,arial,384,285,285,0,0,384,0,0
+holdout/quantity,decimal,small,compact,384,333,334,20,21,343,0,0
+holdout/quantity,decimal,small,inter,384,333,330,21,18,345,0,0
+holdout/quantity,decimal,small,arial,384,333,329,23,19,342,0,0
+holdout/quantity,decimal,large,compact,384,324,326,21,23,340,0,0
+holdout/quantity,decimal,large,inter,384,324,310,34,20,330,0,0
+holdout/quantity,decimal,large,arial,384,324,285,44,5,335,0,0
+holdout/quantity,pair,small,compact,384,337,334,6,3,375,0,0
+holdout/quantity,pair,small,inter,384,337,330,19,12,353,0,0
+holdout/quantity,pair,small,arial,384,337,329,23,15,346,0,0
+holdout/quantity,pair,large,compact,384,327,326,6,5,373,0,0
+holdout/quantity,pair,large,inter,384,327,310,28,11,345,0,0
+holdout/quantity,pair,large,arial,384,327,285,51,9,324,0,0
+holdout/quantity,inset,small,compact,384,336,334,4,2,378,1,0
+holdout/quantity,inset,small,inter,384,336,330,18,12,354,1,1
+holdout/quantity,inset,small,arial,384,336,329,26,19,339,1,1
+holdout/quantity,inset,large,compact,384,330,326,4,0,380,0,0
+holdout/quantity,inset,large,inter,384,330,310,29,9,346,0,0
+holdout/quantity,inset,large,arial,384,330,285,51,6,327,0,0
+holdout/quantity,contour,small,compact,384,334,334,8,8,368,1,0
+holdout/quantity,contour,small,inter,384,334,330,18,14,352,1,1
+holdout/quantity,contour,small,arial,384,334,329,24,19,341,1,1
+holdout/quantity,contour,large,compact,384,318,326,14,22,348,0,0
+holdout/quantity,contour,large,inter,384,318,310,27,19,338,0,0
+holdout/quantity,contour,large,arial,384,318,285,47,14,323,0,0
+holdout/quantity,research,small,compact,384,333,334,10,11,363,5,4
+holdout/quantity,research,small,inter,384,333,330,20,17,347,5,5
+holdout/quantity,research,small,arial,384,333,329,28,24,332,5,5
+holdout/quantity,research,large,compact,384,337,326,19,8,357,0,0
+holdout/quantity,research,large,inter,384,337,310,38,11,335,0,0
+holdout/quantity,research,large,arial,384,337,285,61,9,314,0,0
+holdout/rate,compact,small,compact,384,304,304,0,0,384,0,0
+holdout/rate,compact,small,inter,384,304,298,12,6,366,0,0
+holdout/rate,compact,small,arial,384,304,282,27,5,352,0,0
+holdout/rate,compact,large,compact,384,336,336,0,0,384,0,0
+holdout/rate,compact,large,inter,384,336,331,18,13,353,0,0
+holdout/rate,compact,large,arial,384,336,317,33,14,337,0,0
+holdout/rate,challenger,small,compact,384,302,304,0,2,382,0,0
+holdout/rate,challenger,small,inter,384,302,298,11,7,366,0,0
+holdout/rate,challenger,small,arial,384,302,282,26,6,352,0,0
+holdout/rate,challenger,large,compact,384,335,336,1,2,381,0,0
+holdout/rate,challenger,large,inter,384,335,331,16,12,356,0,0
+holdout/rate,challenger,large,arial,384,335,317,31,13,340,0,0
+holdout/rate,precision,small,compact,384,304,304,0,0,384,0,0
+holdout/rate,precision,small,inter,384,304,298,12,6,366,0,0
+holdout/rate,precision,small,arial,384,304,282,27,5,352,0,0
+holdout/rate,precision,large,compact,384,336,336,0,0,384,0,0
+holdout/rate,precision,large,inter,384,336,331,18,13,353,0,0
+holdout/rate,precision,large,arial,384,336,317,33,14,337,0,0
+holdout/rate,lead,small,compact,384,304,304,0,0,384,0,0
+holdout/rate,lead,small,inter,384,304,298,12,6,366,0,0
+holdout/rate,lead,small,arial,384,304,282,27,5,352,0,0
+holdout/rate,lead,large,compact,384,336,336,0,0,384,0,0
+holdout/rate,lead,large,inter,384,336,331,18,13,353,0,0
+holdout/rate,lead,large,arial,384,336,317,33,14,337,0,0
+holdout/rate,inter,small,compact,384,298,304,6,12,366,0,0
+holdout/rate,inter,small,inter,384,298,298,0,0,384,0,0
+holdout/rate,inter,small,arial,384,298,282,23,7,354,0,0
+holdout/rate,inter,large,compact,384,331,336,13,18,353,0,0
+holdout/rate,inter,large,inter,384,331,331,0,0,384,0,0
+holdout/rate,inter,large,arial,384,331,317,27,13,344,0,0
+holdout/rate,arial,small,compact,384,282,304,5,27,352,0,0
+holdout/rate,arial,small,inter,384,282,298,7,23,354,0,0
+holdout/rate,arial,small,arial,384,282,282,0,0,384,0,0
+holdout/rate,arial,large,compact,384,317,336,14,33,337,0,0
+holdout/rate,arial,large,inter,384,317,331,13,27,344,0,0
+holdout/rate,arial,large,arial,384,317,317,0,0,384,0,0
+holdout/rate,decimal,small,compact,384,291,304,9,22,353,0,0
+holdout/rate,decimal,small,inter,384,291,298,15,22,347,0,0
+holdout/rate,decimal,small,arial,384,291,282,22,13,349,0,0
+holdout/rate,decimal,large,compact,384,327,336,12,21,351,0,0
+holdout/rate,decimal,large,inter,384,327,331,16,20,348,0,0
+holdout/rate,decimal,large,arial,384,327,317,27,17,340,0,0
+holdout/rate,pair,small,compact,384,300,304,2,6,376,0,0
+holdout/rate,pair,small,inter,384,300,298,12,10,362,0,0
+holdout/rate,pair,small,arial,384,300,282,25,7,352,0,0
+holdout/rate,pair,large,compact,384,338,336,4,2,378,0,0
+holdout/rate,pair,large,inter,384,338,331,18,11,355,0,0
+holdout/rate,pair,large,arial,384,338,317,34,13,337,0,0
+holdout/rate,inset,small,compact,384,302,304,0,2,382,0,0
+holdout/rate,inset,small,inter,384,302,298,11,7,366,0,0
+holdout/rate,inset,small,arial,384,302,282,26,6,352,0,0
+holdout/rate,inset,large,compact,384,335,336,1,2,381,0,0
+holdout/rate,inset,large,inter,384,335,331,16,12,356,0,0
+holdout/rate,inset,large,arial,384,335,317,31,13,340,0,0
+holdout/rate,contour,small,compact,384,320,304,19,3,362,0,0
+holdout/rate,contour,small,inter,384,320,298,26,4,354,0,0
+holdout/rate,contour,small,arial,384,320,282,42,4,338,0,0
+holdout/rate,contour,large,compact,384,348,336,19,7,358,0,0
+holdout/rate,contour,large,inter,384,348,331,25,8,351,0,0
+holdout/rate,contour,large,arial,384,348,317,39,8,337,0,0
+holdout/rate,research,small,compact,384,312,304,17,9,358,1,1
+holdout/rate,research,small,inter,384,312,298,23,9,352,1,1
+holdout/rate,research,small,arial,384,312,282,35,5,344,1,1
+holdout/rate,research,large,compact,384,342,336,13,7,364,0,0
+holdout/rate,research,large,inter,384,342,331,22,11,351,0,0
+holdout/rate,research,large,arial,384,342,317,38,13,333,0,0
+holdout/precision changed,compact,small,compact,123,95,95,0,0,123,0,0
+holdout/precision changed,compact,small,inter,123,95,98,3,6,114,0,0
+holdout/precision changed,compact,small,arial,123,95,98,6,9,108,0,0
+holdout/precision changed,compact,large,compact,123,103,103,0,0,123,0,0
+holdout/precision changed,compact,large,inter,123,103,94,10,1,112,0,0
+holdout/precision changed,compact,large,arial,123,103,91,13,1,109,0,0
+holdout/precision changed,challenger,small,compact,123,99,95,4,0,119,0,0
+holdout/precision changed,challenger,small,inter,123,99,98,4,3,116,0,0
+holdout/precision changed,challenger,small,arial,123,99,98,8,7,108,0,0
+holdout/precision changed,challenger,large,compact,123,105,103,2,0,121,0,0
+holdout/precision changed,challenger,large,inter,123,105,94,11,0,112,0,0
+holdout/precision changed,challenger,large,arial,123,105,91,14,0,109,0,0
+holdout/precision changed,precision,small,compact,123,96,95,1,0,122,0,0
+holdout/precision changed,precision,small,inter,123,96,98,3,5,115,0,0
+holdout/precision changed,precision,small,arial,123,96,98,7,9,107,0,0
+holdout/precision changed,precision,large,compact,123,103,103,1,1,121,0,0
+holdout/precision changed,precision,large,inter,123,103,94,10,1,112,0,0
+holdout/precision changed,precision,large,arial,123,103,91,13,1,109,0,0
+holdout/precision changed,lead,small,compact,123,95,95,0,0,123,0,0
+holdout/precision changed,lead,small,inter,123,95,98,3,6,114,0,0
+holdout/precision changed,lead,small,arial,123,95,98,6,9,108,0,0
+holdout/precision changed,lead,large,compact,123,104,103,1,0,122,0,0
+holdout/precision changed,lead,large,inter,123,104,94,11,1,111,0,0
+holdout/precision changed,lead,large,arial,123,104,91,14,1,108,0,0
+holdout/precision changed,inter,small,compact,123,98,95,6,3,114,0,0
+holdout/precision changed,inter,small,inter,123,98,98,0,0,123,0,0
+holdout/precision changed,inter,small,arial,123,98,98,7,7,109,0,0
+holdout/precision changed,inter,large,compact,123,94,103,1,10,112,0,0
+holdout/precision changed,inter,large,inter,123,94,94,0,0,123,0,0
+holdout/precision changed,inter,large,arial,123,94,91,6,3,114,0,0
+holdout/precision changed,arial,small,compact,123,98,95,9,6,108,0,0
+holdout/precision changed,arial,small,inter,123,98,98,7,7,109,0,0
+holdout/precision changed,arial,small,arial,123,98,98,0,0,123,0,0
+holdout/precision changed,arial,large,compact,123,91,103,1,13,109,0,0
+holdout/precision changed,arial,large,inter,123,91,94,3,6,114,0,0
+holdout/precision changed,arial,large,arial,123,91,91,0,0,123,0,0
+holdout/precision changed,decimal,small,compact,123,97,95,8,6,109,0,0
+holdout/precision changed,decimal,small,inter,123,97,98,5,6,112,0,0
+holdout/precision changed,decimal,small,arial,123,97,98,4,5,114,0,0
+holdout/precision changed,decimal,large,compact,123,95,103,3,11,109,0,0
+holdout/precision changed,decimal,large,inter,123,95,94,6,5,112,0,0
+holdout/precision changed,decimal,large,arial,123,95,91,6,2,115,0,0
+holdout/precision changed,pair,small,compact,123,98,95,7,4,112,0,0
+holdout/precision changed,pair,small,inter,123,98,98,4,4,115,0,0
+holdout/precision changed,pair,small,arial,123,98,98,7,7,109,0,0
+holdout/precision changed,pair,large,compact,123,102,103,5,6,112,0,0
+holdout/precision changed,pair,large,inter,123,102,94,9,1,113,0,0
+holdout/precision changed,pair,large,arial,123,102,91,13,2,108,0,0
+holdout/precision changed,inset,small,compact,123,99,95,4,0,119,0,0
+holdout/precision changed,inset,small,inter,123,99,98,4,3,116,0,0
+holdout/precision changed,inset,small,arial,123,99,98,8,7,108,0,0
+holdout/precision changed,inset,large,compact,123,105,103,3,1,119,0,0
+holdout/precision changed,inset,large,inter,123,105,94,12,1,110,0,0
+holdout/precision changed,inset,large,arial,123,105,91,14,0,109,0,0
+holdout/precision changed,contour,small,compact,123,97,95,3,1,119,0,0
+holdout/precision changed,contour,small,inter,123,97,98,4,5,114,0,0
+holdout/precision changed,contour,small,arial,123,97,98,7,8,108,0,0
+holdout/precision changed,contour,large,compact,123,99,103,2,6,115,0,0
+holdout/precision changed,contour,large,inter,123,99,94,6,1,116,0,0
+holdout/precision changed,contour,large,arial,123,99,91,10,2,111,0,0
+holdout/precision changed,research,small,compact,123,93,95,4,6,113,2,2
+holdout/precision changed,research,small,inter,123,93,98,2,7,114,2,2
+holdout/precision changed,research,small,arial,123,93,98,6,11,106,2,2
+holdout/precision changed,research,large,compact,123,105,103,5,3,115,0,0
+holdout/precision changed,research,large,inter,123,105,94,12,1,110,0,0
+holdout/precision changed,research,large,arial,123,105,91,15,1,107,0,0
+holdout/challenger changed,compact,small,compact,360,290,290,0,0,360,4,0
+holdout/challenger changed,compact,small,inter,360,290,293,15,18,327,4,4
+holdout/challenger changed,compact,small,arial,360,290,291,25,26,309,4,4
+holdout/challenger changed,compact,large,compact,360,293,293,0,0,360,1,0
+holdout/challenger changed,compact,large,inter,360,293,293,15,15,330,1,0
+holdout/challenger changed,compact,large,arial,360,293,269,30,6,324,1,1
+holdout/challenger changed,challenger,small,compact,360,296,290,9,3,348,2,0
+holdout/challenger changed,challenger,small,inter,360,296,293,18,15,327,2,2
+holdout/challenger changed,challenger,small,arial,360,296,291,28,23,309,2,2
+holdout/challenger changed,challenger,large,compact,360,299,293,9,3,348,1,0
+holdout/challenger changed,challenger,large,inter,360,299,293,16,10,334,1,0
+holdout/challenger changed,challenger,large,arial,360,299,269,34,4,322,1,1
+holdout/challenger changed,precision,small,compact,360,291,290,1,0,359,4,0
+holdout/challenger changed,precision,small,inter,360,291,293,15,17,328,4,4
+holdout/challenger changed,precision,small,arial,360,291,291,26,26,308,4,4
+holdout/challenger changed,precision,large,compact,360,293,293,1,1,358,1,0
+holdout/challenger changed,precision,large,inter,360,293,293,15,15,330,1,0
+holdout/challenger changed,precision,large,arial,360,293,269,30,6,324,1,1
+holdout/challenger changed,lead,small,compact,360,289,290,0,1,359,4,0
+holdout/challenger changed,lead,small,inter,360,289,293,15,19,326,4,4
+holdout/challenger changed,lead,small,arial,360,289,291,25,27,308,4,4
+holdout/challenger changed,lead,large,compact,360,294,293,2,1,357,1,0
+holdout/challenger changed,lead,large,inter,360,294,293,17,16,327,1,0
+holdout/challenger changed,lead,large,arial,360,294,269,32,7,321,1,1
+holdout/challenger changed,inter,small,compact,360,293,290,18,15,327,1,1
+holdout/challenger changed,inter,small,inter,360,293,293,0,0,360,1,0
+holdout/challenger changed,inter,small,arial,360,293,291,23,21,316,1,1
+holdout/challenger changed,inter,large,compact,360,293,293,15,15,330,1,0
+holdout/challenger changed,inter,large,inter,360,293,293,0,0,360,1,0
+holdout/challenger changed,inter,large,arial,360,293,269,31,7,322,1,1
+holdout/challenger changed,arial,small,compact,360,291,290,26,25,309,0,0
+holdout/challenger changed,arial,small,inter,360,291,293,21,23,316,0,0
+holdout/challenger changed,arial,small,arial,360,291,291,0,0,360,0,0
+holdout/challenger changed,arial,large,compact,360,269,293,6,30,324,0,0
+holdout/challenger changed,arial,large,inter,360,269,293,7,31,322,0,0
+holdout/challenger changed,arial,large,arial,360,269,269,0,0,360,0,0
+holdout/challenger changed,decimal,small,compact,360,303,290,29,16,315,0,0
+holdout/challenger changed,decimal,small,inter,360,303,293,24,14,322,0,0
+holdout/challenger changed,decimal,small,arial,360,303,291,26,14,320,0,0
+holdout/challenger changed,decimal,large,compact,360,298,293,21,16,323,0,0
+holdout/challenger changed,decimal,large,inter,360,298,293,20,15,325,0,0
+holdout/challenger changed,decimal,large,arial,360,298,269,31,2,327,0,0
+holdout/challenger changed,pair,small,compact,360,298,290,24,16,320,0,0
+holdout/challenger changed,pair,small,inter,360,298,293,20,15,325,0,0
+holdout/challenger changed,pair,small,arial,360,298,291,25,18,317,0,0
+holdout/challenger changed,pair,large,compact,360,302,293,23,14,323,0,0
+holdout/challenger changed,pair,large,inter,360,302,293,21,12,327,0,0
+holdout/challenger changed,pair,large,arial,360,302,269,38,5,317,0,0
+holdout/challenger changed,inset,small,compact,360,290,290,6,6,348,3,1
+holdout/challenger changed,inset,small,inter,360,290,293,15,18,327,3,2
+holdout/challenger changed,inset,small,arial,360,290,291,26,27,307,3,3
+holdout/challenger changed,inset,large,compact,360,297,293,9,5,346,1,0
+holdout/challenger changed,inset,large,inter,360,297,293,17,13,330,1,0
+holdout/challenger changed,inset,large,arial,360,297,269,31,3,326,1,1
+holdout/challenger changed,contour,small,compact,360,294,290,10,6,344,4,0
+holdout/challenger changed,contour,small,inter,360,294,293,18,17,325,4,4
+holdout/challenger changed,contour,small,arial,360,294,291,27,24,309,4,4
+holdout/challenger changed,contour,large,compact,360,297,293,16,12,332,0,0
+holdout/challenger changed,contour,large,inter,360,297,293,18,14,328,0,0
+holdout/challenger changed,contour,large,arial,360,297,269,34,6,320,0,0
+holdout/challenger changed,research,small,compact,360,278,290,8,20,332,11,7
+holdout/challenger changed,research,small,inter,360,278,293,11,26,323,11,11
+holdout/challenger changed,research,small,arial,360,278,291,21,34,305,11,11
+holdout/challenger changed,research,large,compact,360,296,293,18,15,327,2,2
+holdout/challenger changed,research,large,inter,360,296,293,23,20,317,2,2
+holdout/challenger changed,research,large,arial,360,296,269,39,12,309,2,2
+holdout/lead changed,compact,small,compact,264,215,215,0,0,264,4,0
+holdout/lead changed,compact,small,inter,264,215,215,14,14,236,4,4
+holdout/lead changed,compact,small,arial,264,215,213,21,19,224,4,4
+holdout/lead changed,compact,large,compact,264,211,211,0,0,264,1,0
+holdout/lead changed,compact,large,inter,264,211,216,9,14,241,1,0
+holdout/lead changed,compact,large,arial,264,211,195,22,6,236,1,1
+holdout/lead changed,challenger,small,compact,264,219,215,7,3,254,2,0
+holdout/lead changed,challenger,small,inter,264,219,215,16,12,236,2,2
+holdout/lead changed,challenger,small,arial,264,219,213,23,17,224,2,2
+holdout/lead changed,challenger,large,compact,264,216,211,8,3,253,1,0
+holdout/lead changed,challenger,large,inter,264,216,216,9,9,246,1,0
+holdout/lead changed,challenger,large,arial,264,216,195,25,4,235,1,1
+holdout/lead changed,precision,small,compact,264,215,215,0,0,264,4,0
+holdout/lead changed,precision,small,inter,264,215,215,14,14,236,4,4
+holdout/lead changed,precision,small,arial,264,215,213,21,19,224,4,4
+holdout/lead changed,precision,large,compact,264,212,211,1,0,263,1,0
+holdout/lead changed,precision,large,inter,264,212,216,10,14,240,1,0
+holdout/lead changed,precision,large,arial,264,212,195,23,6,235,1,1
+holdout/lead changed,lead,small,compact,264,214,215,0,1,263,4,0
+holdout/lead changed,lead,small,inter,264,214,215,14,15,235,4,4
+holdout/lead changed,lead,small,arial,264,214,213,21,20,223,4,4
+holdout/lead changed,lead,large,compact,264,212,211,2,1,261,1,0
+holdout/lead changed,lead,large,inter,264,212,216,11,15,238,1,0
+holdout/lead changed,lead,large,arial,264,212,195,24,7,233,1,1
+holdout/lead changed,inter,small,compact,264,215,215,14,14,236,1,1
+holdout/lead changed,inter,small,inter,264,215,215,0,0,264,1,0
+holdout/lead changed,inter,small,arial,264,215,213,17,15,232,1,1
+holdout/lead changed,inter,large,compact,264,216,211,14,9,241,1,0
+holdout/lead changed,inter,large,inter,264,216,216,0,0,264,1,0
+holdout/lead changed,inter,large,arial,264,216,195,26,5,233,1,1
+holdout/lead changed,arial,small,compact,264,213,215,19,21,224,0,0
+holdout/lead changed,arial,small,inter,264,213,215,15,17,232,0,0
+holdout/lead changed,arial,small,arial,264,213,213,0,0,264,0,0
+holdout/lead changed,arial,large,compact,264,195,211,6,22,236,0,0
+holdout/lead changed,arial,large,inter,264,195,216,5,26,233,0,0
+holdout/lead changed,arial,large,arial,264,195,195,0,0,264,0,0
+holdout/lead changed,decimal,small,compact,264,223,215,21,13,230,0,0
+holdout/lead changed,decimal,small,inter,264,223,215,17,9,238,0,0
+holdout/lead changed,decimal,small,arial,264,223,213,20,10,234,0,0
+holdout/lead changed,decimal,large,compact,264,217,211,18,12,234,0,0
+holdout/lead changed,decimal,large,inter,264,217,216,14,13,237,0,0
+holdout/lead changed,decimal,large,arial,264,217,195,24,2,238,0,0
+holdout/lead changed,pair,small,compact,264,219,215,18,14,232,0,0
+holdout/lead changed,pair,small,inter,264,219,215,15,11,238,0,0
+holdout/lead changed,pair,small,arial,264,219,213,18,12,234,0,0
+holdout/lead changed,pair,large,compact,264,220,211,20,11,233,0,0
+holdout/lead changed,pair,large,inter,264,220,216,15,11,238,0,0
+holdout/lead changed,pair,large,arial,264,220,195,28,3,233,0,0
+holdout/lead changed,inset,small,compact,264,212,215,3,6,255,3,1
+holdout/lead changed,inset,small,inter,264,212,215,13,16,235,3,2
+holdout/lead changed,inset,small,arial,264,212,213,20,21,223,3,3
+holdout/lead changed,inset,large,compact,264,214,211,7,4,253,1,0
+holdout/lead changed,inset,large,inter,264,214,216,9,11,244,1,0
+holdout/lead changed,inset,large,arial,264,214,195,22,3,239,1,1
+holdout/lead changed,contour,small,compact,264,218,215,8,5,251,4,0
+holdout/lead changed,contour,small,inter,264,218,215,16,13,235,4,4
+holdout/lead changed,contour,small,arial,264,218,213,22,17,225,4,4
+holdout/lead changed,contour,large,compact,264,214,211,13,10,241,0,0
+holdout/lead changed,contour,large,inter,264,214,216,12,14,238,0,0
+holdout/lead changed,contour,large,arial,264,214,195,25,6,233,0,0
+holdout/lead changed,research,small,compact,264,205,215,6,16,242,9,5
+holdout/lead changed,research,small,inter,264,205,215,11,21,232,9,9
+holdout/lead changed,research,small,arial,264,205,213,18,26,220,9,9
+holdout/lead changed,research,large,compact,264,211,211,15,15,234,1,1
+holdout/lead changed,research,large,inter,264,211,216,15,20,229,1,1
+holdout/lead changed,research,large,arial,264,211,195,28,12,224,1,1
