@@ -14,12 +14,12 @@ with sync_playwright() as pw:
     p = b.new_page(viewport={"width": 1270, "height": 920}, device_scale_factor=1.5)
     p.on("pageerror", lambda e: print(e))
     p.set_default_timeout(12000)
-    assert p.goto(base).ok
+    assert p.goto(base + "compact-study/").ok
     p.wait_for_selector("article")
     p.evaluate("document.fonts.ready")
     p.locator(".play").screenshot(path=out / "biopsy.png")
     for name, text in [("dose", "6 IU"), ("kit", "Kit 52I8"), ("batch", "Batch 34B7")]:
-        p.goto(base + "?q=" + quote(text) + "#cases")
+        p.goto(base + "compact-study/?q=" + quote(text) + "#cases")
         p.wait_for_function("document.querySelectorAll('article').length===4")
         item = p.locator("article").nth(1)
         item.scroll_into_view_if_needed()

@@ -11,7 +11,7 @@ import {
   TableBody,
 } from "../generated/base/table";
 import { Choice } from "../choice";
-const root = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/";
+import crops from "../generated/reads.json";
 const models = { small: "Qwen 0.8B", large: "Qwen 2B" };
 const fonts = {
   hippocratic: "Compact",
@@ -217,7 +217,7 @@ function Extraction({ row, view, font }) {
     <div className="extraction">
       <div className="crop-label">Model input · {view.label}</div>
       <img
-        src={root + "reads/" + field.image}
+        src={crops[field.image]}
         alt={
           (fonts[font] || fallbackName) +
           " isolated model field at " +

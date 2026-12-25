@@ -1,6 +1,6 @@
 # Hippocratic
 
-**Can changing the shape of a letter help a reader catch a clinical detail at a glance?** Hippocratic is an open typeface experiment built on Inter. Try two designs, inspect every machine reading and trace the cases back to their sources.
+**Can changing the shape of a letter help a reader catch a clinical detail at a glance?** Hippocratic is an open typeface experiment built on Inter. Compare eleven fonts, inspect every machine reading and trace the cases back to their sources.
 
 [**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Decimal study](https://mrmps.github.io/hippocratic-research/decimals/) · [Clinical cases](https://mrmps.github.io/hippocratic-research/readings/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
 
@@ -9,6 +9,86 @@
 An interventional radiology fellow reported reading a CT direction marker as the digit **1**. A biopsy site was almost marked 10 cm away. In this illustration, `I85` reconstructs the coordinate from the account. The [FDA report](https://api.fda.gov/device/event.json?search=mdr_report_key:5292436) describes the confusion, without identifying the typeface. The image above is a new rendering.
 
 > **Research preview.** The reported gains are in machine transcription. We have no evidence yet that clinicians read faster, make fewer errors or achieve better patient outcomes with these fonts. Do not use these examples as clinical instructions.
+
+## One comparison, two matched panels
+
+[**Compare the eleven fonts**](https://mrmps.github.io/hippocratic-research/) · [Paired scores](public/paired.csv) · [Every loss against Compact](public/regressions.csv) · [Numeric checks](public/numeric-audit.csv) · [All crops and transcripts](public/shared.json)
+
+Every font faces the same 4,096 distinct strings across a [development panel](benchmark/shared_panel.json) and a [confirmation panel](benchmark/shared_hold.json), sampled from six groups of numeric clinical writing. The table starts with 21 previously reported fields at two sizes, excluded from the fresh scores. The surrounding devices, charts and labels illustrate the setting. Both readers saw only the isolated field. Choose **Outcome** then **Losses vs Compact** to inspect newly missed readings. All examples share one continuous scroll. The browser loads a single bundle of field crops and draws only nearby rows.
+
+![Hippocratic comparison with reconstructed meter, isolated crops and both readers](docs/comparison.png)
+
+### Confirmation results
+
+**Keep Compact as the reference.** Decimal scored highest but lost 152 readings that Compact got right. Focus recovered 18 and lost six, including `1.44 mL/h` read as `1.44 mL/min`. Precision recorded two gains and one loss, all in spacing or capitalization. Lead corrected two spaces but lost two numeric readings. The models returned `1,67 mmol/L` for `1.67 mmol/L` and `l76` for `1.76`. No challenger cleared the zero-loss requirement.
+
+Each model read 2,048 fields. The combined percentage counts 4,096 answers. The last column counts outputs matching the proposed confusion, including errors shared with Compact.
+
+| Font | 0.8B exact | 2B exact | Combined | Gains | Losses | Listed alternative |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Compact | 1658 | 1754 | 3,412 (83.30%) | 0 | 0 | 29 |
+| Decimal | 1688 | 1759 | 3,447 (84.16%) | 187 | 152 | 10 |
+| Inter | 1629 | 1695 | 3,324 (81.15%) | 105 | 193 | 64 |
+| Arial | 1562 | 1572 | 3,134 (76.51%) | 140 | 418 | 120 |
+| Focus | 1664 | 1760 | 3,424 (83.59%) | 18 | 6 | 27 |
+| Precision | 1659 | 1754 | 3,413 (83.33%) | 2 | 1 | 29 |
+| Lead | 1657 | 1755 | 3,412 (83.30%) | 2 | 2 | 29 |
+| Pair | 1666 | 1763 | 3,429 (83.72%) | 47 | 30 | 24 |
+| Inset | 1658 | 1758 | 3,416 (83.40%) | 15 | 11 | 28 |
+| Research | 1649 | 1786 | 3,435 (83.86%) | 140 | 117 | 46 |
+| Contour S3 | 1685 | 1755 | 3,440 (83.98%) | 130 | 102 | 26 |
+
+**Almost all separation came from severe blur at small sizes.** Each row below has 1,024 answers per font. At 12px every font was perfect on these synthetic strings. On the separate 21 reported examples at two sizes, Compact scored 58/84, Decimal 61/84, Inter 56/84 and Arial 53/84. Pair gained two with zero losses there but lost 30 on confirmation.
+
+| Size | Compact | Decimal | Focus | Precision | Lead | Inter | Arial |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 7px | 457 | 473 | 463 | 457 | 457 | 371 | 260 |
+| 8px | 910 | 928 | 916 | 911 | 910 | 909 | 835 |
+| 10px | 1021 | 1022 | 1021 | 1021 | 1021 | 1020 | 1015 |
+| 12px | 1024 | 1024 | 1024 | 1024 | 1024 | 1024 | 1024 |
+
+Across all 91,036 font and reader comparisons, we replayed all 2,236 losses against Compact. 2,156 recurred. The primary results retain the rest. Precision's three gains and zero losses on the first panel were all restored spaces before `mL/h`. On four extra offsets of those affected first-panel fields, Precision lost nine reads, including `31.1` becoming `311`.
+On the extra confirmation offsets, Precision gained 7 exact reads and lost 7 across 984 affected readings.
+On the extra confirmation offsets, Lead gained 10 exact reads and lost 12 across 2,112 affected readings.
+
+### How to interpret a win
+
+Each field has one preassigned size, blur, offset and noise seed, shared across fonts. Each panel has 512 fields at each of 7, 8, 10 and 12 pixels. The two smallest sizes deliberately stress the models. Changing advances changes the raster width and can also change the noise realization. We oversampled decimal strings including `1.`. The leading-dot strings are intentional stress examples. This distribution is artificial. It cannot estimate the frequency of errors in practice.
+
+Each cell contributes one exact transcription per reader after trimming outer whitespace. A gain is a correct answer where Compact was wrong. A loss is a miss where Compact was correct. Errors in case or spacing count, as do blanks and unrelated answers. We include every loss and flag accidental matches to a listed alternative separately. Equal pixels reuse one prediction. We rerendered and hashed every crop, then repeated both sides of each loss in reverse input order with batches of 48 instead of 96. Replay never overrides a primary result. The CSV escapes spreadsheet formula prefixes with a leading apostrophe. JSON preserves raw responses.
+
+**A hidden regression.** Find `1.1 g` at 7px on confirmation (seed 2000774). Qwen 2B returned `1.1` in Compact, `1.7` in Precision and Lead, and `1.3g` in Decimal. All four failed exact match. Only Compact kept the number. Each result repeated.
+
+The numeric audit also examines the leading signed number, including decimal punctuation, while ignoring the rest of the line. It covers all numeric regressions, even when the baseline already missed the unit, plus the Precision and Lead interventions and four additional offsets of each affected field. Phase zero is the primary comparison. Later phases vary both subpixel position and noise and count as sensitivity checks only. The numeric check does not assess whether the unit, context or clinical interpretation is correct.
+
+### Candidate selection
+
+We used 12 processes to search 1,166 fixed-width designs. Tesseract screened 34,980 development views and 5,000 additional checks. Each Tesseract miss cost one point, plus three for losing a correct baseline read and four for missing at 10px regular or 11px bold. Dropping the period cost four more. The search added 0.025 times the sum of squared parameter changes normalized by their axis maxima. This discourages large outline changes. We did not run a blinded aesthetic study.
+
+We compared seven finalists with Compact using two Qwen3.5 readers, expanded to 96 parameter vectors through mutation, crossover and small changes near the original, and fixed two designs using only older development strings. The development loss first favors gaining at least one read on each model, then minimizes new losses and newly dropped dots. Remaining ties favor more gains and smaller parameter changes. Neither of the two new panels informed those choices. [Development scores and parameters](public/shared.json) accompany the results.
+
+On a 2,048-unit em, [Focus](public/focus/400.ttf) moves the stem of the 1 left 32 units and the following period right and up by 32 units before a fractional digit. [Precision](public/focus/precision-400.ttf) uses the same design space, scored only on fields with a single fractional digit, and restricts substitution to those contexts. OpenType contextual alternates must be enabled. The BASIC benchmark applies the substitution explicitly. Native kerning, shaping and fallback vary by application. Only regular weight was measured on this panel. The extra weights are development artifacts.
+
+We used the BF16 checkpoints of Qwen3.5 0.8B and 2B with deterministic decoding, isolated input crops and the same transcription prompt for every font. Both belong to one model family. Previous panels below used 4-bit MLX checkpoints. Compare within each experiment. No accuracy here is a human outcome.
+
+### Replay the shared study
+
+For a CPU-only check run `python benchmark/shared_report.py` from the project root with Pillow installed. It checks the released crops against their hashes, matches all loss records to the transcripts and regenerates the score table. To regenerate inference use the local macOS rendering prerequisites below plus a configured Modal environment for the pinned checkpoints. This uses paid GPU compute, up to eight H100 workers per model. Run in a clean checkout. Use a Pillow build without libraqm, local Tesseract with English data, Arial and the Modal CLI. The first three Python commands prepare local files.
+
+```sh
+export TRIAL=compact OMP_THREAD_LIMIT=1
+python benchmark/shared_run.py render
+python benchmark/shared_climb.py
+python benchmark/shared_select.py start
+modal run benchmark/shared_modal.py::prepare
+modal run benchmark/shared_modal.py::run
+modal run benchmark/shared_modal.py::run --source additional
+python benchmark/shared_select.py mutate
+modal run benchmark/shared_modal.py::finish --python "$(command -v python)"
+python benchmark/shared_learn.py render
+modal run benchmark/shared_modal.py::confirm --python "$(command -v python)"
+python benchmark/shared_report.py
+```
 
 ## Why Arial read 1.8 more often
 
@@ -165,19 +245,19 @@ We searched public case series, inquiry records, safety bulletins and cached dev
 
 ### A documented confusion · 6 IU
 
-An [NHS report, chapter 3, case 6](https://www.nicpld.org/courses/fp/learning/assets/DHBuildingSaferNHSPatients.pdf) describes an insulin abbreviation read as 61 units. On the [12px reconstruction](https://mrmps.github.io/hippocratic-research/?q=6%20IU#cases), Tesseract returned `6 IU` for Compact and `61U` for Inter and Arial. Both Qwen models got all three right. Our strict scorer labels `61U` a miss because the alternative `61 U` includes a space.
+An [NHS report, chapter 3, case 6](https://www.nicpld.org/courses/fp/learning/assets/DHBuildingSaferNHSPatients.pdf) describes an insulin abbreviation read as 61 units. On the [12px reconstruction](https://mrmps.github.io/hippocratic-research/compact-study/?q=6%20IU#cases), Tesseract returned `6 IU` for Compact and `61U` for Inter and Arial. Both Qwen models got all three right. Our strict scorer labels `61U` a miss because the alternative `61 U` includes a space.
 
 ![Reconstructed 6 IU and raw transcriptions for three fonts](docs/dose.png)
 
 ### A win · Kit 52I8
 
-Both Qwen sizes read the capital I as a 1 in Inter and Arial. [Inspect all four sizes](https://mrmps.github.io/hippocratic-research/?q=Kit%2052I8#cases). This is a synthetic identifier.
+Both Qwen sizes read the capital I as a 1 in Inter and Arial. [Inspect all four sizes](https://mrmps.github.io/hippocratic-research/compact-study/?q=Kit%2052I8#cases). This is a synthetic identifier.
 
 ![The synthetic kit identifier is exact in Compact and misread by both Qwen models in Inter and Arial](docs/kit.png)
 
 ### A regression · Batch 34B7
 
-Tesseract returned `Batch 3487` in Compact at 12px. Inter and Arial preserved the B. [Inspect this synthetic example](https://mrmps.github.io/hippocratic-research/?q=Batch%2034B7#cases) or filter the full table to **Inter wins**.
+Tesseract returned `Batch 3487` in Compact at 12px. Inter and Arial preserved the B. [Inspect this synthetic example](https://mrmps.github.io/hippocratic-research/compact-study/?q=Batch%2034B7#cases) or filter the full table to **Inter wins**.
 
 ![Batch code with a B read as an 8 in Compact](docs/batch.png)
 
@@ -208,7 +288,7 @@ Neither trial reached the target of at least five points with a positive lower b
 
 Research increases the length of the arms on I, extends the flag of 1, enlarges the decimal point and adds tracking. We screened 345 designs. Its Tesseract readings included 28 exact substitutions into the predefined alternative against Inter's 23, all on identifiers. Three additional placements exceeded their allocated boxes.
 
-Compact used the first synthetic panel for development. We screened 178 designs with tighter spacing, adjusted B and 8, and gave each exact substitution four extra error points. On its own fresh panel, Compact recorded 30 such Tesseract substitutions against Inter's 31, and zero on Qwen against four. It fit all 582 previously valid scene placements. One excluded EHR placement still clips. Different panels prevent ranking the two candidates directly. Design constraints and visual inspection do not substitute for a professional type review.
+Compact used the first synthetic panel for development. We screened 178 designs with tighter spacing, adjusted B and 8, and gave each exact substitution four extra error points. On its own fresh panel, Compact recorded 30 such Tesseract substitutions against Inter's 31, and zero on Qwen against four. It fit all 582 previously valid scene placements. One excluded EHR placement still clips. These earlier panels cannot rank the two candidates directly. The shared comparison above uses matched inputs. Design constraints and visual inspection do not substitute for a professional type review.
 
 [Research results](public/summary.json) · [Compact results](public/compact/summary.json) · [Placement checks](public/compact/fit.json)
 
@@ -218,7 +298,7 @@ At 10px the exploratory Qwen check on Compact yielded 236/240 against 235/240 fo
 
 ## Inspect the study
 
-Run `npm ci` and `npm run dev`. Open [Compact](http://127.0.0.1:3421/) or [Research](http://127.0.0.1:3421/original/). Use `npm run build` for a standalone export in `out/` hosted at the root of a domain. The comparison uses the bundled fonts. The live Arial column uses locally available fonts. Pre-rendered Arial crops use macOS Arial. No Arial font files are distributed.
+Run `npm ci` and `npm run dev`. Open [the shared comparison](http://127.0.0.1:3421/), [Compact](http://127.0.0.1:3421/compact-study/) or [Research](http://127.0.0.1:3421/original/). Use `npm run build` for a standalone export in `out/` hosted at the root of a domain. The comparison uses the bundled fonts. The live Arial column uses locally available fonts. Pre-rendered Arial crops use macOS Arial. No Arial font files are distributed.
 
 Each results.json contains reader outputs, ground truth, alternatives and paths relative to its own trial directory. Scoring strips outer whitespace then requires an exact match. Blanks count as errors. The inputs are isolated crops, not full scenes. Tesseract 5.5.3 uses English single-line mode at 16, 12, 11 bold and 10 pixels with increasing blur. Qwen3.5 0.8B and 2B use 12px crops resized to fit a 256 × 64 canvas. The extra Compact 10px readings are exploratory, collected after the primary analysis and excluded from it.
 

@@ -125,7 +125,7 @@ function Score({ rows }) {
     </div>
   );
 }
-function Evidence({ items, base }) {
+function Evidence({ items, crops }) {
   const r = items[0];
   return (
     <article>
@@ -163,7 +163,7 @@ function Evidence({ items, base }) {
           {r[k + "Image"] && (
             <img
               loading="lazy"
-              src={base + r[k + "Image"]}
+              src={crops[r[k + "Image"].split("/").pop()]}
               alt={fonts[k] + " input for " + r.text}
             />
           )}
@@ -356,7 +356,7 @@ function Review({ data }) {
           <p>No matching readings. Reset the filters to see all views.</p>
         )}
         {groups.map(([key, items]) => (
-          <Evidence base={data.base} key={key} items={items} />
+          <Evidence crops={data.crops} key={key} items={items} />
         ))}
       </section>
     </>
@@ -372,10 +372,13 @@ export default function Trial({ compact = false }) {
       fetch(base + "/summary.json")
         .then((r) => r.json())
         .catch(() => null),
+      compact
+        ? import("./generated/compact-inputs.json")
+        : import("./generated/inputs.json"),
     ])
-      .then(([d, summary]) => {
+      .then(([d, summary, crops]) => {
         if (!d.rows?.length) throw Error();
-        setData({ ...d, summary, base, compact });
+        setData({ ...d, summary, base, compact, crops: crops.default });
       })
       .catch(() => setData(false));
   }, [base, compact]);
@@ -390,6 +393,7 @@ export default function Trial({ compact = false }) {
           Hippocratic
         </a>
         <nav>
+          <a href={root + "/"}>Comparison</a>
           <a href={root + "/readings/"}>Clinical cases</a>
           <a href={root + "/decimals/"}>Decimal study</a>
           <a href={root + "/library/"}>Library</a>
@@ -414,7 +418,7 @@ export default function Trial({ compact = false }) {
       </div>
       <div className="edition">
         <strong>{compact ? "Compact 0.501" : "Research 0.500"}</strong>
-        <a href={root + (compact ? "/original/" : "/")}>
+        <a href={root + (compact ? "/original/" : "/compact-study/")}>
           {compact ? "View the original trial" : "View the Compact trial"}
         </a>
       </div>

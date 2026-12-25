@@ -1,4 +1,5 @@
 "use client";
+import crops from "../generated/decimal.json";
 import { useState } from "react";
 import { Badge } from "../generated/base/badge";
 import { Button } from "../generated/base/button";
@@ -133,7 +134,7 @@ function Proof({ r, f, fonts }) {
       <img
         loading="lazy"
         alt={fonts[f] + " input"}
-        src={root + "decimal/" + data.crop + ".png"}
+        src={crops[data.crop + ".png"]}
       />
       {models.map((m, i) => {
         const good = data[m] === r.text;
@@ -172,7 +173,7 @@ function Gaps() {
                 <div key={d}>
                   <img
                     alt="1.8 under blur"
-                    src={root + "decimal/" + items[0].crop + ".png"}
+                    src={crops[items[0].crop + ".png"]}
                   />
                   <b>{d ? "Adjusted" : "Original"}</b>
                   {models.map((m, i) => (
@@ -239,6 +240,7 @@ export default function Decimals() {
           Hippocratic
         </a>
         <nav>
+          <a href={root}>Compare all fonts</a>
           <a href={root + "readings/"}>Clinical cases</a>
           <a href={root + "decimals.json"}>Raw results</a>
         </nav>

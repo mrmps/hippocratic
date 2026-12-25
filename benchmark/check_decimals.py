@@ -1,5 +1,6 @@
 """Check published table against the per-crop model records and save review images."""
 
+import base64
 import hashlib
 import json
 import sys
@@ -76,8 +77,15 @@ with sync_playwright() as pw:
                     for m in ["small", "large"]
                 ]
                 assert p.locator(".dc-list img").evaluate_all(
-                    "ns=>ns.map(n=>n.src.split('/').pop())"
-                ) == [r[f]["crop"] + ".png" for r in panel for f in fonts]
+                    "ns=>ns.map(n=>n.src)"
+                ) == [
+                    "data:image/png;base64,"
+                    + base64.b64encode(
+                        (Path("public/decimal") / (r[f]["crop"] + ".png")).read_bytes()
+                    ).decode()
+                    for r in panel
+                    for f in fonts
+                ]
                 if kind == "fresh":
                     choose("Show rows", "Decimal losses")
                     expected = sum(

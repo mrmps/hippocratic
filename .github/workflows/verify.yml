@@ -16,6 +16,7 @@ jobs:
           node-version: '22'
       - run: python -m pip install -r benchmark/requirements.txt
       - run: |
+          python benchmark/shared_report.py
           python benchmark/audit.py
           TRIAL=compact python benchmark/audit.py
           git diff --exit-code public

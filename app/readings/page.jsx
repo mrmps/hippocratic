@@ -75,9 +75,10 @@ export default function Readings() {
           Hippocratic
         </a>
         <nav>
-          <a className="decimal-link" href={root + "decimals/"}>
-            Decimal study
+          <a className="decimal-link" href={root}>
+            Compare all fonts
           </a>
+          <a href={root + "decimals/"}>Decimal study</a>
           <a href={root + "physicians/"}>Physician reports</a>
           <a href={root + "library/"}>Library</a>
           <a href={root + "readings.json"} download>

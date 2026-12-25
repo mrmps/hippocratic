@@ -11,7 +11,7 @@ out.mkdir(parents=True, exist_ok=True)
 with sync_playwright() as pw:
     for engine in [pw.chromium, pw.webkit]:
         browser = engine.launch()
-        for route, face in [("/original/", "Research"), ("/", "Compact")]:
+        for route, face in [("/original/", "Research"), ("/compact-study/", "Compact")]:
             for width in [1280, 390]:
                 p = browser.new_page(viewport={"width": width, "height": 920})
                 errors = []

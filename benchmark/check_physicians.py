@@ -1,5 +1,6 @@
 """Exercise source links, filters, case anchors and rendered font coverage."""
 
+import base64
 import json
 import sys
 from pathlib import Path
@@ -73,13 +74,19 @@ with sync_playwright() as pw:
                             if font in view:
                                 expected_reads.append(
                                     [
-                                        view[font]["image"],
+                                        "data:image/png;base64,"
+                                        + base64.b64encode(
+                                            (
+                                                Path("public/reads")
+                                                / view[font]["image"]
+                                            ).read_bytes()
+                                        ).decode(),
                                         view[font]["small"] or "∅",
                                         view[font]["large"] or "∅",
                                     ]
                                 )
                     actual = p.locator(".extraction").evaluate_all(
-                        """ns=>ns.map(n=>[n.querySelector('img').src.split('/').pop(),...Array.from(n.querySelectorAll('code'),c=>c.textContent)])"""
+                        """ns=>ns.map(n=>[n.querySelector('img').src,...Array.from(n.querySelectorAll('code'),c=>c.textContent)])"""
                     )
                     assert actual == expected_reads, j
                     assert p.evaluate("document.body.scrollWidth<=innerWidth")

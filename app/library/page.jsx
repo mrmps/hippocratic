@@ -23,7 +23,7 @@ export default function Library() {
           Hippocratic
         </a>
         <nav>
-          <a href={root}>Compact trial</a>
+          <a href={root + "compact-study/"}>Compact trial</a>
           <a href={root + "original/"}>Original trial</a>
           <a href={root + "library.json"} download>
             Download JSON
@@ -116,7 +116,7 @@ export default function Library() {
               <>
                 {" "}
                 ·{" "}
-                <a href={root + "?q=" + encodeURIComponent(r.text) + "#cases"}>
+                <a href={root + "compact-study/?q=" + encodeURIComponent(r.text) + "#cases"}>
                   Compare the fonts
                 </a>
               </>
