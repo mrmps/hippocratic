@@ -46,3 +46,32 @@ for (const folder of ["reads", "decimal", "inputs", "compact/inputs"]) {
     JSON.stringify(crops),
   );
 }
+
+// Ship reported examples with the page so the full archive never blocks review.
+const study = JSON.parse(readFileSync("public/shared.json", "utf8"));
+const rows = study.rows.filter((row) => row.kind === "prior");
+const images = {};
+const replayed = {};
+for (const row of rows) {
+  for (const [font, result] of Object.entries(row.results)) {
+    images[result.crop] = study.images[result.crop];
+    for (const model of ["small", "large"]) {
+      const key = [row.seed, font, model].join("/");
+      replayed[key] = study.replayed[key];
+    }
+  }
+}
+const stats = {};
+for (const line of readFileSync("public/paired.csv", "utf8").trim().split("\n")) {
+  const [panel, font, , baseline, total, correct, , won, lost] = line.split(",");
+  if (panel !== "holdout" || baseline !== "compact") continue;
+  const score = (stats[font] ??= { total: 0, correct: 0, Win: 0, Loss: 0 });
+  score.total += Number(total);
+  score.correct += Number(correct);
+  score.Win += Number(won);
+  score.Loss += Number(lost);
+}
+writeFileSync(
+  "app/generated/reported.json",
+  JSON.stringify({ rows, images, replayed, fonts: study.fonts, stats }),
+);

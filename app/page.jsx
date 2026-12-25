@@ -13,6 +13,7 @@ import { Badge } from "./generated/base/badge";
 import { Button } from "./generated/base/button";
 import { Input } from "./generated/base/input";
 import { Choice } from "./choice";
+import reported from "./generated/reported.json";
 import incidents from "../public/readings.json";
 import "./comparison.css";
 
@@ -324,9 +325,9 @@ function compare(data) {
         b.Loss.length - a.Loss.length ||
         a.size - b.size,
     );
-  return { ...data, fonts, stats, rows };
+  return { ...data, fonts, stats: data.stats ?? stats, rows };
 }
-function Comparison({ data }) {
+function Comparison({ data, loading, failed }) {
   const { fonts, images, stats, rows } = data;
   const [query, setQuery] = useState(""),
     [panel, setPanel] = useState("all"),
@@ -443,6 +444,12 @@ function Comparison({ data }) {
           Reset
         </Button>
       </div>
+      {loading && <p role="status">Showing reported cases while 4,096 synthetic fields load…</p>}
+      {failed && (
+        <p role="alert">
+          Only reported cases loaded. <a href={root}>Retry the full comparison</a>
+        </p>
+      )}
       <div className="compare-key">
         <b aria-live="polite">
           {filtered.length.toLocaleString("en-US")} views
@@ -458,7 +465,7 @@ function Comparison({ data }) {
       {filtered.length ? (
         <Grid rows={filtered} fonts={shown} images={images} stats={stats} />
       ) : (
-        <p>No matching views. Reset the filters to see all cases.</p>
+        loading ? null : <p>No matching views. Reset the filters to see all available cases.</p>
       )}
       <p className="compare-note">
         The header counts both Qwen readers on the entire confirmation panel,
@@ -477,14 +484,16 @@ function Comparison({ data }) {
 }
 export default function Page() {
   const [data, setData] = useState(null);
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
+    setData(compare(reported));
     const abort = new AbortController();
     fetch(root + "shared.json", { signal: abort.signal })
       .then((r) => r.json())
       .then(compare)
       .then(setData)
       .catch(() => {
-        if (!abort.signal.aborted) setData(false);
+        if (!abort.signal.aborted) setFailed(true);
       });
     return () => abort.abort();
   }, []);
@@ -524,14 +533,9 @@ export default function Page() {
         </a>
       </div>
       {data ? (
-        <Comparison data={data} />
-      ) : data === null ? (
-        <p role="status">Loading readings…</p>
+        <Comparison data={data} loading={!failed && data.rows.length === reported.rows.length} failed={failed} />
       ) : (
-        <p role="alert">
-          Couldn’t load the comparison. <a href={root}>Retry</a> or{" "}
-          <a href={root + "readings/"}>review the clinical reports</a>.
-        </p>
+        <p role="status">Loading readings…</p>
       )}
     </main>
   );
