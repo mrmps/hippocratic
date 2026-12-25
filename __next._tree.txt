@@ -2,4 +2,4 @@
 :HC["/",""]
 :HL["/hippocratic-research/_next/static/chunks/2vfhtwys6hqzi.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"PF-RW9wSNYm0E3mCZLEm_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"UwljJqGqZdAXYkAof8dk3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
