@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic Sans · Decimal trial</title><link rel="stylesheet" href="dots.css">
+<style>
+body{background:#f6f7f3;color:#1c312d;font:17px/1.55 system-ui;margin:9vh auto;padding:0 22px;max-width:650px}
+h1{font:normal clamp(34px,6vw,54px)/1.1 Georgia;letter-spacing:-1.3px;margin-bottom:20px}
+button,a{display:inline-block;border:0;padding:13px 22px;font:inherit;border-radius:9px;background:#155748;color:white;text-decoration:none;cursor:pointer}
+section{padding:30px;background:white;border-radius:18px;margin:26px 0}
+small{color:#506460}input{width:130px;padding:12px;font:20px Arial;border:1px solid #aaa;border-radius:9px}
+#target{height:115px;display:grid;place-content:center;color:black}
+[hidden]{display:none}form{text-align:center}b{font-weight:600}
+</style>
+<h1>How well do you read a decimal?</h1>
+<main id="intro"><p>Transcribe 48 brief flashes of numbers. Some are whole numbers. Enter exactly what you saw, including any zeroes. Press Enter to continue. Guess if unsure.</p>
+<p>Use a desktop, normal zoom and a keyboard. Stay on this tab. All results stay in this browser until you download them.</p>
+<button id="start">Start trial</button></main>
+<section hidden id="test"><small id="counter"></small><div id="target"></div><form><input aria-label="Your answer" required pattern="[0-9.]+"/> <button>Next</button></form></section>
+<main id="end" hidden></main>
+<p><small>Hippocratic Sans · Research prototype · Synthetic numbers only</small></p>
+<script>
+const $=s=>document.querySelector(s),rand=n=>Math.floor(Math.random()*n)
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+let trials=[],rows=[],t0,shown,interrupted
+for(let len of [2,3]){
+ const pool=shuffle(Array.from({length:9*10**(len-1)},(_,i)=>String(i+10**(len-1))))
+ for(let ms of [100,200])for(let px of [12,15])for(let font of ['Arial','D400, Arial'])for(let dot of [true,true,false]){
+ let v=pool.pop();trials.push({v:dot?v[0]+'.'+v.slice(1):v,font,ms,px})
+ }}
+shuffle(trials)
+document.onvisibilitychange=()=>interrupted=true
+$('#start').onclick=async()=>{
+ if(!('queryLocalFonts' in window)&&!document.fonts) return
+ if(!(await document.fonts.load('15px D400','0.5')).length){alert('Missing dots.css');return}
+ $('#intro').hidden=true;$('#test').hidden=false;next()
+}
+function next(){
+ const t=trials[rows.length],s=$('#target'),i=$('input')
+ if(!t){
+ $('#test').hidden=true;$('#end').hidden=false
+ $('#end').innerHTML='<p>'+['Arial','D400, Arial'].map(f=>{
+ let a=rows.filter(r=>r.font===f&&!r.interrupted)
+ return (f==='Arial'?'Arial':'Candidate')+' · '+a.filter(r=>r.correct).length+' / '+a.length+' exact'
+ }).join('<br>')+'</p><p>Exploratory only. Review frame times and interruptions before comparing results.</p><a download="decimal-trial.json">Download results</a>'
+ $('a').href=URL.createObjectURL(new Blob([JSON.stringify({rows,dpr:devicePixelRatio,ua:navigator.userAgent})]));return
+ }
+ interrupted=document.hidden
+ $('#counter').textContent=(rows.length+1)+' / 48';i.value='';i.disabled=true
+ s.style.font='16px Arial';s.textContent='+'
+ setTimeout(()=>requestAnimationFrame(start=>{
+ s.style.font=t.px+'px '+t.font;s.textContent=t.v
+ function tick(now){if(now-start<t.ms-2)return requestAnimationFrame(tick)
+ shown=now-start;s.textContent='####';i.disabled=false;i.focus();t0=performance.now()}
+ requestAnimationFrame(tick)
+ }),550)
+}
+$('form').onsubmit=e=>{e.preventDefault();if($('input').disabled)return
+ const t=trials[rows.length],answer=$('input').value
+ rows.push({...t,answer,correct:t.v===answer,shown,interrupted,rt:performance.now()-t0});next()}
+</script>

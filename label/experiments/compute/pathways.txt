@@ -1,0 +1,22 @@
+Programmable typography for controlled fields • research queue
+
+Prioritize bounded patterns that stay within one shaping run, have an independent answer key, and require no patient context. Start with formulations where the entire field remains legible under fallback. Validate the cue with a separate human task and count both corrected errors and newly introduced errors. This is a design ranking for synthetic experiments, with no patient outcome evidence.
+
+1. Distinguish easily confused strings on pick lists.
+Use an approved local list of name pairs. A contextual substitution changes only the weight of the distinguishing substring while preserving character case, advances and baseline. Compare standard display, approved Tall Man formatting and the new variant under distractors. Measure incorrect selections and search time on held-out drug pairs. Include ordinary names as negative controls, partial names, suffixes, all caps, truncation and multilingual text. Drug vocabulary and authorization to display specific emphasis must come from the site.
+
+2. Reinforce magnitude in numeric-only columns.
+Use a bounded right-to-left count of consecutive digits to place a subtle secondary cue on every third digit before the decimal. Do not insert separators, zeroes or punctuation. Compare tenfold substitutions, digit omissions and exact transcription speed. Distinguish decimal point and decimal comma locales explicitly. Exclude dates, identifiers and scientific notation. Restrict to one locale and complete fields until negative controls pass.
+
+3. Check a site-specific transcription code.
+Demo.html is a standalone proof of computation. Each digit has ten visually identical alternate glyphs, one for each possible running remainder. Six OpenType GSUB lookups propagate the Luhn sum. The final lookup decorates the closing bracket on mismatch. The check is limited to six ASCII digits between literal brackets within one run. No external code computes the marker in the demo. SyntheticSix.ttf draws its own demonstration digits. Do not replace any existing clinical typeface with it.
+
+The experiment would compare unaided transcription, visual cue and explicit application validation. Include valid but wrong identifiers, adjacent 09 and 90 swaps that Luhn misses, split runs and malformed tokens. Track false reassurance when no marker appears. An application must verify the actual identifier and expose the result accessibly.
+
+4. Recognize unsafe notation during authoring.
+Use a reviewed deterministic grammar for one field. Never rewrite the string. Compare self-correction and false alarms after complete entry. Test partial edits, backspace, line wraps, adjacent units, quoted instructions and compliant near misses separately. A model trained on local context could rank confusable patterns offline to determine which rules deserve testing. Do not trust a model score as an order check.
+
+5. Check redundant arithmetic in one synthetic string.
+Start with a tiny finite grammar of unsigned integer operands and a literal product. Enumerate all triples and systematically inject decimal shifts, unsupported syntax and run breaks. An application is better equipped to handle units, multiple fields and feedback. Retain the font variant only if its rendering or distribution provides a measurable advantage.
+
+Reproduce from compute/ with ../.venv/bin/python build.py and ../.venv/bin/python evaluate.py. Requires fontTools, uharfbuzz, Pillow, Playwright and Chromium. The evaluator uses local macOS Chromium build 1255 when present, otherwise the Playwright default. The full enumeration tests synthetic strings in HarfBuzz. Chromium checks only the four visually demonstrated cases by comparing the marker region. An embellished glyph is invisible in plain copied text and may not reach assistive technology. No human observers have been evaluated.

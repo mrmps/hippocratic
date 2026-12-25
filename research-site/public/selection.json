@@ -1,0 +1,580 @@
+{
+  "candidate": "s3",
+  "search": {
+    "r": {
+      "axes": [
+        "decimal radius",
+        "decimal lift",
+        "one flag",
+        "four crossbar",
+        "zero counter",
+        "five arm",
+        "eight waist",
+        "digit width",
+        "L foot",
+        "g descender",
+        "vowel width",
+        "unit width"
+      ],
+      "evaluations": 711,
+      "vectors": 625
+    },
+    "s": {
+      "axes": [
+        "decimal radius",
+        "decimal lift",
+        "one flag",
+        "four crossbar",
+        "zero counter",
+        "five arm",
+        "eight waist",
+        "digit width",
+        "L foot",
+        "g descender",
+        "vowel width",
+        "unit width",
+        "regular weight",
+        "i dot",
+        "hyphen",
+        "O width",
+        "D spine"
+      ],
+      "evaluations": 731,
+      "vectors": 645
+    }
+  },
+  "development": [
+    "alert",
+    "calibrator",
+    "carton",
+    "concentration",
+    "dose",
+    "heparin",
+    "line-break",
+    "low",
+    "oxygen",
+    "phenytoin",
+    "target",
+    "vfend"
+  ],
+  "heldOut": [
+    "codeine",
+    "corridor",
+    "elixir",
+    "glucose",
+    "ketamine",
+    "mass",
+    "syringe-scale",
+    "trental",
+    "wraparound"
+  ],
+  "ranking": [
+    {
+      "name": "s3",
+      "loss": 10,
+      "peak": 6,
+      "distance": 154,
+      "axes": [
+        -3,
+        -4,
+        -3,
+        -3,
+        -4,
+        2,
+        3,
+        -4,
+        2,
+        2,
+        -3,
+        0,
+        3,
+        4,
+        4,
+        2,
+        2
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 6,
+        "alternativeMatches": 0,
+        "loss": 6
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "s8",
+      "loss": 10,
+      "peak": 6,
+      "distance": 164,
+      "axes": [
+        -2,
+        0,
+        4,
+        2,
+        -4,
+        -3,
+        -4,
+        4,
+        2,
+        4,
+        -4,
+        3,
+        -2,
+        4,
+        3,
+        3,
+        0
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 6,
+        "alternativeMatches": 0,
+        "loss": 6
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "r3",
+      "loss": 13,
+      "peak": 10,
+      "distance": 81,
+      "axes": [
+        4,
+        -1,
+        -3,
+        2,
+        2,
+        0,
+        -1,
+        -4,
+        1,
+        -4,
+        3,
+        -2
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 3,
+        "alternativeMatches": 0,
+        "loss": 3
+      }
+    },
+    {
+      "name": "r5",
+      "loss": 13,
+      "peak": 10,
+      "distance": 88,
+      "axes": [
+        4,
+        -1,
+        2,
+        2,
+        2,
+        3,
+        -1,
+        -4,
+        -2,
+        -4,
+        3,
+        -2
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 3,
+        "alternativeMatches": 0,
+        "loss": 3
+      }
+    },
+    {
+      "name": "r6",
+      "loss": 13,
+      "peak": 10,
+      "distance": 97,
+      "axes": [
+        4,
+        0,
+        2,
+        -3,
+        1,
+        3,
+        3,
+        -4,
+        -2,
+        4,
+        3,
+        -2
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 3,
+        "alternativeMatches": 0,
+        "loss": 3
+      }
+    },
+    {
+      "name": "r1",
+      "loss": 13,
+      "peak": 10,
+      "distance": 126,
+      "axes": [
+        4,
+        -4,
+        2,
+        -4,
+        3,
+        -1,
+        4,
+        -4,
+        0,
+        4,
+        0,
+        4
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 3,
+        "alternativeMatches": 0,
+        "loss": 3
+      }
+    },
+    {
+      "name": "r4",
+      "loss": 14,
+      "peak": 10,
+      "distance": 85,
+      "axes": [
+        4,
+        0,
+        2,
+        -4,
+        3,
+        -1,
+        -1,
+        -4,
+        0,
+        -3,
+        -3,
+        -2
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "s6",
+      "loss": 14,
+      "peak": 10,
+      "distance": 97,
+      "axes": [
+        4,
+        3,
+        -1,
+        -1,
+        -3,
+        0,
+        1,
+        -3,
+        1,
+        -1,
+        1,
+        -1,
+        3,
+        -3,
+        -4,
+        2,
+        -3
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "r2",
+      "loss": 14,
+      "peak": 10,
+      "distance": 111,
+      "axes": [
+        4,
+        -4,
+        2,
+        2,
+        3,
+        -1,
+        4,
+        -4,
+        3,
+        4,
+        0,
+        2
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "s5",
+      "loss": 14,
+      "peak": 10,
+      "distance": 135,
+      "axes": [
+        4,
+        2,
+        3,
+        -1,
+        -2,
+        0,
+        -4,
+        -3,
+        2,
+        3,
+        -4,
+        -4,
+        3,
+        -3,
+        2,
+        0,
+        -3
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "s1",
+      "loss": 14,
+      "peak": 10,
+      "distance": 138,
+      "axes": [
+        3,
+        2,
+        4,
+        -1,
+        0,
+        4,
+        -4,
+        -4,
+        2,
+        2,
+        -3,
+        0,
+        3,
+        4,
+        -3,
+        -3,
+        0
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 1,
+        "loss": 10
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "hippocratic",
+      "loss": 16,
+      "peak": 11,
+      "distance": 0,
+      "axes": [],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 8,
+        "alternativeMatches": 1,
+        "loss": 11
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 5,
+        "alternativeMatches": 0,
+        "loss": 5
+      }
+    },
+    {
+      "name": "s7",
+      "loss": 17,
+      "peak": 13,
+      "distance": 99,
+      "axes": [
+        1,
+        0,
+        -2,
+        0,
+        -4,
+        0,
+        3,
+        -3,
+        4,
+        2,
+        -1,
+        0,
+        3,
+        4,
+        -1,
+        2,
+        -3
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 7,
+        "alternativeMatches": 2,
+        "loss": 13
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "s2",
+      "loss": 18,
+      "peak": 14,
+      "distance": 126,
+      "axes": [
+        4,
+        -2,
+        -2,
+        -1,
+        1,
+        0,
+        -4,
+        -3,
+        2,
+        4,
+        -4,
+        0,
+        3,
+        -3,
+        -4,
+        2,
+        -1
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 8,
+        "alternativeMatches": 2,
+        "loss": 14
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    },
+    {
+      "name": "s4",
+      "loss": 18,
+      "peak": 14,
+      "distance": 151,
+      "axes": [
+        1,
+        -4,
+        -1,
+        -3,
+        -4,
+        -4,
+        -2,
+        -3,
+        4,
+        3,
+        0,
+        0,
+        3,
+        3,
+        -4,
+        2,
+        -4
+      ],
+      "small": {
+        "standardErrors": 0,
+        "stressErrors": 8,
+        "alternativeMatches": 2,
+        "loss": 14
+      },
+      "large": {
+        "standardErrors": 0,
+        "stressErrors": 4,
+        "alternativeMatches": 0,
+        "loss": 4
+      }
+    }
+  ]
+}

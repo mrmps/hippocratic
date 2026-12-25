@@ -1,0 +1,91 @@
+{
+  "engine": "161.0.8219.4",
+  "sizes": [
+    10.5,
+    11.5,
+    12.5,
+    13.5,
+    15.5,
+    17.5,
+    19.5,
+    21.5
+  ],
+  "400": {
+    "incidentStrings": {
+      "4.5 mg": {
+        "total": 72,
+        "before": 26,
+        "after": 9,
+        "gained": 17,
+        "lost": 0
+      },
+      ".5 mg": {
+        "total": 72,
+        "before": 22,
+        "after": 9,
+        "gained": 13,
+        "lost": 0
+      },
+      "1.0 mg": {
+        "total": 72,
+        "before": 25,
+        "after": 9,
+        "gained": 16,
+        "lost": 0
+      },
+      "32.400MG": {
+        "total": 72,
+        "before": 24,
+        "after": 9,
+        "gained": 15,
+        "lost": 0
+      }
+    },
+    "synthetic": {
+      "total": 7200,
+      "before": 2541,
+      "after": 881,
+      "gained": 1660,
+      "lost": 0
+    }
+  },
+  "700": {
+    "incidentStrings": {
+      "4.5 mg": {
+        "total": 72,
+        "before": 10,
+        "after": 6,
+        "gained": 4,
+        "lost": 0
+      },
+      ".5 mg": {
+        "total": 72,
+        "before": 9,
+        "after": 6,
+        "gained": 3,
+        "lost": 0
+      },
+      "1.0 mg": {
+        "total": 72,
+        "before": 9,
+        "after": 6,
+        "gained": 3,
+        "lost": 0
+      },
+      "32.400MG": {
+        "total": 72,
+        "before": 10,
+        "after": 6,
+        "gained": 4,
+        "lost": 0
+      }
+    },
+    "synthetic": {
+      "total": 7200,
+      "before": 941,
+      "after": 535,
+      "gained": 406,
+      "lost": 0
+    }
+  }
+}

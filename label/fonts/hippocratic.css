@@ -1,0 +1,25 @@
+@font-face {
+  font-family: Hippocratic;
+  src: url("./Hippocratic-Regular.woff2") format("woff2"), url("./Hippocratic-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Hippocratic;
+  src: url("./Hippocratic-Bold.woff2") format("woff2"), url("./Hippocratic-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Apply to an auto-height text block inside the cell, with room for the row to grow. */
+.hippocratic-label {
+  font-family: Hippocratic, Arial, sans-serif;
+  min-inline-size: 0;
+  block-size: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  hyphens: none;
+  text-overflow: clip;
+}

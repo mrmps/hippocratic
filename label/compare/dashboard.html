@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hippocratic · Font experiments</title>
+  <link rel="stylesheet" href="lab/hippocratic.css" />
+  <script>
+    const initial = new URLSearchParams(location.hash.slice(1));
+    if (initial.has("case"))
+      location.replace("comparison/index.html" + location.hash);
+    else if (new URLSearchParams(location.search).has("scope"))
+      location.replace("gallery.html" + location.search);
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 1120px;
+      margin: auto;
+      padding: 20px 4vw 72px;
+      background: #f9faf7;
+      color: #152f2d;
+      font:
+        16px/1.45 system-ui,
+        sans-serif;
+    }
+    nav,
+    .tools,
+    .toggle,
+    .names,
+    footer {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    nav {
+      font-size: 14px;
+      font-weight: 550;
+    }
+    nav strong {
+      font:
+        700 23px Hippocratic,
+        sans-serif;
+      margin-right: auto;
+      letter-spacing: -0.04em;
+    }
+    a {
+      color: #076555;
+      text-underline-offset: 4px;
+    }
+    nav a {
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .download {
+      background: #135848;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 9px;
+    }
+    h1,
+    h2 {
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+    h1 {
+      font-size: clamp(30px, 4vw, 46px);
+      margin: 0 auto 0 0;
+    }
+    h2 {
+      font-size: 28px;
+      margin-top: 36px;
+      margin-bottom: 8px;
+    }
+    p {
+      color: #475d58;
+      margin: 10px 0 20px;
+    }
+    .tools {
+      margin-top: 40px;
+    }
+    .toggle {
+      gap: 3px;
+      border-radius: 9px;
+      background: #e5ece8;
+      padding: 3px;
+    }
+    button {
+      font: 600 14px system-ui;
+      padding: 9px 12px;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      border-radius: 7px;
+      color: inherit;
+    }
+    button[aria-pressed="true"] {
+      background: #fff;
+      box-shadow: 0 1px 4px #274f4630;
+    }
+    #zoom {
+      border: 1px solid #bdcec7;
+    }
+    .names {
+      gap: 0;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 12px 0;
+      background: #e6eeea;
+      border-radius: 14px 14px 0 0;
+    }
+    .names div {
+      width: 33.333%;
+    }
+    .names span {
+      display: block;
+      font-weight: 400;
+      font-size: 13px;
+      color: #4a655d;
+    }
+    #frame {
+      display: block;
+      overflow: hidden;
+      border-radius: 0 0 14px 14px;
+    }
+    img {
+      width: 100%;
+      display: block;
+    }
+    #frame span, #frame.crop img {display:none}
+    #frame.crop {display:grid;grid-template-columns:repeat(3,1fr)}
+    #frame.crop span {
+      display:block;
+      aspect-ratio:2.25;
+      background-image:var(--texture,url(203.png));
+      background-size:600% auto;
+      background-position:50% 60%;
+    }
+    #frame.crop span:first-of-type {background-position-x:10.4%}
+    #frame.crop span:last-of-type {background-position-x:89.6%}
+    small {
+      display: block;
+      margin: 10px 0;
+      font-size: 14px;
+      color: #47615a;
+    }
+    .experiments {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 18px;
+    }
+    article {
+      padding: 20px;
+      background: white;
+      border-radius: 14px;
+      border: 1px solid #dce4df;
+    }
+    article a {
+      font-size: 19px;
+      font-weight: 640;
+    }
+    article p {
+      margin-bottom: 0;
+      font-size: 15px;
+    }
+    article img {
+      margin-top: 14px;
+    }
+    .demo {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      background: #e1f0eb;
+      border-radius: 14px;
+      padding: 20px;
+    }
+    #entry {
+      font-family: Hippocratic, Arial, sans-serif;
+      font-size: 26px;
+      line-height: 1.6;
+      min-width: 0;
+      flex: 1 1 340px;
+      overflow-wrap: anywhere;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: white;
+    }
+    #entry:empty:before {
+      content: "Type a sample";
+      color: #526962;
+    }
+    input {
+      accent-color: #135848;
+    }
+    code {
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 34px;
+    }
+    @media (max-width: 680px) {
+      nav {
+        gap: 10px 15px;
+      }
+      nav strong {
+        flex-basis: 100%;
+      }
+      .tools {
+        gap: 10px;
+        margin-top: 26px;
+      }
+      h1 {
+        flex-basis: 100%;
+      }
+      .experiments {
+        grid-template-columns: 1fr;
+      }
+      .names {
+        font-size: 13px;
+      }
+      .names span {
+        font-size: 12px;
+      }
+      p {
+        font-size: 15px;
+      }
+      #entry {
+        font-size: 23px;
+      }
+    }
+  </style>
+  <nav>
+    <strong>Hippocratic</strong><a href="Hippocratic.pdf">Label paper</a><a href="cases.html">Bottles &amp; chart</a><a id="gallery" href="gallery.html">All cases</a
+    ><a id="settings" href="lab/index.html">Font settings</a
+    ><a href="comparison/index.html">Pixel tests</a
+    ><a class="download" href="lab/Hippocratic.zip">Download 0.103</a>
+  </nav>
+  <div class="tools">
+    <h1>Small print, side by side</h1>
+    <div class="toggle" role="group" aria-label="Print resolution">
+      <button id="d203" aria-pressed="true">203 dpi</button>
+      <button id="d300" aria-pressed="false">300 dpi</button>
+    </div>
+    <button id="zoom" aria-pressed="false">Focus on labels</button>
+  </div>
+  <p>
+    Look for the point before 10. The third bottle uses the same Hippocratic
+    font with <b>Underline quantities</b> enabled.
+  </p>
+  <div class="names">
+    <div>Arial<span>Reference</span></div>
+    <div>Hippocratic<span>Default</span></div>
+    <div>Hippocratic<span>Underline on</span></div>
+  </div>
+  <a id="frame" aria-label="Open full-size bottle render" href="203.png" target="_blank" rel="noopener"
+    ><img
+      id="bottles"
+      width="2400"
+      style="height: auto"
+      src="203.png"
+      alt="Three simulated amber vials with the same .10 MG/DAY sample printed in three styles"
+  /><span></span><span></span><span></span></a>
+  <small
+    >6 pt type on 20 mm vials. Open the image at full resolution. Simulated
+    printing with deliberately unsafe notation for research only.</small
+  >
+  <h2>Try the setting</h2>
+  <p>
+    Edit the sample and toggle the underline. Recognition runs inside the font.
+    Use fictional text only.
+  </p>
+  <div class="demo">
+    <div
+      id="entry"
+      contenteditable="plaintext-only"
+      spellcheck="false"
+      role="textbox"
+      aria-label="Sample text"
+    >
+      Propranolol20mg
+    </div>
+    <label><input type="checkbox" id="mark" /> Underline quantities</label>
+  </div>
+  <small id="css">font-feature-settings: "ss01" 0;</small>
+  <h2>Experiments</h2>
+  <div class="experiments"><article><a href="cases.html">Compare individual cases</a><p>See one value on a vial and in a crowded chart with marking off and on.</p></article><article><a href="cases.html?trial=1">Try a timed reading check</a><p>Transcribe one sample at a time before seeing its alternative. Results stay on this device.</p></article>
+    <article>
+      <a href="gallery.html">Compare 125 source-linked pairs</a>
+      <p>
+        Review original terms and reconstructions. Switch to 153 synthetic cases
+        separately.
+      </p>
+    </article>
+    <article>
+      <a href="comparison/index.html">Inspect individual pixels</a>
+      <p>
+        Compare the base design with other faces. See which conditions erase a
+        point or hide a suffix.
+      </p>
+    </article>
+    <article>
+      <a href="lab/screen.png">Cramped screens</a>
+      <p id="screen">
+        10–14 px in fixed-width cells with two contrast levels and three display
+        scales.
+      </p>
+      <img
+        loading="lazy"
+        src="lab/screen.png"
+        alt="Fixed-width comparison of clinical terms"
+      />
+      <p><a href="lab/screen.json">Screen data</a></p>
+    </article>
+    <article>
+      <a href="lab/print.png">Thermal labels</a>
+      <p id="print">
+        Compare clean, spread and photocopy simulations at 203 and 300 dpi.
+      </p>
+      <img
+        loading="lazy"
+        src="lab/print.png"
+        alt="Thermal simulation comparison"
+      />
+      <p><a href="lab/print.json">Print data</a></p>
+    </article>
+  </div>
+  <footer>
+    <a href="examples/index.html">Chart examples</a
+    ><a href="examples/comparison.pdf">PDF</a
+    ><a href="examples/handoff.docx">Word</a
+    ><a href="lab/OFL.txt">Font license</a>
+  </footer>
+  <p>
+    The underline identifies a numeric pattern. It cannot validate a dose. These
+    tests measure rendering and layout. Clinical benefit is unknown.
+  </p>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    for (const dpi of [203, 300])
+      $("d" + dpi).onclick = () => {
+        for (const n of [203, 300]) $("d" + n).ariaPressed = String(dpi === n);
+        $("frame").style.setProperty("--texture", "url("+dpi+".png)");
+        $("frame").href = $("bottles").src = dpi + ".png";
+      };
+    $("zoom").onclick = () => {
+      const crop = $("frame").classList.toggle("crop");
+      $("zoom").ariaPressed = String(crop);
+      $("zoom").textContent = crop ? "Show bottles" : "Focus on labels";
+    };
+    function apply() {
+      const enabled = $("mark").checked;
+      $("entry").classList.toggle("hippocratic-quantities", enabled);
+      $("css").textContent =
+        'font-feature-settings: "ss01" ' + Number(enabled) + ";";
+    }
+    $("mark").onchange = apply;
+    apply();
+    async function metrics() {
+      const { runs } = await (await fetch("lab/screen.json")).json();
+      const groups = runs.flatMap((r) => Object.values(r.cues));
+      const clipped = groups.reduce((n, g) => n + g.numberClipped, 0);
+      const visible = groups.reduce((n, g) => n + g.cases, 0) - clipped;
+      const missed = groups.reduce((n, g) => n + g.cueMisses.length, 0);
+      $("screen").textContent =
+        "At 10–14 px the mark passed the ink threshold on " +
+        (visible - missed) +
+        " of " +
+        visible +
+        " fully visible numbers. " +
+        clipped +
+        " more were clipped.";
+      const { rows } = await (await fetch("lab/print.json")).json();
+      const marked = rows.filter((r) => r.font === "Hippocratic + ss01");
+      $("print").textContent =
+        "At 5–8 pt the decimal stayed separate in " +
+        marked.filter((r) => r.isolated).length +
+        " of " +
+        marked.length +
+        " simulated conditions with marking enabled.";
+    }
+    metrics().catch(() => {});
+  </script>
+</html>

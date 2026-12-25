@@ -1,0 +1,64 @@
+name: Font checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m playwright install chromium firefox webkit
+      - run: python verify.py
+      - run: git diff --exit-code -- fonts
+      - run: npm ci --prefix compare --ignore-scripts
+      - run: |
+          python lab/build.py
+          git diff --exit-code -- release/Hippocratic.zip
+          python lab/screen.py
+          python lab/print.py
+          python lab/check.py
+      - run: python compare/build.py
+      - run: paper/build.sh
+      - run: python compare/check.py
+      - run: python compare/scene_check.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rendering-evidence
+          path: |
+            artifacts/
+            paper/
+            maude/results.json
+            dist/atlas-*.png
+            dist/comparison-*.png
+            dist/gallery-*.png
+            dist/dashboard-*.png
+            dist/cases-*.png
+            dist/cases-audit.json
+            dist/labels-*.png
+            dist/lab/
+            dist/explorer/comparison/index.json
+            examples/
+            fonts/
+  windows-layout:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m playwright install chromium
+      - run: python tests/browser.py
+      - run: python tests/browser.py --arial
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-layout
+          path: |
+            artifacts/browser.json
+            artifacts/arial.json

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic · Clinical type comparison</title>
+<link rel="stylesheet" href="../fonts/hippocratic.css">
+<style>
+@font-face{font-family:Baseline;src:url(../upstream/LiberationSans-Regular.ttf);font-weight:400}
+@font-face{font-family:Baseline;src:url(../upstream/LiberationSans-Bold.ttf);font-weight:700}
+:root{--size:16px;--ink:#142d2c;--green:#096457;--paper:#f5f5ef}
+*{box-sizing:border-box}
+body{margin:auto;padding:clamp(20px,5vw,64px) 5vw;max-width:1310px;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(46px,6vw,76px)/1 Georgia,serif;letter-spacing:-.05em}
+header{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:20px;margin-bottom:28px}
+p{color:#465b58;max-width:65ch;margin-top:12px}
+.controls,label{display:flex;align-items:center;gap:12px;font-size:14px}
+select,button{border:none;font:inherit;border-radius:8px;padding:10px;background:white;color:inherit;cursor:pointer}
+button{background:var(--green);color:white;padding-inline:18px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article{background:white;border-radius:18px;padding:clamp(16px,2.5vw,32px);min-width:0}
+h2{font-size:18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+h2 span{font-size:14px;font-weight:500;color:#56615f}
+article+article h2,article+article h2 span{color:var(--green)}
+section{font:var(--size)/1.4 Baseline,Arial,sans-serif;color:#131c1d;overflow-wrap:anywhere}
+article+article section{font-family:Hippocratic,Arial,sans-serif}
+.detail{font-size:clamp(32px,3.8vw,48px);text-align:center;background:#f3f5f4;padding:.35em 0;margin:20px 0;border-radius:10px}
+h3{font-size:1em;margin:1.5em 0 .5em}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{text-align:left;padding:.42em .5em;vertical-align:top;font-weight:400}
+tr:nth-child(odd){background:#f4f6f5}
+td{text-align:right}
+th{width:58%}
+.label{border:1px solid #889695;padding:.75em 1em;border-radius:5px;background:white}
+.label strong{display:block;font-size:1.15em}
+footer{font-size:14px}
+footer p{max-width:80ch;margin-top:22px}
+[role=alert]{background:#fff0dc;color:#6b3403;padding:14px;margin-bottom:18px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+a{color:var(--green);text-underline-offset:.2em}
+nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:14px 0 24px;font-size:15px}
+aside{margin:32px 0}
+aside p{font-size:15px}
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin:16px 0 28px}
+.rows>div{background:white;border-radius:14px;padding:18px}
+.pair{font:14px/1.45 Hippocratic,Arial,sans-serif;display:flex;gap:32px;white-space:nowrap;margin-top:12px}
+.pair>div{width:72px;overflow:hidden;background:#f3f5f4}
+summary{cursor:pointer;color:var(--green);font-weight:600}
+canvas{width:min(100%,360px);image-rendering:pixelated;display:block;margin-top:12px}
+#stress{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+#stress div{background:white;padding:14px 20px;border-radius:12px;min-width:0}
+@media(max-width:640px){#stress{grid-template-columns:1fr}}
+@media print{
+  aside,nav{display:none}
+  body{padding:0;background:white;color:black}
+  .controls{display:none}
+  h1{font-size:28pt}
+  header{margin-bottom:10pt}
+  main{grid-template-columns:repeat(2,minmax(0,1fr));gap:14pt}
+  article{padding:0}
+  h2{font-size:12pt}
+  .detail{font-size:30pt;margin:6pt 0;padding:0}
+  h3{margin-top:10pt}
+  th,td{padding:.25em}
+  table,.label,.detail{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Hippocratic</h1>
+    <p>Compare the same clinical text in two fonts. Look at the capital I, lowercase l, numeral 1, and decimal point in the enlarged samples.</p>
+  </div>
+  <div class="controls">
+    <label>Text size
+      <select id="size">
+        <option>12 px</option>
+        <option>14 px</option>
+        <option selected>16 px</option>
+        <option>18 px</option>
+        <option>20 px</option>
+      </select>
+    </label>
+    <button id="print" type="button">Print comparison</button>
+  </div>
+</header>
+<nav aria-label="Downloads">
+<a href="https://pastel-pulsar-kq2h.here.now/comparison/index.html">Compare 11 fonts</a>
+<a href="../fonts/Hippocratic.zip" download>Download baseline 0.102</a>
+<a href="comparison.pdf">Print PDF</a>
+<a href="handoff.docx">Word template</a>
+<a href="../tests/cases.json">Source-linked cases</a>
+<a href="../fonts/OFL.txt">Font license</a>
+<a href="https://ember-globe-de88.here.now/">Explore device reports</a>
+</nav>
+<noscript>Please enable JavaScript to generate both samples.</noscript>
+<p role="alert" hidden>One or more font files failed to load. Check the fonts and upstream folders before comparing.</p>
+<template>
+  <section>
+    <div class="detail">I l 1 &nbsp; 0.5</div>
+    <h3>Medication list</h3>
+    <table aria-label="Medication list"><tbody>
+      <tr><th scope="row">Insulin glargine</th><td>Injection</td></tr>
+      <tr><th scope="row">Lisinopril</th><td>Tablet</td></tr>
+      <tr><th scope="row">Clindamycin</th><td>Capsule</td></tr>
+      <tr><th scope="row">metFORMIN</th><td>Tablet</td></tr>
+    </tbody></table>
+    <h3>Lab results</h3>
+    <table aria-label="Lab results"><tbody>
+      <tr><th scope="row">Bilirubin, total</th><td>0.5 mg/dL</td></tr>
+      <tr><th scope="row">Albumin</th><td>4.1 g/dL</td></tr>
+      <tr><th scope="row">Chloride</th><td>101 mmol/L</td></tr>
+    </tbody></table>
+    <h3>Specimen label</h3>
+    <div class="label">
+      <strong>Test specimen IL101</strong>
+      Plasma, 1.5 mL<br>
+      Collected 11 Apr 2026 at 11:10
+    </div>
+  </section>
+</template>
+<main>
+  <article><h2>Liberation Sans <span>Before</span></h2></article>
+  <article><h2>Hippocratic <span>After</span></h2></article>
+</main>
+<aside>
+<h2>When both names start the same way</h2>
+<p>In a narrow column, the end of a name can disappear. Both examples use Hippocratic at 14 px. The second lets the row grow to show the full name. <a href="https://api.fda.gov/device/event.json?search=mdr_report_key:17564476">Device report</a></p>
+<div class="rows">
+<div><strong>Fixed line</strong><div class="pair"><div>metoprolol tartrate</div><div>metoprolol succinate</div></div></div>
+<div><strong>Wrapped label</strong><div class="pair"><div class="hippocratic-label">metoprolol tartrate</div><div class="hippocratic-label">metoprolol succinate</div></div></div>
+</div>
+<details><summary>Simulate a faint decimal</summary>
+<p>A <a href="https://ismpcanada.ca/wp-content/uploads/ISMPCSB2014-9_NewStrengthHYDROmorph-1.pdf">medication safety bulletin</a> describes a faint decimal on a fax. Try the same degradation on both fonts below. The result depends on your browser. This simulation doesn’t reproduce the original fax.</p>
+<div id="stress"><div>Liberation Sans<canvas width="92" height="24" aria-label="4.5 mg in Liberation Sans"></canvas></div>
+<div>Hippocratic<canvas width="92" height="24" aria-label="4.5 mg in Hippocratic"></canvas></div></div>
+<p><label>Ink threshold <input id="cutoff" type="range" min="25" max="240" value="80"><output></output></label></p>
+<p>Higher thresholds erase faint pixels. Both samples start with the same text, 4.5 mg, rendered at 15.5 px and magnified for inspection.</p>
+</details></aside>
+<footer><p>Research preview 0.102. Synthetic charts and reconstructed examples for design evaluation only. The text, including capitalization, is identical in both samples. This comparison measures no clinical outcomes.</p></footer>
+<script>
+const size = document.querySelector('#size')
+function resize() {
+  document.documentElement.style.setProperty('--size', size.value.replace(' ', ''))
+}
+size.addEventListener('change', resize)
+resize()
+const sample = document.querySelector('template')
+for (const article of document.querySelectorAll('article')) {
+  article.append(sample.content.cloneNode(true))
+}
+const printButton = document.querySelector('#print')
+printButton.disabled = true
+printButton.addEventListener('click', () => window.print())
+function stress() {
+  const threshold = Number(document.querySelector('#cutoff').value)
+  document.querySelector('output').textContent = threshold
+  document.querySelectorAll('canvas').forEach((canvas, i) => {
+    const ctx = canvas.getContext('2d', {willReadFrequently:true})
+    ctx.clearRect(0,0,92,24)
+    ctx.font = '15.5px ' + (i ? 'Hippocratic' : 'Baseline')
+    ctx.filter = 'blur(0.9px)'
+    ctx.fillText('4.5 mg',4,16)
+    const image = ctx.getImageData(0,0,92,24)
+    for (let j=3; j<image.data.length; j+=4) image.data[j] = image.data[j]>=threshold ? 255 : 0
+    ctx.putImageData(image,0,0)
+  })
+}
+async function checkFonts() {
+  try {
+    for (const family of ['Baseline', 'Hippocratic']) {
+      for (const weight of [400, 700]) {
+        const faces = await document.fonts.load(weight + ' 16px ' + family, 'Illness 0.5')
+        if (!faces.length) throw Error(family)
+      }
+    }
+    stress()
+    document.querySelector('#cutoff').addEventListener('input',stress)
+    printButton.disabled = false
+  } catch {
+    document.querySelector('[role=alert]').hidden = false
+  }
+}
+checkFonts()
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+Hippocratic 0.103 • Research preview
+
+Desktop
+Replace earlier Hippocratic builds, install both TTFs and restart the app.
+Choose Hippocratic Regular or Bold. In apps with OpenType controls, select
+Stylistic Set 1 (Underline quantities) to turn on numeric marking.
+If the app does not expose stylistic sets, use the unmarked default.
+
+Web
+Keep the CSS and font files together. Load hippocratic.css, then use
+font-family: Hippocratic, Arial, sans-serif;
+on a sample field. Add class="hippocratic-quantities" or
+font-feature-settings: "ss01" 1;
+to that field for marking. Remove the class or set "ss01" 0 to turn it off.
+
+Try Propranolol20mg and 0.5 mL. A mark signals a pattern match only.
+Never use these examples as instructions. Clipping, missing font support and
+mixed formatting can hide information. No clinical outcomes have been tested.
+Keep OFL.txt with the fonts.

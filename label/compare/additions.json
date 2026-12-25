@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ismp-7u",
+    "title": "Unit mistaken for zero",
+    "a": "7U",
+    "b": "70 units",
+    "summary": "ISMP Canada describes the U in an insulin order being interpreted as a zero. The comparison preserves the wording of the account.",
+    "source": "https://www.ismp-canada.org/download/caccn/CACCN-Spring04.pdf",
+    "relation": "Read as"
+  },
+  {
+    "id": "ismp-4iu",
+    "title": "Capital I beside a digit",
+    "a": "4 IU",
+    "b": "41 units",
+    "summary": "ISMP Canada reports an insulin order with IU followed by administration of 41 units and describes the risk of reading I as 1.",
+    "source": "https://www.ismp-canada.org/download/caccn/CACCN-Spring04.pdf",
+    "relation": "Given as"
+  },
+  {
+    "id": "ismp-glucose-popup",
+    "title": "Glucose display partly obscured",
+    "a": "1.8 mmol/L",
+    "b": "18 mmol/L",
+    "summary": "A warning window obscured part of the glucose display. These samples compare the reported values without recreating the overlay.",
+    "source": "https://www.ismp-canada.org/download/caccn/CACCN-Spring04.pdf",
+    "relation": "Read as"
+  },
+  {
+    "id": "decimal-vincristine",
+    "title": "Decimal on a printed line",
+    "a": "2.0 mg",
+    "b": "20 mg",
+    "summary": "A vincristine order was misread when a form line obscured the decimal. These are dose excerpts. The original form line is absent.",
+    "source": "https://www.proquest.com/openview/7ce7fc1a225a95c7877c244658fc9e37/1?cbl=28466&pq-origsite=gscholar",
+    "relation": "Read as"
+  },
+  {
+    "id": "decimal-effexor",
+    "title": "Decimal introduced during entry",
+    "a": "375 mg",
+    "b": "37.5 mg",
+    "summary": "A pharmacy technician misinterpreted an Effexor XR prescription and entered a decimal. The report does not establish that a font caused the error.",
+    "source": "https://www.proquest.com/openview/7ce7fc1a225a95c7877c244658fc9e37/1?cbl=28466&pq-origsite=gscholar",
+    "relation": "Entered as"
+  },
+  {
+    "id": "decimal-haldol",
+    "title": "Missing leading zero",
+    "a": "Haldol .5 mg",
+    "b": "Haldol 5 mg",
+    "summary": "The prescription was dispensed at a higher strength after the point was overlooked. Both excerpts retain the drug name.",
+    "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+    "relation": "Read as"
+  },
+  {
+    "id": "decimal-phenobarbital",
+    "title": "Vial label with three decimal places",
+    "a": "phenobarbital 32.400MG tablet",
+    "b": "400MG",
+    "summary": "Two readers noticed only the digits after the point on a prescription vial. The second excerpt is the fragment they reported seeing.",
+    "source": "https://www.pharmacytimes.com/view/2004-12-4830",
+    "relation": "Read as"
+  },
+  {
+    "id": "ismp-hyphen-frequency",
+    "title": "Hyphens missed in a frequency",
+    "a": "c B-L-D",
+    "b": "BID",
+    "summary": "A pharmacist initially missed the hyphens in a transcribed insulin frequency. The pharmacist sought clarification after another look.",
+    "source": "https://www.ismp.org/sites/default/files/attachments/2018-03/community201605.pdf",
+    "relation": "Read as"
+  }
+]

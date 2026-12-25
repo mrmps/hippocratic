@@ -1,36 +1,3 @@
-@font-face {
-  font-family: Compact;
-  src: url(/compact/Research-400.woff2);
-  font-display: swap;
-}
-@font-face {
-  font-family: Compact;
-  src: url(/compact/Research-700.woff2);
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: Research;
-  src: url(/Research-400.woff2);
-  font-display: swap;
-}
-@font-face {
-  font-family: Research;
-  src: url(/Research-700.woff2);
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: Inter;
-  src: url(/Inter-400.woff2);
-  font-display: swap;
-}
-@font-face {
-  font-family: Inter;
-  src: url(/Inter-700.woff2);
-  font-weight: 700;
-  font-display: swap;
-}
 .weights {
   display: flex;
   align-items: center;
@@ -96,8 +63,8 @@ section a {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-button,
-input:not([type="range"]),
+button:where(:not([data-slot])),
+input:not([type="range"]):where(:not([data-slot])),
 select,
 .download {
   background: white;
@@ -154,7 +121,7 @@ h1 {
 label {
   font-weight: 500;
 }
-input:not([type="range"]) {
+input:not([type="range"]):where(:not([data-slot])) {
   width: 205px;
 }
 input[type="range"] {
@@ -169,8 +136,8 @@ output {
   gap: 5px;
   flex-wrap: wrap;
 }
-button[aria-pressed="true"],
-button:hover {
+button:where(:not([data-slot]))[aria-pressed="true"],
+button:where(:not([data-slot])):hover {
   color: var(--accent);
   background: #e0f1e8;
   border-color: #91c6b7;
@@ -394,7 +361,7 @@ code {
   .controls {
     padding: 12px;
   }
-  input:not([type="range"]) {
+  input:not([type="range"]):where(:not([data-slot])) {
     min-width: 0;
     flex: 1;
     width: 100%;
@@ -449,4 +416,11 @@ code {
   margin-bottom: 12px;
   font-size: 14px;
   flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  nav {
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-right: 0;
+  }
 }

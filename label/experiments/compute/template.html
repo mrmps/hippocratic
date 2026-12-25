@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check digits in OpenType</title>
+<style>
+@font-face{font-family:Six;src:url(data:font/ttf;base64,FONTDATA)}
+body{font:17px/1.55 system-ui;background:#f6f5ef;color:#172f2a;margin:6vh auto;padding:0 5vw;max-width:640px}
+h1{font:normal clamp(34px,6vw,52px)/1.1 Georgia;letter-spacing:-1px}
+section{border-radius:18px;background:white;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:22px 12px;align-items:center}
+span{font:clamp(21px,5vw,43px) Six;white-space:nowrap;justify-self:end}
+small{color:#556661}i{display:inline-block;font-style:normal}#off{font-variant-ligatures:no-contextual}
+</style>
+<h1>A checksum inside a font</h1>
+<p>One digit changes. The font computes the Luhn sum and draws an exclamation point beside the closing bracket when the sum fails. This page runs without JavaScript.</p>
+<section>
+<div>Original</div><span id="ok">[123455]</span>
+<div>Changed digit</div><span id="bad">[123456]</span>
+<div>Feature off</div><span id="off">[123456]</span>
+<div>Split text</div><span id="split">[123<i>456]</i></span>
+</section>
+<p>The last two rows show how the cue can disappear. Both contain the same mismatch. No mark means no conclusion.</p>
+<small>Research prototype for synthetic six-digit codes only. Never use this to verify identity or for patient care.</small>
+</html>

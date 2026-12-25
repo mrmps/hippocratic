@@ -1,0 +1,1 @@
+exec(open('check.py').read().replace('index.html','Trial.html').replace("p.click('#start')","p.evaluate('window.setTimeout=(f)=>requestAnimationFrame(f);trials.forEach(t=>t.ms=1)');p.click('#start')").replace("p.fill('input','1')","p.wait_for_function('!document.querySelector(\"input\").disabled');p.fill('input',p.evaluate('trials[rows.length].v'))"))

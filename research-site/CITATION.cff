@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this release when using the fonts, panels or machine readings."
+title: "Hippocratic Research: Paired machine readings of clinical text in Inter, Arial and two experimental typefaces"
+type: software
+authors:
+  - name: Hippocratic Research contributors
+version: "0.501"
+date-released: 2026-12-24
+repository-code: "https://github.com/mrmps/hippocratic"
+url: "https://mrmps.github.io/hippocratic/"
+license:
+  - MIT
+  - OFL-1.1

@@ -125,7 +125,7 @@ function Score({ rows }) {
     </div>
   );
 }
-function Evidence({ items, base }) {
+function Evidence({ items, crops }) {
   const r = items[0];
   return (
     <article>
@@ -163,7 +163,7 @@ function Evidence({ items, base }) {
           {r[k + "Image"] && (
             <img
               loading="lazy"
-              src={base + r[k + "Image"]}
+              src={crops[r[k + "Image"].split("/").pop()]}
               alt={fonts[k] + " input for " + r.text}
             />
           )}
@@ -233,6 +233,15 @@ function Findings({ report }) {
 }
 function Review({ data }) {
   const [query, setQuery] = useState("");
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("q");
+    if (q) {
+      setQuery(q);
+      requestAnimationFrame(() =>
+        document.getElementById("cases")?.scrollIntoView(),
+      );
+    }
+  }, []);
   const [filters, setFilters] = useState({});
   const { rows } = data;
   const groups = useMemo(() => {
@@ -278,7 +287,7 @@ function Review({ data }) {
         </p>
         <p>{data.method}</p>
         <p>
-          {data.base
+          {data.compact
             ? "Compact was tuned on the first trial and evaluated on different text. The extra 10px Qwen rows are exploratory and excluded from the main comparison. Compact fit all 582 previously valid placements."
             : "The wider spacing crossed three additional text boxes. Compact addresses those layout issues in a separate trial."}{" "}
           One previously excluded record still clips in both versions.
@@ -287,6 +296,10 @@ function Review({ data }) {
         <p>
           <a href={data.base + "/summary.json"} download>
             Download full statistics
+          </a>{" "}
+          ·{" "}
+          <a href={data.base + "/results.json"} download>
+            All readings
           </a>
         </p>
       </section>
@@ -343,14 +356,15 @@ function Review({ data }) {
           <p>No matching readings. Reset the filters to see all views.</p>
         )}
         {groups.map(([key, items]) => (
-          <Evidence base={data.base} key={key} items={items} />
+          <Evidence crops={data.crops} key={key} items={items} />
         ))}
       </section>
     </>
   );
 }
 export default function Trial({ compact = false }) {
-  const base = compact ? "/compact" : "";
+  const root = process.env.NEXT_PUBLIC_BASE_PATH || "";
+  const base = root + (compact ? "/compact" : "");
   const [data, setData] = useState(null);
   useEffect(() => {
     Promise.all([
@@ -358,13 +372,16 @@ export default function Trial({ compact = false }) {
       fetch(base + "/summary.json")
         .then((r) => r.json())
         .catch(() => null),
+      compact
+        ? import("./generated/compact-inputs.json")
+        : import("./generated/inputs.json"),
     ])
-      .then(([d, summary]) => {
+      .then(([d, summary, crops]) => {
         if (!d.rows?.length) throw Error();
-        setData({ ...d, summary, base });
+        setData({ ...d, summary, base, compact, crops: crops.default });
       })
       .catch(() => setData(false));
-  }, [base]);
+  }, [base, compact]);
   return (
     <main className={compact ? "compact" : ""}>
       <header>
@@ -376,11 +393,13 @@ export default function Trial({ compact = false }) {
           Hippocratic
         </a>
         <nav>
+          <a href={root + "/"}>Comparison</a>
+          <a href={root + "/readings/"}>Clinical cases</a>
+          <a href={root + "/decimals/"}>Decimal study</a>
+          <a href={root + "/library/"}>Library</a>
           <a href="#results">Results</a>
           <a href="#cases">Readings</a>
-          <a href={base + "/results.json"} download>
-            Data
-          </a>
+          <a href="https://github.com/mrmps/hippocratic">GitHub</a>
         </nav>
         <a
           className="download"
@@ -399,7 +418,7 @@ export default function Trial({ compact = false }) {
       </div>
       <div className="edition">
         <strong>{compact ? "Compact 0.501" : "Research 0.500"}</strong>
-        <a href={compact ? "/" : "/replication/"}>
+        <a href={root + (compact ? "/original/" : "/compact-study/")}>
           {compact ? "View the original trial" : "View the Compact trial"}
         </a>
       </div>

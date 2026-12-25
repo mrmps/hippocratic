@@ -1,0 +1,13 @@
+{
+  "harfbuzz": "15.0.0",
+  "eligible": 1000000,
+  "marked": 900000,
+  "malformed_lengths": 19,
+  "chromium": "159.0.8154.6",
+  "browser_marker": {
+    "ok": false,
+    "bad": true,
+    "off": false,
+    "split": false
+  }
+}

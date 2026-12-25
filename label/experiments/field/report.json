@@ -1,0 +1,24 @@
+{
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "dpr": 1,
+  "results": [
+    {
+      "family": "Segoe UI",
+      "available": false
+    },
+    {
+      "family": "Arial",
+      "pt": 11,
+      "available": true,
+      "count": 106,
+      "changes": []
+    },
+    {
+      "family": "Arial",
+      "pt": 12,
+      "available": true,
+      "count": 106,
+      "changes": []
+    }
+  ]
+}

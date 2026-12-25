@@ -1,8 +1,34 @@
 # Hippocratic
 
-[Research preview and benchmark](research-site/README.md) · [Compact 0.501](fonts/compact/HippocraticResearch.zip) · [Research 0.500](fonts/research/HippocraticResearch.zip)
+An open typeface experiment for reading clinical text. This repository contains the fonts, design tools, clinical cases, machine readings and website.
 
-Run `cd research-site && npm ci && npm run dev` for the standalone preview. The development searches use `OMP_THREAD_LIMIT=1 .venv/bin/python vision/research_design.py`, then `.venv/bin/python vision/research_fit.py` and `OMP_THREAD_LIMIT=1 .venv/bin/python vision/research_compact.py` with the existing study assets. The public directory contains frozen copies of the evaluation builds. Neither trial replaces Nova.
+[**Compare Hippocratic with Inter**](https://mrmps.github.io/hippocratic/Hippocratic-vs-Inter.html) · [All 11 fonts](https://mrmps.github.io/hippocratic/) · [Download Compact](research-site/public/compact/HippocraticResearch.zip) · [Research methods and results](research-site/README.md)
+
+![An isolated CT coordinate reconstructed from a reported confusion between I and 1](research-site/docs/biopsy.png)
+
+**Decimal** scored 84.16% against Inter’s 81.15% on 2,048 held-out synthetic fields read by two models. Both models read `1.27` as `127` in Inter and correctly in Decimal. On `402.8 mL/h`, both got Inter right and one read Decimal as `402.5 mL/h`. Compact remains the reference release. No clinical benefit has been established.
+
+## Start here
+
+| Goal | Files |
+| --- | --- |
+| Try the typefaces | [Compact](fonts/compact/) · [Decimal](research-site/public/decimal/400.ttf) · [Bold](research-site/public/decimal/700.ttf) · [Font license](research-site/public/decimal/OFL.txt) |
+| Examine the source reports | [Clinical examples](https://mrmps.github.io/hippocratic/readings/) · [MAUDE pipeline](maude/) · [Source collection](tests/SOURCES.md) |
+| Reproduce the experiment | [Benchmark](research-site/benchmark/) · [Scores](research-site/public/paired.csv) · [Losses](research-site/public/regressions.csv) · [Numeric audit](research-site/public/numeric-audit.csv) |
+| Change the design | [Font builds](vision/) · [Decimal outlines](research-site/benchmark/decimal_shape.py) · [Glyph search](research-site/benchmark/shared_climb.py) |
+| Explore earlier work | [Label print study](label/README.md) · [Illustrated paper](label/paper/Hippocratic.pdf) · [Bottle scenes](label/bottles/) · [Nova](fonts/nova/) |
+
+Run `cd research-site && npm ci && npm run dev` and open [the comparison](http://127.0.0.1:3421/). From that directory, install `python -m pip install -r benchmark/requirements.txt` and run `python benchmark/shared_report.py` to verify the published readings without a GPU. The [offline comparison](research-site/public/Hippocratic-vs-Inter.html) opens directly in a browser.
+
+## Design review
+
+The measured numeral has a foot that extends 208 design units left of the stem and 82 right. The [proposed drawing](research-site/benchmark/one_proof.py) uses 147 on both sides and shortens the diagonal. The advance width stays fixed. All published scores use the original drawing.
+
+![Tested Decimal numeral and untested balanced proposal at matching sizes](research-site/docs/one-proof.png)
+
+## Development history
+
+The development searches use `OMP_THREAD_LIMIT=1 .venv/bin/python vision/research_design.py`, then `.venv/bin/python vision/research_fit.py` and `OMP_THREAD_LIMIT=1 .venv/bin/python vision/research_compact.py` with the existing study assets. The frozen evaluation builds live in `research-site/public/`. Run earlier Label scripts from `label/`.
 
 ## Earlier evaluation kit
 

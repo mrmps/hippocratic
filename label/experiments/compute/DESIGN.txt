@@ -1,0 +1,5 @@
+Synthetic ID pilot • failure criteria
+
+The only eligible token is [dddddd], six ASCII digits between literal square brackets in one left-to-right shaping run. A mismatch in the final check digit should mark the closing bracket. No other glyph may change its ink, position or advance. All passes are neutral.
+
+Fail the experiment if the font disagrees with an independent reference on any of the million possible strings, the marks change widths, malformed numeric lengths gain a warning, an adjacent valid token inherits state, or Chromium shows no ink difference between enabled and disabled warning states for a known mismatch. Probe rather than assume split runs and disabled features. A suppressed mark, transposition collision, unsupported format, valid but wrong ID, or an unchanged accessibility tree can all make visual-only verification misleading. Do not use clinical identifiers or interpret a missing cue as evidence.

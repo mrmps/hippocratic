@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hippocratic · Case comparisons</title>
+  <link rel="stylesheet" href="lab/hippocratic.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 20px 3vw 64px;
+      background: #f7f9f7;
+      color: #18342d;
+      font:
+        15px/1.45 system-ui,
+        sans-serif;
+    }
+    a {
+      color: #076451;
+      text-underline-offset: 3px;
+    }
+    nav,
+    .bar,
+    .chooser,
+    .tools {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav {
+      font-size: 14px;
+      gap: 18px;
+    }
+    nav a:first-child {
+      font:
+        700 22px Hippocratic,
+        sans-serif;
+      color: inherit;
+      margin-right: auto;
+      text-decoration: none;
+      letter-spacing: -0.04em;
+    }
+    h1 {
+      font-size: clamp(27px, 3.2vw, 38px);
+      letter-spacing: -0.045em;
+      margin: 20px auto 14px 0;
+    }
+    button,
+    select {
+      font: 500 14px system-ui;
+      color: inherit;
+      background: white;
+      min-width: 0;
+      border-radius: 8px;
+      border: 1px solid #bfd0ca;
+      padding: 9px 12px;
+      cursor: pointer;
+    }
+    button:hover,
+    select:hover {
+      border-color: #076451;
+    }
+    button[aria-pressed="true"] {
+      background: #135848;
+      color: white;
+      border-color: #135848;
+    }
+    #pick {
+      flex: 1;
+      font-weight: 630;
+    }
+    #facts {
+      font-size: 14px;
+      color: #465d56;
+      margin: 12px 0 14px;
+    }
+    #facts a {
+      margin-left: 8px;
+    }
+    #facts summary {
+      cursor: pointer;
+    }
+    #facts p {
+      margin: 6px 0;
+    }
+    .tools {
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    #other {
+      margin-right: auto;
+    }
+    .tools label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    #preview {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .panel {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #d9e2de;
+      min-width: 0;
+    }
+    .panel h2 {
+      font-size: 16px;
+      text-align: center;
+      letter-spacing: -0.015em;
+      margin: 0;
+      padding: 9px 0;
+    }
+    .panel:last-child h2 {
+      background: #e0f1e9;
+    }
+    .vial {
+      display: flex;
+      justify-content: center;
+      background: #c1c9c6;
+      overflow: hidden;
+      position: relative;
+    }
+    .vial canvas {
+      display: block;
+      width: min(100%, 212px);
+      aspect-ratio: 2/3;
+    }
+    .vial canvas {
+      mask-image: linear-gradient(
+        90deg,
+        transparent,
+        black 10%,
+        black 90%,
+        transparent
+      );
+    }
+    #preview.zoom .vial canvas {
+      width: 150%;
+      flex: none;
+      transform: translateY(-9%);
+    }
+    #preview.zoom .vial {
+      aspect-ratio: 3.2;
+      align-items: center;
+    }
+    #preview.zoom .vial:before,
+    #preview.zoom .vial:after {
+      display: none;
+    }
+    .ehr {
+      background: white;
+      font:
+        11px/1.2 Arial,
+        sans-serif;
+      color: #122b44;
+      text-align: left;
+      container-type: inline-size;
+    }
+    .banner {
+      color: white;
+      background: #264869;
+      padding: 7px 9px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+    .banner b {
+      font-size: 13px;
+      margin-right: auto;
+    }
+    .tabs {
+      display: flex;
+      gap: 16px;
+      background: #eaf1f8;
+      padding: 6px 9px 0;
+      color: #405d7b;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .tabs b {
+      color: #104d88;
+      border-bottom: 3px solid #2675ae;
+      padding: 0 1px 4px;
+    }
+    .ehrrow {
+      display: grid;
+      grid-template-columns: 47px minmax(0, 1fr) 66px 57px;
+      align-items: center;
+      min-height: 22px;
+      border-bottom: 1px solid #dee6ef;
+      font-size: var(--px, 12px);
+    }
+    .ehrrow > span {
+      padding: 3px 5px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      min-width: 0;
+    }
+    .ehrrow > span:first-child,
+    .ehrrow > span:last-child {
+      color: #4c647c;
+      font-size: 11px;
+    }
+    .ehrrow > span:nth-child(3) {
+      font-size: 11px;
+    }
+    .cols {
+      color: #385573;
+      background: #f1f5f9;
+      font-weight: bold;
+      font-size: 11px;
+    }
+    .selected {
+      background: #fff2c9;
+      box-shadow: inset 3px 0 #cc9113;
+    }
+    .ehrrow .order {
+      font-family: Hippocratic, Arial, sans-serif;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      color: #111;
+    }
+    @container (max-width:360px) {
+      .ehrrow {
+        grid-template-columns: 40px minmax(0, 1fr) 50px;
+      }
+      .ehrrow span:nth-child(3) {
+        display: none;
+      }
+    }
+    @container (max-width:252px) {
+      .ehrrow {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .ehrrow span:not(:nth-child(2)),
+      .banner span {
+        display: none;
+      }
+      .tabs {
+        gap: 9px;
+      }
+      .tabs span:nth-last-child(-n + 2) {
+        display: none;
+      }
+      .ehrrow > span {
+        padding-left: 7px;
+      }
+    }
+    #note {
+      margin: 12px 0 4px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .hint {
+      font-size: 13px;
+      color: #465d56;
+      margin: 6px 0 14px;
+    }
+    #trial {
+      margin: 24px auto;
+      max-width: 720px;
+    }
+    #trial h2 {
+      letter-spacing: -0.03em;
+    }
+    #trial .vial canvas {
+      width: 100%;
+    }
+    #trial .vial:before,
+    #trial .vial:after {
+      display: none;
+    }
+    #trial .ehr {
+      width: 100%;
+    }
+    body:has(dialog[open]) main {
+      visibility: hidden;
+    }
+    @media (max-width: 690px) {
+      nav {
+        gap: 10px;
+        font-size: 13px;
+      }
+      nav a:first-child {
+        flex-basis: 100%;
+      }
+      #collection {
+        width: 100%;
+      }
+      #preview {
+        gap: 6px;
+      }
+      .chooser,
+      .tools {
+        gap: 6px;
+      }
+      #original,
+      #other {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        font-size: 13px;
+      }
+      .tools label {
+        font-size: 12px;
+      }
+      button,
+      select {
+        padding: 8px;
+        font-size: 13px;
+      }
+      .panel h2 {
+        font-size: 13px;
+      }
+      .bar h1 {
+        width: 100%;
+        margin: 12px 0 0;
+      }
+      .bar {
+        margin-bottom: 10px;
+      }
+      .panel {
+        border-radius: 8px;
+      }
+      .vial:before,
+      .vial:after {
+        display: none;
+      }
+      #preview.zoom .vial {
+        aspect-ratio: 2.3;
+      }
+      .tools label:first-of-type {
+        margin-left: 0;
+      }
+    }
+  </style>
+  <nav>
+    <a href="index.html">Hippocratic</a><a href="gallery.html">Text gallery</a
+    ><a href="lab/index.html">Font settings</a
+    ><a href="?trial=1">Reading check</a>
+  </nav>
+  <main>
+    <div class="bar">
+      <h1>One case, two settings</h1>
+      <button id="zoom" aria-pressed="false">Focus on labels</button>
+    </div>
+    <div class="chooser">
+      <select id="collection" aria-label="Collection"></select>
+      <select id="pick" aria-label="Case"></select>
+      <button id="prev" aria-label="Previous case">←</button
+      ><button id="next" aria-label="Next case">→</button>
+    </div>
+    <div id="facts"></div>
+    <div class="tools">
+      <button id="original"></button><button id="other"></button>
+      <label
+        >Print
+        <select id="dpi">
+          <option value="203">203 dpi</option>
+          <option value="300">300 dpi</option>
+        </select></label
+      >
+      <label
+        >Chart
+        <select id="size">
+          <option value="10">10 px</option>
+          <option value="11">11 px</option>
+          <option selected value="12">12 px</option>
+          <option value="13">13 px</option>
+          <option value="14">14 px</option>
+        </select></label
+      >
+    </div>
+    <div id="preview"></div>
+    <p id="note" role="status">Loading case…</p>
+    <p class="hint" id="limits"></p>
+    <p class="hint">
+      Print resolution applies to the central line only. The same text is placed
+      on a simulated 20 mm vial and in an Epic-style training chart. These are
+      reconstructions, not original screens or prescriptions. Never use the
+      samples as instructions.
+    </p>
+  </main>
+  <section id="trial"></section>
+  <template id="chart">
+    <div class="ehr">
+      <div class="banner">
+        <b>Training chart</b><span>Inpatient</span><span>Unit 4E · Bed 12</span>
+      </div>
+      <div class="tabs">
+        <b>Orders</b><span>MAR</span><span>Results</span><span>Flowsheets</span
+        ><span>Notes</span>
+      </div>
+      <div class="ehrrow cols">
+        <span>Time</span><span>Order text</span><span>Frequency</span
+        ><span>Status</span>
+      </div>
+      <div class="ehrrow">
+        <span>07:15</span><span>Vital signs · BP, HR, SpO₂</span><span>Q4H</span
+        ><span>Active</span>
+      </div>
+      <div class="ehrrow">
+        <span>07:30</span><span>Weight, standing (kg)</span><span>Daily</span
+        ><span>Active</span>
+      </div>
+      <div class="ehrrow">
+        <span>07:45</span><span>Sodium chloride 0.9% flush</span><span>PRN</span
+        ><span>Active</span>
+      </div>
+      <div class="ehrrow selected">
+        <span>08:00</span><span class="order"></span><span>—</span
+        ><span>Review</span>
+      </div>
+      <div class="ehrrow">
+        <span>08:15</span><span>Intake &amp; output (mL)</span><span>Q8H</span
+        ><span>Active</span>
+      </div>
+      <div class="ehrrow">
+        <span>09:00</span><span>Basic metabolic panel · plasma</span
+        ><span>Once</span><span>Pending</span>
+      </div>
+    </div></template
+  >
+  <script type="module">
+    import { drawBottle } from "./vial.js";
+    import { setupTrial } from "./trial.js";
+    const $ = (id) => document.getElementById(id);
+    const initial = new URLSearchParams(location.search);
+    const groups = {
+      focus: ["Underline candidates", (r) => r.focus],
+      reading: ["Reported misreads", (r) => r.reading],
+      quoted: [
+        "Misreads with report wording",
+        (r) => r.reading && r.kind === "Report wording",
+      ],
+      exact: ["Report wording", (r) => r.kind === "Report wording"],
+      archive: ["All source-linked pairs", (r) => !r.synthetic],
+      synthetic: ["Synthetic controls", (r) => r.synthetic],
+    };
+    function chart(host, text, marked, size) {
+      const el = $("chart").content.firstElementChild.cloneNode(true);
+      el.style.setProperty("--px", size + "px");
+      const field = el.querySelector(".order");
+      field.textContent = text;
+      field.classList.toggle("hippocratic-quantities", marked);
+      host.append(el);
+    }
+    async function bottle(host, text, marked, dpi) {
+      const vial = document.createElement("div");
+      vial.className = "vial";
+      const canvas = document.createElement("canvas");
+      canvas.setAttribute("aria-label", text);
+      vial.append(canvas);
+      host.append(vial);
+      return drawBottle(canvas, text, marked, dpi);
+    }
+    let revision = 0;
+    async function init() {
+      const rows = await (await fetch("scenes.json")).json();
+      await document.fonts.load("12px Hippocratic");
+      const trialRows = rows.filter(
+        (r) =>
+          r.focus &&
+          r.marks.every(Boolean) &&
+          r.kind === "Report wording" &&
+          Math.max(r.a.length, r.b.length) <= 20,
+      );
+      setupTrial(
+        $("trial"),
+        trialRows,
+        async (host, row, text, marked, scene) => {
+          if (scene === "chart") chart(host, text, marked, 12);
+          else if ((await bottle(host, text, marked, 203)).clipped)
+            throw Error("Cropped stimulus");
+        },
+      );
+      if (initial.has("trial")) {
+        document.querySelector("main").hidden = true;
+        $("trial").dispatchEvent(new Event("begin"));
+        $("trial")
+          .querySelector("dialog")
+          .addEventListener("close", () => {
+            location.replace("cases.html");
+          });
+        return;
+      }
+      const first =
+        rows.find((r) => r.id === initial.get("case")) ||
+        rows.find((r) => r.id === "maude-648844");
+      for (const [key, [name, test]] of Object.entries(groups))
+        $("collection").add(
+          new Option(name + " · " + rows.filter(test).length, key),
+        );
+      $("collection").value =
+        Object.keys(groups).find(
+          (k) => k === initial.get("group") && groups[k][1](first),
+        ) || Object.keys(groups).find((k) => groups[k][1](first));
+      let side = initial.get("side") === "b" ? "b" : "a";
+      for (const key of ["size", "dpi"])
+        if ([...$(key).options].some((o) => o.value === initial.get(key)))
+          $(key).value = initial.get(key);
+      function populate(id) {
+        const list = rows.filter(groups[$("collection").value][1]);
+        $("pick").replaceChildren(
+          ...list.map(
+            (r) => new Option(r.a + "  /  " + r.b, r.id, false, r.id === id),
+          ),
+        );
+      }
+      async function display() {
+        const current = ++revision;
+        const view = $("preview");
+        view.dataset.ready = "no";
+        const row = rows.find((r) => r.id === $("pick").value);
+        const text = row[side];
+        const dpi = Number($("dpi").value);
+        history.replaceState(
+          null,
+          "",
+          "?" +
+            new URLSearchParams({
+              case: row.id,
+              group: $("collection").value,
+              side,
+              dpi,
+              size: $("size").value,
+            }),
+        );
+        $("original").textContent = row.a;
+        $("other").textContent = (row.relation || "Compare") + " · " + row.b;
+        $("original").ariaPressed = String(side === "a");
+        $("other").ariaPressed = String(side === "b");
+        $("facts").textContent = [
+          row.kind,
+          row.title,
+          row.summary !== row.title ? row.summary : null,
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        if (row.source && !row.synthetic) {
+          const link = document.createElement("a");
+          link.href = row.source;
+          link.target = "_blank";
+          link.rel = "noopener";
+          link.textContent = "Source ↗";
+          $("facts").append(link);
+        }
+        view.replaceChildren();
+        $("note").textContent = "Rendering…";
+        $("limits").textContent = "";
+        const info = await Promise.all(
+          [false, true].map(async (marked) => {
+            const panel = document.createElement("div");
+            panel.className = "panel";
+            const title = document.createElement("h2");
+            title.textContent = marked ? "Underline on" : "Underline off";
+            panel.append(title);
+            view.append(panel);
+            const result = bottle(panel, text, marked, dpi);
+            chart(panel, text, marked, $("size").value);
+            return result;
+          }),
+        );
+        if (revision !== current) return;
+        $("note").textContent = row.marks[side === "b" ? 1 : 0]
+          ? "The underline marks the numeric portion. It does not validate the value."
+          : "No underline for this text. Both columns should look identical.";
+        $("limits").textContent =
+          "Hippocratic 0.103 · " +
+          info[0].pt +
+          " pt variable text" +
+          (info[0].pt < 6 ? " (reduced to fit)" : "") +
+          (info.some((x) => x.clipped) ? " · Text clipped" : "") +
+          " · " +
+          dpi +
+          " dpi · " +
+          $("size").value +
+          " px chart";
+        view.dataset.ready = "yes";
+      }
+      function update() {
+        display().catch(fail);
+      }
+      function select() {
+        side = "a";
+        update();
+      }
+      $("collection").onchange = () => {
+        populate();
+        select();
+      };
+      $("pick").onchange = select;
+      $("size").onchange = $("dpi").onchange = update;
+      for (const [id, step] of [
+        ["next", 1],
+        ["prev", -1],
+      ])
+        $(id).onclick = () => {
+          const p = $("pick");
+          p.selectedIndex = (p.selectedIndex + step + p.length) % p.length;
+          select();
+        };
+      $("original").onclick = () => {
+        side = "a";
+        update();
+      };
+      $("other").onclick = () => {
+        side = "b";
+        update();
+      };
+      $("zoom").onclick = () => {
+        const zoom = $("preview").classList.toggle("zoom");
+        $("zoom").ariaPressed = String(zoom);
+        $("zoom").textContent = zoom ? "Show bottles" : "Focus on labels";
+      };
+      populate(first.id);
+      await display();
+    }
+    function fail(e) {
+      console.error(e);
+      $("note").textContent =
+        "Could not render this comparison. Reload to try again.";
+    }
+    init().catch(fail);
+  </script>
+</html>

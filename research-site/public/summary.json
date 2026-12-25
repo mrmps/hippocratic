@@ -637,16 +637,28 @@
   },
   "threshold_met": false,
   "checksums": {
+    "Hippocratic-vs-Inter.html": "edf0254fd20b87fb4ea67d2079e87471e168805595cb66920d8e906592cf92b6",
     "HippocraticResearch.zip": "5debb72a0b26395a960ed03d838722e7c5f5a76e2542056de6565e0c2581cbe4",
     "Inter-400.woff2": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
     "Inter-700.woff2": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
     "OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
     "Research-400.woff2": "c7b2b7bb8b763a6ec3e9be5dc23370b39870a2e0615a7b614468a2e0e166649e",
     "Research-700.woff2": "6931f473b5e7630ed93afe3a85e05332650cef0f837dafc9174a523f768783f3",
+    "decimals.json": "e7f2613399d31ef66d433798059af5578fc19d23d9f0118e468209f54a1b2107",
     "fit.json": "84d95b61d97387db647e60ea847934f889f3bc6c984d17c0e20b2c2357bf69d5",
+    "library.json": "dc25bd35d417130e7110bfe460dcb1db3c423256bb3685bc73786b9026055645",
+    "numeric-audit.csv": "046d43394bb2ff9f6f6afa9aa5f352db63147ac896fabdd8c764ffba30b049b0",
+    "paired.csv": "dd13c7b77a6a4dcc1510575e45b999dd86dc0fb5ce501287c72cb2c00f087d48",
     "panel.json": "97c08cc288049bd18173a88ec830929fc6fdbf42e5ec515a85c6d050e68557a5",
+    "physicians.json": "fa391c5b95ebca92894c165b84a9cbd51e77322a4cbe2f0e6e7ccde0fed1bc29",
+    "readings.json": "6a14372da4303a54279854f6eb47c1158c2c0fd56447b05e1383d5ba6e95a991",
+    "reads.json": "1b7c171ed983e326d920d48164e9fc64ed415478ab7d294feaf850836adcff98",
     "reconstructions.json": "dfea869ddad39394987a910688ec9f3b96f880b49e1134b225cb96eb635c357e",
+    "regressions.csv": "d68770f703e8882cf615dd85da98a6900e51c79b916b76f9802d13aa8c6a0251",
+    "repeats.json": "3d90372a5f6bdf833f83165c3001298cf735d25648f3ecfab1d57554bd469299",
     "results.json": "b2fca1adce156198e62ec7cf3791f4aec7ff41a82798944a6b905ecf47ec903a",
+    "selection.json": "9a27c39ba16cdeed5faf21f99bf43f61db65d826da7b15cf64b474024bbdfc03",
+    "shared.json": "f5ef09f89c3c2065a264dc2bcac0a11375cce933a031051b786cf8141ae7f183",
     "specimen.png": "6fc6ba111efb94b94abe21201dbfc3d3b4bf691f29d1eea5f1d74ac7727ac17c"
   }
 }

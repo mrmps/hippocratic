@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hippocratic · Decimal perception</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:720px;padding:clamp(18px,5vw,48px);font:17px/1.55 system-ui;color:#173634;background:#f5f7f3}
+header{display:flex;gap:12px;align-items:center;font-weight:600;margin-bottom:10vh}
+header svg{width:32px}
+h1{font:normal clamp(38px,5vw,54px)/1.06 Georgia;letter-spacing:-1.8px;margin:0 0 24px}
+p{max-width:54ch}
+small{font-size:14px;color:#47645b}
+button,a{background:#075548;color:white;border-radius:12px;border:0;padding:13px 24px;cursor:pointer;display:inline-block;font:inherit;text-decoration:none}
+button:disabled{opacity:.4;cursor:default}
+#go{margin:12px 0 20px}
+article{background:white;border-radius:20px;padding:24px;margin-top:24px;box-shadow:0 5px 18px #39554d0c}
+progress{width:100%;height:6px;accent-color:#117565}
+#screen{color:black;text-align:center;display:grid;place-items:center;height:165px;background:white}
+form{display:flex;gap:8px;justify-content:center}
+input{font:20px Arial;width: min(155px,50%);border:1px solid #89a69f;border-radius:10px;padding:12px}
+#note{text-align:center;font-size:15px;min-height:2em}
+#label{font-variant-numeric:tabular-nums}
+</style>
+<header><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#075548"/><path d="M9 7v18m14-18v18M9 16h14" stroke="white" stroke-width="3"/><circle cx="16" cy="23" r="2.4" fill="#cefa81"/></svg>Hippocratic</header>
+<main id="intro">
+<h1>Did you see a decimal?</h1>
+<p>A number will flash at the center of the screen. Type it exactly as you saw it, including any zeros. Some numbers are whole. If unsure, take your best guess.</p>
+<p>Use a keyboard with a period key. Press Enter after each answer. Stay in this window at normal zoom and keep your viewing distance steady.</p>
+<button id="go" disabled>Checking fonts…</button><br>
+<small>4 practice rounds · 64 measured rounds · About 3 minutes<br>Synthetic numbers only. Your answers stay on this device.</small></main>
+<section hidden id="task"><div id="label"></div><progress max="68" value="0"></progress>
+<article><div id="screen"></div><form><input required pattern="[0-9.]{1,8}" maxlength="8" aria-label="Number shown" autocomplete="off" inputmode="decimal" disabled><button disabled>Next</button></form>
+<div id="note">Look at the center</div></article></section>
+<section hidden id="done"><h1>Trial complete</h1><p id="summary"></p><a download="trial.json">Save results</a><p><small>One session cannot establish a safer design. The file contains your responses, display timing and device settings. Nothing was sent.</small></p></section>
+<script>
+const $=s=>document.querySelector(s),go=$('#go'),input=$('input'),screenEl=$('#screen')
+const seed=crypto.getRandomValues(new Uint32Array(1))[0]
+let state=seed
+function random(n){
+  state=(Math.imul(1664525,state)+1013904223)>>>0
+  return Math.floor(state*n/2**32)
+}
+function shuffle(arr){
+  for(let i=arr.length-1;i>0;i--){let j=random(i+1);[arr[i],arr[j]]=[arr[j],arr[i]]}
+  return arr
+}
+const rows=[],trials=[],used=new Set()
+function create(mode,arm,kind){
+  let v
+  do {
+    const digits=String(100+random(900))
+    v=kind==='whole'?digits:kind==='low'?'0.'+digits.slice(1):digits.slice(0,2)+'.'+digits[2]
+  } while(used.has(v)||Number(v)===0)
+  used.add(v)
+  return {mode,arm,kind,v}
+}
+for(let i=0;i<4;i++)trials.push(create('practice',i%2,i===2?'whole':'regular'))
+for(let block=0;block<8;block++){
+  const set=[]
+  for(let arm of [0,1]){
+    set.push(create('fixed',arm,'whole'),create('fixed',arm,block%2?'low':'regular'),
+             create('adaptive',arm,'low'),create('adaptive',arm,'regular'))
+  }
+  trials.push(...shuffle(set))
+}
+const arms=[{ms:150,streak:0},{ms:150,streak:0}]
+let interrupted=false,current,startTime,frame,baseDpr
+function invalidate(){interrupted=true}
+document.addEventListener('visibilitychange',invalidate)
+window.addEventListener('blur',invalidate)
+window.addEventListener('resize',invalidate)
+function frames(n){
+  return new Promise(resolve=>{
+    function tick(t){if(--n<=0)resolve(t);else requestAnimationFrame(tick)}
+    requestAnimationFrame(tick)
+  })
+}
+async function next(){
+  const t=trials[rows.length]
+  interrupted=document.hidden || !document.hasFocus()
+  $('#label').textContent=t.mode==='practice'?'Practice · '+(rows.length+1)+' of 4':'Round '+(rows.length-3)+' of 64'
+  $('progress').value=rows.length
+  $('#note').textContent='Look at the center'
+  screenEl.style.font='16px Arial'
+  screenEl.textContent='+'
+  const ms=t.mode==='practice'?300:t.mode==='fixed'?100:arms[t.arm].ms
+  const count=Math.max(1,Math.round(ms/frame))
+  const start=await frames(Math.round(500/frame))
+  screenEl.style.font='12px '+(t.arm?'Dot,Base':'Base')
+  screenEl.textContent=t.v
+  const stop=await frames(count)
+  screenEl.style.font='16px Arial'
+  screenEl.textContent='#####'
+  const end=await frames(Math.round(150/frame))
+  current={...t,ms,count,exposure:stop-start,mask:end-stop}
+  screenEl.textContent=''
+  input.disabled=$('form button').disabled=false
+  input.focus()
+  $('#note').textContent='Enter the number you saw'
+  startTime=performance.now()
+}
+$('form').onsubmit=e=>{
+  e.preventDefault()
+  if(input.disabled)return
+  const answer=input.value,correct=answer===current.v
+  const valid=!interrupted && baseDpr===devicePixelRatio &&
+      Math.abs(current.exposure-current.count*frame)<frame*.8 && Math.abs(current.mask-150)<frame*1.5
+  rows.push({...current,answer,correct,interrupted,valid,rt:performance.now()-startTime})
+  if(valid&&current.mode==='adaptive'){
+    const a=arms[current.arm]
+    if(!correct){a.ms=Math.min(400,a.ms+20);a.streak=0}
+    else if(++a.streak===2){a.ms=Math.max(20,a.ms-20);a.streak=0}
+  }
+  input.value=''
+  input.disabled=$('form button').disabled=true
+  if(rows.length<trials.length)return next()
+  $('#task').hidden=true;$('#done').hidden=false
+  const scored=rows.filter(r=>r.mode!=='practice'&&r.valid)
+  $('#summary').textContent=scored.filter(r=>r.correct).length+' exact answers across '+scored.length+' valid rounds. '+(64-scored.length)+' rounds excluded for interruptions or timing.'
+  const data={protocol:'decimal-2',candidate:'FONT_ID',seed,frame,baseDpr,rows}
+  $('a').download='decimal-'+seed+'.json'
+  $('a').href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
+}
+go.onclick=async()=>{
+  go.disabled=true;go.textContent='Measuring refresh rate…'
+  const times=[]
+  for(let i=0;i<36;i++)times.push(await frames(1))
+  frame=times.slice(1).map((t,i)=>t-times[i]).sort((a,b)=>a-b)[17]
+  if(frame<2||frame>35){go.textContent='Unstable display · retry';go.disabled=false;return}
+  baseDpr=devicePixelRatio
+  $('#intro').hidden=true;$('#task').hidden=false
+  next()
+}
+async function setup(){
+  try{
+    for(let face of [new FontFace('Base','local("Arial")'),new FontFace('Dot','url(data:font/ttf;base64,FONT_BYTES)',{unicodeRange:'U+002E'})]){
+      await face.load();document.fonts.add(face)
+    }
+    go.disabled=false;go.textContent='Start practice'
+  }catch{go.textContent='Font unavailable · use a desktop with Arial'}
+}
+setup()
+</script></html>

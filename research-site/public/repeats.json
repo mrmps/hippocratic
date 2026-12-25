@@ -1,0 +1,974 @@
+[
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 1,
+    "fields": {
+      "inter": {
+        "image": "07122646d67c610b8086e6f0.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "ed6b3ed38e767278d3be217e.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "ba7d1d382228c75caf5a6f4c.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "2c5c9ee2363bf40ed02b6808.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 2,
+    "fields": {
+      "inter": {
+        "image": "3b9d8f12a62fa1fc82140d37.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "bd0175843835a0ec4fdb9002.png",
+        "small": "+",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "5858c9979cddd3e1c15286aa.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "8a9520ad527b61c5e9af4623.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 3,
+    "fields": {
+      "inter": {
+        "image": "5ef2c13364f297cfb7866c0d.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "5f5270478d360731de42222c.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "fce69c800da0e4cde38dcdbe.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "85a6ef236e8badf8c587f40c.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 4,
+    "fields": {
+      "inter": {
+        "image": "2301c517d8db0c137e1d2611.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "ccaec1914bb308d58f1c635e.png",
+        "small": "A",
+        "large": "."
+      },
+      "hippocratic": {
+        "image": "61ca5b1ac33d6060c697b9ad.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "eea6d06c93c9d49dfd86fe3c.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 5,
+    "fields": {
+      "inter": {
+        "image": "e53b3f23df4ffcde6f0e8852.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "d1541193592cd9e3cff9e2dd.png",
+        "small": "1",
+        "large": "."
+      },
+      "hippocratic": {
+        "image": "f9cf64cffc174d4796d31028.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "1b30af6233aa2943f7cf9ab7.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 6,
+    "fields": {
+      "inter": {
+        "image": "1ab44f164f5377914ce1e502.png",
+        "small": "1",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "22a53966b491ef97a14f71f9.png",
+        "small": "1",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "4d4b59153ed3b5c65826f4b5.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "188ad6f92eece35e39428c2e.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 7,
+    "fields": {
+      "inter": {
+        "image": "3e8893c8645b69e43a562dc9.png",
+        "small": "1",
+        "large": "."
+      },
+      "arial": {
+        "image": "67d826afe33e9162b8cf5786.png",
+        "small": "1",
+        "large": "."
+      },
+      "hippocratic": {
+        "image": "9cc56bb1091116c4849bfc85.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "0920529d7044b94310e5dc0c.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 8,
+    "fields": {
+      "inter": {
+        "image": "d2d7352fd90724923e9a5c98.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "f6706f00072b013486f06272.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "3db2f0867fd06757e5679838.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "0a55377183cba0dd256866e5.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 9,
+    "fields": {
+      "inter": {
+        "image": "b015043a17009a8d9d55527e.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "30a11ceb3f7b6bc814035777.png",
+        "small": "1",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "85e5b4b9f0f2757aa137de4f.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "e6036cb4e2bbbadb15d53332.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 10,
+    "fields": {
+      "inter": {
+        "image": "fe8c569438fa833144ce21ec.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "bf262bc0bed24c3126683fc6.png",
+        "small": "1",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "8bf5b8a69ac8e96e06c19c1d.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "e2f2c9ab6e6c4a26538a2044.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 11,
+    "fields": {
+      "inter": {
+        "image": "f0f7f36a6801e2a2840ef063.png",
+        "small": "[1]",
+        "large": "."
+      },
+      "arial": {
+        "image": "4628fe22c15123b2ca5ce71e.png",
+        "small": "1",
+        "large": "."
+      },
+      "hippocratic": {
+        "image": "19045720e7378769e0990f0f.png",
+        "small": ".\n</think>",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "23fada08f607e4ea473b4c01.png",
+        "small": ".\n</think>",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "concentration",
+    "view": 4,
+    "phase": 12,
+    "fields": {
+      "inter": {
+        "image": "876bde35fb21ef632bcb94ff.png",
+        "small": ".",
+        "large": ".1"
+      },
+      "arial": {
+        "image": "4d72d92a74cacffde13b2e60.png",
+        "small": "1",
+        "large": ".1"
+      },
+      "hippocratic": {
+        "image": "b3d29ea7641385f888a77a62.png",
+        "small": ".1",
+        "large": ".1"
+      },
+      "candidate": {
+        "image": "fcc181ddf336ead4580261b9.png",
+        "small": ".1",
+        "large": ".1"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 1,
+    "fields": {
+      "inter": {
+        "image": "c7578a768e3521c796e944f7.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "0d5ee05506c6540730673a88.png",
+        "small": "1.8",
+        "large": "1.0"
+      },
+      "hippocratic": {
+        "image": "22f484bb97a376b89a76f589.png",
+        "small": "[1]",
+        "large": "1.0"
+      },
+      "candidate": {
+        "image": "73a90ac3cffd34f78faf191c.png",
+        "small": "18",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 2,
+    "fields": {
+      "inter": {
+        "image": "6086bfe1edfb4bd1e426765c.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "003aa0db82b71f5e6564271b.png",
+        "small": "1.0",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "bf58c084eea2c08d75e18415.png",
+        "small": "U",
+        "large": "1.8"
+      },
+      "candidate": {
+        "image": "b9744e81364cccd37c158412.png",
+        "small": "U",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 3,
+    "fields": {
+      "inter": {
+        "image": "ced2c3fb27521f69b13b9f08.png",
+        "small": "18",
+        "large": "1."
+      },
+      "arial": {
+        "image": "7e0d0fdaf74e76c976690247.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "94ff401a7248a65bd6b57727.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "candidate": {
+        "image": "0db5dceb618454028e7c2eb5.png",
+        "small": "U",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 4,
+    "fields": {
+      "inter": {
+        "image": "7c35d3940a87c0e700355e6d.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "0808fb1b76f3f9dd7239ad95.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "19ab3ff204c3eb13ed4b6a66.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "candidate": {
+        "image": "97bdab3eda05abf86a267957.png",
+        "small": "1.8",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 5,
+    "fields": {
+      "inter": {
+        "image": "53ee5a6558ec54810d2d6963.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "0880366fe5e153a2ed65fd1f.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "8d3ce20105de6763898b32af.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "candidate": {
+        "image": "d29a5785ebc499ecf589d44c.png",
+        "small": "18",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 6,
+    "fields": {
+      "inter": {
+        "image": "3d57cf9c70f70338e18a22d8.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "f3d05af8767f12d272ddf81f.png",
+        "small": "1.8",
+        "large": "1.0"
+      },
+      "hippocratic": {
+        "image": "6dcde0fa33acf1ef724dd413.png",
+        "small": "M\n</think>",
+        "large": "The quick brown fox jumps over the lazy dog."
+      },
+      "candidate": {
+        "image": "0a2bd33bbb03f965b0f6f6ea.png",
+        "small": "18",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 7,
+    "fields": {
+      "inter": {
+        "image": "7bb77f4548c9a651eff1b59b.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "f66b0b0f812d50a862d67f77.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "287b44b37b448ca3f8daa085.png",
+        "small": "U\n</think>",
+        "large": "1.8"
+      },
+      "candidate": {
+        "image": "39078dced39865ad689cbcda.png",
+        "small": "U\n</think>",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 8,
+    "fields": {
+      "inter": {
+        "image": "f5b6b9b17f21cd7284a706f5.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "7e131d2b9ffd6f6412106e12.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "dfa82d103821a41c47f77260.png",
+        "small": "U",
+        "large": "U.S."
+      },
+      "candidate": {
+        "image": "29ef4f79bac8e7495fc005d6.png",
+        "small": "U\n</think>\n\nU",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 9,
+    "fields": {
+      "inter": {
+        "image": "50d4aa8dea6f7e3ff4a5ffba.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "8f9a719218f7bf9306ba293d.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "afae0bbc58a703cd6b20517d.png",
+        "small": "U",
+        "large": "18"
+      },
+      "candidate": {
+        "image": "68dda5a6cff766a3b2d1195d.png",
+        "small": "U",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 10,
+    "fields": {
+      "inter": {
+        "image": "418b14b8fd92077edfb47432.png",
+        "small": "18",
+        "large": "1.0"
+      },
+      "arial": {
+        "image": "3dd990959c10bf3bc4391636.png",
+        "small": "1.8",
+        "large": "1.0"
+      },
+      "hippocratic": {
+        "image": "139330a7bac17a1870e5a072.png",
+        "small": "18",
+        "large": "1.0"
+      },
+      "candidate": {
+        "image": "3ff5f4ef354ca43583fa0eca.png",
+        "small": "1.8",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 11,
+    "fields": {
+      "inter": {
+        "image": "515ac4cc7371c86360cf2baa.png",
+        "small": "18",
+        "large": "1.0"
+      },
+      "arial": {
+        "image": "0954c11d3c8f8be423b0385d.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "17f06cac5c735ebed73d1635.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "candidate": {
+        "image": "56403e0e98c3e3cafe19671c.png",
+        "small": "18",
+        "large": "1.8"
+      }
+    }
+  },
+  {
+    "id": "alert",
+    "view": 5,
+    "phase": 12,
+    "fields": {
+      "inter": {
+        "image": "a46c6dfab05acb929ef76c70.png",
+        "small": "18",
+        "large": "1.8"
+      },
+      "arial": {
+        "image": "2a5c5f1f4550a830f23a8081.png",
+        "small": "1.8",
+        "large": "1.8"
+      },
+      "hippocratic": {
+        "image": "8f9880bd98580154d2529efc.png",
+        "small": "U\n</think>",
+        "large": "The quick brown fox jumps over the lazy dog."
+      },
+      "candidate": {
+        "image": "bbc8be4e4afb1578123368ca.png",
+        "small": "U",
+        "large": "The quick brown fox jumps over the lazy dog."
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 1,
+    "fields": {
+      "inter": {
+        "image": "19a175b6841b2a3a09fb1bab.png",
+        "small": "0.8 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "a64a2e5c256708999529bcb4.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "102eadd2961939c7e15b3056.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "2be2714df7eee4e0f2291155.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 2,
+    "fields": {
+      "inter": {
+        "image": "e6cc86490f9312086e23570c.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "b361302da7fa9389391eb811.png",
+        "small": "0.8 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "b3554cc173c76ede203558bd.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "8d99ecebf4c7fdf813c888ed.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 3,
+    "fields": {
+      "inter": {
+        "image": "efe7aa61d55d3a7ec1d92e27.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "6b989dca765ff5bafd55a4d6.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "ac0f0f0c4a56d38e7b82e546.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "9c46cf4fa07b890810a2c84e.png",
+        "small": "0.8 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 4,
+    "fields": {
+      "inter": {
+        "image": "b502c9c96870632d631935af.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "5e623ddf38f479852293c8d1.png",
+        "small": "0.8 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "16a0305d41ae706f25835cd7.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "f5b1315fe5848c10775639b2.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 5,
+    "fields": {
+      "inter": {
+        "image": "7370feabdbbf54e090991603.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "7a4ff6b555b0ddf4951c7d29.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "506e25b6a01a87dd6f597459.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "5671d7d4baa8001dd5f16a1f.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 6,
+    "fields": {
+      "inter": {
+        "image": "a18e054a529ace57e3987807.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "ce66e22352f7175ede4330f5.png",
+        "small": "0.8 mg",
+        "large": "0.8 mg"
+      },
+      "hippocratic": {
+        "image": "1f9d9c26f3baf3f92fc0954c.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "2e274d2b208b47885771f2cf.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 7,
+    "fields": {
+      "inter": {
+        "image": "61eb65d9b6758246ba4dbcb5.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "10973a1d8ac9ce30a07aa990.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "ec68a2c8b714d80a3acefd05.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "bf68829b97bb5a7094b808e3.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 8,
+    "fields": {
+      "inter": {
+        "image": "595af086fe04736b4234b00f.png",
+        "small": "0.8 mg",
+        "large": "0.8 mg"
+      },
+      "arial": {
+        "image": "909415fb137e8ee27e527d3c.png",
+        "small": "0.8 mg",
+        "large": "0.8 mg"
+      },
+      "hippocratic": {
+        "image": "8f065cf90ac29d363a7612d2.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "4a6624b94b4e7e9a5dd8b893.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 9,
+    "fields": {
+      "inter": {
+        "image": "91b2b1015c237ca7d600da68.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "1f0bce84bc95942a81538fbc.png",
+        "small": "0.6mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "91d5bf1b6d8076c8c8ef8edd.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "8bd0d351499da038dbb91e5d.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 10,
+    "fields": {
+      "inter": {
+        "image": "0fde8bd32d0be006fb19c56d.png",
+        "small": "0.8 mg",
+        "large": "0.8 mg"
+      },
+      "arial": {
+        "image": "4a761608f64a4fa880a710c0.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "27c9ba49f5e2e56dc247fad1.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "f7f9468448881daf6484e5b1.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 11,
+    "fields": {
+      "inter": {
+        "image": "4e8a83efbe7eeccab3d927e2.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "859f477b29b2d3881b5b7e79.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "hippocratic": {
+        "image": "24582f7eff46fffaf7e7c26d.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "c2bf56a67735a76f597187b7.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  },
+  {
+    "id": "fax-7",
+    "view": 5,
+    "phase": 12,
+    "fields": {
+      "inter": {
+        "image": "419816a1f47def60020f9343.png",
+        "small": "0.8 mg",
+        "large": "0.6 mg"
+      },
+      "arial": {
+        "image": "2d043960335a7c733edc6338.png",
+        "small": "0.8 mg",
+        "large": "0.8 mg"
+      },
+      "hippocratic": {
+        "image": "beee3d28391d77eb8aaa0960.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      },
+      "candidate": {
+        "image": "dd8231e8426ed4d881a0838c.png",
+        "small": "0.6 mg",
+        "large": "0.6 mg"
+      }
+    }
+  }
+]

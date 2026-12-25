@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><title>Numeric field compatibility</title>
+<style>
+body{max-width:860px;margin:6vh auto;padding:0 20px;font:16px/1.4 system-ui;color:#203435;background:#f9faf8}
+h1{font:36px Georgia;margin-bottom:0}
+table{width:100%;border-collapse:collapse;background:white}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid #ddd}
+button{border:0;background:#114b45;color:white;padding:12px 18px;border-radius:6px;font:inherit}
+</style>
+<h1>Numeric field compatibility</h1>
+<p>Research only. This page compares synthetic values against installed fonts. Missing fonts remain untested. No patient data or server submission.</p>
+<p id="status">Loading candidate…</p>
+<table><thead><tr><th>Host face</th><th>Size</th><th>Original</th><th>Candidate</th><th>Box changes</th></tr></thead><tbody></tbody></table>
+<p>Box changes count any width or height difference across 100 digit pairs and 6 extra strings. Inspect fallback, actual glyph selection, clipping and printed output separately. This page does not establish clinical safety.</p>
+<button disabled>Save local report</button>
+<script>
+const statusText=document.querySelector('#status'), button=document.querySelector('button')
+async function run(){
+ const candidate=await new FontFace('HippocraticProbe','url(../out/Hippocratic.ttf)',{unicodeRange:'U+002E'}).load()
+ document.fonts.add(candidate)
+ const results=[]
+ const samples=Array.from({length:100},(_,i)=>Math.floor(i/10)+'.'+i%10).concat(['0.05','12.345','123456.7','0.0001','12','1234'])
+ for(const [family,sizes] of [['Segoe UI',[9,11]],['Arial',[11,12]]]){
+  const alias='Local'+family.replace(' ','')
+  try{document.fonts.add(await new FontFace(alias,'local("'+family+'")').load())}
+  catch{results.push({family,available:false});document.querySelector('tbody').insertRow().innerHTML='<td>'+family+'</td><td colspan="4">Unavailable or local access blocked</td>';continue}
+  for(const pt of sizes){
+   const tr=document.querySelector('tbody').insertRow()
+   tr.insertCell().textContent=family;tr.insertCell().textContent=pt+' pt'
+   const spans=[alias,'HippocraticProbe,'+alias].map(face=>{
+    const span=document.createElement('span')
+    span.style.cssText='display:inline-block;white-space:nowrap;font:'+pt+'pt '+face
+    tr.insertCell().append(span);return span
+   })
+   const changes=[]
+   for(const text of samples){
+    const boxes=spans.map(s=>{s.textContent=text;let {width,height}=s.getBoundingClientRect();return [width,height]})
+    if(boxes[0].join()!=boxes[1].join())changes.push({text,boxes})
+   }
+   spans.forEach(s=>s.textContent='1.5  0.05  12.3')
+   tr.insertCell().textContent=changes.length+' / '+samples.length
+   results.push({family,pt,available:true,count:samples.length,changes})
+  }
+ }
+ statusText.textContent='Finished at '+devicePixelRatio+'× device pixel ratio. Repeat at each deployed scaling setting.'
+ button.disabled=false
+ button.onclick=()=>{
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([JSON.stringify({browser:navigator.userAgent,dpr:devicePixelRatio,results},null,2)],{type:'application/json'}))
+  a.download='field-report.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+ }
+}
+run().catch(e=>statusText.textContent='Probe unavailable. '+e.message)
+</script>

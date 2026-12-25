@@ -1,0 +1,18 @@
+{
+  "Regular": {
+    "codepoints": 2327,
+    "comparisons": 38338,
+    "changedOutlines": [
+      "I",
+      "period"
+    ]
+  },
+  "Bold": {
+    "codepoints": 2327,
+    "comparisons": 38338,
+    "changedOutlines": [
+      "I",
+      "period"
+    ]
+  }
+}

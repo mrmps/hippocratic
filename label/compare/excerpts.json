@@ -1,0 +1,56 @@
+{
+  "maude-976225": [
+    "Glucose meter",
+    "1.7 MMOL/L",
+    "17 MMOL/L",
+    "Read as"
+  ],
+  "maude-648844": [
+    "Pump programming",
+    ".10 MG/DAY",
+    "10 MG/DAY",
+    "Set to"
+  ],
+  "maude-1544104": [
+    "Pump concentration",
+    ".1",
+    "1",
+    "Read as"
+  ],
+  "maude-624911": [
+    "Glucose reading",
+    "31.4",
+    "314",
+    "Interpreted as"
+  ],
+  "maude-8624035": [
+    "Insulin bolus",
+    ".20 UNITS",
+    "20.0 UNITS",
+    "Entered as"
+  ],
+  "maude-772389": [
+    "Glucose meter \u00b7 different units",
+    "5.4 MMOL/L",
+    "54 MG/DL",
+    "Interpreted as"
+  ],
+  "maude-428000": [
+    "Programmed rate",
+    "0.076MG/HR",
+    "0.76MG/HR",
+    "Programmed as"
+  ],
+  "maude-1079816": [
+    "Heparin packaging",
+    "10 UNIT/ML 10 ML VIAL",
+    "1000 UNIT/ML 10 ML VIAL",
+    "Other vial"
+  ],
+  "clinical-5": [
+    "Drug name touching dose",
+    "Propranolol20mg",
+    "propranolol 120 mg",
+    "Read as"
+  ]
+}
