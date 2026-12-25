@@ -2,7 +2,7 @@
 
 **Can changing the shape of a letter help a reader catch a clinical detail at a glance?** Hippocratic is an open typeface experiment built on Inter. Compare eleven fonts, inspect every machine reading and trace the cases back to their sources.
 
-[**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Decimal study](https://mrmps.github.io/hippocratic-research/decimals/) · [Clinical cases](https://mrmps.github.io/hippocratic-research/readings/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
+[**See every change from Inter and 639 hard cases**](https://mrmps.github.io/hippocratic-research/Hippocratic-vs-Inter.html) · [**Try the live comparison**](https://mrmps.github.io/hippocratic-research/) · [Decimal study](https://mrmps.github.io/hippocratic-research/decimals/) · [Clinical cases](https://mrmps.github.io/hippocratic-research/readings/) · [Physician reports](https://mrmps.github.io/hippocratic-research/physicians/) · [Original 195 comparisons](https://mrmps.github.io/hippocratic-research/library/) · [Download Compact](https://github.com/mrmps/hippocratic-research/releases/download/v0.501/Hippocratic-Compact-0.501.zip) · [Cite this release](CITATION.cff)
 
 ![A reconstructed CT coordinate with capital I beside the number 185 in Compact, Inter and Arial](docs/biopsy.png)
 
@@ -297,6 +297,8 @@ At 10px the exploratory Qwen check on Compact yielded 236/240 against 235/240 fo
 ![Regular and bold Compact specimens, including ambiguous characters and clinical text](public/compact/specimen.png)
 
 ## Inspect the study
+
+Run `python benchmark/atlas.py` with the benchmark dependencies to regenerate the [standalone comparison](public/Hippocratic-vs-Inter.html). The 639 views include all 42 reported views and the 597 confirmation views where either font missed at least once. The outlines come from both weights of the bundled fonts.
 
 Run `npm ci` and `npm run dev`. Open [the shared comparison](http://127.0.0.1:3421/), [Compact](http://127.0.0.1:3421/compact-study/) or [Research](http://127.0.0.1:3421/original/). Use `npm run build` for a standalone export in `out/` hosted at the root of a domain. The comparison uses the bundled fonts. The live Arial column uses locally available fonts. Pre-rendered Arial crops use macOS Arial. No Arial font files are distributed.
 

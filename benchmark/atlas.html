@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Hippocratic Decimal vs Inter</title>
+  <style>
+    FONTS * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 1180px;
+      margin: auto;
+      padding: 2vw;
+      color: #122d29;
+      background: #fcfdfc;
+      font:
+        16px/1.5 InterRef,
+        sans-serif;
+    }
+    a {
+      color: #006852;
+      text-underline-offset: 4px;
+    }
+    nav,
+    .tools {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav a:first-of-type {
+      margin-left: auto;
+    }
+    h1,
+    h2 {
+      letter-spacing: -0.045em;
+      line-height: 1.1;
+      margin: 32px 0 12px;
+    }
+    h1 {
+      font-size: clamp(32px, 4vw, 54px);
+    }
+    h2 {
+      font-size: 32px;
+    }
+    p {
+      max-width: 91ch;
+      color: #425854;
+      margin: 10px 0 18px;
+    }
+    select,
+    input {
+      padding: 9px;
+      border: 1px solid #becfc9;
+      border-radius: 7px;
+      font: inherit;
+      background: white;
+      color: inherit;
+      max-width: 100%;
+    }
+    .sample,
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .sample div,
+    article {
+      background: white;
+      border: 1px solid #d6e2de;
+      padding: 14px;
+      border-radius: 12px;
+    }
+    .sample span {
+      display: block;
+      font-size: clamp(23px, 3vw, 37px);
+      overflow-wrap: anywhere;
+    }
+    .d {
+      font-family: Decimal;
+    }
+    .grid {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+      margin-top: 14px;
+    }
+    article header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    small {
+      font-size: 13px;
+      color: #526462;
+    }
+    svg {
+      width: 100%;
+      height: 100px;
+      display: block;
+    }
+    figure {
+      margin: 0;
+      display: flex;
+      text-align: center;
+    }
+    figure div {
+      width: 33.33%;
+      font-size: 13px;
+    }
+    .red {
+      color: #ad4223;
+    }
+    .green {
+      color: #007656;
+    }
+    section {
+      margin: 36px 0;
+    }
+    table {
+      width: 100%;
+      border-spacing: 0;
+      table-layout: fixed;
+      background: white;
+      margin-top: 15px;
+    }
+    th,
+    td {
+      padding: 12px;
+      text-align: left;
+      overflow-wrap: anywhere;
+      border-bottom: 1px solid #d6e2de;
+      vertical-align: top;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: #dfede8;
+      z-index: 2;
+    }
+    td:first-child,
+    th:first-child {
+      width: 24%;
+      background: #edf4f1;
+    }
+    td img {
+      display: block;
+      object-fit: contain;
+      width: 100%;
+      height: 52px;
+    }
+    td strong {
+      font-size: 21px;
+      font-weight: 400;
+    }
+    code {
+      display: block;
+      white-space: pre-wrap;
+      font: 15px/1.55 monospace;
+      overflow-wrap: anywhere;
+    }
+    td small {
+      display: block;
+    }
+    pre {
+      white-space: pre-wrap;
+    }
+    summary {
+      cursor: pointer;
+      color: #006852;
+      font-weight: bold;
+      padding: 12px 0;
+    }
+    #all {
+      content-visibility: auto;
+    }
+    article {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 202px;
+    }
+    tr {
+      break-inside: avoid;
+    }
+    @media (max-width: 680px) {
+      body {
+        padding: 12px;
+        font-size: 14px;
+      }
+      .sample {
+        grid-template-columns: 1fr;
+      }
+      th,
+      td {
+        padding: 5px;
+      }
+      td strong {
+        font-size: 16px;
+      }
+      code {
+        font-size: 13px;
+      }
+      nav {
+        gap: 9px;
+      }
+      .tools {
+        gap: 6px;
+      }
+      small {
+        font-size: 12px;
+      }
+    }
+  </style>
+  <nav>
+    <b>Hippocratic</b><a href="#hard">Hard cases</a><a href="#all">All glyphs</a
+    ><a href="https://github.com/mrmps/hippocratic-research">GitHub</a>
+  </nav>
+  <h1>Hippocratic Decimal vs Inter</h1>
+  <p>
+    Decimal scored <b>84.16%</b> against Inter’s <b>81.15%</b> on 2,048 held-out
+    synthetic fields read by two Qwen models. Decimal recovered 268 reads and
+    lost 145. At 12px both scored 1,024/1,024. These are machine transcriptions
+    under simulated blur. Clinical benefit is untested.
+  </p>
+  <div class="tools">
+    <label
+      >Weight
+      <select id="weight">
+        <option value="400">Regular</option>
+        <option value="700">Bold</option>
+      </select></label
+    ><input
+      id="type"
+      aria-label="Try your own text"
+      style="flex: 1; min-width: 190px"
+      value="I85   l1I   O0   B8   1.27 mg"
+    />
+  </div>
+  <div class="sample" style="margin: 12px 0">
+    <div>Inter<span></span></div>
+    <div>Hippocratic Decimal<span class="d"></span></div>
+  </div>
+  <p>
+    Both specimens use the same size. Try your own text above. In the overlays,
+    <b class="red">orange is Inter only</b>,
+    <b class="green">green is Decimal only</b> and dark ink is shared. Each pair
+    starts at the same origin. Width is the distance the cursor moves, in units
+    of 1/2,048 em.
+  </p>
+  <div class="grid" id="topset"></div>
+  <section id="hard">
+    <h2>Where each font breaks</h2>
+    <p>
+      Every held-out field with at least one error, plus 21 reported pairs
+      rendered at 7px and 8px. The images show the enlarged isolated input
+      before model preprocessing. The readers saw regular weight only. The
+      reported mix-ups describe the source incidents, not their original fonts.
+    </p>
+    <div class="tools">
+      <select aria-label="Outcome" id="filter">
+        <option value="all">All hard cases</option>
+        <option value="prior">Reported cases</option>
+        <option value="win">Decimal wins</option>
+        <option value="loss">Inter wins</option>
+        <option value="miss">Both miss</option></select
+      ><input
+        id="query"
+        placeholder="Search text or setting"
+        aria-label="Search text or setting"
+      /><b id="count"></b>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Ground truth</th>
+          <th>Inter</th>
+          <th>Hippocratic Decimal</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  <section id="all">
+    <h2>All 258 affected glyphs</h2>
+    <p>
+      Of 518 glyphs in each bundled weight, 63 change horizontal metrics. These
+      are A–Z, a–z, 0–9 and the period. Another 195 change through shared
+      components. A shifted outline can look different in the overlay even when
+      the shape stays the same. The remaining 260 have identical outlines and
+      metrics.
+    </p>
+    <p>
+      Lowercase x-height rises from 1,118 to 1,140 units. Decimal also maps
+      Greek μ to the micro sign glyph. Both weights keep Inter’s kerning and
+      substitution tables. Font names, vendor, coverage flags and internal
+      storage offsets differ. This comparison uses the project’s Latin Inter
+      subset.
+    </p>
+    <div class="tools">
+      <label
+        >Weight
+        <select id="wt">
+          <option value="400">Regular</option>
+          <option value="700">Bold</option>
+        </select></label
+      ><input
+        id="find"
+        placeholder="Glyph or name"
+        aria-label="Glyph or name"
+      />
+    </div>
+    <div id="glyphs" class="grid"></div>
+  </section>
+  <details>
+    <summary>Font license</summary>
+    <pre>LICENSE</pre>
+  </details>
+  <script>
+    const $ = (id) => document.getElementById(id),
+      gs = GLYPHS,
+      cs = CASES;
+    const esc = (s) =>
+      String(s ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    function card([name, char, a, b, x, l, y, r]) {
+      const pic = (k, d) =>
+        '<div><svg viewBox="-380 -2250 2850 2950"><g transform="scale(1,-1)">' +
+        d +
+        "</g></svg>" +
+        k +
+        "</div>";
+      const path = (d, c) => '<path fill="' + c + '" d="' + d + '"/>';
+      return (
+        "<article><header><b>" +
+        esc(char) +
+        " · " +
+        name +
+        "</b><small>Width " +
+        x +
+        " → " +
+        y +
+        "</small></header><figure>" +
+        pic("Inter", path(a, "#142e29")) +
+        pic("Decimal", path(b, "#142e29")) +
+        pic(
+          "Overlay",
+          '<g style="isolation:isolate">' +
+            path(a, "#e47745") +
+            '<g style="mix-blend-mode:multiply">' +
+            path(b, "#00977b") +
+            "</g></g>",
+        ) +
+        "</figure><small>Left bearing " +
+        l +
+        " → " +
+        r +
+        " units</small></article>"
+      );
+    }
+    function show() {
+      let g = gs[$("weight").value];
+      $("topset").innerHTML = g.slice(0, 9).map(card).join("");
+      $("glyphs").innerHTML = g
+        .filter(
+          (v) =>
+            !$("find").value ||
+            v[1] === $("find").value ||
+            v[0].toLowerCase().includes($("find").value.toLowerCase()),
+        )
+        .map(card)
+        .join("");
+      document.querySelectorAll(".sample span").forEach((n) => {
+        n.style.fontWeight = $("weight").value;
+        n.textContent = $("type").value;
+        n.style.whiteSpace = "pre-wrap";
+      });
+    }
+    function table() {
+      let n = 0;
+      document.querySelector("tbody").innerHTML = cs
+        .map(([t, s, setting, url, alt, a, b]) => {
+          const both = [1, 2].some((i) => a[i] !== t && b[i] !== t),
+            win = [1, 2].some((i) => a[i] !== t && b[i] === t),
+            loss = [1, 2].some((i) => a[i] === t && b[i] !== t);
+          if (
+            !{ all: true, prior: url, win, loss, miss: both }[
+              $("filter").value
+            ] ||
+            ![t, setting, alt]
+              .join(" ")
+              .toLowerCase()
+              .includes($("query").value.toLowerCase())
+          )
+            return "";
+          n++;
+          let td = (f, klass) =>
+            '<td><strong class="' +
+            klass +
+            '">' +
+            esc(t) +
+            '</strong><img loading=lazy alt="Input crop" src="' +
+            f[0] +
+            '">' +
+            [1, 2]
+              .map(
+                (i) =>
+                  "<small>Qwen " +
+                  (i === 1 ? "0.8B" : "2B") +
+                  " · " +
+                  (f[i] === t ? "Exact" : "Miss") +
+                  '</small><code class="' +
+                  (f[i] === t ? "green" : "red") +
+                  '">' +
+                  (esc(f[i]) || "∅") +
+                  "</code>",
+              )
+              .join("") +
+            "</td>";
+          return (
+            "<tr><td><b>" +
+            esc(t) +
+            "</b><small>" +
+            s +
+            "px · " +
+            esc(setting) +
+            "</small>" +
+            (url
+              ? '<a href="' +
+                esc(url) +
+                '">Report</a><small>Read as ' +
+                esc(alt) +
+                "</small>"
+              : "<small>Synthetic</small>") +
+            "</td>" +
+            td(a, "") +
+            td(b, "d") +
+            "</tr>"
+          );
+        })
+        .join("");
+      $("count").textContent = n + " views";
+    }
+    for (let id of ["weight", "wt"])
+      $(id).onchange = () => {
+        $("weight").value = $("wt").value = $(id).value;
+        show();
+      };
+    $("find").oninput = show;
+    $("type").oninput = () =>
+      document
+        .querySelectorAll(".sample span")
+        .forEach((n) => (n.textContent = $("type").value));
+    $("query").oninput = table;
+    $("filter").onchange = table;
+    show();
+    table();
+  </script>
+</html>
